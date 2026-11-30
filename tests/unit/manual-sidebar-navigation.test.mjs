@@ -116,7 +116,12 @@ test('catalogue categories separate preview manuals from public manual links', (
       links.some((item) => item.slug === entry.route.slice(1, -1)),
       entry.route,
     );
-  assert.ok(!links.some((item) => item.slug === 'manuals/at9s-pro'));
+  assert.ok(
+    preview.some((group) =>
+      group.items.some((item) => item.slug === 'manuals/t16d'),
+    ),
+  );
+  assert.ok(!links.some((item) => item.slug === 'manuals/t16d'));
   assert.ok(links.find((item) => item.label === 'rc8p'));
   assert.equal(
     preview
