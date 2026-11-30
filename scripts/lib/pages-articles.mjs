@@ -67,9 +67,15 @@ export const cmsArticleSchema = z
   }));
 
 export function publishedCmsArticles(entries) {
+  const now = Date.now();
+  const production = process.env.PUBLICATION_MODE === 'production';
   return entries
     .filter((entry) => {
       if (entry.data.content_status !== 'published') return false;
+      if (production && entry.data.published_at.getTime() > now)
+        throw new Error(
+          `CMS article ${entry.id}: published_at (${entry.data.published_at.toISOString()}) is in the future`,
+        );
       if (entry.id !== entry.data.slug)
         throw new Error(`CMS article filename must match slug: ${entry.id}`);
       // Astro moves this module into prerender chunks; source assets stay at the repo root.

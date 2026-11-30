@@ -25,6 +25,7 @@ const published = article.published_at.toLocaleDateString('ja-JP', {
   year: 'numeric',
   month: 'long',
   day: 'numeric',
+  timeZone: cms ? 'Asia/Tokyo' : undefined,
 });
 ---
 

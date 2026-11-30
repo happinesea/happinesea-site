@@ -16,7 +16,7 @@ Task T1 baseline: `62531c63db18001c30b63dc9e7d79fe82824e3a9`。mainにあった�
 | 本文内画像       | Markdown画像。任意位置へ挿入。アイキャッチと同じmedia領域                                             |
 | 追加画像         | `gallery[]`の`src`／`alt`。項目の追加・削除・並べ替え。本文の後に順序どおり表示                       |
 | 公開状態         | `content_status: draft`または`published`。初期値はdraft                                               |
-| 公開日時         | `published_at`。timezone付き日時を明示入力。自動で架空の日付を補わない                                |
+| 公開日時         | `published_at`。タイムゾーン付きの実際の初回公開日時。publishedには未来日時を入力しない               |
 | 関連製品ID       | `related_products[]`。任意。既存83商品から検索・複数選択。ID配列で保存し、公開記事に関連商品を表示    |
 
 Astroの独立collection `cmsArticles`が既存記事表示に対応させる。`article_kind`は通常記事、`updated_at`未指定時は初回公開日時と同じ値を使う。手動管理の`updated_at`等はGUIの対象に追加せず、保存時に保持する。WordPress Publication Contractは既存WordPress取り込み用のまま変更せず、新設記事はAstro schemaで検証する。
@@ -36,7 +36,7 @@ Astroの独立collection `cmsArticles`が既存記事表示に対応させる。
 3. 「一般記事」から既存の下書き記事を開く。日本語のfieldラベルで内容・画像を確認する。Pages CMS本体の標準メニュー言語を変更する設定は追加していない。
 4. タイトル等を変更し、公開状態は「下書き」のまま保存する。GitHub diffでMarkdownと画像の保存先、`editor_note`等の未管理キーが残ることを確認する。
 5. 新規作成ではslugを決め、タイトル・カテゴリ・アイキャッチと画像の説明・公開日時を入力する。説明文・本文は空欄でも保存できる。本文toolbarの画像挿入も「記事画像」を使う。下書き保存でも必須項目を入力する。
-6. 公開前に画像の権利・本文・日時を確認し、branch上で「公開」へ変更して保存する。CI／PR diffでURL・画像・sitemapを確認する。公開日時は表示metadataであり予約公開機能ではない。
+6. 公開前に画像の権利・本文・日時を確認し、branch上で「公開」へ変更して保存する。CI／PR diffでURL・画像・sitemapを確認する。公開日時は初回公開のメタデータであり、予約公開機能ではない。未来日時は下書きに保存できる。published記事に未来日時があればproduction buildは失敗する。
 
 「公開」は次回buildの対象になるという意味で、即時production deployではない。既存のowner承認・review・deployment gateをそのまま使用する。このPRではmerge／production deployを実施しない。Pages CMSのcollection設定はUIの編集範囲であり、GitHub App全体の権限を限定するACLではない。
 

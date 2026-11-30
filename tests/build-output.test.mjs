@@ -9,8 +9,10 @@ import {
 } from '../src/lib/manual-release.mjs';
 import catalogue from '../src/data/product-catalogue.json' with { type: 'json' };
 import assert from 'node:assert/strict';
-import { access, readFile, readdir } from 'node:fs/promises';
+import { access, readFile, readdir, stat } from 'node:fs/promises';
 import { join } from 'node:path';
+import { Readable } from 'node:stream';
+import { parseSitemap } from 'sitemap';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 import { gunzipSync } from 'node:zlib';
@@ -54,6 +56,61 @@ const cmsArticleSources = await Promise.all(
       );
       return parseYaml(source.match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]);
     }),
+);
+
+test(
+  'CMS publication state controls production News sitemap inclusion and metadata',
+  {
+    skip: process.env.PUBLICATION_MODE !== 'production',
+  },
+  async () => {
+    const xml = await route('news-sitemap.xml');
+    const entries = await parseSitemap(Readable.from([xml]));
+    const urls = entries.map(({ url }) => url);
+    assert.equal(new Set(urls).size, urls.length);
+    for (const url of urls) {
+      const parsed = new URL(url);
+      assert.equal(parsed.origin, 'https://happinesea.com');
+      assert.equal(parsed.search + parsed.hash, '');
+    }
+
+    const { mtimeMs } = await stat(
+      new URL('../dist/news-sitemap.xml', import.meta.url),
+    );
+    const normal = await route('sitemap-0.xml');
+    for (const article of cmsArticleSources) {
+      const path = `insights/${article.slug}/`;
+      const url = `https://happinesea.com/${path}`;
+      const entry = entries.find((item) => item.url === url);
+      if (article.content_status !== 'published') {
+        assert.equal(entry, undefined, url);
+        continue;
+      }
+
+      const published = new Date(article.published_at);
+      const date = published.toISOString();
+      const age = mtimeMs - published.getTime();
+      const boundary = 48 * 60 * 60 * 1000;
+      assert.equal(normal.split(`<loc>${url}</loc>`).length, 2, url);
+      const html = await route(path + 'index.html');
+      const displayDate = published.toLocaleDateString('ja-JP', {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+        timeZone: 'Asia/Tokyo',
+      });
+      assert.ok(html.includes(`datetime="${date}">${displayDate}</time>`), url);
+      assert.ok(html.includes(`"datePublished":"${date}"`), url);
+      assert.ok(age >= 0, url);
+      // The file write follows generation. The fixed-clock unit test checks the exact cutoff.
+      if (age <= boundary) assert.ok(entry, url);
+      if (age > boundary + 1000) assert.equal(entry, undefined, url);
+      if (entry) {
+        assert.equal(entry.news.publication_date, date, url);
+        assert.equal(entry.news.title, article.title, url);
+      }
+    }
+  },
 );
 
 test('CMS publication state controls HTML, images, index links and sitemap inclusion', async () => {

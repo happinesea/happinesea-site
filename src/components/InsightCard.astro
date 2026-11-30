@@ -61,7 +61,10 @@ const hero = data.hero;
       data-insight-metadata
     >
       <time datetime={data.published_at.toISOString()}>
-        {data.published_at.toLocaleDateString('ja-JP')}
+        {data.published_at.toLocaleDateString('ja-JP', {
+          timeZone:
+            insight.collection === 'cmsArticles' ? 'Asia/Tokyo' : undefined,
+        })}
       </time>
       <div class="flex min-w-0 flex-wrap gap-x-3 gap-y-1">
         {categories.map((category) => (

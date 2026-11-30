@@ -4,11 +4,11 @@
 
 1. Pages CMSで`happinesea/happinesea-site`を開き、**記事編集用の作業ブランチ**を選ぶ。mainを選ばない。
 2. 「一般記事」でMarkdown・画像・タグを編集してSaveする。作業中は`draft`を使う。
-3. 公開時は`published`にして保存する。公開日時は記事メタデータであり、**予約公開の時刻ではない**。未来の日時でもpublishedなら次のbuildで公開される。
+3. 公開時は`published`にして保存する。公開日時は記事メタデータであり、**予約公開の時刻ではない**。タイムゾーン付きの実際の初回公開日時を入力する。未来日時のpublished記事があればproduction buildは失敗し、公開は行われない。下書きには未来日時を保存できる。
 4. 作業ブランチからmainへのPRを作り、差分とCIを確認してレビュー後にmergeする。
 5. mainのpushで既存の「Deploy to GitHub Pages」が自動起動する。通常記事だけなら追加のcutover承認を待たず、production build・成果物検証に成功したartifactを公開する。Actionsのdeploy成功と実際の記事・画像を確認する。
 
-**mainへ直接Saveすると、PRレビューを経ずに公開処理が起動する。** 下書き保存でも既存published記事を含むサイト全体を再buildする。公開日時を将来にしても公開を防げない。GitHubのmainは調査時点ではbranch protectionがなく、この変更も保護設定を変更しない。PRを必須にしたい場合はownerが別途branch protection/rulesetを設定する。
+**mainへ直接Saveすると、PRレビューを経ずに公開処理が起動する。** 下書き保存でも既存published記事を含むサイト全体を再buildする。公開待ちの記事は下書きにする。未来日時は予約にならず、published記事に設定するとproduction buildが失敗する。GitHubのmainは調査時点ではbranch protectionがなく、この変更も保護設定を変更しない。PRを必須にしたい場合はownerが別途branch protection/rulesetを設定する。
 
 Pages CMSのGUI操作は[編集ガイド](pages-cms-articles.md)、本文画像は[画像挿入手順](pages-cms-body-images.md)を参照。
 
@@ -43,7 +43,7 @@ mainの通常公開では、直前pushだけでなく、**成功した正式デ�
 
 この変更はDraft PRで検証する。production形式のローカルbuild、一時published／draft原稿と画像、未来の公開日時、失敗する原稿、既存商品・マニュアル・WordPress・設計図・sitemapを検証する。実際のmain merge／GitHub Pages deployはこの作業では行わない。実運用の初回確認はownerがPRを承認・mergeした後に行う。
 
-2026-10-22の検証では、外部fetch／HTTP通信を遮断し（ローカルテスト用HTTPのみ許可）、Astro telemetryを無効にしてproduction `npm run build`と`npm run validate`がPASS。Unit 196件、build-output 37件、Astro診断0件、lint／format／actionlintもPASSした。通常sitemapは226件、一時published原稿を含めると227件。draft HTML・専用画像は生成されず、未来日時のpublished原稿は生成された。画像欠落の原稿はbuild失敗となった。
+2026-10-22の検証では、外部fetch／HTTP通信を遮断し（ローカルテスト用HTTPのみ許可）、Astro telemetryを無効にしてproduction `npm run build`と`npm run validate`がPASS。Unit 196件、build-output 37件、Astro診断0件、lint／format／actionlintもPASSした。通常sitemapは226件、一時published原稿を含めると227件。draft HTML・専用画像は生成されず、当時は未来日時のpublished原稿も生成された。現行契約ではproduction buildが失敗する。画像欠落の原稿はbuild失敗となった。
 
 既存HTTP成果物検証は1,453参照・28 download hash・23 manual aliasを確認し、リンク／canonical／CMS参照の不整合は0件。同じ保存済みデータとGoogleサービス設定で、従来のAstro＋alias／finalizer／sitemap生成処理と新しいオフラインbuildを比較し、HTML／XML 401ファイルがバイト一致した。稼働中productionとの比較やdeployは実行していない。
 
