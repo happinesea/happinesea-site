@@ -99,7 +99,21 @@ test(
         day: 'numeric',
         timeZone: 'Asia/Tokyo',
       });
-      assert.ok(html.includes(`datetime="${date}">${displayDate}</time>`), url);
+      const displayTime = published.toLocaleTimeString('ja-JP', {
+        hour: 'numeric',
+        minute: '2-digit',
+        hourCycle: 'h23',
+        timeZone: 'Asia/Tokyo',
+      });
+      const header = html.match(
+        /<article\b[^>]*>[\s\S]*?(<header\b[^>]*>[\s\S]*?<\/header>)/,
+      )?.[1];
+      assert.ok(
+        header?.includes(
+          `datetime="${date}">${displayDate} ${displayTime}</time>`,
+        ),
+        url,
+      );
       assert.ok(html.includes(`"datePublished":"${date}"`), url);
       // The file write follows generation. The fixed-clock unit test checks the exact cutoff.
       if (age < 0) assert.equal(entry, undefined, url);

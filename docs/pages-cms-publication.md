@@ -12,8 +12,8 @@
 
 ## 定期公開workflow
 
-- `Publish scheduled CMS articles` はmainで毎時7、17、27、37、47、57分に動作し、mainから手動でも起動できる。実公開日時は公開確定処理の時刻をUTC秒単位で記録する。Pages deploymentの完了時刻とは別に管理する。
-- push用に `CMS_PUBLICATION_PUSH_TOKEN` が必要。対象リポジトリに限定したbotのfine-grained PATに、Contentsのread/writeだけを付与する。GitHub標準の `GITHUB_TOKEN` によるpushでは後続workflowが起動しないため、定期公開はpush専用の認証を使う。 [GitHubのworkflow起動仕様](https://docs.github.com/en/actions/concepts/security/github_token#when-github_token-triggers-workflow-runs)
+- `Publish scheduled CMS articles` はmainで毎時7、17、27、37、47、57分に公開処理を行う。mainから手動起動した場合は、対象記事の有無にかかわらず、push用secret、対象リポジトリへのAPIアクセス、トークン所有者のpush権限を読み取り専用で確認する。手動起動では原稿・Git履歴を変更しない。実公開日時は公開確定処理の時刻をUTC秒単位で記録する。Pages deploymentの完了時刻とは別に管理する。
+- push用に `CMS_PUBLICATION_PUSH_TOKEN` が必要。fine-grained PATのリポジトリアクセスは `happinesea/happinesea-site` のみに限定し、ContentsのRead and writeを付与する。手動チェックは、Contentsのread/write権限がある場合だけ返るマージ設定も確認する。PATの対象がこのリポジトリだけであることは発行時に確認する。ブランチ保護を含むmainへの実際のpush可否は、手動チェックの対象外。GitHub標準の `GITHUB_TOKEN` によるpushでは後続workflowが起動しないため、定期公開はpush専用の認証を使う。 [GitHubのworkflow起動仕様](https://docs.github.com/en/actions/concepts/security/github_token#when-github_token-triggers-workflow-runs)
 - 対象がなければコミットもpushも行わない。対象がある場合に認証が未設定、またはmainが先に進んだ場合、pushは失敗する。次の実行は最新mainからやり直す。
 - 定期公開のpushは記事だけの変更として分類される。最後に成功した本番デプロイ以降に記事以外の変更がある場合は、従来のcutover承認が優先される。
 - 原稿のfrontmatterはPages CMSが保存するブロック形式を使う。実公開日時の書き込みが他の項目にも影響するYAMLは公開確定時に拒否する。

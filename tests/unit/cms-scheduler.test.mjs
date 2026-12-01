@@ -183,7 +183,23 @@ test('scheduler uses a main push that can trigger the existing deploy workflow',
   assert.deepEqual(scheduler.permissions, { contents: 'read' });
   assert.equal(scheduler.concurrency['cancel-in-progress'], false);
   const job = scheduler.jobs.publish;
-  assert.equal(job.if, "github.ref == 'refs/heads/main'");
+  assert.equal(
+    job.if,
+    "github.ref == 'refs/heads/main' && github.event_name == 'schedule'",
+  );
+  const preflight = scheduler.jobs.preflight;
+  assert.equal(
+    preflight.if,
+    "github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'",
+  );
+  assert.equal(preflight.steps.length, 1);
+  const [check] = preflight.steps;
+  assert.equal(check.env.GH_TOKEN, '${{ secrets.CMS_PUBLICATION_PUSH_TOKEN }}');
+  assert.match(check.run, /test -n "\$GH_TOKEN"/);
+  assert.match(check.run, /gh api repos\/happinesea\/happinesea-site/);
+  assert.match(check.run, /\.permissions\.push/);
+  assert.match(check.run, /has\("allow_merge_commit"\)/);
+  assert.doesNotMatch(check.run, /git |checkout|publish-cms-articles|--method/);
   assert.equal(job.steps[0].with.ref, 'main');
   assert.equal(job.steps[0].with['persist-credentials'], false);
   const push = job.steps.at(-1);
