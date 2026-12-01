@@ -18,9 +18,16 @@ const manual = JSON.parse(
     'utf8',
   ),
 );
+const publicationBase =
+  process.env.PUBLICATION_MODE === 'production'
+    ? 'https://happinesea.com/'
+    : 'https://happinesea.github.io/happinesea-site/';
 snapshot.pages = snapshot.pages.map((page) => ({
   ...page,
-  canonical: manualCanonical(page.canonical, manual),
+  canonical:
+    page.type === 'drawing_library'
+      ? new URL('drawinglibrary/', publicationBase).href
+      : manualCanonical(page.canonical, manual),
 }));
 await finalizeLegacyOutputs(
   snapshot,

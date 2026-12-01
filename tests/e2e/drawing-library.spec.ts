@@ -30,7 +30,9 @@ test('drawing public index has only six existing cards and working filters/links
   ).toHaveCount(0);
   await expect(page.locator('[data-result-count]')).toHaveText('6件を表示');
   expect(await page.locator('link[rel=canonical]').getAttribute('href')).toBe(
-    'https://happinesea.com/drawinglibrary',
+    process.env.PUBLICATION_MODE === 'production'
+      ? 'https://happinesea.com/drawinglibrary/'
+      : 'https://happinesea.github.io/happinesea-site/drawinglibrary/',
   );
   await page.getByRole('button', { name: '戦闘機', exact: true }).click();
   await expect(page.locator('[data-drawing-card]:visible')).toHaveCount(3);

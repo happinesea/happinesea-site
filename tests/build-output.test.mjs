@@ -1170,6 +1170,7 @@ test('all public routes emit project-base canonical and Open Graph URLs', async 
   const routes = [
     'index.html',
     'radiolink/index.html',
+    'drawinglibrary/index.html',
     'radiolink/rc8x/index.html',
     'radiolink/r16f/index.html',
     'radiolink/r12f/index.html',
@@ -1192,10 +1193,7 @@ test('all public routes emit project-base canonical and Open Graph URLs', async 
     const origin = publicationBase
       ? 'https://happinesea.github.io/happinesea-site/'
       : 'https://happinesea.com/';
-    const canonical =
-      path === 'radiolink/index.html'
-        ? 'https://happinesea.com/radiolink'
-        : origin + path.replace(/index\.html$/, '');
+    const canonical = origin + path.replace(/index\.html$/, '');
     assert.ok(html.includes(`<link rel="canonical" href="${canonical}"`), path);
     assert.ok(
       html.includes(`<meta property="og:url" content="${canonical}"`),
