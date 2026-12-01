@@ -7,7 +7,7 @@ const screenshotDir =
   process.env.DRAWING_SCREENSHOT_DIR ??
   '.superpowers/drawing-library-phase2/screenshots';
 
-test('drawing public index has only six existing cards and working filters/links/images', async ({
+test('drawing public index has 39 approved cards and working filters/links/images', async ({
   page,
   request,
 }, info) => {
@@ -23,19 +23,21 @@ test('drawing public index has only six existing cards and working filters/links
   );
   const response = await page.goto('./drawinglibrary/');
   expect(response?.status()).toBe(200);
-  await expect(page.locator('[data-drawing-card]')).toHaveCount(6);
+  await expect(page.locator('[data-drawing-card]')).toHaveCount(39);
   await expect(page.locator('[data-drawing-card] a[download]')).toHaveCount(0);
   await expect(
     page.getByText('設計図・資料を見る', { exact: true }),
   ).toHaveCount(0);
-  await expect(page.locator('[data-result-count]')).toHaveText('6件を表示');
+  await expect(page.locator('[data-result-count]')).toHaveText('39件を表示');
   expect(await page.locator('link[rel=canonical]').getAttribute('href')).toBe(
-    'https://happinesea.com/drawinglibrary',
+    process.env.PUBLICATION_MODE === 'production'
+      ? 'https://happinesea.com/drawinglibrary/'
+      : 'https://happinesea.github.io/happinesea-site/drawinglibrary/',
   );
   await page.getByRole('button', { name: '戦闘機', exact: true }).click();
-  await expect(page.locator('[data-drawing-card]:visible')).toHaveCount(3);
+  await expect(page.locator('[data-drawing-card]:visible')).toHaveCount(17);
   await page.getByRole('button', { name: 'すべて', exact: true }).click();
-  await expect(page.locator('[data-drawing-card]:visible')).toHaveCount(6);
+  await expect(page.locator('[data-drawing-card]:visible')).toHaveCount(39);
   for (const image of await page.locator('[data-drawing-card] img').all()) {
     await image.scrollIntoViewIfNeeded();
     await image.evaluate((img: HTMLImageElement) => img.decode());

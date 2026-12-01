@@ -30,7 +30,9 @@ const checks = new Set();
 const expectedHtml = new Map();
 const artifactHtml = new Map();
 const expectedCanonicals = new Map();
-for (const page of (await load('src/data/legacy-compatibility.json')).pages)
+for (const page of (
+  await load('src/data/legacy-compatibility.json')
+).pages.filter((page) => page.type !== 'drawing_library'))
   expectedCanonicals.set(
     decodeURIComponent(page.target_route).replace(/^\//, '') +
       (page.target_route.endsWith('.html') ? '' : '/index.html'),
@@ -48,10 +50,11 @@ for (const article of manifest.articles) {
     manualCanonical(article.canonical, rc4gsManual),
   );
 }
-expectedCanonicals.set(
-  'radiolink/index.html',
-  'https://happinesea.com/radiolink',
-);
+for (const path of ['radiolink', 'drawinglibrary'])
+  expectedCanonicals.set(
+    `${path}/index.html`,
+    new URL(`${path}/`, publicBase).href,
+  );
 let htmlCount = 0;
 let canonicalCount = 0;
 let ogCount = 0;
