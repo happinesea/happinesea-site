@@ -45,7 +45,8 @@ export const cmsArticleSchema = z
       .array(z.object({ src: articleImage, alt: z.string().trim().min(1) }))
       .default([]),
     content_status: z.enum(['draft', 'published']).default('draft'),
-    published_at: articleDate,
+    publish_at: articleDate,
+    published_at: articleDate.nullish(),
     updated_at: articleDate.optional(),
     related_products: z
       .array(
@@ -58,7 +59,7 @@ export const cmsArticleSchema = z
   })
   .transform((data) => ({
     ...data,
-    updated_at: data.updated_at ?? data.published_at,
+    updated_at: data.updated_at ?? data.published_at ?? undefined,
     article_kind: /** @type {'article'} */ ('article'),
     hero: {
       ...data.hero,
@@ -67,35 +68,32 @@ export const cmsArticleSchema = z
   }));
 
 export function publishedCmsArticles(entries) {
-  const now = Date.now();
-  const production = process.env.PUBLICATION_MODE === 'production';
-  return entries
-    .filter((entry) => {
-      if (entry.data.content_status !== 'published') return false;
-      if (production && entry.data.published_at.getTime() > now)
-        throw new Error(
-          `CMS article ${entry.id}: published_at (${entry.data.published_at.toISOString()}) is in the future`,
-        );
-      if (entry.id !== entry.data.slug)
-        throw new Error(`CMS article filename must match slug: ${entry.id}`);
-      // Astro moves this module into prerender chunks; source assets stay at the repo root.
-      if (!existsSync(join('public', entry.data.hero.src.slice(1))))
-        throw new Error(`Missing CMS article image: ${entry.data.hero.src}`);
-      for (const image of entry.data.gallery ?? [])
-        if (!existsSync(join('public', image.src.slice(1))))
-          throw new Error(`Missing CMS gallery image: ${image.src}`);
-      return true;
-    })
-    .map((entry) => ({
-      ...entry,
-      data: {
-        ...entry.data,
-        description:
-          entry.data.description ||
-          articleExcerpt(entry.body) ||
-          entry.data.title,
+  return entries.flatMap((entry) => {
+    const { published_at } = entry.data;
+    if (entry.data.content_status !== 'published' || !published_at) return [];
+    if (entry.id !== entry.data.slug)
+      throw new Error(`CMS article filename must match slug: ${entry.id}`);
+    // Astro moves this module into prerender chunks; source assets stay at the repo root.
+    if (!existsSync(join('public', entry.data.hero.src.slice(1))))
+      throw new Error(`Missing CMS article image: ${entry.data.hero.src}`);
+    for (const image of entry.data.gallery ?? [])
+      if (!existsSync(join('public', image.src.slice(1))))
+        throw new Error(`Missing CMS gallery image: ${image.src}`);
+    return [
+      {
+        ...entry,
+        data: {
+          ...entry.data,
+          published_at,
+          updated_at: entry.data.updated_at ?? published_at,
+          description:
+            entry.data.description ||
+            articleExcerpt(entry.body) ||
+            entry.data.title,
+        },
       },
-    }));
+    ];
+  });
 }
 
 export function articleExcerpt(body = '') {

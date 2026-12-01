@@ -7,7 +7,6 @@ import test from 'node:test';
 import { Readable } from 'node:stream';
 import { parseSitemap } from 'sitemap';
 import { stringify } from 'yaml';
-import { publishedCmsArticles } from '../../scripts/lib/pages-articles.mjs';
 
 const generator = new URL(
   '../../scripts/generate-news-sitemap.mjs',
@@ -30,6 +29,7 @@ test('production News sitemap lists only current published canonical routes', as
     ['noindex', now, 'published', '<meta name="robots" content="noindex">'],
     ['query', now, 'published', '', undefined, '?page=2'],
     ['missing', now, 'published', null],
+    ['unstamped', now, 'published', null],
   ];
   for (const [
     slug,
@@ -45,7 +45,8 @@ test('production News sitemap lists only current published canonical routes', as
       slug,
       title: heading,
       content_status,
-      published_at: new Date(date).toISOString(),
+      publish_at: new Date(now + 86_400_000).toISOString(),
+      published_at: slug === 'unstamped' ? null : new Date(date).toISOString(),
     });
     await writeFile(join(directory, slug + '.md'), `---\n${metadata}---\n`);
     if (head !== null) {
@@ -96,30 +97,4 @@ test('production News sitemap lists only current published canonical routes', as
     xml,
     /xmlns:news="http:\/\/www\.google\.com\/schemas\/sitemap-news\/0\.9"/,
   );
-});
-
-test('future published CMS article fails production validation before HTML can be emitted', (t) => {
-  const previousMode = process.env.PUBLICATION_MODE;
-  process.env.PUBLICATION_MODE = 'production';
-  t.after(() => {
-    if (previousMode === undefined) delete process.env.PUBLICATION_MODE;
-    else process.env.PUBLICATION_MODE = previousMode;
-  });
-  t.mock.method(Date, 'now', () => now);
-  const article = {
-    id: 'future',
-    data: {
-      slug: 'future',
-      content_status: 'published',
-      published_at: new Date(now + 1),
-      hero: { src: '/images/articles/mvgp8zk7-l666b1so.jpeg' },
-    },
-  };
-  assert.deepEqual(
-    publishedCmsArticles([
-      { ...article, data: { ...article.data, content_status: 'draft' } },
-    ]),
-    [],
-  );
-  assert.throws(() => publishedCmsArticles([article]), /future.*published_at/);
 });

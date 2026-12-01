@@ -27,6 +27,8 @@ for (const folder of ['src/content/articles', 'src/content/insights']) {
     if (!frontmatter) continue;
     const data = YAML.parse(frontmatter[1]);
     if (data.content_status !== 'published') continue;
+    if (folder === 'src/content/articles' && data.published_at == null)
+      continue;
     const published = new Date(data.published_at);
     if (!Number.isFinite(published.getTime()))
       throw Error('Invalid published_at: ' + filename);

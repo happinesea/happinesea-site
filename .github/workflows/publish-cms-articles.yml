@@ -1,0 +1,43 @@
+name: Publish scheduled CMS articles
+
+on:
+  schedule:
+    - cron: '7,17,27,37,47,57 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cms-scheduled-publication
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Validate and commit due articles
+        id: schedule
+        run: |
+          git config user.name 'happinesea-cms-publisher[bot]'
+          git config user.email 'happinesea-cms-publisher[bot]@users.noreply.github.com'
+          node scripts/publish-cms-articles.mjs
+      - name: Push the article-only publication commit
+        if: steps.schedule.outputs.published == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.CMS_PUBLICATION_PUSH_TOKEN }}
+          GH_PROMPT_DISABLED: '1'
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          test -n "$GH_TOKEN" || { echo 'CMS_PUBLICATION_PUSH_TOKEN is required' >&2; exit 1; }
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/main

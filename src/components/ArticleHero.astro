@@ -21,7 +21,7 @@ const media = article.hero
       image_status: article.hero.image_status,
     }
   : undefined;
-const published = article.published_at.toLocaleDateString('ja-JP', {
+const published = article.published_at?.toLocaleDateString('ja-JP', {
   year: 'numeric',
   month: 'long',
   day: 'numeric',
@@ -41,12 +41,14 @@ const published = article.published_at.toLocaleDateString('ja-JP', {
   >
     {article.title}
   </h1>
-  <time
-    class:list={['block text-sm text-slate-500', cms ? 'mt-3' : 'mt-5']}
-    datetime={article.published_at.toISOString()}
-  >
-    {published}
-  </time>
+  {article.published_at && (
+    <time
+      class:list={['block text-sm text-slate-500', cms ? 'mt-3' : 'mt-5']}
+      datetime={article.published_at.toISOString()}
+    >
+      {published}
+    </time>
+  )}
   {lead && (
     <p
       data-article-section="introduction"

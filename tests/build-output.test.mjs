@@ -82,7 +82,7 @@ test(
       const path = `insights/${article.slug}/`;
       const url = `https://happinesea.com/${path}`;
       const entry = entries.find((item) => item.url === url);
-      if (article.content_status !== 'published') {
+      if (article.content_status !== 'published' || !article.published_at) {
         assert.equal(entry, undefined, url);
         continue;
       }
@@ -101,9 +101,9 @@ test(
       });
       assert.ok(html.includes(`datetime="${date}">${displayDate}</time>`), url);
       assert.ok(html.includes(`"datePublished":"${date}"`), url);
-      assert.ok(age >= 0, url);
       // The file write follows generation. The fixed-clock unit test checks the exact cutoff.
-      if (age <= boundary) assert.ok(entry, url);
+      if (age < 0) assert.equal(entry, undefined, url);
+      else if (age <= boundary) assert.ok(entry, url);
       if (age > boundary + 1000) assert.equal(entry, undefined, url);
       if (entry) {
         assert.equal(entry.news.publication_date, date, url);
@@ -119,7 +119,7 @@ test('CMS publication state controls HTML, images, index links and sitemap inclu
   const sitemap = await route('sitemap-0.xml');
   for (const article of cmsArticleSources) {
     const path = `insights/${article.slug}/index.html`;
-    if (article.content_status !== 'published') {
+    if (article.content_status !== 'published' || !article.published_at) {
       await assert.rejects(
         access(new URL('../dist/' + path, import.meta.url)),
         /ENOENT/,
@@ -971,7 +971,7 @@ test('insights index exposes all editorial topics', async () => {
     assert.match(html, new RegExp(`data-topic-label="${topic}"`));
   }
   const cmsPublished = cmsArticleSources.filter(
-    (data) => data.content_status === 'published',
+    (data) => data.content_status === 'published' && data.published_at,
   ).length;
   assert.equal(
     (html.match(/<article class=/g) ?? []).length,
