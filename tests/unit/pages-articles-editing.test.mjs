@@ -4,9 +4,12 @@ import { readFile } from 'node:fs/promises';
 import { parse } from 'yaml';
 import * as cms from '../../scripts/lib/pages-articles.mjs';
 const sample = parse(
-  (await readFile('src/content/articles/pages-cms-example.md', 'utf8')).split(
-    '---',
-  )[1],
+  (
+    await readFile(
+      'src/content/articles/china-fourth-generation-air-to-air-missiles-technological-advancements-that-transcend-range.md',
+      'utf8',
+    )
+  ).split('---')[1],
 );
 const entry = (data = {}, body = '') => ({
   id: sample.slug,
