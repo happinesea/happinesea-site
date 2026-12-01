@@ -6,9 +6,12 @@ import { publishedCmsArticles } from '../../scripts/lib/pages-articles.mjs';
 import ts from 'typescript';
 import { parse } from 'yaml';
 const sampleImage = parse(
-  (await readFile('src/content/articles/pages-cms-example.md', 'utf8')).split(
-    '---',
-  )[1],
+  (
+    await readFile(
+      'src/content/articles/china-fourth-generation-air-to-air-missiles-technological-advancements-that-transcend-range.md',
+      'utf8',
+    )
+  ).split('---')[1],
 ).hero.src;
 
 // Execute the real page selection with in-memory collections; no article files change.

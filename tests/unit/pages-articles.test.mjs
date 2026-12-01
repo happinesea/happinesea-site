@@ -22,9 +22,12 @@ import {
 } from '../../scripts/lib/pages-articles.mjs';
 
 const sampleImage = parse(
-  (await readFile('src/content/articles/pages-cms-example.md', 'utf8')).split(
-    '---',
-  )[1],
+  (
+    await readFile(
+      'src/content/articles/china-fourth-generation-air-to-air-missiles-technological-advancements-that-transcend-range.md',
+      'utf8',
+    )
+  ).split('---')[1],
 ).hero.src;
 const input = {
   content_origin: 'pages-cms',

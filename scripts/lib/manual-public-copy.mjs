@@ -231,6 +231,13 @@ export function manualPublicCopy() {
       mdxFlowExpression: withheldTableCell,
       element: [
         {
+          filter: ['h1'],
+          visit(node, ctx) {
+            // Starlight owns the page H1. Keep the source heading and its ID.
+            ctx.replaceNode(node, { ...node, tagName: 'h2' });
+          },
+        },
+        {
           filter: ['aside'],
           visit(node, ctx) {
             const title =
