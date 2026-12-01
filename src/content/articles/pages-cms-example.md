@@ -11,7 +11,8 @@ hero:
   src: /images/articles/mvgp8zk7-l666b1so.jpeg
   alt: PL-15ミサイルのイメージ
 content_status: published
-published_at: 2026-12-01T20:00:00Z
+publish_at: 2026-12-01T20:00:00Z
+published_at: 2026-12-01T05:54:19+09:00
 editor_note:
   preserve_example: この未管理フィールドはGUI保存後も保持します。
 gallery:

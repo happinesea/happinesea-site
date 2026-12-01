@@ -1,0 +1,64 @@
+name: Publish scheduled CMS articles
+
+on:
+  schedule:
+    - cron: '7,17,27,37,47,57 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cms-scheduled-publication
+  cancel-in-progress: false
+
+jobs:
+  preflight:
+    if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify scheduler push credential
+        env:
+          GH_TOKEN: ${{ secrets.CMS_PUBLICATION_PUSH_TOKEN }}
+          GH_PROMPT_DISABLED: '1'
+        run: |
+          test -n "$GH_TOKEN" || { echo 'CMS_PUBLICATION_PUSH_TOKEN is required' >&2; exit 1; }
+          # The REST repository response exposes merge settings only with Contents read/write.
+          if ! permission=$(gh api repos/happinesea/happinesea-site --jq 'if .permissions.push != true then "no-push" elif has("allow_merge_commit") | not then "no-contents-write" else "ok" end' 2>/dev/null); then
+            echo 'Scheduler token could not access happinesea/happinesea-site' >&2
+            exit 1
+          fi
+          case "$permission" in
+            ok) echo 'Scheduler repository access and push permission verified' ;;
+            no-push) echo 'Scheduler token owner does not have repository push permission' >&2; exit 1 ;;
+            *) echo 'Scheduler token requires Contents: Read and write on happinesea/happinesea-site' >&2; exit 1 ;;
+          esac
+
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Validate and commit due articles
+        id: schedule
+        run: |
+          git config user.name 'happinesea-cms-publisher[bot]'
+          git config user.email 'happinesea-cms-publisher[bot]@users.noreply.github.com'
+          node scripts/publish-cms-articles.mjs
+      - name: Push the article-only publication commit
+        if: steps.schedule.outputs.published == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.CMS_PUBLICATION_PUSH_TOKEN }}
+          GH_PROMPT_DISABLED: '1'
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          test -n "$GH_TOKEN" || { echo 'CMS_PUBLICATION_PUSH_TOKEN is required' >&2; exit 1; }
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/main

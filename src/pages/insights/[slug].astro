@@ -90,7 +90,8 @@ const relatedProducts =
 const Content = staticArticle
   ? (await render(staticArticle)).Content
   : undefined;
-const isPublished = data.content_status === 'published';
+const isPublished =
+  data.content_status === 'published' && (!cmsData || !!data.published_at);
 const isDraftPreview =
   cmsData?.content_status === 'draft' && import.meta.env.DEV;
 const cmsPages =
@@ -110,20 +111,21 @@ const breadcrumbJsonLd = buildBreadcrumbJsonLd([
   { name: 'ニュース・航空知識', url: canonicalUrl('/insights/') },
   { name: data.title, url: routeUrl },
 ]);
-const jsonLd = isPublished
-  ? [
-      breadcrumbJsonLd,
-      buildArticleJsonLd({
-        kind,
-        headline: data.title,
-        description: data.description,
-        url: articleUrl,
-        datePublished: data.published_at.toISOString(),
-        dateModified: data.updated_at.toISOString(),
-        author: SITE_NAME,
-      }),
-    ]
-  : breadcrumbJsonLd;
+const jsonLd =
+  isPublished && data.published_at
+    ? [
+        breadcrumbJsonLd,
+        buildArticleJsonLd({
+          kind,
+          headline: data.title,
+          description: data.description,
+          url: articleUrl,
+          datePublished: data.published_at.toISOString(),
+          dateModified: (data.updated_at ?? data.published_at).toISOString(),
+          author: SITE_NAME,
+        }),
+      ]
+    : breadcrumbJsonLd;
 const description = isPublished
   ? data.description
   : isDraftPreview

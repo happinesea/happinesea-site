@@ -18,7 +18,7 @@ content:
       delete: false
     view:
       primary: title
-      fields: [title, content_status, published_at]
+      fields: [title, content_status, publish_at]
     fields:
       - name: content_origin
         type: string
@@ -82,12 +82,12 @@ content:
               value: draft
             - label: 公開
               value: published
-      - name: published_at
-        label: 公開日時
+      - name: publish_at
+        label: 希望公開日時
         type: date
         required: true
         default: ''
-        description: タイムゾーン付き日時。公開状態と日時を確認して保存してください。予約公開機能ではありません。
+        description: 指定時刻以降、定期公開処理が実行されたタイミングで公開されます。実際の公開日時はシステムが自動記録します。
         options:
           time: true
           format: "yyyy-MM-dd'T'HH:mm:ssXXX"

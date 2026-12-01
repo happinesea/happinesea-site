@@ -33,6 +33,7 @@ const input = {
   description: '説明',
   topic: 'RC技術',
   content_status: 'published',
+  publish_at: '2026-10-20T10:00:00+09:00',
   published_at: '2026-10-20T10:00:00+09:00',
   hero: { src: sampleImage, alt: '画像' },
 };

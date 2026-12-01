@@ -63,9 +63,14 @@ const href = withBase(`/insights/${data.slug}/`);
   )}
   <div class="min-w-0" data-home-article-text>
     <div class="flex flex-col gap-2 text-xs leading-5 text-slate-500 md:flex-row md:flex-wrap md:gap-x-3">
-      <time datetime={data.published_at.toISOString()}>
-        {data.published_at.toLocaleDateString('ja-JP')}
-      </time>
+      {data.published_at && (
+        <time datetime={data.published_at.toISOString()}>
+          {data.published_at.toLocaleDateString('ja-JP', {
+            timeZone:
+              insight.collection === 'cmsArticles' ? 'Asia/Tokyo' : undefined,
+          })}
+        </time>
+      )}
       <div class="flex flex-wrap gap-x-3 gap-y-1">
         {categories.map((category) => (
           <span class="[overflow-wrap:anywhere]" data-home-category>

@@ -17,7 +17,8 @@ hero:
   src: /images/articles/mvteiqgr-ykk3er0n.jpeg
   alt: 25式高速滑空弾
 content_status: published
-published_at: 2026-12-01T08:42:00Z
+publish_at: 2026-12-01T08:42:00Z
+published_at: 2026-12-01T05:54:19+09:00
 ---
 # 日本の極超音速ミサイルは本当に完成したのか――2026年の実戦配備、その裏に残る三つの技術的制約
 
