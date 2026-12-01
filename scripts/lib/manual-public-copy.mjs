@@ -59,6 +59,30 @@ const readerNotices = new Map([
 
 const publicCopy = new Map([
   [
+    '本文に製品Revision・Firmware適用版の明示がありません。公式リンク名2025.1.17は版・現行実機への適用根拠とみなさず、版不明のまま保持します。',
+    '原典には適用する製品やファームウェアの版が明記されていません。',
+  ],
+  [
+    '資料の発行日・改訂日は確認できていません。ファイル名の日付は、発行日として扱っていません。',
+    '',
+  ],
+  [
+    '原典の文書版・発行日は不明です。写真上の基板／製品版表示を文書版や対象受信機世代として確定していません。',
+    '写真の基板や製品の版表示だけでは、お使いの受信機への適用可否を判断できません。',
+  ],
+  [
+    '文書版・発行日・適用ハードウェアRevisionは明示されていません。製品写真の版表示は文書版の確定根拠とせず、versionはnullを保持します。',
+    '原典には適用するハードウェアの版が明記されていません。',
+  ],
+  [
+    '文書の版番号・発行日・対応受信機Revisionは明記されていません。写真のV1.0は製品上の表示であり、文書版や全対応世代と推定しません。',
+    '製品写真のV1.0表示だけでは、対応する受信機の世代を特定できません。',
+  ],
+  [
+    '文書の版番号・発行日・対応受信機Revisionは明記されていません。写真のV1.0は製品上の表示であり文書版と推定しません。製造時期の制限は物理4頁に原文どおり保持しています。',
+    '製品写真のV1.0表示だけでは、対応する受信機の世代を特定できません。該当する製造時期は本文を参照してください。',
+  ],
+  [
     '受信機の版・製造日による適用条件の確認待ちです。',
     '受信機の版・製造日によって異なります。',
   ],
@@ -237,8 +261,23 @@ export function manualPublicCopy() {
         {
           filter: ['p', 'td'],
           visit(node, ctx) {
-            const text = publicCopy.get(normalizedText(node, ctx));
-            if (text === undefined) return;
+            const original = normalizedText(node, ctx);
+            const text =
+              publicCopy.get(original) ??
+              (original.startsWith('適用資料：')
+                ? original
+                    .replace('（文書版・発行日不明、', '（')
+                    .replace('・発行日不明、', '、')
+                    .replace(
+                      '。文書の版と発行日は原典に記載されていません。',
+                      '。',
+                    )
+                : original);
+            if (text === original) return;
+            if (!text && node.tagName === 'p' && !node.properties?.id) {
+              ctx.removeNode(node);
+              return;
+            }
             for (const child of node.children) ctx.removeNode(child);
             ctx.appendChild(node, textNode(text));
           },
@@ -249,7 +288,7 @@ export function manualPublicCopy() {
 }
 
 const internalLabel =
-  /\b(?:REVIEW_REQUIRED|WEB_HOLD|SECTION_HOLD|QA_REQUIRED|PASS_RENDERED_SCOPE|BLOCKED_EXTERNAL)\b|原典確認待ち|確認待ちの手順について|QA待ち|独立レビュー待ち|内部監査|制作メモ|実機未確認|適合確認まで図版を保留|別項目su04-ri08|原典確認中|項目名・単位の対応を確認中|暫定訳|推測で画面名を変更していません|推測で番号やUI表記を修正していません|旧記事の記載を保持しています|記載の根拠は未確認です/;
+  /\b(?:REVIEW_REQUIRED|WEB_HOLD|SECTION_HOLD|QA_REQUIRED|PASS_RENDERED_SCOPE|BLOCKED_EXTERNAL)\b|文書版・発行日不明|発行日・改訂日は確認できていません|発行日は不明です|発行日は原典に記載されていません|版不明のまま保持|版の記載なし|versionはnull|原典確認待ち|確認待ちの手順について|QA待ち|独立レビュー待ち|内部監査|制作メモ|実機未確認|適合確認まで図版を保留|別項目su04-ri08|原典確認中|項目名・単位の対応を確認中|暫定訳|推測で画面名を変更していません|推測で番号やUI表記を修正していません|旧記事の記載を保持しています|記載の根拠は未確認です/;
 
 export function assertPublicManualCopy(html, name) {
   const text = sanitizeHtml(html, { allowedTags: [], allowedAttributes: {} });

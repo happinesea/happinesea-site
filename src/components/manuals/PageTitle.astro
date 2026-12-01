@@ -23,7 +23,8 @@ const showEdition = manual && isInitialManualRelease(manual);
     )}
     {manual.source.source_url && (
       <a href={manual.source.source_url} rel="noopener noreferrer">
-        Radiolink公式原典（{manual.source.version || '版の記載なし'}）
+        Radiolink公式原典
+        {manual.source.version && `（${manual.source.version}）`}
       </a>
     )}
   </aside>
