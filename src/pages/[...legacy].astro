@@ -83,7 +83,10 @@ let content = rewriteSafetyBlockedDownloads(
   },
 );
 const drawingRecord = packageRecord(page);
-const guide = cutover.manual_guides[page.target_route as keyof typeof cutover.manual_guides];
+const guide =
+  cutover.manual_guides[
+    page.target_route as keyof typeof cutover.manual_guides
+  ];
 ---
 
 <BaseLayout
@@ -104,8 +107,13 @@ const guide = cutover.manual_guides[page.target_route as keyof typeof cutover.ma
           {page.title}
         </h1>
         {guide && (
-          <aside aria-label="日本語Webマニュアルのご案内" class="my-6 rounded-xl border border-slate-200 bg-slate-50 p-4">
-            <a href={withBase(guide.route)} class="font-bold underline">{guide.label}</a>
+          <aside
+            aria-label="日本語Webマニュアルのご案内"
+            class="my-6 rounded-xl border border-slate-200 bg-slate-50 p-4"
+          >
+            <a href={withBase(guide.route)} class="font-bold underline">
+              {guide.label}
+            </a>
             <p class="mt-2">{guide.note}</p>
           </aside>
         )}
