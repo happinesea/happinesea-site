@@ -1408,6 +1408,40 @@ test('approved drawing assets and details publish, excluded records stay absent'
     );
 });
 
+test(
+  'legacy manual guides preserve old canonicals and link to public Web manuals',
+  {
+    skip: process.env.PUBLICATION_MODE !== 'production',
+  },
+  async () => {
+    const { manual_guides: guides } = JSON.parse(
+      await readFile(
+        new URL('../src/data/cutover-compatibility.json', import.meta.url),
+        'utf8',
+      ),
+    );
+    assert.equal(Object.keys(guides).length, 5);
+    const sitemap = await route('sitemap-0.xml');
+    for (const [oldPath, guide] of Object.entries(guides)) {
+      const old = await route(oldPath.slice(1) + '/index.html');
+      assert.ok(
+        old.includes(`rel="canonical" href="https://happinesea.com${oldPath}"`),
+      );
+      assert.ok(old.includes(`href="${guide.route}"`));
+      assert.ok(old.includes(guide.label));
+      assert.ok(old.includes(guide.note));
+      const target = await route(guide.route.slice(1) + 'index.html');
+      assert.doesNotMatch(
+        target,
+        /<meta[^>]*name="robots"[^>]*content="[^"]*noindex/i,
+      );
+      assert.ok(
+        sitemap.includes(`<loc>https://happinesea.com${guide.route}</loc>`),
+      );
+    }
+  },
+);
+
 test('manual rendering omits editorial states and preserves source safety warnings', async () => {
   await verifyBuiltManualCopy(
     fileURLToPath(new URL('../dist/', import.meta.url)),

@@ -181,6 +181,33 @@
     "/download/rc4gs-firmware-v3-0-8"
   ],
   "japanese_firmware_sha256": "1a7dec9ec4990dff69e1312f9f6c99bab3e6b8702a80f67b5edb1ac11a7cf024",
+  "manual_guides": {
+    "/radiolink-productions-manual/r6dsm-manual": {
+      "route": "/manuals/r6dsm/",
+      "label": "R6DSM 日本語Webマニュアル（一部掲載）",
+      "note": "対象はR6DSMです。受信機の世代や対応機器は新しいWeb版の適用条件をご確認ください。"
+    },
+    "/radiolink-productions-manual/pixhawk-user-manual": {
+      "route": "/manuals/pixhawk/",
+      "label": "PIXHAWK 日本語Webマニュアル（一部掲載）",
+      "note": "対象はRadiolink PIXHAWKです。Web版では安全上の注意や飛行ログの説明などを掲載しています。"
+    },
+    "/radiolink-productions-manual/minipix-manual-multicopter": {
+      "route": "/manuals/mini-pix/",
+      "label": "Mini Pix 日本語Webマニュアル（一部掲載）",
+      "note": "対象はRadiolink Mini Pixです。Web版では安全上の注意や飛行ログの説明などを掲載しています。"
+    },
+    "/radiolink-productions-manual/byme-a-manual": {
+      "route": "/manuals/byme-a-v2/",
+      "label": "Byme-A V2 日本語Webマニュアル",
+      "note": "このリンクはByme-A V2用です。お使いの機器の世代をご確認ください。"
+    },
+    "/radiolink-productions-manual/rc6gs-manual": {
+      "route": "/manuals/rc6gs-v3/",
+      "label": "RC6GS V3 日本語Webマニュアル",
+      "note": "このリンクはRC6GS V3用です。V1/V2についてはこのページの各版の案内をご覧ください。"
+    }
+  },
   "owner_decisions": {
     "management_navigation": "REMOVE_LINK_ONLY",
     "unreferenced_files": "DO_NOT_PUBLISH_NOT_A_CUTOVER_BLOCKER"

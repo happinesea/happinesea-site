@@ -18,3 +18,5 @@
 `/radiolink/r12ds/`、`/manuals/cl9030/`、CMSの改ページ対象記事では、スラッシュなしが301、スラッシュ付きと `index.html` が200で、canonicalはスラッシュ付きと一致していた。旧WordPressの正本と互換URLは既存台帳の指定を維持する。転送の追加は0件。GitHub Pagesで観測した301は既存のディレクトリ正規化。保存した静的HTMLに独自のHTTP転送ステータスを設定する経路は今回使用していない。
 
 通常サイトマップは公開中344 URL。候補ビルドも344 URLで、置換は上記2 URL。初版57ページ、Googleニュースサイトマップの条件、ファイルURLと旧WordPressの互換ページを維持する。
+
+上記5マニュアルの旧ページに公開Web版への案内を追加した。旧本文とcanonicalを維持した。案内先と対象版は `src/data/cutover-compatibility.json` の `manual_guides` に記録した。再判定時は後継版の対象世代、全文掲載範囲、旧章アンカーと既存ダウンロード導線の対応を確認する。
