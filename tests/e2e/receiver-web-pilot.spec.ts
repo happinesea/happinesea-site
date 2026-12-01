@@ -130,7 +130,7 @@ for (const manual of data.manuals) {
         'content',
         /noindex/,
       );
-    await page.locator('[data-receiver-manual-link]').click();
+    await page.locator(`main a[href="${new URL(manualUrl).pathname}"]`).click();
     await expect(page).toHaveURL(manualUrl);
   });
 }
