@@ -1415,6 +1415,12 @@ test('manual rendering omits editorial states and preserves source safety warnin
     fileURLToPath(new URL('../dist/', import.meta.url)),
   );
 
+  const r6f = await route('manuals/r6f/index.html');
+  assert.match(r6f, /Radiolink公式原典<\/a>/);
+  assert.match(r6f, /お使いの受信機への適用可否を判断できません/);
+  const byme = await route('manuals/byme-db/index.html');
+  assert.match(byme, /V1\.0、13頁/);
+
   const rc8p = await route('manuals/rc8p/chapter-02/index.html');
   assert.match(rc8p, /制御不能に前進または後退/);
   assert.match(rc8p, /信号を失ったときのスロットル出力とフェイルセーフ設定/);
