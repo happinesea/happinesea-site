@@ -56,6 +56,73 @@ test('hero presents five latest articles with metadata and working controls', as
   );
 });
 
+test('keeps the current slide visible until a requested image is ready', async ({
+  page,
+}) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('./');
+  const carousel = page.getByRole('region', { name: '最新記事' });
+  const slides = carousel.locator('[data-slide]');
+  const first = slides.nth(0);
+  const target = slides.nth(1);
+  const image = target.locator('img');
+  await first
+    .locator('img')
+    .evaluate((node: HTMLImageElement) => node.decode());
+  const beforeHeight = (await carousel.boundingBox())!.height;
+  const urls = await image.evaluate((node: HTMLImageElement) =>
+    [
+      node.dataset.slideSrc,
+      ...(node.dataset.slideSrcset ?? '')
+        .split(', ')
+        .map((entry) => entry.split(' ')[0]),
+    ]
+      .filter(Boolean)
+      .map((src) => new URL(src!, location.href).href),
+  );
+  const requested = Promise.withResolvers<void>();
+  const release = Promise.withResolvers<void>();
+  await page.route(
+    (url) => urls.includes(url.href),
+    async (route) => {
+      requested.resolve();
+      await release.promise;
+      await route.continue();
+    },
+  );
+  try {
+    await carousel
+      .getByRole('button', { name: '次へ', exact: true })
+      .press('Enter');
+    await requested.promise;
+    await expect(first).toBeVisible({ timeout: 1000 });
+    await expect(target).not.toBeVisible({ timeout: 1000 });
+    await expect(carousel.locator('[data-counter]')).toHaveText(
+      '2 / 5 読み込み中',
+    );
+    await carousel
+      .getByRole('button', { name: '前へ', exact: true })
+      .press('Enter');
+    await expect(first).toBeVisible();
+    await expect(slides.last().locator('img')).toHaveAttribute(
+      'data-slide-src',
+      /^\//,
+    );
+    await carousel
+      .getByRole('button', { name: '次へ', exact: true })
+      .press('Enter');
+  } finally {
+    release.resolve();
+  }
+  await expect(target).toBeVisible();
+  expect(
+    await image.evaluate(
+      (node: HTMLImageElement) => node.complete && node.naturalWidth > 1,
+    ),
+  ).toBe(true);
+  expect((await carousel.boundingBox())!.height).toBe(beforeHeight);
+});
+
 test('autoplay pauses on hover, focus and explicit stop', async ({ page }) => {
   await page.clock.install();
   await page.goto('./');

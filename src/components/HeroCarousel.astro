@@ -160,14 +160,30 @@ const { insights } = Astro.props;
         ...root.querySelectorAll<HTMLButtonElement>('[data-position]'),
       ];
       const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const announcement = root.querySelector<HTMLElement>(
+        '[data-announcement]',
+      )!;
+      const counter = root.querySelector<HTMLElement>('[data-counter]')!;
       let current = 0;
       let paused = false;
       let hovered = false;
       let pointerPause: boolean | undefined;
       let timer: number | undefined;
+      let pending: { target: number; manual: boolean } | undefined;
+
+      function canRotate() {
+        return (
+          !paused &&
+          !motion.matches &&
+          !hovered &&
+          !root.contains(document.activeElement) &&
+          !document.hidden
+        );
+      }
 
       function schedule() {
         window.clearTimeout(timer);
+        if (pending && !pending.manual && !canRotate()) pending = undefined;
         const stopped = paused || motion.matches;
         const label = motion.matches
           ? '自動切替なし'
@@ -181,30 +197,48 @@ const { insights } = Astro.props;
         toggle.querySelector<HTMLElement>('[data-pause-icon]')!.hidden =
           stopped;
         toggle.disabled = motion.matches;
-        if (
-          !stopped &&
-          !hovered &&
-          !root.contains(document.activeElement) &&
-          !document.hidden
-        )
-          timer = window.setTimeout(() => {
-            show(current + 1);
-            schedule();
-          }, 6000);
+        if (pending === undefined && canRotate())
+          timer = window.setTimeout(() => void show(current + 1), 6000);
       }
 
-      function show(index: number, manual = false) {
-        current = (index + slides.length) % slides.length;
-        const image = slides[current].querySelector<HTMLImageElement>(
-          'img[data-slide-src]',
-        );
-        if (image) {
+      async function show(index: number, manual = false) {
+        const target = (index + slides.length) % slides.length;
+        const selected = { target, manual };
+        pending = selected;
+        if (manual) paused = true;
+        schedule();
+
+        const image = slides[target].querySelector<HTMLImageElement>('img');
+        const source = image?.dataset.slideSrc;
+        let imageFailed = false;
+        if (image && source) {
+          if (manual) image.fetchPriority = 'high';
           if (image.dataset.slideSrcset)
             image.srcset = image.dataset.slideSrcset;
-          image.src = image.dataset.slideSrc!;
+          image.src = source;
           delete image.dataset.slideSrc;
           delete image.dataset.slideSrcset;
         }
+        if (image && target !== current) {
+          if (manual && (source || !image.complete)) {
+            announcement.textContent = '画像を読み込んでいます。';
+            counter.textContent = `${target + 1} / ${slides.length} 読み込み中`;
+          }
+          try {
+            await image.decode();
+          } catch {
+            imageFailed = true;
+          }
+        }
+        if (pending !== selected) return;
+        pending = undefined;
+        if (!manual && !canRotate()) {
+          schedule();
+          return;
+        }
+        if (image && target !== current)
+          image.style.visibility = imageFailed ? 'hidden' : '';
+        current = target;
         slides.forEach((slide, i) => {
           const active = i === current;
           slide.dataset.active = String(active);
@@ -212,22 +246,22 @@ const { insights } = Astro.props;
           slide.inert = !active;
           positions[i].setAttribute('aria-current', String(active));
         });
-        root.querySelector('[data-counter]')!.textContent =
-          `${current + 1} / ${slides.length}`;
-        if (manual) {
-          paused = true;
-          root.querySelector('[data-announcement]')!.textContent =
-            `${current + 1} / ${slides.length}：${slides[current].querySelector('h3')!.textContent?.trim()}`;
-          schedule();
-        }
+        counter.textContent = `${current + 1} / ${slides.length}`;
+        if (manual)
+          announcement.textContent = `${current + 1} / ${slides.length}：${slides[current].querySelector('h3')!.textContent?.trim()}${imageFailed ? '（画像を読み込めませんでした）' : ''}`;
+        schedule();
       }
 
       root
         .querySelector('[data-prev]')!
-        .addEventListener('click', () => show(current - 1, true));
+        .addEventListener('click', () =>
+          show((pending?.target ?? current) - 1, true),
+        );
       root
         .querySelector('[data-next]')!
-        .addEventListener('click', () => show(current + 1, true));
+        .addEventListener('click', () =>
+          show((pending?.target ?? current) + 1, true),
+        );
       positions.forEach((button, index) =>
         button.addEventListener('click', () => show(index, true)),
       );
