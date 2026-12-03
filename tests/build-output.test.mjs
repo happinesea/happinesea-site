@@ -55,7 +55,11 @@ test('education is discoverable in both publication modes', async () => {
   const url = origin + path;
   const html = await route('education/index.html');
   assert.match(html, /<h1[^>]*>ドローン教育・法人向け支援<\/h1>/);
-  assert.match(html, /機体・機器の修理受付や修理代行は行っていません/);
+  assert.match(
+    html,
+    /原因の調査や技術情報の提供、交換部品の選定、メーカーへの問い合わせ/,
+  );
+  assert.match(html, /なお、当方での修理作業は行っておりません。/);
   assert.doesNotMatch(html, /<meta name="robots"[^>]*noindex/);
   assert.ok(html.includes(`rel="canonical" href="${url}"`));
   assert.ok(html.includes(`property="og:url" content="${url}"`));

@@ -240,7 +240,9 @@ const imagePlaceholder =
           } catch {
             if (
               pending !== selected &&
-              (pending?.target === target || image.naturalWidth)
+              (pending?.target === target ||
+                image.naturalWidth ||
+                image.src === root.dataset.imagePlaceholder)
             )
               return;
             imageFailed = true;

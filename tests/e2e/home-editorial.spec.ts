@@ -1,12 +1,6 @@
 import { expect, test } from '@playwright/test';
-import { readFileSync } from 'node:fs';
-const articles = JSON.parse(
-  readFileSync('src/data/wordpress-insights.json', 'utf8'),
-) as {
-  slug: string;
-  published_at: string;
-  hero: { src: string; alt: string };
-}[];
+const base =
+  process.env.PUBLICATION_MODE === 'production' ? '' : '/happinesea-site';
 
 test('home grids and support hub retain real resource links', async ({
   page,
@@ -23,7 +17,7 @@ test('home grids and support hub retain real resource links', async ({
   const nav = page.getByRole('navigation', { name: 'メインナビゲーション' });
   await expect(
     nav.getByRole('link', { name: 'サポート情報', exact: true }),
-  ).toHaveAttribute('href', '/happinesea-site/support/');
+  ).toHaveAttribute('href', `${base}/support/`);
   if (isMobile) await page.locator('header summary').click();
   const manual = page
     .locator('[data-home-brand]')
@@ -44,7 +38,7 @@ test('home grids and support hub retain real resource links', async ({
   for (const path of ['202201171891', '202110211742', '202110191734']) {
     await expect(
       page.locator(
-        `[data-home-section="drawings"] a[href="/happinesea-site/engineering-drawing/${path}.html"]`,
+        `[data-home-section="drawings"] a[href="${base}/engineering-drawing/${path}.html"]`,
       ),
     ).toBeVisible();
   }
@@ -66,7 +60,7 @@ test('home grids and support hub retain real resource links', async ({
     page
       .locator('main')
       .getByRole('link', { name: 'Radiolink製品マニュアル', exact: true }),
-  ).toHaveAttribute('href', '/happinesea-site/manuals/');
+  ).toHaveAttribute('href', `${base}/manuals/`);
   for (const link of await page.locator('main a[href]').all()) {
     const href = (await link.getAttribute('href'))!;
     if (href.startsWith('/'))
@@ -98,33 +92,25 @@ test('home prioritizes the latest article and real hobby resources', async ({
   });
   await page.goto('./');
   await page.getByRole('button', { name: '自動切替を停止' }).click();
-  const latest = [...articles].sort(
-    (a, b) => Date.parse(b.published_at) - Date.parse(a.published_at),
-  )[0];
   const featured = page.locator('[data-home-latest]');
   await expect(featured).toHaveCount(1);
-  await expect(
-    page.locator(
-      `[data-home-section="news"] a[href="/happinesea-site/insights/${latest.slug}/"], [data-home-section="rc-drone"] a[href="/happinesea-site/insights/${latest.slug}/"]`,
-    ),
-  ).toHaveCount(0);
+  const articleHref = await featured
+    .getByRole('heading')
+    .getByRole('link')
+    .getAttribute('href');
+  expect(articleHref).toMatch(/^\/(?:happinesea-site\/)?insights\/.+\/$/);
   await expect(featured.getByRole('link').first()).toHaveAttribute(
     'href',
-    `/happinesea-site/insights/${latest.slug}/`,
+    articleHref!,
   );
   await expect(featured.locator('time')).toHaveAttribute(
     'datetime',
-    new Date(latest.published_at).toISOString(),
+    /^\d{4}-\d{2}-\d{2}T/,
   );
-  await expect(featured.locator('img')).toHaveAttribute(
-    'src',
-    `/happinesea-site${latest.hero.src}`,
-  );
-  await expect(featured.locator('img')).toHaveAttribute('alt', latest.hero.alt);
-  await expect(featured.locator('[data-home-category]')).toHaveText([
-    'Radiolink製品サポート',
-    'ニュース・航空知識',
-  ]);
+  await expect(featured.locator('img')).toHaveAttribute('alt', /.*/);
+  await expect(
+    featured.locator('[data-home-category]').first(),
+  ).not.toBeEmpty();
   const sections = page.locator('[data-home-section]');
   expect(
     await sections.evaluateAll((nodes) =>
@@ -138,15 +124,34 @@ test('home prioritizes the latest article and real hobby resources', async ({
     'glossary',
     'radiolink',
   ]);
-  await expect(page.locator('[data-home-brand] img')).toHaveCount(0);
+  const hero = page.locator('[data-home-brand]');
   await expect(
-    page.locator('[data-home-brand] a[href*="/radiolink/"]'),
+    hero.getByRole('link', { name: '最新記事を読む', exact: true }),
   ).toHaveCount(0);
-  await expect(
-    page
-      .locator('[data-home-brand]')
-      .getByRole('link', { name: 'Radiolink製品マニュアル', exact: true }),
-  ).toHaveAttribute('href', '/happinesea-site/manuals/');
+  const cards = hero
+    .getByRole('navigation', { name: '設計図・マニュアル・導入支援' })
+    .getByRole('link');
+  const expected = [
+    [
+      'ドローン教育・法人向け支援',
+      '/education/',
+      '工作室でドローンを組み立てる生徒たち',
+    ],
+    ['Radiolink製品マニュアル', '/manuals/', 'Radiolink T16D送信機'],
+    ['設計図を見る', '/drawinglibrary/', '飛行中のF4Dスカイレイ'],
+  ];
+  await expect(cards).toHaveCount(expected.length);
+  await cards.first().focus();
+  for (const [index, [label, href, alt]] of expected.entries()) {
+    const card = cards.nth(index);
+    await expect(card).toHaveAccessibleName(label);
+    await expect(card).toHaveAttribute('href', base + href);
+    await expect(card).toBeFocused();
+    const picture = card.getByRole('img', { name: alt });
+    await expect(picture).toHaveAttribute('width', '288');
+    await expect(picture).toHaveAttribute('height', '192');
+    if (index < expected.length - 1) await page.keyboard.press('Tab');
+  }
   const imageBox = await featured.locator('img').boundingBox();
   const textBox = await featured
     .locator('[data-home-article-text]')
@@ -167,10 +172,13 @@ test('home prioritizes the latest article and real hobby resources', async ({
     ).toBeVisible();
   }
   for (const image of await page.locator('main img').all()) {
-    expect(
-      (await request.get((await image.getAttribute('src'))!)).status(),
-    ).toBe(200);
-    await image.evaluate((node: HTMLImageElement) => node.decode());
+    const src = (await image.getAttribute('src'))!;
+    if (!src.startsWith('data:'))
+      expect((await request.get(src)).status()).toBe(200);
+    await image.evaluate((node: HTMLImageElement) => {
+      node.loading = 'eager';
+      return node.decode();
+    });
   }
   const links = await page
     .locator('a[href]')

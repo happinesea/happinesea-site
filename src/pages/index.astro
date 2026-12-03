@@ -8,7 +8,29 @@ import { EDUCATION_TITLE, SITE_NAME, SITE_TAGLINE } from '../lib/site';
 import { getHomeArticles } from '../lib/home-articles';
 
 const { latestSlides, news, rcArticles } = await getHomeArticles();
-const latest = latestSlides[0];
+const heroLinks = [
+  {
+    id: 'education',
+    title: EDUCATION_TITLE,
+    href: '/education/',
+    description: '学校・企業・研究機関向けに、機材選定や技術支援をご案内します',
+    alt: '工作室でドローンを組み立てる生徒たち',
+  },
+  {
+    id: 'manuals',
+    title: 'Radiolink製品マニュアル',
+    href: '/manuals/',
+    description: '送信機・受信機・フライトコントローラーの日本語情報を見る',
+    alt: 'Radiolink T16D送信機',
+  },
+  {
+    id: 'drawings',
+    title: '設計図を見る',
+    href: '/drawinglibrary/',
+    description: 'RC飛行機や工作に使える設計図・製作記事を探す',
+    alt: '飛行中のF4Dスカイレイ',
+  },
+];
 const resources = [
   { label: '製品を探す', href: '/radiolink/' },
   { label: 'マニュアル', href: '/manuals/', key: 'manuals' },
@@ -52,30 +74,48 @@ const drawings = [
         <p class="mt-3 mb-0 max-w-xl leading-8 text-slate-200">
           航空の話題や製品の使い方、設計図から、次に楽しむものを見つけてください。
         </p>
-        <div class="mt-7 flex flex-wrap gap-3">
-          <a
-            class="rounded-full bg-teal-300 px-5 py-3 text-sm font-bold text-slate-950 no-underline hover:bg-teal-200"
-            href={
-              latest
-                ? withBase(`/insights/${latest.data.slug}/`)
-                : withBase('/insights/')
-            }
-          >
-            最新記事を読む
-          </a>
-          <a
-            class="rounded-full border border-slate-500 px-5 py-3 text-sm font-semibold text-white no-underline hover:border-teal-300 hover:text-teal-200"
-            href={withBase('/drawinglibrary/')}
-          >
-            設計図を見る
-          </a>
-          <a
-            class="rounded-full border border-slate-500 px-5 py-3 text-sm font-semibold text-white no-underline hover:border-teal-300 hover:text-teal-200"
-            href={withBase('/manuals/')}
-          >
-            Radiolink製品マニュアル
-          </a>
-        </div>
+        <nav
+          class="mt-7"
+          aria-label="設計図・マニュアル・導入支援"
+          data-home-hero-links
+        >
+          <ul class="m-0 grid list-none gap-3 p-0">
+            {heroLinks.map(({ id, title, href, description, alt }) => (
+              <li class="min-w-0">
+                <a
+                  class="group grid min-w-0 grid-cols-[4.75rem_minmax(0,1fr)] items-center gap-3 rounded-xl border border-slate-700 bg-slate-900 p-2.5 text-white no-underline hover:border-teal-400 hover:bg-slate-800 sm:grid-cols-[6rem_minmax(0,1fr)] sm:gap-4"
+                  href={withBase(href)}
+                  aria-labelledby={`hero-link-${id}`}
+                  aria-describedby={`hero-link-${id}-description`}
+                >
+                  <img
+                    class="block h-auto w-full rounded-md object-cover"
+                    src={withBase(`/assets/home-links/${id}.webp`)}
+                    width="288"
+                    height="192"
+                    {alt}
+                    decoding="async"
+                    fetchpriority="low"
+                  />
+                  <div class="min-w-0">
+                    <span
+                      id={`hero-link-${id}`}
+                      class="block text-sm leading-snug font-bold text-teal-200 group-hover:text-teal-100 sm:text-base"
+                    >
+                      {title}
+                    </span>
+                    <p
+                      id={`hero-link-${id}-description`}
+                      class="mt-1 mb-0 text-xs leading-relaxed text-slate-300 sm:text-sm"
+                    >
+                      {description}
+                    </p>
+                  </div>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
       </div>
       <HeroCarousel insights={latestSlides} />
     </div>
