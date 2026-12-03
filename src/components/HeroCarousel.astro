@@ -40,17 +40,16 @@ const { insights } = Astro.props;
         aria-roledescription="スライド"
         aria-label={`${index + 1} / ${insights.length}`}
       >
-        <HomeArticle insight={insight} slide />
+        <HomeArticle insight={insight} slide first={index === 0} />
       </div>
     ))}
   </div>
   {insights.length > 1 && (
-    <div class="mt-5 border-t border-slate-200 pt-3" data-controls hidden>
+    <div class="mt-5 border-t border-slate-200 pt-3" data-controls inert>
       <div class="flex flex-wrap items-center justify-between gap-2">
         <button
           class="min-h-11 px-2 text-sm font-semibold hover:text-teal-800"
           type="button"
-          aria-label="前の記事"
           data-prev
         >
           前へ
@@ -71,7 +70,6 @@ const { insights } = Astro.props;
         <button
           class="min-h-11 px-2 text-sm font-semibold hover:text-teal-800"
           type="button"
-          aria-label="次の記事"
           data-next
         >
           次へ
@@ -117,6 +115,9 @@ const { insights } = Astro.props;
   }
   button:disabled {
     cursor: default;
+  }
+  [data-controls][inert] {
+    visibility: hidden;
   }
   [data-toggle] {
     display: grid;
@@ -194,6 +195,16 @@ const { insights } = Astro.props;
 
       function show(index: number, manual = false) {
         current = (index + slides.length) % slides.length;
+        const image = slides[current].querySelector<HTMLImageElement>(
+          'img[data-slide-src]',
+        );
+        if (image) {
+          if (image.dataset.slideSrcset)
+            image.srcset = image.dataset.slideSrcset;
+          image.src = image.dataset.slideSrc!;
+          delete image.dataset.slideSrc;
+          delete image.dataset.slideSrcset;
+        }
         slides.forEach((slide, i) => {
           const active = i === current;
           slide.dataset.active = String(active);
@@ -206,7 +217,7 @@ const { insights } = Astro.props;
         if (manual) {
           paused = true;
           root.querySelector('[data-announcement]')!.textContent =
-            `${current + 1} / ${slides.length}：${slides[current].querySelector('h2')!.textContent?.trim()}`;
+            `${current + 1} / ${slides.length}：${slides[current].querySelector('h3')!.textContent?.trim()}`;
           schedule();
         }
       }
@@ -250,7 +261,7 @@ const { insights } = Astro.props;
       root.addEventListener('focusout', () => window.setTimeout(schedule, 0));
       motion.addEventListener('change', schedule);
       document.addEventListener('visibilitychange', schedule);
-      controls.hidden = false;
+      controls.inert = false;
       schedule();
     });
 </script>

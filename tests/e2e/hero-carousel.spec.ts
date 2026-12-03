@@ -9,10 +9,17 @@ test('hero presents five latest articles with metadata and working controls', as
   const slides = carousel.locator('[data-slide]');
   await expect(slides).toHaveCount(5);
   const first = slides.nth(0);
+  const secondImage = slides.nth(1).locator('img');
   const playback = carousel.locator('[data-toggle]');
   await expect(playback).toHaveText('');
   await expect(playback.locator('[data-pause-icon]')).toBeVisible();
   await expect(first).toBeVisible();
+  const firstImage = first.locator('img');
+  await expect(firstImage).toHaveAttribute('fetchpriority', 'high');
+  await expect(firstImage).toHaveAttribute('width', /^[1-9]\d*$/);
+  await expect(firstImage).toHaveAttribute('height', /^[1-9]\d*$/);
+  await expect(secondImage).toHaveAttribute('src', /^data:image\//);
+  await expect(secondImage).toHaveAttribute('data-slide-src', /^\//);
   await expect(first.locator('time')).toBeVisible();
   await expect(first.locator('[data-home-category]').first()).toBeVisible();
   await expect(first.getByRole('heading')).toBeVisible();
@@ -21,20 +28,26 @@ test('hero presents five latest articles with metadata and working controls', as
     'href',
     firstHref!,
   );
-  await carousel.getByRole('button', { name: '次の記事', exact: true }).click();
+  await carousel.getByRole('button', { name: '次へ', exact: true }).click();
   await expect(playback.locator('[data-play-icon]')).toBeVisible();
   await expect(playback.locator('[data-pause-icon]')).not.toBeVisible();
   await expect(slides.nth(1)).toBeVisible();
+  await expect(secondImage).not.toHaveAttribute('src', /^data:image\//);
+  await expect
+    .poll(() =>
+      secondImage.evaluate((img: HTMLImageElement) => img.naturalWidth),
+    )
+    .toBeGreaterThan(1);
   await expect(first).not.toBeVisible();
   await expect(
     carousel.getByRole('button', { name: '記事2を表示' }),
   ).toHaveAttribute('aria-current', 'true');
-  await carousel.getByRole('button', { name: '前の記事', exact: true }).click();
+  await carousel.getByRole('button', { name: '前へ', exact: true }).click();
   await expect(first).toBeVisible();
   await carousel.getByRole('button', { name: '記事5を表示' }).click();
   await expect(slides.nth(4)).toBeVisible();
   await carousel
-    .getByRole('button', { name: '次の記事', exact: true })
+    .getByRole('button', { name: '次へ', exact: true })
     .press('Enter');
   await expect(first).toBeVisible();
   await first.getByRole('link').last().click();
@@ -84,7 +97,7 @@ test('reduced motion stops autoplay while manual navigation remains available', 
   const slides = carousel.locator('[data-slide]');
   await page.clock.fastForward(18000);
   await expect(slides.nth(0)).toBeVisible();
-  await carousel.getByRole('button', { name: '次の記事', exact: true }).click();
+  await carousel.getByRole('button', { name: '次へ', exact: true }).click();
   await expect(slides.nth(1)).toBeVisible();
   await page.clock.fastForward(18000);
   await expect(slides.nth(1)).toBeVisible();
