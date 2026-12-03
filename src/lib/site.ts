@@ -6,11 +6,13 @@ export const SITE_DESCRIPTION =
   'ラジコン・ドローン・航空の話題から、電子工作や関連技術、Radiolink製品の使い方まで。';
 export const LINE_ACCOUNT_ID = '@662zyrsb';
 export const LINE_URL = 'https://line.me/R/ti/p/%40662zyrsb';
+export const EDUCATION_TITLE = 'ドローン教育・法人向け支援';
 
 export function getNavigation(base = import.meta.env.BASE_URL) {
   return [
     { label: 'Radiolink製品', href: withBase('/radiolink/', base) },
     { label: 'サポート情報', href: withBase('/support/', base) },
+    { label: EDUCATION_TITLE, href: withBase('/education/', base) },
     { label: 'ニュース・航空知識', href: withBase('/insights/', base) },
     {
       label: '設計図ライブラリ',

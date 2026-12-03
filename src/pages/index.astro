@@ -5,7 +5,7 @@ import HeroCarousel from '../components/HeroCarousel.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { withBase } from '../lib/urls';
-import { SITE_NAME, SITE_TAGLINE } from '../lib/site';
+import { EDUCATION_TITLE, SITE_NAME, SITE_TAGLINE } from '../lib/site';
 import { publishedCmsArticles } from '../../scripts/lib/pages-articles.mjs';
 
 const insights = [
@@ -206,6 +206,17 @@ const drawings = [
           </li>
         ))}
       </ul>
+      <div class="mt-8 border-t border-slate-200 pt-6">
+        <a
+          class="font-bold text-teal-800 underline underline-offset-4"
+          href={withBase('/education/')}
+        >
+          {EDUCATION_TITLE}
+        </a>
+        <p class="mt-2 mb-0">
+          学校・法人・研究機関向けに、機材や部品の選定、導入のご相談を承ります。
+        </p>
+      </div>
     </div>
   </section>
 </BaseLayout>

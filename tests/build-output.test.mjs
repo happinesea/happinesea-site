@@ -46,6 +46,24 @@ const route = (path) =>
   readFile(new URL(`../dist/${path}`, import.meta.url), 'utf8');
 const publicationBase =
   process.env.PUBLICATION_MODE === 'production' ? '' : '/happinesea-site';
+
+test('education is discoverable in both publication modes', async () => {
+  const path = `${publicationBase}/education/`;
+  const origin = publicationBase
+    ? 'https://happinesea.github.io'
+    : 'https://happinesea.com';
+  const url = origin + path;
+  const html = await route('education/index.html');
+  assert.match(html, /<h1[^>]*>ドローン教育・法人向け支援<\/h1>/);
+  assert.match(html, /機体・機器の修理受付や修理代行は行っていません/);
+  assert.doesNotMatch(html, /<meta name="robots"[^>]*noindex/);
+  assert.ok(html.includes(`rel="canonical" href="${url}"`));
+  assert.ok(html.includes(`property="og:url" content="${url}"`));
+  assert.ok((await route('index.html')).includes(`href="${path}"`));
+  assert.ok((await route('sitemap-0.xml')).includes(`<loc>${url}</loc>`));
+  assert.ok(!(await route('news-sitemap.xml')).includes(url));
+});
+
 const cmsArticleSources = await Promise.all(
   (await readdir(new URL('../src/content/articles/', import.meta.url)))
     .filter((file) => file.endsWith('.md'))
