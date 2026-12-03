@@ -14,14 +14,16 @@ const sampleImage = parse(
   ).split('---')[1],
 ).hero.src;
 
-// Execute the real page selection with in-memory collections; no article files change.
-const page = await readFile(
-  new URL('../../src/pages/index.astro', import.meta.url),
+// Execute the selection shared by the homepage and its image routes with in-memory collections.
+const selection = await readFile(
+  new URL('../../src/lib/home-articles.ts', import.meta.url),
   'utf8',
 );
-const frontmatter = page.split('---')[1].replace(/^import .*;\r?\n/gm, '');
+const code = selection
+  .replace(/^import .*;\r?\n/gm, '')
+  .replace('export async function', 'async function');
 const evaluateSelection = compileFunction(
-  `return (async () => { ${frontmatter}; return { latest, latestSlides, news, rcArticles }; })();`,
+  `${code}; return getHomeArticles();`,
   ['getCollection', 'publishedCmsArticles'],
 );
 const select = (getCollection) =>
@@ -34,9 +36,11 @@ test('CMS entries with a WordPress-like ID retain their own homepage category', 
   );
   const code = component.split('---')[1].replace(/^import .*;\r?\n/gm, '');
   const evaluate = compileFunction(
-    ts.transpileModule(code, {
-      compilerOptions: { target: ts.ScriptTarget.ES2022 },
-    }).outputText + '; return categories;',
+    'return (async () => { ' +
+      ts.transpileModule(code, {
+        compilerOptions: { target: ts.ScriptTarget.ES2022 },
+      }).outputText +
+      '; return categories; })();',
     ['Astro', 'wordpressArticles', 'withBase'],
   );
   const insight = {
@@ -45,7 +49,7 @@ test('CMS entries with a WordPress-like ID retain their own homepage category', 
     data: { slug: 'wordpress-2187', topic: 'RC技術' },
   };
   assert.deepEqual(
-    evaluate(
+    await evaluate(
       { props: { insight } },
       [{ id: 'wordpress-2187', contract: { category: ['news'] } }],
       (path) => path,
@@ -69,9 +73,11 @@ for (const topic of ['業界動向', 'RC技術']) {
       article('latest', topic, '2026-01-01'),
       article('older-rc', 'RC技術', '2025-02-01'),
     ];
-    const { latest, news, rcArticles } = await select(async (name) =>
-      name === 'insights' ? collections : [],
-    );
+    const {
+      latestSlides: [latest],
+      news,
+      rcArticles,
+    } = await select(async (name) => (name === 'insights' ? collections : []));
     assert.equal(latest.data.slug, 'latest');
     assert.deepEqual(
       news.map((item) => item.data.slug),

@@ -4,6 +4,9 @@ import inventory from '../../src/data/static-downloads.json' with { type: 'json'
 import legacy from '../../src/data/legacy-compatibility.json' with { type: 'json' };
 const publicationBase =
   process.env.PUBLICATION_MODE === 'production' ? '' : '/happinesea-site';
+const publicationOrigin = publicationBase
+  ? 'https://happinesea.github.io'
+  : 'https://happinesea.com';
 
 test('Radiolink hub keeps catalogue and has working information entrances', async ({
   page,
@@ -28,7 +31,7 @@ test('Radiolink hub keeps catalogue and has working information entrances', asyn
   ).toBeVisible();
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
     'href',
-    'https://happinesea.com/radiolink',
+    `${publicationOrigin}${publicationBase}/radiolink/`,
   );
   await expect(page.locator('[data-product-card]')).toHaveCount(83);
   for (const link of await page.locator('[data-radiolink-hub] a').all()) {

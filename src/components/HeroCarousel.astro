@@ -11,6 +11,8 @@ interface Props {
   )[];
 }
 const { insights } = Astro.props;
+const imagePlaceholder =
+  'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
 ---
 
 <section
@@ -18,6 +20,7 @@ const { insights } = Astro.props;
   aria-label="最新記事"
   aria-roledescription="カルーセル"
   data-hero-carousel
+  data-image-placeholder={imagePlaceholder}
 >
   <div class="mb-4 flex items-center justify-between gap-4">
     <h2 class="m-0 text-sm font-bold tracking-wider text-teal-800">最新記事</h2>
@@ -40,17 +43,21 @@ const { insights } = Astro.props;
         aria-roledescription="スライド"
         aria-label={`${index + 1} / ${insights.length}`}
       >
-        <HomeArticle insight={insight} slide />
+        <HomeArticle
+          insight={insight}
+          slide
+          first={index === 0}
+          placeholder={imagePlaceholder}
+        />
       </div>
     ))}
   </div>
   {insights.length > 1 && (
-    <div class="mt-5 border-t border-slate-200 pt-3" data-controls hidden>
+    <div class="mt-5 border-t border-slate-200 pt-3" data-controls inert>
       <div class="flex flex-wrap items-center justify-between gap-2">
         <button
           class="min-h-11 px-2 text-sm font-semibold hover:text-teal-800"
           type="button"
-          aria-label="前の記事"
           data-prev
         >
           前へ
@@ -71,7 +78,6 @@ const { insights } = Astro.props;
         <button
           class="min-h-11 px-2 text-sm font-semibold hover:text-teal-800"
           type="button"
-          aria-label="次の記事"
           data-next
         >
           次へ
@@ -118,6 +124,9 @@ const { insights } = Astro.props;
   button:disabled {
     cursor: default;
   }
+  [data-controls][inert] {
+    visibility: hidden;
+  }
   [data-toggle] {
     display: grid;
     place-items: center;
@@ -159,14 +168,30 @@ const { insights } = Astro.props;
         ...root.querySelectorAll<HTMLButtonElement>('[data-position]'),
       ];
       const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const announcement = root.querySelector<HTMLElement>(
+        '[data-announcement]',
+      )!;
+      const counter = root.querySelector<HTMLElement>('[data-counter]')!;
       let current = 0;
       let paused = false;
       let hovered = false;
       let pointerPause: boolean | undefined;
       let timer: number | undefined;
+      let pending: { target: number; manual: boolean } | undefined;
+
+      function canRotate() {
+        return (
+          !paused &&
+          !motion.matches &&
+          !hovered &&
+          !root.contains(document.activeElement) &&
+          !document.hidden
+        );
+      }
 
       function schedule() {
         window.clearTimeout(timer);
+        if (pending && !pending.manual && !canRotate()) pending = undefined;
         const stopped = paused || motion.matches;
         const label = motion.matches
           ? '自動切替なし'
@@ -180,20 +205,64 @@ const { insights } = Astro.props;
         toggle.querySelector<HTMLElement>('[data-pause-icon]')!.hidden =
           stopped;
         toggle.disabled = motion.matches;
-        if (
-          !stopped &&
-          !hovered &&
-          !root.contains(document.activeElement) &&
-          !document.hidden
-        )
-          timer = window.setTimeout(() => {
-            show(current + 1);
-            schedule();
-          }, 6000);
+        if (pending === undefined && canRotate())
+          timer = window.setTimeout(() => void show(current + 1), 6000);
       }
 
-      function show(index: number, manual = false) {
-        current = (index + slides.length) % slides.length;
+      async function show(index: number, manual = false) {
+        const target = (index + slides.length) % slides.length;
+        const selected = { target, manual };
+        pending = selected;
+        if (manual) paused = true;
+        schedule();
+
+        const image = slides[target].querySelector<HTMLImageElement>('img');
+        const source = image?.dataset.slideSrc;
+        let imageFailed = false;
+        if (image && source) {
+          if (manual) image.fetchPriority = 'high';
+          if (image.dataset.slideSrcset)
+            image.srcset = image.dataset.slideSrcset;
+          image.src = source;
+          delete image.dataset.slideSrc;
+          delete image.dataset.slideSrcset;
+        }
+        const needsDecode =
+          image &&
+          (source || target !== current || image.style.visibility === 'hidden');
+        if (image && needsDecode) {
+          if (manual && (source || !image.complete)) {
+            announcement.textContent = '画像を読み込んでいます。';
+            counter.textContent = `${target + 1} / ${slides.length} 読み込み中`;
+          }
+          try {
+            await image.decode();
+          } catch {
+            if (
+              pending !== selected &&
+              (pending?.target === target ||
+                image.naturalWidth ||
+                image.src === root.dataset.imagePlaceholder)
+            )
+              return;
+            imageFailed = true;
+            image.dataset.slideSrc = image.src;
+            if (image.srcset) image.dataset.slideSrcset = image.srcset;
+            image.removeAttribute('srcset');
+            image.src = root.dataset.imagePlaceholder!;
+            // A failed inline image loses its replaced-element dimensions.
+            await image.decode().catch(() => {});
+          }
+        }
+        if (pending !== selected) return;
+        pending = undefined;
+        if (!manual && !canRotate()) {
+          schedule();
+          return;
+        }
+        if (image && needsDecode)
+          image.style.visibility = imageFailed ? 'hidden' : '';
+        current = target;
         slides.forEach((slide, i) => {
           const active = i === current;
           slide.dataset.active = String(active);
@@ -201,22 +270,22 @@ const { insights } = Astro.props;
           slide.inert = !active;
           positions[i].setAttribute('aria-current', String(active));
         });
-        root.querySelector('[data-counter]')!.textContent =
-          `${current + 1} / ${slides.length}`;
-        if (manual) {
-          paused = true;
-          root.querySelector('[data-announcement]')!.textContent =
-            `${current + 1} / ${slides.length}：${slides[current].querySelector('h2')!.textContent?.trim()}`;
-          schedule();
-        }
+        counter.textContent = `${current + 1} / ${slides.length}`;
+        if (manual)
+          announcement.textContent = `${current + 1} / ${slides.length}：${slides[current].querySelector('h3')!.textContent?.trim()}${imageFailed ? '（画像を読み込めませんでした）' : ''}`;
+        schedule();
       }
 
       root
         .querySelector('[data-prev]')!
-        .addEventListener('click', () => show(current - 1, true));
+        .addEventListener('click', () =>
+          show((pending?.target ?? current) - 1, true),
+        );
       root
         .querySelector('[data-next]')!
-        .addEventListener('click', () => show(current + 1, true));
+        .addEventListener('click', () =>
+          show((pending?.target ?? current) + 1, true),
+        );
       positions.forEach((button, index) =>
         button.addEventListener('click', () => show(index, true)),
       );
@@ -250,7 +319,7 @@ const { insights } = Astro.props;
       root.addEventListener('focusout', () => window.setTimeout(schedule, 0));
       motion.addEventListener('change', schedule);
       document.addEventListener('visibilitychange', schedule);
-      controls.hidden = false;
+      controls.inert = false;
       schedule();
     });
 </script>

@@ -2,15 +2,24 @@
 import type { CollectionEntry } from 'astro:content';
 import wordpressArticles from '../data/wordpress-insights.json';
 import { withBase } from '../lib/urls';
+import { homeImage, homeImagePath } from '../lib/home-images';
 interface Props {
   insight:
     | CollectionEntry<'insights'>
     | CollectionEntry<'wordpressInsights'>
     | CollectionEntry<'cmsArticles'>;
   slide?: boolean;
+  first?: boolean;
+  placeholder?: string;
   horizontal?: boolean;
 }
-const { insight, slide = false, horizontal = false } = Astro.props;
+const {
+  insight,
+  slide = false,
+  first = false,
+  placeholder,
+  horizontal = false,
+} = Astro.props;
 const { data } = insight;
 const categoryNames: Record<string, string> = {
   news: 'ニュース・航空知識',
@@ -34,6 +43,20 @@ const categories = source
     })
   : [data.topic];
 const href = withBase(`/insights/${data.slug}/`);
+const Heading = slide ? 'h3' : 'h2';
+const image = data.hero?.src ? await homeImage(data.hero.src) : undefined;
+const srcset =
+  image?.widths
+    .map(
+      (width) => withBase(homeImagePath(image.key, width)) + ' ' + width + 'w',
+    )
+    .join(', ') || undefined;
+const sizes = srcset
+  ? slide
+    ? '(min-width: 1216px) 504px, (min-width: 1024px) calc(50vw - 80px), (min-width: 640px) calc(100vw - 88px), calc(100vw - 80px)'
+    : '(min-width: 1216px) 363px, (min-width: 1024px) calc((100vw - 128px) / 3), (min-width: 768px) calc((100vw - 104px) / 3), calc(100vw - 40px)'
+  : undefined;
+const deferred = slide && !first;
 ---
 
 <article
@@ -47,17 +70,29 @@ const href = withBase(`/insights/${data.slug}/`);
   ]}
 >
   {data.hero?.src && (
-    <a class="block rounded-xl" href={href} tabindex={slide ? -1 : undefined}>
+    <a
+      class="block rounded-xl"
+      href={href}
+      tabindex={slide ? -1 : undefined}
+      aria-label={data.hero.alt.trim() ? undefined : data.title}
+    >
       <img
         class:list={[
           'w-full rounded-xl bg-slate-50 object-contain',
-          slide ? 'h-44 sm:h-60 lg:h-64' : 'aspect-[4/3]',
+          slide ? 'h-44 sm:h-60 lg:h-64' : 'h-auto aspect-[4/3]',
           !horizontal && 'mb-5',
         ]}
-        src={withBase(data.hero.src)}
+        src={deferred ? placeholder : withBase(data.hero.src)}
+        srcset={deferred ? undefined : srcset}
+        {sizes}
+        width={image?.width}
+        height={image?.height}
+        data-slide-src={deferred ? withBase(data.hero.src) : undefined}
+        data-slide-srcset={deferred ? srcset : undefined}
         alt={data.hero.alt}
-        loading={slide ? 'eager' : 'lazy'}
-        decoding="async"
+        loading={first || deferred ? 'eager' : 'lazy'}
+        fetchpriority={first ? 'high' : undefined}
+        decoding={first ? undefined : 'async'}
       />
     </a>
   )}
@@ -79,7 +114,7 @@ const href = withBase(`/insights/${data.slug}/`);
         ))}
       </div>
     </div>
-    <h2
+    <Heading
       class:list={[
         'mt-3 mb-0 leading-snug font-bold text-slate-950 [overflow-wrap:anywhere]',
         'text-xl sm:text-2xl',
@@ -88,7 +123,7 @@ const href = withBase(`/insights/${data.slug}/`);
       <a class="no-underline hover:text-teal-800" href={href}>
         {data.title}
       </a>
-    </h2>
+    </Heading>
     {!slide && (
       <p class="mt-4 mb-0 leading-7 text-slate-600 [overflow-wrap:anywhere]">
         {data.description}
