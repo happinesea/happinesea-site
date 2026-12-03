@@ -132,21 +132,27 @@ test('home prioritizes the latest article and real hobby resources', async ({
     .getByRole('navigation', { name: '設計図・マニュアル・導入支援' })
     .getByRole('link');
   const expected = [
+    ['設計図を見る', '/drawinglibrary/', '飛行中のF4Dスカイレイ'],
+    ['Radiolink製品マニュアル', '/manuals/', 'Radiolink T16D送信機'],
     [
       'ドローン教育・法人向け支援',
       '/education/',
       '工作室でドローンを組み立てる生徒たち',
     ],
-    ['Radiolink製品マニュアル', '/manuals/', 'Radiolink T16D送信機'],
-    ['設計図を見る', '/drawinglibrary/', '飛行中のF4Dスカイレイ'],
   ];
   await expect(cards).toHaveCount(expected.length);
   await cards.first().focus();
+  let previousTop = -Infinity;
   for (const [index, [label, href, alt]] of expected.entries()) {
     const card = cards.nth(index);
     await expect(card).toHaveAccessibleName(label);
     await expect(card).toHaveAttribute('href', base + href);
     await expect(card).toBeFocused();
+    const top = await card.evaluate(
+      (node) => node.getBoundingClientRect().top + window.scrollY,
+    );
+    expect(top).toBeGreaterThan(previousTop);
+    previousTop = top;
     const picture = card.getByRole('img', { name: alt });
     await expect(picture).toHaveAttribute('width', '288');
     await expect(picture).toHaveAttribute('height', '192');
