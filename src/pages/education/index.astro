@@ -1,0 +1,259 @@
+---
+import SectionHeading from '../../components/SectionHeading.astro';
+import catalogue from '../../data/product-catalogue.json';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { productDetailPath } from '../../lib/product-materials.mjs';
+import { EDUCATION_TITLE, LINE_ACCOUNT_ID, LINE_URL } from '../../lib/site';
+import { withBase } from '../../lib/urls';
+
+const title = EDUCATION_TITLE;
+const description =
+  '学校・ドローンスクール・法人・研究機関向けに、Radiolink製品を中心とした機材・部品の販売、機材選定、技術情報の提供、導入相談を行います。';
+const assetDir = '/assets/education';
+const audiences = [
+  {
+    label: '小学校・中学校',
+    title: '楽しみながら、科学を学ぶ。',
+    text: '授業やクラブ活動で、操縦やドローンサッカーを通してドローンの仕組みに触れる。児童・生徒の年齢や人数、使用場所に合わせた機材選びを支援します。',
+    image: 'school',
+    alt: '体育館のネット越しに球形のドローンを操縦する児童',
+  },
+  {
+    label: '高校・高専・大学',
+    title: '自分たちの手で、空へ。',
+    text: '機体の組み立てや飛行制御を学ぶ実習・課題研究に。手持ちの機材との組み合わせを含め、機器や部品、設定に必要な技術情報をご案内します。',
+    image: 'assembly',
+    alt: '作業台でクアッドコプターを組み立てる生徒',
+  },
+  {
+    label: 'ドローンスクール・専門学校',
+    title: '操縦の先にある、技術を学ぶ。',
+    text: '操縦練習から機体の組み立て実習まで。練習内容や受講者数に合わせて、機体、送信機、予備部品の構成を検討します。',
+    image: 'training',
+    alt: '屋外で送信機を操作し、飛行中のドローンを見守る成人',
+  },
+  {
+    label: '法人・研究機関',
+    title: 'アイデアを、実機へ。',
+    text: '機体の試作や技術検証に。用途や使用環境、既存設備を踏まえ、機体やセンサー、フライトコントローラーの選定を支援します。',
+    image: 'research',
+    alt: '研究室でドローンの試作機と電子部品を確認する技術者',
+  },
+];
+const productGroups = [
+  {
+    title: '小型ドローン',
+    imageId: 'f121',
+    ids: ['f121', 'f121-pro', 'f110s'],
+  },
+  { title: 'ドローンサッカー', imageId: 'vds200', ids: ['vds200', 'bds200'] },
+  { title: '組立式ドローン', imageId: 'f450', ids: ['f450'] },
+  {
+    title: 'フライトコントローラー・GNSS',
+    imageId: 'crossflight',
+    ids: ['crossflight', 'mini-pix', 'ts100-m8n', 'ts100-m10n'],
+  },
+  {
+    title: '送信機・トレーナーケーブル',
+    imageId: 't12d',
+    ids: ['t8s-bt', 't12d', 't16d', 'trainer-cable'],
+  },
+];
+const products = new Map(catalogue.map((product) => [product.id, product]));
+function catalogueProduct(id: string) {
+  const product = products.get(id);
+  if (!product) throw new Error(`Missing catalogue product: ${id}`);
+  return product;
+}
+---
+
+<BaseLayout
+  {title}
+  {description}
+  canonicalPath="/education/"
+  image={`${assetDir}/hero-1440.webp`}
+>
+  <section class="bg-[#eef6f3]">
+    <div class="mx-auto grid max-w-[var(--site-max-width)] items-center gap-8 px-5 py-9 lg:grid-cols-[5fr_6fr] lg:gap-10 lg:px-8 lg:py-14">
+      <div class="min-w-0">
+        <h1 class="m-0 text-sm font-bold tracking-wide text-teal-800 sm:text-base">
+          {title}
+        </h1>
+        <p class="mt-4 mb-0 text-[clamp(2rem,4.2vw,3.75rem)] leading-[1.22] font-bold tracking-tight text-slate-950">
+          <span class="inline-block">飛ばす。</span>
+          <span class="inline-block">作る。</span>
+          <span class="inline-block">制御する。</span>
+        </p>
+        <p class="mt-4 mb-0 text-xl leading-snug font-bold text-teal-900 sm:text-2xl">
+          ドローンから広がる、学びの可能性。
+        </p>
+        <p class="mt-4 mb-0 max-w-lg leading-7 text-slate-700">
+          初めての操縦体験から、機体製作、飛行制御、研究開発まで。happineseaは、教育機関・法人のドローン活用を支援します。
+        </p>
+        <p class="mt-2 mb-0 max-w-lg text-sm leading-6 text-slate-700">
+          機材・部品の販売、機材選び、技術情報の提供、導入相談に対応します。
+        </p>
+        <a
+          class="mt-6 inline-block rounded-full bg-teal-800 px-6 py-3 font-bold text-white no-underline hover:bg-teal-900"
+          href="#consultation"
+        >
+          導入相談・見積もりへ
+        </a>
+      </div>
+      <figure class="m-0 min-w-0">
+        <img
+          class="block h-auto w-full rounded-2xl"
+          src={withBase(`${assetDir}/hero-1440.webp`)}
+          srcset={`${withBase(assetDir + '/hero-720.webp')} 720w, ${withBase(assetDir + '/hero-1440.webp')} 1440w`}
+          sizes="(min-width: 1280px) 600px, (min-width: 1024px) 52vw, calc(100vw - 40px)"
+          width="1440"
+          height="960"
+          fetchpriority="high"
+          alt="明るい工作室で小型ドローンを囲み、組み立てを楽しむ生徒たち"
+        />
+        <figcaption class="mt-2 text-right text-xs text-slate-600">
+          AI生成イメージ
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-[var(--site-max-width)] px-5 py-12 lg:px-8 lg:py-18">
+    <SectionHeading
+      title="ドローンで学ぶ、試す、つくる"
+      description="活動イメージはAIで生成したものです。"
+    />
+    <div class="mt-8 grid gap-x-8 gap-y-10 md:grid-cols-2 lg:gap-y-12">
+      {audiences.map(({ label, title, text, image, alt }) => (
+        <section class="min-w-0">
+          <img
+            class="block h-auto w-full rounded-xl"
+            src={withBase(`${assetDir}/${image}-960.webp`)}
+            srcset={`${withBase(assetDir + '/' + image + '-480.webp')} 480w, ${withBase(assetDir + '/' + image + '-960.webp')} 960w`}
+            sizes="(min-width: 1280px) 560px, (min-width: 768px) calc(50vw - 36px), calc(100vw - 40px)"
+            width="960"
+            height="640"
+            loading="lazy"
+            decoding="async"
+            {alt}
+          />
+          <h3 class="mt-4 mb-0 text-xl leading-snug font-bold text-slate-950 sm:text-2xl">
+            <span class="mb-1 block text-sm text-teal-800">{label}</span>
+            {title}
+          </h3>
+          <p class="mt-2 mb-0 max-w-prose leading-7 text-slate-700">{text}</p>
+        </section>
+      ))}
+    </div>
+  </section>
+
+  <section class="bg-slate-50">
+    <div class="mx-auto max-w-[var(--site-max-width)] px-5 py-12 lg:px-8 lg:py-16">
+      <SectionHeading
+        title="関連製品"
+        description="導入目的に応じて検討できるRadiolink製品の例です。取り扱い可否、機器の組み合わせ、国内での使用条件は、型番や構成に応じて個別に確認します。"
+      />
+      <div class="mt-8 grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-5 lg:gap-x-6">
+        {productGroups.map(({ title, imageId, ids }) => {
+          const representative = catalogueProduct(imageId);
+          const { image } = representative;
+          return (
+            <section class="min-w-0">
+              <img
+                class="block aspect-square h-auto w-full rounded-xl bg-white object-contain"
+                src={withBase(image.src)}
+                width={image.width}
+                height={image.height}
+                alt={`Radiolink ${representative.name}`}
+                loading="lazy"
+                decoding="async"
+              />
+              <h3 class="mt-3 mb-0 text-base leading-snug font-bold text-slate-950">
+                {title}
+              </h3>
+              <ul class="mt-2 mb-0 flex list-none flex-wrap gap-x-3 gap-y-1 p-0 text-sm">
+                {ids.map((id) => {
+                  if (id === 'f110s') return <li>F110S</li>;
+                  const product = catalogueProduct(id);
+                  return (
+                    <li>
+                      <a
+                        class="font-semibold text-teal-800 underline underline-offset-4"
+                        href={withBase(productDetailPath(product))}
+                      >
+                        {product.name}
+                      </a>
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-[var(--site-max-width)] px-5 py-12 lg:px-8 lg:py-16 [&_h2]:text-balance">
+    <SectionHeading
+      title="日本語Webマニュアル・技術情報"
+      description="製品選定や導入後の設定に、日本語Webマニュアルやサポート情報をご活用ください。"
+    />
+    <ul class="mt-5 mb-0 flex list-none flex-wrap gap-x-6 gap-y-3 p-0 font-bold text-teal-800 underline-offset-4">
+      <li>
+        <a href={withBase('/manuals/')}>Radiolink製品マニュアル</a>
+      </li>
+      <li>
+        <a href={withBase('/support/')}>サポート情報・FAQ</a>
+      </li>
+      <li>
+        <a href={withBase('/radiolink/updates/')}>製品の更新情報</a>
+      </li>
+    </ul>
+  </section>
+
+  <section id="consultation" class="scroll-mt-24 bg-[#eef6f3]">
+    <div class="mx-auto max-w-[var(--site-max-width)] px-5 py-12 lg:px-8 lg:py-16">
+      <SectionHeading
+        title="まずは、やりたいことをお聞かせください。"
+        description="具体的な製品や予算が決まっていなくてもご相談いただけます。導入目的を伺い、内容に応じて個別にお見積もりします。"
+      />
+      <div class="mt-6 grid items-start gap-8 md:grid-cols-2">
+        <div>
+          <h3 class="m-0 text-lg font-bold text-slate-950">
+            お問い合わせ時にお知らせいただきたいこと
+          </h3>
+          <ul class="mt-3 mb-0 list-disc space-y-1 pl-5">
+            <li>学校名・法人名・団体名</li>
+            <li>導入目的</li>
+            <li>利用人数・必要台数</li>
+            <li>想定予算（未定でも可）</li>
+            <li>保有している機材</li>
+            <li>希望する支援内容</li>
+          </ul>
+        </div>
+        <div class="rounded-xl bg-white p-6">
+          <p class="mt-0 mb-4 text-slate-700">
+            LINE公式アカウント {LINE_ACCOUNT_ID}
+          </p>
+          <a
+            class="inline-block rounded-full bg-teal-800 px-5 py-3 font-bold text-white no-underline hover:bg-teal-900"
+            href={LINE_URL}
+          >
+            LINEで問い合わせる
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-[var(--site-max-width)] px-5 pt-12 lg:px-8 lg:pt-16">
+    <SectionHeading
+      title="対応範囲"
+      description="機材・部品の販売、機材選定、技術情報の提供、導入相談に対応します。"
+    />
+    <p class="mt-4 mb-0 font-bold">
+      機体・機器の修理受付や修理代行は行っていません。
+    </p>
+  </section>
+</BaseLayout>
