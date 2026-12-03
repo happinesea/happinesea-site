@@ -1,4 +1,17 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Locator } from '@playwright/test';
+
+function deferredSources(image: Locator) {
+  return image.evaluate((node: HTMLImageElement) =>
+    [
+      node.dataset.slideSrc,
+      ...(node.dataset.slideSrcset ?? '')
+        .split(', ')
+        .map((entry) => entry.split(' ')[0]),
+    ]
+      .filter(Boolean)
+      .map((src) => new URL(src!, location.href).href),
+  );
+}
 
 test('hero presents five latest articles with metadata and working controls', async ({
   page,
@@ -70,16 +83,7 @@ test('keeps the current slide visible until a requested image is ready', async (
     .locator('img')
     .evaluate((node: HTMLImageElement) => node.decode());
   const beforeHeight = (await carousel.boundingBox())!.height;
-  const urls = await image.evaluate((node: HTMLImageElement) =>
-    [
-      node.dataset.slideSrc,
-      ...(node.dataset.slideSrcset ?? '')
-        .split(', ')
-        .map((entry) => entry.split(' ')[0]),
-    ]
-      .filter(Boolean)
-      .map((src) => new URL(src!, location.href).href),
-  );
+  const urls = await deferredSources(image);
   const requested = Promise.withResolvers<void>();
   const release = Promise.withResolvers<void>();
   await page.route(
@@ -120,6 +124,39 @@ test('keeps the current slide visible until a requested image is ready', async (
       (node: HTMLImageElement) => node.complete && node.naturalWidth > 1,
     ),
   ).toBe(true);
+  expect((await carousel.boundingBox())!.height).toBe(beforeHeight);
+});
+
+test('a failed image preserves the slide height and article link', async ({
+  page,
+}) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('./');
+  const carousel = page.getByRole('region', { name: '最新記事' });
+  const slides = carousel.locator('[data-slide]');
+  await slides
+    .first()
+    .locator('img')
+    .evaluate((node: HTMLImageElement) => node.decode());
+  const beforeHeight = (await carousel.boundingBox())!.height;
+  const target = slides.nth(1);
+  const image = target.locator('img');
+  const urls = await deferredSources(image);
+  const matches = (url: URL) => urls.includes(url.href);
+  await page.route(matches, (route) => route.abort());
+  await carousel
+    .getByRole('button', { name: '次へ', exact: true })
+    .press('Enter');
+  await expect(target.getByRole('heading').getByRole('link')).toBeVisible();
+  await expect(image).toHaveAttribute('src', /^data:image\//);
+  await expect(carousel.getByRole('status')).toContainText(
+    '画像を読み込めませんでした',
+  );
+  expect((await carousel.boundingBox())!.height).toBe(beforeHeight);
+  await page.unroute(matches);
+  await carousel.getByRole('button', { name: '記事2を表示' }).press('Enter');
+  await expect(image).toBeVisible();
+  await expect(image).not.toHaveAttribute('src', /^data:image\//);
   expect((await carousel.boundingBox())!.height).toBe(beforeHeight);
 });
 

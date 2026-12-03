@@ -10,12 +10,14 @@ interface Props {
     | CollectionEntry<'cmsArticles'>;
   slide?: boolean;
   first?: boolean;
+  placeholder?: string;
   horizontal?: boolean;
 }
 const {
   insight,
   slide = false,
   first = false,
+  placeholder,
   horizontal = false,
 } = Astro.props;
 const { data } = insight;
@@ -55,9 +57,6 @@ const sizes = srcset
     : '(min-width: 1216px) 363px, (min-width: 1024px) calc((100vw - 128px) / 3), (min-width: 768px) calc((100vw - 104px) / 3), calc(100vw - 40px)'
   : undefined;
 const deferred = slide && !first;
-// A transparent placeholder keeps the image box without requesting an inactive slide.
-const placeholder =
-  'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
 ---
 
 <article
