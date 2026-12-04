@@ -83,7 +83,7 @@ test('navigation, category filtering, and LINE support work', async ({
   ).toHaveAttribute('target', '_blank');
   await expect(
     page.getByRole('link', { name: 'LINEで相談', exact: true }),
-  ).toHaveAttribute('href', 'https://line.me/R/ti/p/%40662zyrsb');
+  ).toHaveAttribute('href', 'https://line.me/R/ti/p/@322jbbxg');
   await expect(
     page.getByRole('heading', { name: 'RC8X', exact: true }).last(),
   ).toBeVisible();

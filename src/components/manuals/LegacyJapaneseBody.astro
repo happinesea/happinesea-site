@@ -1,5 +1,6 @@
 ---
 import inventory from '../../data/manuals/existing-ja.json';
+import { LINE_ACCOUNT_ID, LINE_QR_PATH, LINE_URL } from '../../lib/site';
 import { withBase } from '../../lib/urls';
 import { createHash } from 'node:crypto';
 import { readerManualCopy } from '../../../scripts/lib/manual-public-copy.mjs';
@@ -29,10 +30,17 @@ const body = renderSemanticSection(manual, section.id)
     /<p>([^<]+)<\/p>/g,
     (_match: string, text: string) => `<p>${readerManualCopy(text)}</p>`,
   )
+  .replaceAll('@662zyrsb', `<a href="${LINE_URL}">${LINE_ACCOUNT_ID}</a>`)
+  .replace(
+    /<img src="\/assets\/radiolink\/byme-d\/manuals\/byme-d\/figure-004.png"[^>]*>/,
+    `<a href="${LINE_URL}"><img src="${withBase(LINE_QR_PATH)}" alt="LINE公式アカウント ${LINE_ACCOUNT_ID} の友だち追加用QRコード" width="240" height="240" loading="lazy"></a>`,
+  )
   .replaceAll(
     /<img src="(\/assets\/[^"]+)"([^>]+)>/g,
     (_: string, src: string, attributes: string) =>
-      `<a href="${withBase(src)}" aria-label="図を原寸で開く"><img src="${withBase(src)}"${attributes}></a>`,
+      src.endsWith(LINE_QR_PATH)
+        ? `<img src="${src}"${attributes}>`
+        : `<a href="${withBase(src)}" aria-label="図を原寸で開く"><img src="${withBase(src)}"${attributes}></a>`,
   );
 ---
 

@@ -782,7 +782,7 @@ test('RC8X product page follows the official product flow without commercial cla
   assert.match(html, /aria-label="パンくずリスト"/);
   assert.match(html, /Radiolink/);
   assert.match(html, /RC8X/);
-  assert.match(html, /href="https:\/\/line\.me\/R\/ti\/p\/%40662zyrsb"/);
+  assert.match(html, /href="https:\/\/line\.me\/R\/ti\/p\/@322jbbxg"/);
   for (const section of sections) {
     assert.match(html, new RegExp(`data-product-section="${section}"`));
   }
@@ -966,7 +966,7 @@ test('support and product update routes are distinct public targets', async () =
   const updates = await route('radiolink/updates/index.html');
 
   assert.match(support, /RC8X サポート/);
-  assert.match(support, /href="https:\/\/line\.me\/R\/ti\/p\/%40662zyrsb"/);
+  assert.match(support, /href="https:\/\/line\.me\/R\/ti\/p\/@322jbbxg"/);
   assert.ok(support.includes(`href="${publicationBase}/radiolink/rc8x/"`));
   assert.ok(support.includes(`href="${publicationBase}/manuals/rc8x/"`));
   assert.doesNotMatch(support, /構成サンプル|公開中のFAQはありません/);
