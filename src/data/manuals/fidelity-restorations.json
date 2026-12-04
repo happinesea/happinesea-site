@@ -23,10 +23,7 @@
         "d460-p5-f16",
         "d460-p5-f17"
       ],
-      "remaining_review": [
-        "d460-review-02",
-        "d460-review-04"
-      ]
+      "remaining_review": ["d460-review-02", "d460-review-04"]
     },
     {
       "route": "/manuals/su27/",
@@ -52,10 +49,7 @@
         "su27-p5-f17",
         "su27-p5-f18"
       ],
-      "remaining_review": [
-        "su27-review-03",
-        "su27-review-05"
-      ]
+      "remaining_review": ["su27-review-03", "su27-review-05"]
     },
     {
       "route": "/manuals/d16pro-200/",
@@ -64,20 +58,14 @@
       "partial_unit": "d16pro-p4-body",
       "restored_table_count": 2,
       "restored_figures": [],
-      "remaining_review": [
-        "d16pro-charging",
-        "d16pro-t12d-firmware"
-      ]
+      "remaining_review": ["d16pro-charging", "d16pro-t12d-firmware"]
     },
     {
       "route": "/manuals/r8fm/",
       "canonical_sha256": "e4ccd5edacf6c902373ad0524a1e8dbc68a5d698d4bb1879cd19a070c4363573",
       "mdx_sha256": "dc1cb5211b22bdad0d4213979e64629141a75a94038e5c5db416284520837d50",
       "full_projection": true,
-      "remaining_review": [
-        "r8fm-review-001",
-        "r8fm-review-002"
-      ]
+      "remaining_review": ["r8fm-review-001", "r8fm-review-002"]
     },
     {
       "route": "/manuals/at10-ii/",
@@ -99,9 +87,7 @@
       "partial_unit": "at9spro-p6-body",
       "restored_table_count": 0,
       "restored_figures": [],
-      "remaining_review": [
-        "at9spro-web-operation-hold"
-      ],
+      "remaining_review": ["at9spro-web-operation-hold"],
       "notice_removed": true,
       "restored_body": true,
       "mdx_sha256": "3b68015069aacc81217ed7296b7389d719bba861632cb2f591e71214fd3c1c30"
@@ -126,9 +112,7 @@
       "partial_unit": "minipix-p5-body",
       "restored_table_count": 0,
       "restored_figures": [],
-      "remaining_review": [
-        "minipix-web-operation-hold"
-      ],
+      "remaining_review": ["minipix-web-operation-hold"],
       "notice_removed": true,
       "restored_body": true,
       "mdx_sha256": "5fb037d315ed6d223b345eaaa27ed88d9fa33d0a66e592d653677127d33e0006"

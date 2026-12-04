@@ -30,6 +30,9 @@ if (
   (!fidelityPreview || production || process.env.CI)
 ) throw new Error('Manual fidelity previews require explicit local staging and cannot be deployed');
 
+// Local fidelity previews use production URL and asset semantics, while the
+// local-only guard above keeps all candidate routes out of deployable builds.
+const productionUrls = production || fidelityPreview;
 const ownerDrawings = process.env.DRAWING_OWNER_PREVIEW === '1';
 if (ownerDrawings && (production || process.env.CI)) throw new Error('Owner drawing preview is local-only');
 const buildOutput = new URL(
@@ -41,10 +44,10 @@ const buildOutput = new URL(
 export default defineConfig({
   outDir: fileURLToPath(buildOutput),
   markdown: {
-    processor: satteri({ hastPlugins: [semanticHeadingPunctuation(existingJapaneseManuals.manuals), cmsArticleImages(production ? '/' : '/happinesea-site'), manualPublicCopy()] }),
+    processor: satteri({ hastPlugins: [semanticHeadingPunctuation(existingJapaneseManuals.manuals), cmsArticleImages(productionUrls ? '/' : '/happinesea-site'), manualPublicCopy()] }),
   },
-  site: production ? 'https://happinesea.com' : 'https://happinesea.github.io',
-  base: production ? '/' : '/happinesea-site',
+  site: productionUrls ? 'https://happinesea.com' : 'https://happinesea.github.io',
+  base: productionUrls ? '/' : '/happinesea-site',
   output: 'static',
   trailingSlash: 'always',
   integrations: [
@@ -54,7 +57,7 @@ export default defineConfig({
       // Aliases are finalized after Astro; the post-build gate verifies canonical targets.
       serialize: sitemapSerializer(
         fileURLToPath(buildOutput),
-        production ? 'https://happinesea.com/' : 'https://happinesea.github.io/happinesea-site/',
+        productionUrls ? 'https://happinesea.com/' : 'https://happinesea.github.io/happinesea-site/',
       ),
     }),
     starlight({

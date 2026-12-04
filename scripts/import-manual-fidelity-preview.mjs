@@ -9,6 +9,7 @@ import {
 import { basename, join, resolve } from 'node:path';
 
 const root = process.argv[2];
+const releaseCandidates = process.argv[3] === '--release-candidates';
 if (!root || process.env.CI || process.env.PUBLICATION_MODE === 'production')
   throw new Error(
     'Usage in local staging: node scripts/import-manual-fidelity-preview.mjs <RadiolinkManual worktree>',
@@ -19,6 +20,32 @@ const drafts = join(upstream, 'manuals/web-remaining/full-source-drafts');
 const docs = 'src/content/docs/manuals/fidelity-preview';
 const assets = 'public/assets/manual-fidelity-preview';
 const read = (path) => JSON.parse(readFileSync(path, 'utf8'));
+const packageRoot = '.superpowers/manual-release-candidates';
+const publicationRoutes = new Set(
+  read('src/data/manuals/initial-release.json').map((entry) => entry.route),
+);
+const legacyRoutes = new Map([
+  ['rc4gsv3', '/manuals/rc4gs-v3/'],
+  ['rc6gsv3', '/manuals/rc6gs-v3/'],
+  ['t8fb_bt', '/manuals/t8fb/'],
+  ['rc8p', '/manuals/rc8p/'],
+  ['rc8x', '/manuals/rc8x/'],
+]);
+const finished = releaseCandidates
+  ? read(
+      join(upstream, 'manuals/web-remaining/fidelity-product-coverage.json'),
+    ).products.filter(
+      (product) =>
+        product.translation === 'COMPLETE_RECORDED_IN_PRODUCTION_LEDGER',
+    )
+  : [];
+const finishedByCandidate = new Map(
+  finished
+    .filter((product) => product.web_candidate_sha256)
+    .map((product) => [product.web_candidate_sha256, product]),
+);
+const packaged = [];
+const verifiedSources = new Map();
 const sha = (bytes) => createHash('sha256').update(bytes).digest('hex');
 function verify(bytes, expected, label) {
   if (!/^[a-f0-9]{64}$/.test(expected) || sha(bytes) !== expected)
@@ -56,6 +83,8 @@ const outputs = new Map();
 const counts = [];
 for (const row of rows) {
   const { slug } = row;
+  const product = finishedByCandidate.get(row.mdx_sha256);
+  if (releaseCandidates && !product) continue;
   if (!/^[a-z0-9-]+$/.test(slug))
     throw new Error(`Invalid preview slug: ${slug}`);
   const mdx = verify(
@@ -70,6 +99,19 @@ for (const row of rows) {
     throw new Error(`Missing draft controls: ${slug}`);
   const scope = manifests.get(row.canonical_sha256);
   const figures = slug === 't16d' ? t16d.figures : scope.manifest.figures;
+  if (releaseCandidates) {
+    const identity = slug === 't16d' ? t16d.source : scope.manifest.source;
+    const sourcePath = join(upstream, identity.repository_path);
+    if (!verifiedSources.has(sourcePath))
+      verifiedSources.set(sourcePath, sha(readFileSync(sourcePath)));
+    if (
+      verifiedSources.get(sourcePath) !== identity.sha256 ||
+      (row.source_sha256 && row.source_sha256 !== identity.sha256)
+    )
+      throw new Error(`Source SHA mismatch: ${slug}`);
+  }
+  const sourceRoute = `/manuals/${slug}/`;
+  const candidateRoute = legacyRoutes.get(product?.product_id) ?? sourceRoute;
   let embedded;
   if (slug === 't16d') {
     const dir = join(upstream, 'manuals/t16d');
@@ -113,10 +155,13 @@ for (const row of rows) {
     const bytes = embedded
       ? Buffer.from(embedded.get(figure.figure_id), 'base64')
       : readFileSync(join(scope.dir, figure.path));
-    outputs.set(
-      join(assets, slug, name),
-      verify(bytes, figure.sha256, figure.figure_id),
-    );
+    const checked = verify(bytes, figure.sha256, figure.figure_id);
+    outputs.set(join(assets, slug, name), checked);
+    if (releaseCandidates)
+      outputs.set(
+        join(packageRoot, 'public/assets/radiolink', slug, 'web-ja-v1', name),
+        checked,
+      );
   }
   const page = mdx
     .replace(
@@ -131,6 +176,39 @@ for (const row of rows) {
     );
   outputs.set(join(docs, slug, 'index.mdx'), page);
   counts.push({ slug, units: row.units, figurePlacements: images.length });
+  if (releaseCandidates) {
+    const candidate = mdx.replace(
+      /^slug: manuals\/[^\r\n]+/m,
+      `slug: ${candidateRoute.slice(1, -1)}`,
+    );
+    if ((candidate.match(/data-translation-unit=/g) ?? []).length !== row.units)
+      throw new Error(`Unit count mismatch: ${slug}`);
+    outputs.set(
+      join(
+        packageRoot,
+        'src/content/docs',
+        candidateRoute.slice(1),
+        'index.mdx',
+      ),
+      candidate,
+    );
+    packaged.push({
+      product_id: product.product_id,
+      model: product.model,
+      source_route: sourceRoute,
+      route: candidateRoute,
+      canonical_sha256: row.canonical_sha256,
+      source_sha256: row.source_sha256 ?? t16d.source.sha256,
+      candidate_mdx_sha256: sha(candidate),
+      units: row.units,
+      figures: images.length,
+      release_state: legacyRoutes.has(product.product_id)
+        ? 'LEGACY_CHAPTER_AND_REVISION_REVIEW'
+        : publicationRoutes.has(candidateRoute)
+          ? 'EXISTING_ROUTE_REVIEW'
+          : 'NEW_ROUTE_APPROVAL_REQUIRED',
+    });
+  }
 }
 for (const [path, content] of outputs) {
   mkdirSync(resolve(path, '..'), { recursive: true });
@@ -141,4 +219,19 @@ writeFileSync(
   '.superpowers/manual-fidelity-preview.json',
   JSON.stringify(counts, null, 2),
 );
+if (releaseCandidates) {
+  for (const product of finished.filter(
+    (product) => !product.web_candidate_sha256,
+  ))
+    packaged.push({
+      product_id: product.product_id,
+      model: product.model,
+      route: legacyRoutes.get(product.product_id),
+      release_state: 'FULL_PROJECTION_NOT_AVAILABLE',
+    });
+  writeFileSync(
+    join(packageRoot, 'manifest.json'),
+    JSON.stringify(packaged, null, 2) + '\n',
+  );
+}
 console.log(`Imported ${counts.length} local-only manual previews.`);
