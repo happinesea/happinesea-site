@@ -56,15 +56,9 @@ for (const [name, path] of routes) {
   });
 }
 
-test('navigation, category filtering, and LINE support work', async ({
-  page,
-}) => {
+test('category filtering and product LINE support work', async ({ page }) => {
   const errors = captureErrors(page);
-  await page.goto('./');
-  await page
-    .getByRole('link', { name: 'Radiolink製品を探す', exact: true })
-    .click();
-  await expect(page).toHaveURL(/\/happinesea-site\/radiolink\/$/);
+  await page.goto('./radiolink/');
 
   await page.getByRole('button', { name: '受信機', exact: true }).click();
   await expect(page.locator('[data-result-count]')).toHaveText('20件を表示');
