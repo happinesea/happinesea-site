@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 import { manualPublicCopy, verifyBuiltManualCopy } from './scripts/lib/manual-public-copy.mjs';
 import receiverManuals from './src/lib/receiver-manuals.mjs';
 import sitemap from '@astrojs/sitemap';
@@ -19,9 +20,23 @@ const publicationMode = process.env.PUBLICATION_MODE || 'staging';
 if (!['staging', 'production'].includes(publicationMode))
   throw new TypeError(`Unknown PUBLICATION_MODE: ${publicationMode}`);
 const production = publicationMode === 'production';
+const fidelityPreview = process.env.MANUAL_FIDELITY_PREVIEW === '1';
+const fidelityPreviewPaths = [
+  './src/content/docs/manuals/fidelity-preview/',
+  './public/assets/manual-fidelity-preview/',
+];
+if (
+  (fidelityPreview || fidelityPreviewPaths.some((path) => existsSync(new URL(path, import.meta.url)))) &&
+  (!fidelityPreview || production || process.env.CI)
+) throw new Error('Manual fidelity previews require explicit local staging and cannot be deployed');
+
 const ownerDrawings = process.env.DRAWING_OWNER_PREVIEW === '1';
 if (ownerDrawings && (production || process.env.CI)) throw new Error('Owner drawing preview is local-only');
-const buildOutput = new URL(ownerDrawings ? './.superpowers/drawing-publication-build/' : './dist/', import.meta.url);
+const buildOutput = new URL(
+  fidelityPreview ? './.superpowers/manual-fidelity-build/' :
+    ownerDrawings ? './.superpowers/drawing-publication-build/' : './dist/',
+  import.meta.url,
+);
 
 export default defineConfig({
   outDir: fileURLToPath(buildOutput),
@@ -33,7 +48,7 @@ export default defineConfig({
   output: 'static',
   trailingSlash: 'always',
   integrations: [
-    {name:'manual-public-copy',hooks:{'astro:build:done': async ({dir})=>verifyBuiltManualCopy(fileURLToPath(dir))}},
+    {name:'manual-public-copy',hooks:{'astro:build:done': async ({dir})=>verifyBuiltManualCopy(fileURLToPath(dir), { fidelityPreview })}},
     {name:'cms-article-assets',hooks:{'astro:build:done': async ({dir})=>finalizeCmsArticleImages(fileURLToPath(dir))}},
     sitemap({
       // Aliases are finalized after Astro; the post-build gate verifies canonical targets.

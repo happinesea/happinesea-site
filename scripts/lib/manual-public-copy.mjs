@@ -225,10 +225,13 @@ function withheldTableCell(node, ctx) {
 export function manualPublicCopy() {
   return ({ fileURL }) => {
     if (!fileURL.pathname.includes('/src/content/docs/manuals/')) return;
+    const fidelityPreview = fileURL.pathname.includes(
+      '/src/content/docs/manuals/fidelity-preview/',
+    );
     return {
       name: 'manual-public-copy',
-      mdxTextExpression: withheldTableCell,
-      mdxFlowExpression: withheldTableCell,
+      mdxTextExpression: fidelityPreview ? undefined : withheldTableCell,
+      mdxFlowExpression: fidelityPreview ? undefined : withheldTableCell,
       element: [
         {
           filter: ['h1'],
@@ -240,6 +243,7 @@ export function manualPublicCopy() {
         {
           filter: ['aside'],
           visit(node, ctx) {
+            if (fidelityPreview) return;
             const title =
               node.properties?.ariaLabel ?? node.properties?.['aria-label'];
             if (!noticeHeadings.has(title)) return;
@@ -268,6 +272,7 @@ export function manualPublicCopy() {
         {
           filter: ['p', 'td'],
           visit(node, ctx) {
+            if (fidelityPreview) return;
             const original = normalizedText(node, ctx);
             const text =
               publicCopy.get(original) ??
@@ -303,10 +308,17 @@ export function assertPublicManualCopy(html, name) {
   if (leak) throw new Error(`Internal manual copy in ${name}: ${leak[0]}`);
 }
 
-export async function verifyBuiltManualCopy(directory) {
+export async function verifyBuiltManualCopy(
+  directory,
+  { fidelityPreview = false } = {},
+) {
   const manuals = join(directory, 'manuals');
   for (const file of await readdir(manuals, { recursive: true })) {
-    if (!file.endsWith('.html')) continue;
+    if (
+      !file.endsWith('.html') ||
+      (fidelityPreview && file.split(/[\\/]/)[0] === 'fidelity-preview')
+    )
+      continue;
     assertPublicManualCopy(await readFile(join(manuals, file), 'utf8'), file);
   }
 }
