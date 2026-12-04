@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import LineCta from '../../components/LineCta.astro';
+import {
+  CONTACT_EMAIL,
+  LINE_ACCOUNT_ID,
+  LINE_QR_PATH,
+  LINE_URL,
+} from '../../lib/site';
+import { withBase } from '../../lib/urls';
+---
+
+<BaseLayout
+  title="お問い合わせ"
+  description="製品サポートや教育・法人向けの相談を、メールとLINEで受け付けています。"
+  canonicalPath="/contact/"
+>
+  <article class="mx-auto max-w-4xl px-5 py-12 lg:px-8">
+    <h1 class="mb-5 text-4xl font-bold text-slate-950">お問い合わせ</h1>
+    <p>
+      製品の設定・操作、教育機関・法人向けの導入相談、そのほかのお問い合わせは、以下の窓口へご連絡ください。
+    </p>
+    <section class="my-8">
+      <h2 class="text-2xl font-bold">メール</h2>
+      <a class="text-teal-800 underline" href={`mailto:${CONTACT_EMAIL}`}>
+        {CONTACT_EMAIL}
+      </a>
+    </section>
+    <section class="my-8">
+      <h2 class="text-2xl font-bold">LINE公式アカウント</h2>
+      <LineCta />
+      <a href={LINE_URL} class="mt-4 inline-block">
+        <img
+          src={withBase(LINE_QR_PATH)}
+          width="240"
+          height="240"
+          loading="lazy"
+          alt={`LINE公式アカウント ${LINE_ACCOUNT_ID} の友だち追加用QRコード`}
+        />
+      </a>
+    </section>
+    <a class="text-teal-800 underline" href={withBase('/privacy-policy/')}>
+      お問い合わせ情報の取り扱い
+    </a>
+  </article>
+</BaseLayout>

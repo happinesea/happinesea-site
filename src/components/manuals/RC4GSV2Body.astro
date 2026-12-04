@@ -3,6 +3,7 @@ import manual from '../../data/manuals/rc4gs-v2.json';
 import articles from '../../data/wordpress-insights.json';
 import legacy from '../../data/legacy-compatibility.json';
 import downloads from '../../data/static-downloads.json';
+import { retireYahooStoreLinks } from '../../lib/retired-store';
 import { withBase } from '../../lib/urls';
 import { readerManualCopy } from '../../../scripts/lib/manual-public-copy.mjs';
 import {
@@ -21,8 +22,8 @@ if (!section) throw new Error(`Unknown RC4GS V2 section ${id}`);
 const parts = section.content_html.split(/<h2>.*?<\/h2>/s);
 if (part !== undefined && (id !== 196 || parts.length !== 4 || !parts[part]))
   throw new Error('RC4GS receiver structure drift');
-const body = (
-  part === undefined ? section.content_html : parts[part]
+const body = retireYahooStoreLinks(
+  part === undefined ? section.content_html : parts[part],
 ).replaceAll(
   /\b(href|src)="([^"]+)"/g,
   (match, attr: string, value: string) => {

@@ -15,10 +15,7 @@ import {
 } from '../../scripts/lib/rc4gs-v2-manual.mjs';
 import { applyApprovedLinkEdits } from '../../scripts/lib/legacy-compatibility.mjs';
 import { rewriteSafetyBlockedDownloads } from '../../scripts/lib/existing-ja-manuals.mjs';
-import {
-  googleServiceFlags,
-  updateGooglePrivacy,
-} from '../lib/google-services.mjs';
+import PrivacyPolicy from '../components/PrivacyPolicy.astro';
 
 export function getStaticPaths() {
   return snapshot.pages
@@ -48,12 +45,7 @@ const knownRoutes = new Set([
 ]);
 let content = rewriteSafetyBlockedDownloads(
   applyApprovedLinkEdits(
-    page.id === 3
-      ? updateGooglePrivacy(
-          page.content_html,
-          googleServiceFlags(import.meta.env.DEV ? {} : process.env),
-        )
-      : page.content_html,
+    page.id === 3 ? '' : page.content_html,
     page.target_route,
     cutover.link_edits,
   ),
@@ -149,8 +141,9 @@ const guide =
         <div
           class="prose prose-slate max-w-none [&_a]:text-teal-800 [&_a]:underline [&_h2]:mt-8 [&_h3]:mt-8 [&_img]:h-auto [&_img]:max-w-full [&_li]:my-2 [&_p]:my-4 [&_table]:w-full [&_table]:table-fixed [&_td]:border [&_td]:border-slate-200 [&_td]:p-3 [&_td]:align-top"
           data-legacy-body
-          set:html={content}
-        />
+        >
+          {page.id === 3 ? <PrivacyPolicy /> : <Fragment set:html={content} />}
+        </div>
         {page.type === 'drawing_library' && (
           <ul class="mt-10 space-y-3 border-t border-slate-200 pt-6">
             {snapshot.pages

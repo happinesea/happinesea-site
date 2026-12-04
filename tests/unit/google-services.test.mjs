@@ -1,6 +1,5 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { readFileSync } from 'node:fs';
 import { runInNewContext } from 'node:vm';
 
 const services = await import('../../src/lib/google-services.mjs').catch(
@@ -82,36 +81,4 @@ test('Google bootstrap only loads once on exact HTTPS public origin', () => {
       assert.equal(window.dataLayer.length, 2);
     }
   }
-});
-
-test('privacy replacement changes only the future-service supplement and fails on drift', () => {
-  assert.equal(typeof services.updateGooglePrivacy, 'function');
-  const original = JSON.parse(
-    readFileSync('src/data/legacy-compatibility.json'),
-  ).pages.find((p) => p.id === 3).content_html;
-  const updated = services.updateGooglePrivacy(original, {
-    analytics: true,
-    adsense: true,
-  });
-  assert.match(updated, /Google Analytics 4を利用しています/);
-  assert.match(updated, /Google AdSenseを利用しています/);
-  const boundary = original.indexOf('<h3>アクセス解析・広告配信</h3>');
-  assert.equal(updated.slice(0, boundary), original.slice(0, boundary));
-  assert.equal(
-    updated.slice(updated.indexOf('<h3>外部リンク')),
-    original.slice(original.indexOf('<h3>外部リンク')),
-  );
-  const disabled = services.updateGooglePrivacy(original, {
-    analytics: false,
-    adsense: false,
-  });
-  assert.doesNotMatch(disabled, /を利用しています/);
-  assert.throws(
-    () =>
-      services.updateGooglePrivacy(
-        original.replace('現在導入していません', 'drift'),
-        {},
-      ),
-    /privacy supplement drift/,
-  );
 });

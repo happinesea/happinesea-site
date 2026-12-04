@@ -1,0 +1,124 @@
+---
+import { googleServiceFlags } from '../lib/google-services.mjs';
+import {
+  CONTACT_EMAIL,
+  LINE_ACCOUNT_ID,
+  OPERATOR_NAME,
+  SITE_NAME,
+} from '../lib/site';
+import { withBase } from '../lib/urls';
+
+const flags = googleServiceFlags(import.meta.env.DEV ? {} : process.env);
+---
+
+<h2>1. 運営者と適用範囲</h2>
+<p>
+  このポリシーは、個人事業主{OPERATOR_NAME}が運営する{SITE_NAME}
+  （happinesea.com）と、当方へのお問い合わせに適用します。
+</p>
+<h2>2. 取得する情報</h2>
+<p>
+  メールやLINEでご連絡いただいた際は、返信先、本文、添付資料など、ご連絡に伴って提供された情報を取り扱います。サイトの閲覧時は、利用する外部サービスに応じて、閲覧URL、参照元、端末・ブラウザ情報、IPアドレス、Cookie等の識別子が送信されることがあります。
+</p>
+<h2>3. 利用目的</h2>
+<p>
+  お問い合わせへの回答、製品の設定・操作に関するサポート、機材選定・導入や見積もりの相談、対応履歴の確認、サイトの利用状況の把握・改善、広告の配信と効果測定に利用します。
+</p>
+<h2>4. Cookieと類似技術</h2>
+<p>
+  解析、広告、埋め込みサービスはCookieや端末内ストレージ等を使う場合があります。ブラウザで保存を制限したり削除したりできます。設定によって埋め込みコンテンツなどが利用できなくなる場合があります。
+</p>
+<h2>5. アクセス解析</h2>
+<p>
+  {flags.analytics
+    ? '本番サイトではGoogle Analytics 4を利用しています。'
+    : '現在、この公開環境ではGoogle Analytics 4によるアクセス解析を行っていません。'}
+</p>
+<p>
+  利用時は、閲覧ページや参照元、端末情報、操作イベントやCookie等による識別子をGoogleに送信し、利用状況の把握と改善に活用します。情報の取扱いは
+  <a href="https://policies.google.com/technologies/partner-sites?hl=ja">
+    Googleの説明
+  </a>
+  をご覧ください。
+  <a href="https://tools.google.com/dlpage/gaoptout?hl=ja">
+    Google Analyticsのオプトアウト
+  </a>
+  も利用できます。
+</p>
+<h2>6. 広告配信</h2>
+<p>
+  {flags.adsense
+    ? '本番サイトではGoogle AdSenseを利用しています。'
+    : '現在、この公開環境ではGoogle AdSenseによる広告配信を行っていません。'}
+</p>
+<p>
+  Googleを含む第三者配信事業者は、広告配信・測定にCookie等を使い、このサイトや他サイトの閲覧履歴に基づいて広告を表示する場合があります。閲覧ページ、端末情報、IPアドレス、広告識別子等が配信事業者に送信されることがあります。
+  <a href="https://policies.google.com/technologies/ads?hl=ja">
+    Googleの広告に関する説明
+  </a>
+  、<a href="https://myadcenter.google.com/">マイ アド センター</a>や
+  <a href="https://optout.aboutads.info/">広告のオプトアウト案内</a>
+  をご覧ください。
+</p>
+<h2>7. LINE公式アカウント</h2>
+<p>
+  {SITE_NAME}（{LINE_ACCOUNT_ID}
+  ）へのメッセージや添付資料は、お問い合わせへの回答と製品・導入サポートに利用します。LINEはLINEヤフー株式会社が提供する外部サービスです。同社による取扱いは
+  <a href="https://www.lycorp.co.jp/ja/company/privacypolicy/">
+    LINEヤフープライバシーポリシー
+  </a>
+  をご覧ください。
+</p>
+<h2>8. 外部リンクと埋め込み</h2>
+<p>
+  当サイトはGitHub
+  Pagesで配信しています。GitHubは、GitHubへのログインの有無にかかわらず、セキュリティのために閲覧者のIPアドレスを記録・保存します。詳しくは
+  <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">
+    GitHub Pagesのデータ収集に関する説明
+  </a>
+  をご覧ください。
+</p>
+<p>
+  YouTubeなどの埋め込みを表示すると、再生・表示のためにIPアドレスや閲覧ページ、端末情報等が提供元に送信され、Cookie等が使われることがあります。外部リンクや共有ボタンの利用にはリンク先のポリシーが適用されます。YouTubeの情報の取扱いは
+  <a href="https://policies.google.com/privacy?hl=ja">
+    Googleプライバシーポリシー
+  </a>
+  をご覧ください。
+</p>
+<h2>9. 第三者提供と委託</h2>
+<p>
+  本人の同意がある場合や法令上認められる場合を除き、個人データを第三者に提供しません。メールやシステムの運用を委託する場合は、業務に必要な範囲で取り扱わせ、委託先を適切に監督します。閲覧時の外部サービスへの送信は各項に記載しています。
+</p>
+<h2>10. 管理と保存</h2>
+<p>
+  個人データへのアクセスを必要な範囲に限り、漏えい、滅失、毀損の防止に努めます。利用目的に必要な期間や法令上の保存義務を考慮し、不要になったデータは適切に取り扱います。
+</p>
+<h2>11. 開示・訂正・利用停止等</h2>
+<p>
+  保有個人データの利用目的の通知、開示、訂正・追加・削除、利用停止・消去、第三者提供の停止等は、下記窓口へご連絡ください。本人または代理人であることを確認し、法令に従って対応します。
+</p>
+<h2>12. 旧サイトで取得した情報</h2>
+<p>
+  旧サイトのコメント、登録情報等を保有している場合は、取得時の利用目的と法令に従って管理します。旧ポリシーでは、コメントとそのメタデータを期限を定めずに保存すると案内していました。この改定によって、旧データの保存期間や利用者の権利は変わりません。旧データのエクスポートや消去を含む請求は、下記窓口で受け付けます。
+</p>
+<h2>13. お問い合わせ窓口</h2>
+<p>
+  〒274-0825
+  <br />
+  千葉県船橋市前原西4-33-13
+  <br />
+  {OPERATOR_NAME}
+  <br />
+  <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+</p>
+<p>
+  保有個人データの取り扱いに関する照会や苦情は、上記のメールアドレスへお寄せください。事業者の氏名・住所と、法令に基づきお知らせする安全管理措置については、ご本人からの求めに応じて遅滞なく回答します。
+</p>
+<p>
+  <a href={withBase('/contact/')}>お問い合わせ窓口</a>
+</p>
+<h2>14. ポリシーの改定</h2>
+<p>取扱いを変更した場合はこのページでお知らせします。</p>
+<p>
+  改定日 <time datetime="2026-12-04">2026年12月4日</time>
+</p>

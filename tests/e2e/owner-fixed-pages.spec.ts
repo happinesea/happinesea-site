@@ -1,13 +1,6 @@
 import { expect, test } from '@playwright/test';
-import { readFileSync } from 'node:fs';
-const source = JSON.parse(
-  readFileSync(
-    new URL('../fixtures/owner-fixed-pages-source.json', import.meta.url),
-    'utf8',
-  ),
-);
 
-test('privacy policy retains every formal paragraph with conditional supplements and no CMS request', async ({
+test('privacy policy covers current services and legacy personal data and no CMS request', async ({
   page,
   request,
 }) => {
@@ -25,21 +18,11 @@ test('privacy policy retains every formal paragraph with conditional supplements
     'href',
     'https://happinesea.com/privacy-policy',
   );
-  const retained = await page.evaluate((html) => {
-    const original = new DOMParser().parseFromString(html, 'text/html');
-    const baseline = [...original.querySelectorAll('h2,h3,p')].map(
-      (n) => n.textContent,
-    );
-    const actual = [
-      ...document.querySelectorAll(
-        '[data-legacy-body] h2,[data-legacy-body] h3,[data-legacy-body] p',
-      ),
-    ].map((n) => n.textContent);
-    return actual
-      .slice(0, baseline.length)
-      .every((text, i) => text === baseline[i]);
-  }, source.privacy_policy.content_html);
-  expect(retained).toBe(true);
+  const policy = page.locator('[data-legacy-body]');
+  await expect(policy.getByRole('heading', { level: 2 })).toHaveCount(14);
+  await expect(
+    policy.locator('a[href="mailto:info@happinesea.com"]'),
+  ).toBeVisible();
   const production = process.env.PUBLICATION_MODE === 'production';
   await expect(page.locator('[data-legacy-body]')).toContainText(
     production && process.env.ANALYTICS_ENABLED === 'true'

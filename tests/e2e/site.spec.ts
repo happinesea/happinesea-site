@@ -56,15 +56,9 @@ for (const [name, path] of routes) {
   });
 }
 
-test('navigation, category filtering, and LINE support work', async ({
-  page,
-}) => {
+test('category filtering and product LINE support work', async ({ page }) => {
   const errors = captureErrors(page);
-  await page.goto('./');
-  await page
-    .getByRole('link', { name: 'Radiolink製品を探す', exact: true })
-    .click();
-  await expect(page).toHaveURL(/\/happinesea-site\/radiolink\/$/);
+  await page.goto('./radiolink/');
 
   await page.getByRole('button', { name: '受信機', exact: true }).click();
   await expect(page.locator('[data-result-count]')).toHaveText('20件を表示');
@@ -83,7 +77,7 @@ test('navigation, category filtering, and LINE support work', async ({
   ).toHaveAttribute('target', '_blank');
   await expect(
     page.getByRole('link', { name: 'LINEで相談', exact: true }),
-  ).toHaveAttribute('href', 'https://line.me/R/ti/p/%40662zyrsb');
+  ).toHaveAttribute('href', 'https://line.me/R/ti/p/@322jbbxg');
   await expect(
     page.getByRole('heading', { name: 'RC8X', exact: true }).last(),
   ).toBeVisible();

@@ -4,8 +4,11 @@ export const SITE_NAME = 'happinesea hobby';
 export const SITE_TAGLINE = '夢を現実に！';
 export const SITE_DESCRIPTION =
   'ラジコン・ドローン・航空の話題から、電子工作や関連技術、Radiolink製品の使い方まで。';
-export const LINE_ACCOUNT_ID = '@662zyrsb';
-export const LINE_URL = 'https://line.me/R/ti/p/%40662zyrsb';
+export const OPERATOR_NAME = 'happinesea';
+export const CONTACT_EMAIL = 'info@happinesea.com';
+export const LINE_ACCOUNT_ID = '@322jbbxg';
+export const LINE_URL = `https://line.me/R/ti/p/${LINE_ACCOUNT_ID}`;
+export const LINE_QR_PATH = '/assets/brands/happinesea-line-qr.png';
 export const EDUCATION_TITLE = 'ドローン教育・法人向け支援';
 
 export function getNavigation(base = import.meta.env.BASE_URL) {

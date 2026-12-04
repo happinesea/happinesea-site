@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { OPERATOR_NAME, SITE_NAME } from '../../lib/site';
+import { withBase } from '../../lib/urls';
+---
+
+<BaseLayout
+  title="運営者情報"
+  description="happinesea hobby の運営者と事業内容をご案内します。"
+  canonicalPath="/about/"
+>
+  <article class="mx-auto max-w-4xl px-5 py-12 lg:px-8">
+    <h1 class="mb-5 text-4xl font-bold text-slate-950">運営者情報</h1>
+    <p>
+      {SITE_NAME}は、千葉県船橋市の個人事業主{OPERATOR_NAME}
+      が運営するサービスブランドです。Radiolinkメーカーの公式サイトではありません。
+    </p>
+    <h2 class="mt-8 text-2xl font-bold">事業内容</h2>
+    <ul class="list-disc space-y-2 pl-5">
+      <li>ラジコン・ドローン・航空技術の専門情報の提供</li>
+      <li>Radiolink製品情報と日本語マニュアルの提供</li>
+      <li>製品の設定や操作に関する技術サポート</li>
+      <li>RC飛行機などの設計図と製作情報の提供</li>
+      <li>教育機関・法人向けの機材選定と導入支援</li>
+    </ul>
+    <p>Yahoo!ショッピングへの出店は2026年11月30日に終了しました。</p>
+    <a class="font-bold text-teal-800 underline" href={withBase('/contact/')}>
+      お問い合わせ窓口を見る
+    </a>
+  </article>
+</BaseLayout>

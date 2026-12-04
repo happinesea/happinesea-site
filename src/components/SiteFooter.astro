@@ -4,11 +4,18 @@ import {
   SITE_DESCRIPTION,
   SITE_NAME,
   SITE_TAGLINE,
+  LINE_URL,
 } from '../lib/site';
 import { withBase } from '../lib/urls';
 
 const navigation = getNavigation();
 const home = withBase('/');
+const operatorLinks = [
+  { label: '運営者情報', href: withBase('/about/') },
+  { label: 'お問い合わせ', href: withBase('/contact/') },
+  { label: 'プライバシーポリシー', href: withBase('/privacy-policy/') },
+  { label: 'LINE公式アカウント', href: LINE_URL },
+];
 ---
 
 <footer class="mt-24 border-t border-slate-200 bg-slate-50">
@@ -22,7 +29,7 @@ const home = withBase('/');
     </div>
     <nav aria-label="フッターナビゲーション">
       <ul class="m-0 grid list-none grid-cols-2 gap-x-8 gap-y-3 p-0 text-sm">
-        {navigation.map((item) => (
+        {[...navigation, ...operatorLinks].map((item) => (
           <li>
             <a class="text-slate-600 hover:text-teal-800" href={item.href}>
               {item.label}
