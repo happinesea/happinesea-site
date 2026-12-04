@@ -122,6 +122,22 @@ test('catalogue categories separate preview manuals from public manual links', (
     ),
   );
   assert.ok(!links.some((item) => item.slug === 'manuals/t16d'));
+  const previewItems = preview.flatMap((group) => group.items);
+  for (const items of [links, previewItems]) {
+    assert.ok(
+      items.every(
+        (item) =>
+          !/取扱説明書|クイックガイド|リファレンス|現行英語版/.test(item.label),
+      ),
+    );
+    assert.ok(
+      items.every(
+        (item) => !item.items?.[0]?.slug.endsWith('-quick-reference'),
+      ),
+    );
+    assert.equal(items.filter((item) => item.label === 'RC6GS V3').length, 1);
+    assert.ok(items.some((item) => item.label === 'Byme-A V2.0'));
+  }
   assert.ok(links.find((item) => item.label === 'rc8p'));
   assert.equal(
     preview

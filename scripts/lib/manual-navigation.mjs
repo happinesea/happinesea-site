@@ -86,12 +86,18 @@ export function catalogueManualSidebar({
   }
   for (const entry of existing) {
     if (entry.publication_status !== 'publication_copy') continue;
+    if (entry.route.endsWith('-quick-reference/')) continue;
     // The catalogue uses the current model slug for a manual family.
     const slug =
       { rc4gs: 'rc4gs-v3', rc6gs: 'rc6gs-v3', t8fb: 't8fb-bt' }[
         entry.product
       ] ?? entry.product;
-    add(slug, entry.route.slice(1, -1), manualSidebar(entry));
+    const product = products.get(slug);
+    const label =
+      entry.product === 'byme-a' && entry.generation
+        ? `${product.name} ${entry.generation}`
+        : product.name;
+    add(slug, entry.route.slice(1, -1), { ...manualSidebar(entry), label });
   }
   for (const entry of generated) {
     if (
@@ -103,16 +109,18 @@ export function catalogueManualSidebar({
     // RTC8 has a draft detail route but is outside the official product catalogue.
     if (entry.product_id === 'rtc8' && !products.has('rtc8')) continue;
     const slug = entry.route.slice(1, -1);
-    const label =
-      entry.source.document_scope === 'QUICK_START_GUIDE_NOT_FULL_MANUAL'
-        ? `${entry.model} クイックガイド`
-        : entry.source.document_id === 'twc_typec_trainer_cable_official_html'
-          ? `${entry.model} 公式Web手順`
-          : entry.model;
     const productSlug = entry.product_route.split('/')[2];
-    const scopeLabel =
-      entry.product_id !== productSlug ? `${label}（現行英語版）` : label;
-    add(productSlug, slug, { label: scopeLabel, slug });
+    const product = products.get(productSlug);
+    if (!product)
+      throw new Error(`Manual missing catalogue product: ${productSlug}`);
+    // A second edition remains available at its existing URL. The menu points
+    // to the existing main manual for the same model.
+    if (
+      entry.product_id.endsWith('-official-edition') &&
+      groups.get(product.category).some((item) => item.label === product.name)
+    )
+      continue;
+    add(productSlug, slug, { label: product.name, slug });
   }
   return [...groups]
     .filter(([, items]) => items.length)
