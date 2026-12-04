@@ -219,6 +219,97 @@
       ],
       "restored_partial_units": [],
       "remaining_review": ["prm01-ri02"]
+    },
+    {
+      "route": "/manuals/r9ds/",
+      "canonical_sha256": "0ace9eeafc601108593d6fa9e1f6c847c001aa1959c174a89f45c427a13a2de3",
+      "mdx_sha256": "5d78c1547622040cc8442b4b08b57a4402731598c450e5abce361a8c82ca39cf",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": [
+        "r9ds-w012",
+        "r9ds-w013",
+        "r9ds-w019",
+        "r9ds-w020"
+      ],
+      "restored_partial_units": [],
+      "remaining_review": ["r9ds-review-002", "r9ds-review-003"]
+    },
+    {
+      "route": "/manuals/r8xm/",
+      "canonical_sha256": "2d381a6ae03df78b319e3e62d81e4285a736160b0172f27569851dc90de5efd6",
+      "mdx_sha256": "418b7a0de258e891afa406dfce8f5da2f4a431eae685bc50e10ac508509b8f88",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": [
+        "r8xm-w005",
+        "r8xm-w032",
+        "r8xm-w036",
+        "r8xm-w046",
+        "r8xm-w050"
+      ],
+      "restored_partial_units": [],
+      "remaining_review": ["r8xm-ri02", "r8xm-ri03", "r8xm-ri04", "r8xm-ri06"]
+    },
+    {
+      "route": "/manuals/r7fg/",
+      "canonical_sha256": "a25a25dbf76d37266209afa6899f58cbc85a239c03c8881458129359bcbc8427",
+      "mdx_sha256": "1c754747c82123c2c8a331466e183fc0aea2f1c00d5788b2bac365ea59d2bba2",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": [
+        "r7fg-w037",
+        "r7fg-w038",
+        "r7fg-w039",
+        "r7fg-w040",
+        "r7fg-w041",
+        "r7fg-w042",
+        "r7fg-w043",
+        "r7fg-w045",
+        "r7fg-w141"
+      ],
+      "restored_partial_units": [],
+      "remaining_review": ["r7fg-binding-conditions", "r7fg-power-cycle-order"]
+    },
+    {
+      "route": "/manuals/r8fgh/",
+      "canonical_sha256": "6461c10b591ef05e2afc0cd4cf8b0f8b172a00c3ee344335dcf4cbb917f626c0",
+      "mdx_sha256": "fe948a772c68dc4e8471ceeb2ff64c8704dc2e42f1e18bc5fb0173d0b74869e2",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": [
+        "r8fgh-w010",
+        "r8fgh-w012",
+        "r8fgh-w039",
+        "r8fgh-w043",
+        "r8fgh-w045",
+        "r8fgh-w050",
+        "r8fgh-w055",
+        "r8fgh-w058",
+        "r8fgh-w059",
+        "r8fgh-w060",
+        "r8fgh-w080",
+        "r8fgh-w107"
+      ],
+      "restored_partial_units": [],
+      "remaining_review": ["r8fgh-telemetry-voltage-conflict"]
+    },
+    {
+      "route": "/manuals/r12f/",
+      "canonical_sha256": "93bc3d53565dba44070ea4868404af6882b80ddb77ca6fd12968065cae2a290a",
+      "mdx_sha256": "4ccffd7f0ff8210a17e0b4bffa33982db9efa282de69500ca3ff19e2270b1454",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": [
+        "r12f-w022",
+        "r12f-w024",
+        "r12f-w026",
+        "r12f-w028",
+        "r12f-w034",
+        "r12f-w035",
+        "r12f-w036",
+        "r12f-w037",
+        "r12f-w038",
+        "r12f-w039",
+        "r12f-w043"
+      ],
+      "restored_partial_units": [],
+      "remaining_review": ["r12f-protocol-channel-conflict"]
     }
   ]
 }

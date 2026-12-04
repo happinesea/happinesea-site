@@ -154,3 +154,26 @@ test('catalogue categories separate preview manuals from public manual links', (
     preview.reduce((count, group) => count + group.items.length, 0),
   );
 });
+
+test('approved candidate URLs stay separate from production release', async () => {
+  const { default: routes } = await import(
+    '../../src/data/manuals/approved-candidate-routes.json',
+    { with: { type: 'json' } }
+  );
+  const { default: generated } =
+    await import('../../src/lib/receiver-manuals.mjs');
+  const { isInitialManualRelease } =
+    await import('../../src/lib/manual-release.mjs');
+  assert.equal(
+    new Set(routes.approved_routes.map((row) => row.route)).size,
+    routes.approved_routes.length,
+  );
+  for (const row of routes.approved_routes) {
+    const manual = generated.manuals.find((entry) => entry.route === row.route);
+    assert(manual, row.route);
+    assert.equal(manual.inventory_product_id, row.product_id);
+    assert.equal(manual.source.sha256, row.source_sha256);
+    assert.equal(manual.publication_status, 'UNPUBLISHED');
+    assert(!isInitialManualRelease(manual));
+  }
+});

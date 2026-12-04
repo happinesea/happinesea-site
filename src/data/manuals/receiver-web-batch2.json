@@ -237,7 +237,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "0ace9eeafc601108593d6fa9e1f6c847c001aa1959c174a89f45c427a13a2de3",
-      "mdx_sha256": "e75cbde5851c929efd540f03ab4fbcf080769af06caf3fed602a17de16b543bc",
+      "mdx_sha256": "5d78c1547622040cc8442b4b08b57a4402731598c450e5abce361a8c82ca39cf",
       "translation_qa_sha256": "93ed9ac139521cdf88573b813121c197c396e53bef8bd19290b33dfe25809413",
       "unit_ids": [
         "r9ds-w001",
@@ -280,7 +280,8 @@
       "withheld_unit_ids": [
         "r9ds-w012",
         "r9ds-w013",
-        "r9ds-w019"
+        "r9ds-w019",
+        "r9ds-w020"
       ],
       "source_figures_total": 5,
       "withheld_figure_ids": [
@@ -358,7 +359,8 @@
       "english_figure_count": 5,
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0
     },
     {
       "product_id": "r12dse",
@@ -587,7 +589,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "2d381a6ae03df78b319e3e62d81e4285a736160b0172f27569851dc90de5efd6",
-      "mdx_sha256": "9303d3d82041a63e6a09ee042770fa0f0917b6ec8748cf425cfab5e205434195",
+      "mdx_sha256": "418b7a0de258e891afa406dfce8f5da2f4a431eae685bc50e10ac508509b8f88",
       "translation_qa_sha256": "45e658d907396d43afde976d990221068acda13b3dd7768bc0c8c25ec904b1b6",
       "unit_ids": [
         "r8xm-w001",
@@ -678,7 +680,6 @@
         "r8xm-w032",
         "r8xm-w036",
         "r8xm-w046",
-        "r8xm-w047",
         "r8xm-w050"
       ],
       "source_figures_total": 11,
@@ -834,7 +835,8 @@
       "english_figure_count": 11,
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0
     }
   ]
 }
