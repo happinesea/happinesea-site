@@ -116,6 +116,109 @@
       "notice_removed": true,
       "restored_body": true,
       "mdx_sha256": "5fb037d315ed6d223b345eaaa27ed88d9fa33d0a66e592d653677127d33e0006"
+    },
+    {
+      "route": "/manuals/r6dsm/",
+      "canonical_sha256": "bf6b5e999f1e1359684ec7e897dac3b4e8fee1d40027ec4b85ae0924b16d4fa8",
+      "mdx_sha256": "c14abd3bc71342eaac80349f202a5e9e37e1c034ef7d6a39247419671733b1d0",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": ["r6dsm-w005", "r6dsm-w013"],
+      "restored_partial_units": ["r6dsm-w005"],
+      "remaining_review": ["r6dsm-button-time", "r6dsm-simultaneous-output"]
+    },
+    {
+      "route": "/manuals/r8sm/",
+      "canonical_sha256": "c1e5da678dbee00f493143c0227e9d072d9e1f1463d3658fa5f8d7487686db6a",
+      "mdx_sha256": "9616c6a4637bce842331b4f8b30a25e489255e3ff4e38926895d6d600da2ed34",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": ["r8sm-w021", "r8sm-w033"],
+      "restored_partial_units": ["r8sm-w033"],
+      "remaining_review": ["r8sm-power-order", "r8sm-restart-safety"]
+    },
+    {
+      "route": "/manuals/cm210/",
+      "canonical_sha256": "1636029e5e139887cc219e560705c006940400f9e544bcb83de5c5455a3144ba",
+      "mdx_sha256": "096b92b7c3bdf930ec2cadddabd661ee6d62fc14caf564673d1fe1d9d3fd53ce",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": ["cm210-p4-function5", "cm210-p7-calibration"],
+      "restored_partial_units": [],
+      "remaining_review": ["cm210-w1-ri01", "cm210-w1-ri02"]
+    },
+    {
+      "route": "/manuals/r12ds/",
+      "canonical_sha256": "88a135cfb00c2fbe97311ff8ea0a7591cfb1e64dfcc10b0d0d71439e57e2d20e",
+      "mdx_sha256": "505de8f8898d8e0a5db626d9614b9edfeb6a01aca58ee2e8f23bff1728c29293",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": ["r12ds-w007", "r12ds-w009", "r12ds-w023"],
+      "restored_partial_units": ["r12ds-w023"],
+      "remaining_review": ["r12ds-ri02", "r12ds-ri03"]
+    },
+    {
+      "route": "/manuals/r6f/",
+      "canonical_sha256": "a1f53e70fe787ea801179cca21e872cf5648757cbacc33706f2fccbc7609559e",
+      "mdx_sha256": "ffb6cbba422b885376ee134298234cfd6d7c702249861d895a2c69864399c2d4",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": ["r6f-w009"],
+      "restored_partial_units": [],
+      "remaining_review": ["r6f-photo-generation"]
+    },
+    {
+      "route": "/manuals/r6ds/",
+      "canonical_sha256": "bb4e20ede310e31de3a0e60786465475eb85761bcd23706f22d6814bc80ebc7b",
+      "mdx_sha256": "788793309ccc89c6dbdcf7c06985070c01adec4582f70515ec821af9942ba26c",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": ["r6ds-w027"],
+      "restored_partial_units": [],
+      "remaining_review": ["r6ds-review-002", "r6ds-review-003"]
+    },
+    {
+      "route": "/manuals/r8ef/",
+      "canonical_sha256": "23cf33809432192fc548e77202ca23e5f559ffe03d10f2f5b713d38203a0fc29",
+      "mdx_sha256": "48179aa6ab9859af3f3558fb2e14db8e73bd19797902a847be665848272489b6",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": ["r8ef-w004", "r8ef-w013"],
+      "restored_partial_units": [],
+      "remaining_review": ["r8ef-ri01"]
+    },
+    {
+      "route": "/manuals/er16-2-4g/",
+      "canonical_sha256": "4abec8c91a46c5f2e99406dcbaf88871ba79c6c3023819f702877561f1822a51",
+      "mdx_sha256": "c82daf4c03dfc32880c895d44dd36924d3da896e5b1d3febf5c8d3d28d4ee702",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": ["er16-w035", "er16-w036", "er16-w037"],
+      "restored_partial_units": [],
+      "remaining_review": ["er16-apm-power-label"]
+    },
+    {
+      "route": "/manuals/ts100-m8n/",
+      "canonical_sha256": "19967d5e27ff94aa1c904cceaeb185ea366720eb0f7fb924edc2b67b1c5a788a",
+      "mdx_sha256": "68eea6332972b950212ad5f6db8ecc038fc2ffcd23d41dbc9e504c88a73b8985",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": [
+        "ts100-w055",
+        "ts100-w056",
+        "ts100-w058",
+        "ts100-w059",
+        "ts100-w060",
+        "ts100-w061"
+      ],
+      "restored_partial_units": [],
+      "remaining_review": ["ts100-compass-cancel-condition"]
+    },
+    {
+      "route": "/manuals/prm-01/",
+      "canonical_sha256": "88bae6c08dbd8f84a06e62eb2419971592908f8f183d9ff8ed6c1fbbad4b1893",
+      "mdx_sha256": "02184e79cc4c919de857a40d84ae3d228be9b85ab9fdb43da09538c00f12f514",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": [
+        "prm01-w005",
+        "prm01-w015",
+        "prm01-w034",
+        "prm01-w038",
+        "prm01-w048"
+      ],
+      "restored_partial_units": [],
+      "remaining_review": ["prm01-ri02"]
     }
   ]
 }

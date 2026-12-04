@@ -1,6 +1,6 @@
 ---
-title: ER16(2.4G) 日本語取扱説明書
-description: Radiolink ER16(2.4G) の公式英語取扱説明書に対応する日本語版です。
+title: ER16 日本語取扱説明書
+description: Radiolink ER16 の公式英語取扱説明書に対応する日本語版です。
 product: er16-2-4g
 slug: manuals/er16-2-4g
 status: draft
@@ -23,13 +23,7 @@ import { withBase } from '../../../../lib/urls';
 
 この日本語版はhappinesea hobbyによる翻訳です。メーカー公式の日本語版ではありません。
 
-:::caution[確認待ちの手順について]
-保留表示を含む一連の操作・接続手順は実行しないでください。手順番号を飛ばして進めず、確認が取れるまで参照用として扱ってください。
-:::
-
-挿図は英語原図のまま掲載しています。
-
-適用資料：Radiolink ER16(2.4G) 公式英語取扱説明書（文書版・発行日不明、10頁）。製品・Firmwareの適用範囲は原典記載によります。
+適用資料：Radiolink ER16 公式英語取扱説明書（文書版・発行日不明、10頁）。製品・Firmwareの適用範囲は原典記載によります。
 
 <span id="er16-w001" data-translation-unit="er16-w001"></span>
 
@@ -86,10 +80,6 @@ ELRS 2.4 GHz・16チャンネル受信機
 <span id="er16-w011" data-translation-unit="er16-w011"></span>
 
 RadioLink ER16受信機は、オープンソースプロジェクトExpressLRSを基に開発された、2.4 GHzの受信機です。ExpressLRS 2.4 GHzモジュールおよび送信機に対応します。LoRa変調技術を採用し、高い受信感度、強い耐干渉性、長い到達距離を特長としています。世界的に開放されている2.4 GHz周波数帯で動作します。
-
-:::note[原典について]
-原典は2.4 GHz帯を世界的に開放された帯域と説明していますが、この記述は日本国内の法令適合や使用許可を確認したことを意味しません。原典の説明と国内での使用可否を区別してください。
-:::
 
 <span id="er16-w012" data-translation-unit="er16-w012"></span>
 
@@ -181,10 +171,6 @@ BetaflightのPorts画面。UART6の「Serial Rx」を有効にした例です。
 
 図中の注意には、すべての組み合わせが有効とは限らないこと、内容を理解せずに最初のシリアルポートのMSPを無効にしないことが示されています。VTXテーブル設定に関する警告もありますが、原画像では右端の文が途中で切れています。
 
-:::note[原典について]
-Ports画面の警告は原画像の右端で切れているため、欠けた文を推測で補っていません。画像は原典の設定例であり、現在のUI版や警告全文を保証するものではありません。
-:::
-
 <span id="er16-w031" data-translation-unit="er16-w031"></span>
 
 （3）受信機（Receiver）メニューをクリックします。受信機モード（Receiver Mode）を「Serial (via UART)」にし、シリアル受信機プロバイダー（Serial Receiver Provider）を「CRSF」に設定します。
@@ -207,21 +193,9 @@ Ports画面の警告は原画像の右端で切れているため、欠けた文
 
 <span id="er16-w035" data-translation-unit="er16-w035"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="er16-w036" data-translation-unit="er16-w036"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="er16-w037" data-translation-unit="er16-w037"></span>
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
 
 <span id="er16-w038" data-translation-unit="er16-w038"></span>
 
@@ -230,10 +204,6 @@ Ports画面の警告は原画像の右端で切れているため、欠けた文
 <span id="er16-w039" data-translation-unit="er16-w039"></span>
 
 この例では、公式公開ファームウェアをダウンロードした後、ELRSでファームウェアをコンパイルする方法を使用します。初期ファームウェア版はExpressLRS-3.3です。
-
-:::note[原典について]
-原典の初期ファームウェア版はExpressLRS-3.3ですが、後続の展開・コンパイル例はExpressLRS-2.0.1、リリースページ画像はV3.2.1です。いずれも原典の例として保持し、現在の最新版・実機導入版と読み替えていません。送受信機の版を合わせる注意と、3.xxの別Device指定を保持しています。
-:::
 
 <span id="er16-w040" data-translation-unit="er16-w040"></span>
 
@@ -250,10 +220,6 @@ https://github.com/ExpressLRS/ExpressLRS/releases
 ExpressLRSリリースページの例（表示版：V3.2.1）。
 
 図中の重要事項：安全性と機能上の理由から、アーミングにはAUX1を使用します。TXとRXの両方へ書き込んでください。Luaスクリプトはelrsv3.luaへ更新する必要があり、2.xとの後方互換性があります。
-
-:::note[原典について]
-原典の初期ファームウェア版はExpressLRS-3.3ですが、後続の展開・コンパイル例はExpressLRS-2.0.1、リリースページ画像はV3.2.1です。いずれも原典の例として保持し、現在の最新版・実機導入版と読み替えていません。送受信機の版を合わせる注意と、3.xxの別Device指定を保持しています。
-:::
 
 <span id="er16-w042" data-translation-unit="er16-w042"></span>
 
@@ -302,10 +268,6 @@ ExpressLRS Configuratorの「Configurator」と「LOCAL」の選択例。
 <span id="er16-w051" data-translation-unit="er16-w051"></span>
 
 （6）ダウンロードしたファームウェアを展開します。ここではExpressLRS-2.0.1を例にします。
-
-:::note[原典について]
-原典の初期ファームウェア版はExpressLRS-3.3ですが、後続の展開・コンパイル例はExpressLRS-2.0.1、リリースページ画像はV3.2.1です。いずれも原典の例として保持し、現在の最新版・実機導入版と読み替えていません。送受信機の版を合わせる注意と、3.xxの別Device指定を保持しています。
-:::
 
 <span id="er16-w052" data-translation-unit="er16-w052"></span>
 

@@ -428,7 +428,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "4abec8c91a46c5f2e99406dcbaf88871ba79c6c3023819f702877561f1822a51",
-      "mdx_sha256": "c9595107139cd525b30e4ecbba3cbfe29468dcb787d6966929e196237c05b8a1",
+      "mdx_sha256": "c82daf4c03dfc32880c895d44dd36924d3da896e5b1d3febf5c8d3d28d4ee702",
       "translation_qa_sha256": "8c743abc22e1609b5f1db916d3f2f5397dc814cd8af3eb0de5cf0a535d300066",
       "unit_ids": [
         "er16-w001",
@@ -926,7 +926,8 @@
       "english_figure_count": 22,
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0
     },
     {
       "product_id": "r12f",

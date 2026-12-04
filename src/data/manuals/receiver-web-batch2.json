@@ -95,7 +95,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "bb4e20ede310e31de3a0e60786465475eb85761bcd23706f22d6814bc80ebc7b",
-      "mdx_sha256": "ebb1518741fe08c5cb4b44a52bdf0539dc66dc19bad51cc735b584830571cbc8",
+      "mdx_sha256": "788793309ccc89c6dbdcf7c06985070c01adec4582f70515ec821af9942ba26c",
       "translation_qa_sha256": "d23b2e9d6fb27fee7cef24e0ecad419b5ffb1ca53d8de294f43eb3e167cad844",
       "unit_ids": [
         "r6ds-w001",
@@ -219,7 +219,8 @@
       "english_figure_count": 4,
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0
     },
     {
       "product_id": "r9ds",
