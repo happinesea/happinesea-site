@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import test from 'node:test';
 import remaining from '../../src/data/manuals/remaining-web.json' with { type: 'json' };
+import restorations from '../../src/data/manuals/fidelity-restorations.json' with { type: 'json' };
 
 const sha = (value) => createHash('sha256').update(value).digest('hex');
 
@@ -116,9 +117,35 @@ test('Remaining manual candidates isolate held units and images and preserve sou
       shown.length + manual.withheld_figure_ids.length,
       manual.source_figures_total,
     );
+    const restored = restorations.manuals.filter(
+      (entry) => entry.route === manual.route && entry.partial_unit,
+    );
+    const blocks = mdx
+      .toString()
+      .split(/^<span id="([^"]+)" data-translation-unit="\1"><\/span>\s*$/m);
+    const sections = new Map();
+    for (let i = 1; i < blocks.length; i += 2)
+      sections.set(blocks[i], blocks[i + 1]);
+    for (const entry of restored) {
+      assert.equal(entry.canonical_sha256, manual.canonical_sha256);
+      assert.equal(entry.mdx_sha256, manual.mdx_sha256);
+      assert(manual.withheld_unit_ids.includes(entry.partial_unit));
+      const section = sections.get(entry.partial_unit);
+      assert(section, entry.partial_unit);
+      if (entry.restored_table_count > 0) assert.match(section, /^\|.+\|$/m);
+      else assert(section.split('\n').some((line) => /^[^#\s]/.test(line)));
+      assert.doesNotMatch(section, /:::caution\[原典確認待ち\]/);
+      assert(entry.remaining_review.length > 0);
+    }
     assert.equal(
       (mdx.toString().match(/:::caution\[原典確認待ち\]/g) ?? []).length,
-      manual.withheld_notice_count ?? manual.withheld_unit_ids.length,
+      (manual.withheld_notice_count ?? manual.withheld_unit_ids.length) -
+        new Set(
+          restored
+            .filter((entry) => entry.notice_removed !== false)
+            .map((entry) => entry.partial_unit),
+        ).size,
+      manual.route,
     );
     for (const figure of manual.figures) {
       assert(

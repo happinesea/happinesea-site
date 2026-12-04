@@ -78,6 +78,60 @@
         "r8fm-review-001",
         "r8fm-review-002"
       ]
+    },
+    {
+      "route": "/manuals/at10-ii/",
+      "canonical_sha256": "1aec35e72b50e8d43cb912ee7631597aca3d06d7f5a20403d8becb422aa53b64",
+      "partial_unit": "at10ii-p6-body",
+      "restored_table_count": 0,
+      "restored_figures": [],
+      "remaining_review": [
+        "at10ii-translation-increment-02-2",
+        "at10ii-translation-increment-07-2"
+      ],
+      "notice_removed": true,
+      "restored_body": true,
+      "mdx_sha256": "a843d1d635b13a57cb7f84831d39bdaa7cd12e5db9226a9e875e02d1a8592fa5"
+    },
+    {
+      "route": "/manuals/at9s-pro/",
+      "canonical_sha256": "3ae6a9aad119b5b4441c3bd4c744ce00dfb6b87f0294b71e2b21d9a58fb43eac",
+      "partial_unit": "at9spro-p6-body",
+      "restored_table_count": 0,
+      "restored_figures": [],
+      "remaining_review": [
+        "at9spro-web-operation-hold"
+      ],
+      "notice_removed": true,
+      "restored_body": true,
+      "mdx_sha256": "3b68015069aacc81217ed7296b7389d719bba861632cb2f591e71214fd3c1c30"
+    },
+    {
+      "route": "/manuals/pixhawk/",
+      "canonical_sha256": "1bdebbcd4263c991f4f5396013ad3fbd13148a253822f9118ee654d00555890f",
+      "partial_unit": "pixhawk-p5-body",
+      "restored_table_count": 0,
+      "restored_figures": [],
+      "remaining_review": [
+        "pixhawk-source-hold-02-01",
+        "pixhawk-web-operation-hold"
+      ],
+      "notice_removed": true,
+      "restored_body": true,
+      "mdx_sha256": "db06a4d00eb7af32607a36bcd745e769ee677ac97d17093692c3f5a9331e83ad"
+    },
+    {
+      "route": "/manuals/mini-pix/",
+      "canonical_sha256": "b7460cb6a941768ff499dcfa66272e0a74f08dcf84e47cc3fa2cf1cf304c6694",
+      "partial_unit": "minipix-p5-body",
+      "restored_table_count": 0,
+      "restored_figures": [],
+      "remaining_review": [
+        "minipix-web-operation-hold"
+      ],
+      "notice_removed": true,
+      "restored_body": true,
+      "mdx_sha256": "5fb037d315ed6d223b345eaaa27ed88d9fa33d0a66e592d653677127d33e0006"
     }
   ]
 }
