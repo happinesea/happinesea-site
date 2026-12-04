@@ -2,8 +2,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import sanitizeHtml from 'sanitize-html';
 
-const operationalSafety =
-  'この説明書に手順が掲載されていない操作・設定・接続は実行せず、お使いの機器に対応するメーカーの説明書を参照してください。';
+const omittedScope = 'この箇所は掲載を省略しています。';
 
 const completeProcedure =
   '操作・設定・接続の手順がすべて掲載されていない場合は実行しないでください。手順を飛ばさず、お使いの機器に対応するメーカーの説明書を参照してください。';
@@ -13,7 +12,7 @@ const noticeHeadings = new Set(['原典確認待ち', '確認待ちの手順に�
 const readerNotices = new Map([
   [
     'この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。',
-    operationalSafety,
+    omittedScope,
   ],
   [
     '保留表示を含む一連の操作・接続手順は実行しないでください。手順番号を飛ばして進めず、確認が取れるまで参照用として扱ってください。',
@@ -260,6 +259,11 @@ export function manualPublicCopy() {
               throw new Error(
                 'Manual review note requires a reader-facing safety notice',
               );
+            }
+            if (text === omittedScope) {
+              // This is an editorial scope marker, not a source safety warning.
+              ctx.replaceNode(node, paragraph(text));
+              return;
             }
             ctx.setProperty(node, 'aria-label', '安全上の注意');
             for (const child of titleNode.children)
