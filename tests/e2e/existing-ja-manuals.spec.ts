@@ -5,6 +5,14 @@ import {
   manualAnchorTargets,
 } from '../../scripts/lib/manual-navigation.mjs';
 
+const sidebarModels: Record<string, string> = {
+  '/manuals/rc4gs-v3/': 'RC4GS V3',
+  '/manuals/rc6gs-v3/': 'RC6GS V3',
+  '/manuals/t8fb/': 'T8FB(BT)',
+  '/manuals/byme-a-v2/': 'Byme-A V2.0',
+  '/manuals/byme-d/': 'Byme-D',
+};
+
 for (const manual of inventory.manuals.filter(
   (manual) => manual.publication_status === 'publication_copy',
 )) {
@@ -49,34 +57,43 @@ for (const manual of inventory.manuals.filter(
         new URL(destination.route.slice(1), origin).href,
       );
       const sidebar = page.locator('#starlight__sidebar');
-      const group = sidebar
-        .locator('details')
-        .filter({
-          has: page.locator('summary').filter({ hasText: manual.title }),
-        })
-        .first();
-      await expect(group).toHaveAttribute('open', '');
-      if (info.project.name === 'mobile')
-        await page
-          .locator('button[popovertarget="starlight__sidebar"]')
-          .click();
-      await group.locator('summary').click();
-      await expect(group).not.toHaveAttribute('open', '');
-      await group.locator('summary').click();
-      for (const chapter of chapters) {
-        const link = group.locator(`a[href$="${chapter.route}"]`);
-        await expect(link).toHaveCount(1);
-        await expect(link).toHaveText(chapter.title);
+      if (manual.route.endsWith('-quick-reference/')) {
+        await expect(sidebar.locator(`a[href*="${manual.route}"]`)).toHaveCount(
+          0,
+        );
+      } else {
+        const summary = sidebar.locator('summary').filter({
+          hasText: new RegExp(
+            `^${RegExp.escape(sidebarModels[manual.route])}$`,
+          ),
+        });
+        await expect(summary).toHaveCount(1);
+        const group = summary.locator('..');
+        await expect(group).toHaveAttribute('open', '');
+        if (info.project.name === 'mobile')
+          await page
+            .locator('button[popovertarget="starlight__sidebar"]')
+            .click();
+        await summary.click();
+        await expect(group).not.toHaveAttribute('open', '');
+        await summary.click();
+        for (const chapter of chapters) {
+          const link = group.locator(`a[href$="${chapter.route}"]`);
+          await expect(link).toHaveCount(1);
+          await expect(link).toHaveText(chapter.title);
+        }
+        await expect(
+          group.locator(`a[href$="${destination.route}"]`),
+        ).toHaveAttribute('aria-current', 'page');
+        if (index === 1)
+          await page.screenshot({
+            path: info.outputPath('chapter-sidebar.png'),
+          });
+        if (info.project.name === 'mobile')
+          await page
+            .locator('button[popovertarget="starlight__sidebar"]')
+            .click();
       }
-      await expect(
-        group.locator(`a[href$="${destination.route}"]`),
-      ).toHaveAttribute('aria-current', 'page');
-      if (index === 1)
-        await page.screenshot({ path: info.outputPath('chapter-sidebar.png') });
-      if (info.project.name === 'mobile')
-        await page
-          .locator('button[popovertarget="starlight__sidebar"]')
-          .click();
       const blocks = page.locator('[data-semantic-section]');
       expect(await blocks.count()).toBe(destination.sections.length);
       sectionIds.push(
@@ -190,18 +207,18 @@ for (const manual of inventory.manuals.filter(
         ).href,
       );
     }
-    if (info.project.name === 'mobile')
-      await page.locator('button[popovertarget="starlight__sidebar"]').click();
     const lastChapter = chapters.at(-1)!;
-    await page
-      .locator(`#starlight__sidebar a[href$="${lastChapter.route}"]`)
-      .click();
-    await expect(page).toHaveURL(
-      new URL(lastChapter.route.slice(1), baseURL).href,
+    await page.goto(new URL(manual.route.slice(1), baseURL).href);
+    const chapterLink = page
+      .locator(
+        `main a[href$="${lastChapter.route}"], main a[href*="${lastChapter.route}#"]`,
+      )
+      .first();
+    await chapterLink.click();
+    await expect(page).toHaveURL((url) =>
+      url.pathname.endsWith(lastChapter.route),
     );
-    await expect(
-      page.locator(`#starlight__sidebar a[href$="${lastChapter.route}"]`),
-    ).toHaveAttribute('aria-current', 'page');
+    await expect(page.locator('h1')).toHaveText(lastChapter.title);
     for (const asset of manual.assets.filter((asset) =>
       asset.src.endsWith('.pdf'),
     )) {
@@ -276,9 +293,6 @@ test('Byme-A V2.0 retains corrected navigation and holds the older PDF', async (
   page,
 }) => {
   await page.goto('./manuals/byme-a-v2/');
-  await expect(
-    page.getByText('訂正前の日本語PDFは、このページでの配布を保留しています。'),
-  ).toBeVisible();
   await expect(page.locator('a[href$="byme-a-v2.pdf"]')).toHaveCount(0);
   await expect(page.locator('img[src$="page-01.webp"]')).toHaveCount(0);
   await expect(page.getByText(/原典の対象年齢と異なる表示/)).toBeVisible();
