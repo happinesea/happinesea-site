@@ -208,7 +208,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "88bae6c08dbd8f84a06e62eb2419971592908f8f183d9ff8ed6c1fbbad4b1893",
-      "mdx_sha256": "f9bbd7839091ccd85039eb3c22e90a788f596893a93d45999aed6aa9280cb4fd",
+      "mdx_sha256": "649a8fc907387151fb9561a4029ef94280df89ee0c31307fa0583fb38be126bb",
       "translation_qa_sha256": "06f3805f7202dd4d9e09731bc00e489213138b2301e1fd047a62bb84f6a15935",
       "unit_ids": [
         "prm01-w001",
@@ -376,7 +376,8 @@
       "english_figure_count": 8,
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0
     },
     {
       "product_id": "prm-03",

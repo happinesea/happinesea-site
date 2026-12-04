@@ -1471,7 +1471,16 @@ test('manual rendering omits editorial states and preserves source safety warnin
 
   const r6f = await route('manuals/r6f/index.html');
   assert.match(r6f, /Radiolink公式原典<\/a>/);
-  assert.match(r6f, /お使いの受信機への適用可否を判断できません/);
+  assert.match(
+    r6f,
+    /アンテナは金属やカーボンなどの導電性材料から少なくとも0.5インチ離し/,
+  );
+  const r6fEntry = receiverManuals.manuals.find(
+    (entry) => entry.product_id === 'r6f',
+  );
+  assert(r6fEntry.withheld_unit_ids.includes('r6f-w009'));
+  for (const id of r6fEntry.withheld_figure_ids)
+    assert(!r6f.includes(`data-source-figure="${id}"`));
   const byme = await route('manuals/byme-db/index.html');
   assert.match(byme, /V1\.0、13頁/);
 

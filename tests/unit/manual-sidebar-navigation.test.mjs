@@ -122,6 +122,22 @@ test('catalogue categories separate preview manuals from public manual links', (
     ),
   );
   assert.ok(!links.some((item) => item.slug === 'manuals/t16d'));
+  const previewItems = preview.flatMap((group) => group.items);
+  for (const items of [links, previewItems]) {
+    assert.ok(
+      items.every(
+        (item) =>
+          !/取扱説明書|クイックガイド|リファレンス|現行英語版/.test(item.label),
+      ),
+    );
+    assert.ok(
+      items.every(
+        (item) => !item.items?.[0]?.slug.endsWith('-quick-reference'),
+      ),
+    );
+    assert.equal(items.filter((item) => item.label === 'RC6GS V3').length, 1);
+    assert.ok(items.some((item) => item.label === 'Byme-A V2.0'));
+  }
   assert.ok(links.find((item) => item.label === 'rc8p'));
   assert.equal(
     preview
@@ -137,4 +153,27 @@ test('catalogue categories separate preview manuals from public manual links', (
     ).size,
     preview.reduce((count, group) => count + group.items.length, 0),
   );
+});
+
+test('approved candidate URLs stay separate from production release', async () => {
+  const { default: routes } = await import(
+    '../../src/data/manuals/approved-candidate-routes.json',
+    { with: { type: 'json' } }
+  );
+  const { default: generated } =
+    await import('../../src/lib/receiver-manuals.mjs');
+  const { isInitialManualRelease } =
+    await import('../../src/lib/manual-release.mjs');
+  assert.equal(
+    new Set(routes.approved_routes.map((row) => row.route)).size,
+    routes.approved_routes.length,
+  );
+  for (const row of routes.approved_routes) {
+    const manual = generated.manuals.find((entry) => entry.route === row.route);
+    assert(manual, row.route);
+    assert.equal(manual.inventory_product_id, row.product_id);
+    assert.equal(manual.source.sha256, row.source_sha256);
+    assert.equal(manual.publication_status, 'UNPUBLISHED');
+    assert(!isInitialManualRelease(manual));
+  }
 });

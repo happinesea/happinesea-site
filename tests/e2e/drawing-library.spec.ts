@@ -229,10 +229,16 @@ test('existing drawing detail has tags under title and a download button', async
     'H1',
   );
   await expect(page.locator('[data-legacy-body] a[download]')).toHaveCount(0);
-  const button = page.locator('[data-drawing-download]');
-  await expect(button).toHaveText('設計図・資料をダウンロード');
-  await expect(button).toHaveAttribute('href', /\/downloads\/drawings\//);
-  await expect(button).toBeVisible();
+  const downloads = page.locator('[data-drawing-download]');
+  await expect(downloads).toHaveCount(2);
+  for (const button of await downloads.all()) {
+    await expect(button).toHaveText('設計図・資料をダウンロード');
+    await expect(button).toHaveAttribute(
+      'href',
+      /\/downloads\/drawings\/.*\.zip$/,
+    );
+    await expect(button).toBeVisible();
+  }
   expect(
     await page.evaluate(
       () =>

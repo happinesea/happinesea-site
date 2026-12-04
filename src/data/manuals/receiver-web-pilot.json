@@ -15,7 +15,7 @@
       },
       "canonical_revision": "web-ja-v1.1",
       "canonical_sha256": "a1f53e70fe787ea801179cca21e872cf5648757cbacc33706f2fccbc7609559e",
-      "mdx_sha256": "892e277d2a8d5f02e79b4b23055958d735bf417059c1f1c2fa170e7f0890bd90",
+      "mdx_sha256": "ffb6cbba422b885376ee134298234cfd6d7c702249861d895a2c69864399c2d4",
       "translation_qa_sha256": "55eae8ce6a689b7e08c6744674fa99d80a2961e01714af21c6a56ea6e08bbefc",
       "unit_ids": [
         "r6f-w007",
@@ -93,7 +93,8 @@
       "pdf": "DEFERRED",
       "knowledge": "DEFERRED",
       "translation_qa_status": "WEB_TRANSLATION_QA_PASSED_WITH_SOURCE_HOLDS",
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0
     },
     {
       "product_id": "r6dsm",
@@ -110,7 +111,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "bf6b5e999f1e1359684ec7e897dac3b4e8fee1d40027ec4b85ae0924b16d4fa8",
-      "mdx_sha256": "c2773dd6543a6e4942d187cb332d35f16b2d06e23d412ae3994ccfe9b573f2d9",
+      "mdx_sha256": "c14abd3bc71342eaac80349f202a5e9e37e1c034ef7d6a39247419671733b1d0",
       "translation_qa_sha256": "b100ba0ee4d0a184c0422617b6325716b8b7984f40e8476701d9aa1d28672912",
       "unit_ids": [
         "r6dsm-w001",
@@ -132,7 +133,8 @@
         "r6dsm-w017"
       ],
       "withheld_unit_ids": [
-        "r6dsm-w005"
+        "r6dsm-w005",
+        "r6dsm-w013"
       ],
       "source_figures_total": 2,
       "withheld_figure_ids": [],
@@ -173,7 +175,8 @@
       "pdf": "DEFERRED",
       "knowledge": "DEFERRED",
       "translation_qa_status": "WEB_TRANSLATION_QA_PASSED_WITH_SOURCE_HOLDS",
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0
     },
     {
       "product_id": "r8sm",
@@ -190,7 +193,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "c1e5da678dbee00f493143c0227e9d072d9e1f1463d3658fa5f8d7487686db6a",
-      "mdx_sha256": "094bd25797ef91e7bb4c2496db39e73a441d4091c4ea2ff57fe13dc5f7334373",
+      "mdx_sha256": "9616c6a4637bce842331b4f8b30a25e489255e3ff4e38926895d6d600da2ed34",
       "translation_qa_sha256": "8b2e1eedc0d64ffe27d76e77164653c9489da541a6da2043076ab64ed8b33c9f",
       "unit_ids": [
         "r8sm-w001",
@@ -230,6 +233,7 @@
         "r8sm-w034"
       ],
       "withheld_unit_ids": [
+        "r8sm-w021",
         "r8sm-w033"
       ],
       "source_figures_total": 7,
@@ -346,7 +350,8 @@
       "pdf": "DEFERRED",
       "knowledge": "DEFERRED",
       "translation_qa_status": "WEB_TRANSLATION_QA_PASSED_WITH_SOURCE_HOLDS",
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0
     },
     {
       "product_id": "r12ds",
@@ -363,7 +368,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "88a135cfb00c2fbe97311ff8ea0a7591cfb1e64dfcc10b0d0d71439e57e2d20e",
-      "mdx_sha256": "be33a8ad5809e32b07c41f462b84548baf2125cafd52a5ab75296faee252f4b9",
+      "mdx_sha256": "505de8f8898d8e0a5db626d9614b9edfeb6a01aca58ee2e8f23bff1728c29293",
       "translation_qa_sha256": "f1bc782cce0ae5a04d01dd493038f9245e9c50d069b5feae77458409fcf731ec",
       "unit_ids": [
         "r12ds-w001",
@@ -496,7 +501,8 @@
       "pdf": "DEFERRED",
       "knowledge": "DEFERRED",
       "translation_qa_status": "PASS_WITH_SOURCE_HOLDS",
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0
     },
     {
       "product_id": "r8ef",
@@ -513,7 +519,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "23cf33809432192fc548e77202ca23e5f559ffe03d10f2f5b713d38203a0fc29",
-      "mdx_sha256": "780cb0bfd9b73e378a04c7703fabb9d7fa924b88157f3ca8bbabc5b9c605c515",
+      "mdx_sha256": "48179aa6ab9859af3f3558fb2e14db8e73bd19797902a847be665848272489b6",
       "translation_qa_sha256": "38cb60842e0443dad7f87b6702b2c02d160c9348c4658e02d20f593fbf6a83d5",
       "unit_ids": [
         "r8ef-w001",
@@ -684,7 +690,8 @@
       "pdf": "DEFERRED",
       "knowledge": "DEFERRED",
       "translation_qa_status": "PASS_WITH_SOURCE_HOLDS",
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0
     }
   ]
 }

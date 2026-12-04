@@ -1,0 +1,315 @@
+{
+  "manuals": [
+    {
+      "route": "/manuals/d460/",
+      "canonical_sha256": "2a674b87213b9aa3a24ea322f047789cf9aae7120727803f76601c71782cee7d",
+      "mdx_sha256": "9b47a0839885d17cf93d5e87daaa16d9e898164baa06dcb1b63bf76d7e66549f",
+      "partial_unit": "d460-p5-body",
+      "restored_table_count": 1,
+      "restored_figures": [
+        "d460-p5-f1",
+        "d460-p5-f2",
+        "d460-p5-f3",
+        "d460-p5-f4",
+        "d460-p5-f6",
+        "d460-p5-f7",
+        "d460-p5-f8",
+        "d460-p5-f9",
+        "d460-p5-f11",
+        "d460-p5-f12",
+        "d460-p5-f13",
+        "d460-p5-f14",
+        "d460-p5-f15",
+        "d460-p5-f16",
+        "d460-p5-f17"
+      ],
+      "remaining_review": ["d460-review-02", "d460-review-04"]
+    },
+    {
+      "route": "/manuals/su27/",
+      "canonical_sha256": "c339b35ca64af16d308f370300833076081bfef21f741ad262e54504bdf6d7ac",
+      "mdx_sha256": "e513fbf2194226c621edcf3cdc465e059b1c7869d4f1e7e5a1dec31f44bc22e9",
+      "partial_unit": "su27-p5-body",
+      "restored_table_count": 1,
+      "restored_figures": [
+        "su27-p5-f1",
+        "su27-p5-f2",
+        "su27-p5-f3",
+        "su27-p5-f4",
+        "su27-p5-f6",
+        "su27-p5-f7",
+        "su27-p5-f8",
+        "su27-p5-f9",
+        "su27-p5-f10",
+        "su27-p5-f12",
+        "su27-p5-f13",
+        "su27-p5-f14",
+        "su27-p5-f15",
+        "su27-p5-f16",
+        "su27-p5-f17",
+        "su27-p5-f18"
+      ],
+      "remaining_review": ["su27-review-03", "su27-review-05"]
+    },
+    {
+      "route": "/manuals/d16pro-200/",
+      "canonical_sha256": "3caa1661152870a30423af48a5d21b9872aac2ebdf8f519fe0a3f81a25b394b1",
+      "mdx_sha256": "c3b2eec0de2d0b15f21cb39a0b765ba10ded885f10a0b9d2ef247dace73b8a66",
+      "partial_unit": "d16pro-p4-body",
+      "restored_table_count": 2,
+      "restored_figures": [],
+      "remaining_review": ["d16pro-charging", "d16pro-t12d-firmware"]
+    },
+    {
+      "route": "/manuals/r8fm/",
+      "canonical_sha256": "e4ccd5edacf6c902373ad0524a1e8dbc68a5d698d4bb1879cd19a070c4363573",
+      "mdx_sha256": "dc1cb5211b22bdad0d4213979e64629141a75a94038e5c5db416284520837d50",
+      "full_projection": true,
+      "remaining_review": ["r8fm-review-001", "r8fm-review-002"]
+    },
+    {
+      "route": "/manuals/at10-ii/",
+      "canonical_sha256": "1aec35e72b50e8d43cb912ee7631597aca3d06d7f5a20403d8becb422aa53b64",
+      "partial_unit": "at10ii-p6-body",
+      "restored_table_count": 0,
+      "restored_figures": [],
+      "remaining_review": [
+        "at10ii-translation-increment-02-2",
+        "at10ii-translation-increment-07-2"
+      ],
+      "notice_removed": true,
+      "restored_body": true,
+      "mdx_sha256": "a843d1d635b13a57cb7f84831d39bdaa7cd12e5db9226a9e875e02d1a8592fa5"
+    },
+    {
+      "route": "/manuals/at9s-pro/",
+      "canonical_sha256": "3ae6a9aad119b5b4441c3bd4c744ce00dfb6b87f0294b71e2b21d9a58fb43eac",
+      "partial_unit": "at9spro-p6-body",
+      "restored_table_count": 0,
+      "restored_figures": [],
+      "remaining_review": ["at9spro-web-operation-hold"],
+      "notice_removed": true,
+      "restored_body": true,
+      "mdx_sha256": "3b68015069aacc81217ed7296b7389d719bba861632cb2f591e71214fd3c1c30"
+    },
+    {
+      "route": "/manuals/pixhawk/",
+      "canonical_sha256": "1bdebbcd4263c991f4f5396013ad3fbd13148a253822f9118ee654d00555890f",
+      "partial_unit": "pixhawk-p5-body",
+      "restored_table_count": 0,
+      "restored_figures": [],
+      "remaining_review": [
+        "pixhawk-source-hold-02-01",
+        "pixhawk-web-operation-hold"
+      ],
+      "notice_removed": true,
+      "restored_body": true,
+      "mdx_sha256": "db06a4d00eb7af32607a36bcd745e769ee677ac97d17093692c3f5a9331e83ad"
+    },
+    {
+      "route": "/manuals/mini-pix/",
+      "canonical_sha256": "b7460cb6a941768ff499dcfa66272e0a74f08dcf84e47cc3fa2cf1cf304c6694",
+      "partial_unit": "minipix-p5-body",
+      "restored_table_count": 0,
+      "restored_figures": [],
+      "remaining_review": ["minipix-web-operation-hold"],
+      "notice_removed": true,
+      "restored_body": true,
+      "mdx_sha256": "5fb037d315ed6d223b345eaaa27ed88d9fa33d0a66e592d653677127d33e0006"
+    },
+    {
+      "route": "/manuals/r6dsm/",
+      "canonical_sha256": "bf6b5e999f1e1359684ec7e897dac3b4e8fee1d40027ec4b85ae0924b16d4fa8",
+      "mdx_sha256": "c14abd3bc71342eaac80349f202a5e9e37e1c034ef7d6a39247419671733b1d0",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": ["r6dsm-w005", "r6dsm-w013"],
+      "restored_partial_units": ["r6dsm-w005"],
+      "remaining_review": ["r6dsm-button-time", "r6dsm-simultaneous-output"]
+    },
+    {
+      "route": "/manuals/r8sm/",
+      "canonical_sha256": "c1e5da678dbee00f493143c0227e9d072d9e1f1463d3658fa5f8d7487686db6a",
+      "mdx_sha256": "9616c6a4637bce842331b4f8b30a25e489255e3ff4e38926895d6d600da2ed34",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": ["r8sm-w021", "r8sm-w033"],
+      "restored_partial_units": ["r8sm-w033"],
+      "remaining_review": ["r8sm-power-order", "r8sm-restart-safety"]
+    },
+    {
+      "route": "/manuals/cm210/",
+      "canonical_sha256": "1636029e5e139887cc219e560705c006940400f9e544bcb83de5c5455a3144ba",
+      "mdx_sha256": "096b92b7c3bdf930ec2cadddabd661ee6d62fc14caf564673d1fe1d9d3fd53ce",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": ["cm210-p4-function5", "cm210-p7-calibration"],
+      "restored_partial_units": [],
+      "remaining_review": ["cm210-w1-ri01", "cm210-w1-ri02"]
+    },
+    {
+      "route": "/manuals/r12ds/",
+      "canonical_sha256": "88a135cfb00c2fbe97311ff8ea0a7591cfb1e64dfcc10b0d0d71439e57e2d20e",
+      "mdx_sha256": "505de8f8898d8e0a5db626d9614b9edfeb6a01aca58ee2e8f23bff1728c29293",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": ["r12ds-w007", "r12ds-w009", "r12ds-w023"],
+      "restored_partial_units": ["r12ds-w023"],
+      "remaining_review": ["r12ds-ri02", "r12ds-ri03"]
+    },
+    {
+      "route": "/manuals/r6f/",
+      "canonical_sha256": "a1f53e70fe787ea801179cca21e872cf5648757cbacc33706f2fccbc7609559e",
+      "mdx_sha256": "ffb6cbba422b885376ee134298234cfd6d7c702249861d895a2c69864399c2d4",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": ["r6f-w009"],
+      "restored_partial_units": [],
+      "remaining_review": ["r6f-photo-generation"]
+    },
+    {
+      "route": "/manuals/r6ds/",
+      "canonical_sha256": "bb4e20ede310e31de3a0e60786465475eb85761bcd23706f22d6814bc80ebc7b",
+      "mdx_sha256": "788793309ccc89c6dbdcf7c06985070c01adec4582f70515ec821af9942ba26c",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": ["r6ds-w027"],
+      "restored_partial_units": [],
+      "remaining_review": ["r6ds-review-002", "r6ds-review-003"]
+    },
+    {
+      "route": "/manuals/r8ef/",
+      "canonical_sha256": "23cf33809432192fc548e77202ca23e5f559ffe03d10f2f5b713d38203a0fc29",
+      "mdx_sha256": "48179aa6ab9859af3f3558fb2e14db8e73bd19797902a847be665848272489b6",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": ["r8ef-w004", "r8ef-w013"],
+      "restored_partial_units": [],
+      "remaining_review": ["r8ef-ri01"]
+    },
+    {
+      "route": "/manuals/er16-2-4g/",
+      "canonical_sha256": "4abec8c91a46c5f2e99406dcbaf88871ba79c6c3023819f702877561f1822a51",
+      "mdx_sha256": "c82daf4c03dfc32880c895d44dd36924d3da896e5b1d3febf5c8d3d28d4ee702",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": ["er16-w035", "er16-w036", "er16-w037"],
+      "restored_partial_units": [],
+      "remaining_review": ["er16-apm-power-label"]
+    },
+    {
+      "route": "/manuals/ts100-m8n/",
+      "canonical_sha256": "19967d5e27ff94aa1c904cceaeb185ea366720eb0f7fb924edc2b67b1c5a788a",
+      "mdx_sha256": "68eea6332972b950212ad5f6db8ecc038fc2ffcd23d41dbc9e504c88a73b8985",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": [
+        "ts100-w055",
+        "ts100-w056",
+        "ts100-w058",
+        "ts100-w059",
+        "ts100-w060",
+        "ts100-w061"
+      ],
+      "restored_partial_units": [],
+      "remaining_review": ["ts100-compass-cancel-condition"]
+    },
+    {
+      "route": "/manuals/prm-01/",
+      "canonical_sha256": "88bae6c08dbd8f84a06e62eb2419971592908f8f183d9ff8ed6c1fbbad4b1893",
+      "mdx_sha256": "649a8fc907387151fb9561a4029ef94280df89ee0c31307fa0583fb38be126bb",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": [
+        "prm01-w005",
+        "prm01-w015",
+        "prm01-w034",
+        "prm01-w038",
+        "prm01-w048"
+      ],
+      "restored_partial_units": [],
+      "remaining_review": ["prm01-ri02"]
+    },
+    {
+      "route": "/manuals/r9ds/",
+      "canonical_sha256": "0ace9eeafc601108593d6fa9e1f6c847c001aa1959c174a89f45c427a13a2de3",
+      "mdx_sha256": "5d78c1547622040cc8442b4b08b57a4402731598c450e5abce361a8c82ca39cf",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": [
+        "r9ds-w012",
+        "r9ds-w013",
+        "r9ds-w019",
+        "r9ds-w020"
+      ],
+      "restored_partial_units": [],
+      "remaining_review": ["r9ds-review-002", "r9ds-review-003"]
+    },
+    {
+      "route": "/manuals/r8xm/",
+      "canonical_sha256": "2d381a6ae03df78b319e3e62d81e4285a736160b0172f27569851dc90de5efd6",
+      "mdx_sha256": "418b7a0de258e891afa406dfce8f5da2f4a431eae685bc50e10ac508509b8f88",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": [
+        "r8xm-w005",
+        "r8xm-w032",
+        "r8xm-w036",
+        "r8xm-w046",
+        "r8xm-w050"
+      ],
+      "restored_partial_units": [],
+      "remaining_review": ["r8xm-ri02", "r8xm-ri03", "r8xm-ri04", "r8xm-ri06"]
+    },
+    {
+      "route": "/manuals/r7fg/",
+      "canonical_sha256": "a25a25dbf76d37266209afa6899f58cbc85a239c03c8881458129359bcbc8427",
+      "mdx_sha256": "1c754747c82123c2c8a331466e183fc0aea2f1c00d5788b2bac365ea59d2bba2",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": [
+        "r7fg-w037",
+        "r7fg-w038",
+        "r7fg-w039",
+        "r7fg-w040",
+        "r7fg-w041",
+        "r7fg-w042",
+        "r7fg-w043",
+        "r7fg-w045",
+        "r7fg-w141"
+      ],
+      "restored_partial_units": [],
+      "remaining_review": ["r7fg-binding-conditions", "r7fg-power-cycle-order"]
+    },
+    {
+      "route": "/manuals/r8fgh/",
+      "canonical_sha256": "6461c10b591ef05e2afc0cd4cf8b0f8b172a00c3ee344335dcf4cbb917f626c0",
+      "mdx_sha256": "fe948a772c68dc4e8471ceeb2ff64c8704dc2e42f1e18bc5fb0173d0b74869e2",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": [
+        "r8fgh-w010",
+        "r8fgh-w012",
+        "r8fgh-w039",
+        "r8fgh-w043",
+        "r8fgh-w045",
+        "r8fgh-w050",
+        "r8fgh-w055",
+        "r8fgh-w058",
+        "r8fgh-w059",
+        "r8fgh-w060",
+        "r8fgh-w080",
+        "r8fgh-w107"
+      ],
+      "restored_partial_units": [],
+      "remaining_review": ["r8fgh-telemetry-voltage-conflict"]
+    },
+    {
+      "route": "/manuals/r12f/",
+      "canonical_sha256": "93bc3d53565dba44070ea4868404af6882b80ddb77ca6fd12968065cae2a290a",
+      "mdx_sha256": "4ccffd7f0ff8210a17e0b4bffa33982db9efa282de69500ca3ff19e2270b1454",
+      "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
+      "exception_unit_ids": [
+        "r12f-w022",
+        "r12f-w024",
+        "r12f-w026",
+        "r12f-w028",
+        "r12f-w034",
+        "r12f-w035",
+        "r12f-w036",
+        "r12f-w037",
+        "r12f-w038",
+        "r12f-w039",
+        "r12f-w043"
+      ],
+      "restored_partial_units": [],
+      "remaining_review": ["r12f-protocol-channel-conflict"]
+    }
+  ]
+}
