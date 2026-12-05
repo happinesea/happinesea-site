@@ -318,6 +318,12 @@ test('Byme-D guidance retains the fixture warning without an unsupported calibra
       [10],
       [11],
       [3],
+      [3],
+      [3],
+      [3],
+      [7],
+      [9],
+      [12],
     ],
   );
 });
