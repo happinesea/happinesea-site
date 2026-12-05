@@ -104,6 +104,9 @@ test('all six semantic outlines preserve every original reading segment, source 
   const rc6gsReview = JSON.parse(
     readFileSync(new URL('tests/fixtures/rc6gs-publication-review.json', root)),
   );
+  const bymeDOfficialFigures = JSON.parse(
+    readFileSync(new URL('tests/fixtures/byme-d-official-figures.json', root)),
+  );
   const bymeDReview = JSON.parse(
     readFileSync(new URL('tests/fixtures/byme-d-safety-review.json', root)),
   );
@@ -125,7 +128,8 @@ test('all six semantic outlines preserve every original reading segment, source 
         createHash('sha256')
           .update(JSON.stringify(manual[key] ?? null))
           .digest('hex'),
-        bymeAReview[manual.id]?.[key] ??
+        bymeDOfficialFigures[manual.id]?.[key] ??
+          bymeAReview[manual.id]?.[key] ??
           bymeDReview[manual.id]?.[key] ??
           rc6gsReview[manual.id]?.[key] ??
           previous.hashes[key],

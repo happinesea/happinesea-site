@@ -17707,6 +17707,39 @@
             "paragraph": 124
           },
           "bytes": 271134
+        },
+        {
+          "src": "/assets/radiolink/byme-d/manuals/byme-d/official-p6-f2.jpeg",
+          "sha256": "d26ddb168870b0333fc86a753875a599b6abcc6688879d678c4b4ed45d83691d",
+          "bytes": 169187,
+          "source_locator": {
+            "file": "sources/en/bymed_manual.pdf",
+            "page": 6,
+            "figure": "byme-d-p6-f2",
+            "source_sha256": "20ef945b8e909b5db3ec66ee4e492a5ab29adf19913cc89f65cb691a593e0a0a"
+          }
+        },
+        {
+          "src": "/assets/radiolink/byme-d/manuals/byme-d/official-p8-f2.jpeg",
+          "sha256": "5c567a57ed6143232ea47527045803f673c0fc70b261c2202f63894f93146667",
+          "bytes": 37275,
+          "source_locator": {
+            "file": "sources/en/bymed_manual.pdf",
+            "page": 8,
+            "figure": "byme-d-p8-f2",
+            "source_sha256": "20ef945b8e909b5db3ec66ee4e492a5ab29adf19913cc89f65cb691a593e0a0a"
+          }
+        },
+        {
+          "src": "/assets/radiolink/byme-d/manuals/byme-d/official-p10-f2.jpeg",
+          "sha256": "e4fd95feacbcdf9337914f5119323f1862d83c872921f300cac09f3ddad6babd",
+          "bytes": 68470,
+          "source_locator": {
+            "file": "sources/en/bymed_manual.pdf",
+            "page": 10,
+            "figure": "byme-d-p10-f2",
+            "source_sha256": "20ef945b8e909b5db3ec66ee4e492a5ab29adf19913cc89f65cb691a593e0a0a"
+          }
         }
       ],
       "sections": [
@@ -17753,8 +17786,8 @@
         {
           "id": "section-005",
           "title": "機体への取り付け",
-          "content_html": "<h2 id=\"section-005-機体への取り付け\">機体への取り付け</h2>\n<p>Byme-Dのサーボ位相調整ボタンが航空機の頭部を指し、Byme-D のピンの端が航空機の尾部を指していることを確認してください。 </p>\n<p>フライトコントローラーは、航空機本体に 3M 接着剤を使用して上向きまたは下向きに取り付けることができ、配線は対応するピンに接続します。 Byme-D を（航空機の）重心の近くに設置することをお勧めします。 </p>\n<p>以下のように Byme-D を設置してください。 </p>\n<p>(注: Byme-D の取り付け方向と位置を誤ると、フライトコントローラーの補正が不正確になり、最高の飛行効果を達成することが困難になります。)</p>\n<p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/figure-007.png\" alt=\"Byme-D 日本語取扱説明書 機体への取り付けの図（原資料の挿図）\" width=\"965\" height=\"892\" loading=\"lazy\"/></figure><p></p>\n<h3 id=\"section-005-送信機の設定\">送信機の設定</h3>\n<p>CH5 (3wayスイッチ) は 3 つの飛行モード間の切り替え、CH7はモーターのロック/解除に使用されるので、7チャンネル以上の送信機を使用してください。</p>\n<p>Byme-Dは既にミキシング機能があるため、機体にByme-Dを搭載する場合、送信機でミキシング機能を設定できません。<br/>プログラムミキシングのコントロールはフライトモードの設定に応じて、自動的に有効になります。送信機にミキシング機能が設定される場合、ミキシング機能の競合が発生し、飛行に影響を与える恐れがあります。</p>\n<p>チャンネルの方向を次のように設定する：<br/>CH3(スロットル)：リバース<br/>その他のチャンネル：ノーマル</p>\n<h3 id=\"section-005-通電時の校正\">通電時の校正</h3>\n<p>機体の電源がオンになると、Byme-D のジャイロが緑色に点滅して調整されます。</p>\n<p>緑色のライトが常に点灯するまで、機体を静止させてください。</p>\n<h3 id=\"section-005-姿勢の校正\">姿勢の校正</h3>\n<p>フライトコントローラーはバランスのとれた状態を確保するために姿勢/レベルを調整する必要があります。 校正精度を確保するために、機首を一定の角度で持ち上げることを推奨します。原典は具体的な角度を指定していません。</p>\n<p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/figure-008.png\" alt=\"Byme-D 日本語取扱説明書 機体への取り付けの図（原資料の挿図）\" width=\"950\" height=\"248\" loading=\"lazy\"/></figure><p></p>\n<p>以下のように左スティック（左下）と右スティック（右下）を3秒を超えて保持します。 緑色の LED が 1 回点滅すると、校正が完了したことを意味します。</p>\n<p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/figure-009.png\" alt=\"Byme-D 日本語取扱説明書 機体への取り付けの図（原資料の挿図）\" width=\"825\" height=\"357\" loading=\"lazy\"/></figure><p></p>\n<p>チャンネルの方向を上記のように設定した場合 (CH3 - スロットル: リバース、その他のチャンネル: ノーマル)、左スティック (左下) と右スティック (右下) を押しても姿勢校正が終了しない場合は、送信機のメニューから、チャンネルの位相を設定します。</p>\n<p>スロットルチャンネルの方向は依然としてリバースのままでも、他のチャンネルの場合は、次の 3 つの組み合わせを試してチャンネルの方向を設定し、左スティック (左下) と右スティック (右下) を押して姿勢を調整してください。</p>\n<p>設定パターン：</p>\n<p>　パターン1：CH1-ノーマル、CH2-リバース</p>\n<p>　パターン2：CH1-リバース、CH2-ノーマル</p>\n<p>　パターン3：CH1-リバース、CH2-リバース</p>\n<p>上記チャンネルの組み合わせで左スティック（左下）と右スティック（右下）を押すことで姿勢補正ができる場合</p>\n<p>方向を変更したら、その状態を保存して、変更を加えないでください。</p>\n<p>姿勢校正が完了したら、次のステップでサーボの位相を確認と設定をしてください。</p>\n<h3 id=\"section-005-サーボの位相\">サーボの位相</h3>\n<p>飛行前にサーボの位相が正しいことを確認してください。 </p>\n<p>送信機はモード2で、マニュアルモードを設定する例を以下に示します。 (モードの切り替えについてはマニュアルのフライトモードを参照してください) </p>\n<p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/figure-010.png\" alt=\"Byme-D 日本語取扱説明書 機体への取り付けの図（原資料の挿図）\" width=\"938\" height=\"652\" loading=\"lazy\"/></figure><p></p>\n<p>エルロンの動作方向がジョイスティックと一致しない場合は、Byme-D 前面のボタンでサーボ位相を調整してください。 </p>\n<p>※この時点では、リモコンのサーボ方向の設定を変更しないでください。</p>\n<p>Byme-Dのサーボ位相調整ボタンで、サーボ位相を調整する方法：</p>\n<p>1回短押しする：エルロンのプログラムミキシングが逆になり、LED 1のON/OFF表示が切替える。</p>\n<p>2回短押しする：エレベーターのプログラムミキシングが逆になり、LED 2のON/OFF表示が切替える。</p>\n<p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/figure-011.png\" alt=\"Byme-D 日本語取扱説明書 機体への取り付けの図（原資料の挿図）\" width=\"597\" height=\"299\" loading=\"lazy\"/></figure><p></p>\n<p>※注: サーボ位相を変更する前に、姿勢校正が完了していることを確認してください。</p>\n<p>Byme-D は機体の設置位置 (上/下向き) を識別し、ジャイロを自動的に調整します。</p>",
-          "sha256": "83831b886f9d87ca17adc8889b74daf663712c3244ca524ac49df0e69e7dd318",
+          "content_html": "<h2 id=\"section-005-機体への取り付け\">機体への取り付け</h2>\n<p>Byme-Dのサーボ位相調整ボタンが航空機の頭部を指し、Byme-D のピンの端が航空機の尾部を指していることを確認してください。 </p>\n<p>フライトコントローラーは、航空機本体に 3M 接着剤を使用して上向きまたは下向きに取り付けることができ、配線は対応するピンに接続します。 Byme-D を（航空機の）重心の近くに設置することをお勧めします。 </p>\n<p>以下のように Byme-D を設置してください。 </p>\n<p>(注: Byme-D の取り付け方向と位置を誤ると、フライトコントローラーの補正が不正確になり、最高の飛行効果を達成することが困難になります。)</p>\n<p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/official-p6-f2.jpeg\" alt=\"機体へのByme-D取り付け位置と向き\" width=\"1664\" height=\"1733\" loading=\"lazy\"/></figure><p></p>\n<h3 id=\"section-005-送信機の設定\">送信機の設定</h3>\n<p>CH5 (3wayスイッチ) は 3 つの飛行モード間の切り替え、CH7はモーターのロック/解除に使用されるので、7チャンネル以上の送信機を使用してください。</p>\n<p>Byme-Dは既にミキシング機能があるため、機体にByme-Dを搭載する場合、送信機でミキシング機能を設定できません。<br/>プログラムミキシングのコントロールはフライトモードの設定に応じて、自動的に有効になります。送信機にミキシング機能が設定される場合、ミキシング機能の競合が発生し、飛行に影響を与える恐れがあります。</p>\n<p>チャンネルの方向を次のように設定する：<br/>CH3(スロットル)：リバース<br/>その他のチャンネル：ノーマル</p>\n<h3 id=\"section-005-通電時の校正\">通電時の校正</h3>\n<p>機体の電源がオンになると、Byme-D のジャイロが緑色に点滅して調整されます。</p>\n<p>緑色のライトが常に点灯するまで、機体を静止させてください。</p>\n<h3 id=\"section-005-姿勢の校正\">姿勢の校正</h3>\n<p>フライトコントローラーはバランスのとれた状態を確保するために姿勢/レベルを調整する必要があります。 校正精度を確保するために、機首を一定の角度で持ち上げることを推奨します。原典は具体的な角度を指定していません。</p>\n<p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/figure-008.png\" alt=\"Byme-D 日本語取扱説明書 機体への取り付けの図（原資料の挿図）\" width=\"950\" height=\"248\" loading=\"lazy\"/></figure><p></p>\n<p>以下のように左スティック（左下）と右スティック（右下）を3秒を超えて保持します。 緑色の LED が 1 回点滅すると、校正が完了したことを意味します。</p>\n<p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/figure-009.png\" alt=\"Byme-D 日本語取扱説明書 機体への取り付けの図（原資料の挿図）\" width=\"825\" height=\"357\" loading=\"lazy\"/></figure><p></p>\n<p>チャンネルの方向を上記のように設定した場合 (CH3 - スロットル: リバース、その他のチャンネル: ノーマル)、左スティック (左下) と右スティック (右下) を押しても姿勢校正が終了しない場合は、送信機のメニューから、チャンネルの位相を設定します。</p>\n<p>スロットルチャンネルの方向は依然としてリバースのままでも、他のチャンネルの場合は、次の 3 つの組み合わせを試してチャンネルの方向を設定し、左スティック (左下) と右スティック (右下) を押して姿勢を調整してください。</p>\n<p>設定パターン：</p>\n<p>　パターン1：CH1-ノーマル、CH2-リバース</p>\n<p>　パターン2：CH1-リバース、CH2-ノーマル</p>\n<p>　パターン3：CH1-リバース、CH2-リバース</p>\n<p>上記チャンネルの組み合わせで左スティック（左下）と右スティック（右下）を押すことで姿勢補正ができる場合</p>\n<p>方向を変更したら、その状態を保存して、変更を加えないでください。</p>\n<p>姿勢校正が完了したら、次のステップでサーボの位相を確認と設定をしてください。</p>\n<h3 id=\"section-005-サーボの位相\">サーボの位相</h3>\n<p>飛行前にサーボの位相が正しいことを確認してください。 </p>\n<p>送信機はモード2で、マニュアルモードを設定する例を以下に示します。 (モードの切り替えについてはマニュアルのフライトモードを参照してください) </p>\n<p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/official-p8-f2.jpeg\" alt=\"エルロンのミキシングと送信機の操作\" width=\"700\" height=\"531\" loading=\"lazy\"/></figure><p></p>\n<p>エルロンの動作方向がジョイスティックと一致しない場合は、Byme-D 前面のボタンでサーボ位相を調整してください。 </p>\n<p>※この時点では、リモコンのサーボ方向の設定を変更しないでください。</p>\n<p>Byme-Dのサーボ位相調整ボタンで、サーボ位相を調整する方法：</p>\n<p>1回短押しする：エルロンのプログラムミキシングが逆になり、LED 1のON/OFF表示が切替える。</p>\n<p>2回短押しする：エレベーターのプログラムミキシングが逆になり、LED 2のON/OFF表示が切替える。</p>\n<p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/figure-011.png\" alt=\"Byme-D 日本語取扱説明書 機体への取り付けの図（原資料の挿図）\" width=\"597\" height=\"299\" loading=\"lazy\"/></figure><p></p>\n<p>※注: サーボ位相を変更する前に、姿勢校正が完了していることを確認してください。</p>\n<p>Byme-D は機体の設置位置 (上/下向き) を識別し、ジャイロを自動的に調整します。</p>",
+          "sha256": "5261a46a8fe5b3b66c4e6fb85998f2f50d10bd9b571aeca744478898d7925637",
           "source_locator": {
             "file": "docx/byme-d取扱説明書_20240116.docx",
             "paragraph_range": [60, 102]
@@ -17763,8 +17796,8 @@
         {
           "id": "section-006",
           "title": "フライトモードの設定",
-          "content_html": "<h2 id=\"section-006-フライトモードの設定\">フライトモードの設定</h2>\n<p>フライトモードは送信機のCH5（3wayスイッチ）で設定できます。</p>\n<p>安定モード、ジャイロモード、マニュアルモードの 3つのモードがあります。</p>\n<h3 id=\"section-006-安定モード\">安定モード</h3>\n<p>機体の姿勢（傾斜角度）はジョイスティックで制御します。</p>\n<p>最大傾斜角度はローリングで70°、ピッチングで45°です。</p>\n<p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/figure-012.png\" alt=\"Byme-D 日本語取扱説明書 フライトモードの設定の図（原資料の挿図）\" width=\"182\" height=\"32\" loading=\"lazy\"/></figure><p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/figure-013.png\" alt=\"Byme-D 日本語取扱説明書 フライトモードの設定の図（原資料の挿図）\" width=\"293\" height=\"183\" loading=\"lazy\"/></figure><p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/figure-014.png\" alt=\"Byme-D 日本語取扱説明書 フライトモードの設定の図（原資料の挿図）\" width=\"297\" height=\"202\" loading=\"lazy\"/></figure><p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/figure-015.png\" alt=\"Byme-D 日本語取扱説明書 フライトモードの設定の図（原資料の挿図）\" width=\"991\" height=\"749\" loading=\"lazy\"/></figure><p></p>\n<p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/figure-016.png\" alt=\"Byme-D 日本語取扱説明書 フライトモードの設定の図（原資料の挿図）\" width=\"278\" height=\"171\" loading=\"lazy\"/></figure><p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/figure-017.png\" alt=\"Byme-D 日本語取扱説明書 フライトモードの設定の図（原資料の挿図）\" width=\"220\" height=\"195\" loading=\"lazy\"/></figure><p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/figure-018.png\" alt=\"Byme-D 日本語取扱説明書 フライトモードの設定の図（原資料の挿図）\" width=\"1099\" height=\"825\" loading=\"lazy\"/></figure><p></p>\n<p>全てのジョイスティックがニュートラルに戻すと、機体が水平状態へ戻す。</p>\n<h3 id=\"section-006-ジャイロモード\">ジャイロモード</h3>\n<p>機体の安定性を高めるジャイロを備えた制御をおこなうフライトモードです。</p>\n<p>上級者向けのモードです。スティックから手を離しても機体は水平に戻らず、回転を続けます。</p>\n<p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/figure-019.png\" alt=\"Byme-D 日本語取扱説明書 フライトモードの設定の図（原資料の挿図）\" width=\"820\" height=\"664\" loading=\"lazy\"/></figure><p></p>\n<h3 id=\"section-006-マニュアルモード\">マニュアルモード</h3>\n<p>フライトコントローラーのアルゴリズムやジャイロの機能をせず、すべての飛行動作は手動で実現され、最も高度なスキルが必要となります。</p>\n<p>マニュアルモードでは、ジャイロスコープがないため、送信機を操作しないとサーボが動きません。</p>",
-          "sha256": "145d2d79fcfbc098cbb62d7dd8d9db5b83fa2a9420e49138cadc88cdb806da0f",
+          "content_html": "<h2 id=\"section-006-フライトモードの設定\">フライトモードの設定</h2>\n<p>フライトモードは送信機のCH5（3wayスイッチ）で設定できます。</p>\n<p>安定モード、ジャイロモード、マニュアルモードの 3つのモードがあります。</p>\n<h3 id=\"section-006-安定モード\">安定モード</h3>\n<p>機体の姿勢（傾斜角度）はジョイスティックで制御します。</p>\n<p>最大傾斜角度はローリングで70°、ピッチングで45°です。</p>\n<p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/official-p10-f2.jpeg\" alt=\"安定モードでの操縦入力と機体の傾き\" width=\"682\" height=\"943\" loading=\"lazy\"/></figure><p></p>\n<p>全てのジョイスティックがニュートラルに戻すと、機体が水平状態へ戻す。</p>\n<h3 id=\"section-006-ジャイロモード\">ジャイロモード</h3>\n<p>機体の安定性を高めるジャイロを備えた制御をおこなうフライトモードです。</p>\n<p>上級者向けのモードです。スティックから手を離しても機体は水平に戻らず、回転を続けます。</p>\n<p></p><figure data-manual-figure><img src=\"/assets/radiolink/byme-d/manuals/byme-d/figure-019.png\" alt=\"Byme-D 日本語取扱説明書 フライトモードの設定の図（原資料の挿図）\" width=\"820\" height=\"664\" loading=\"lazy\"/></figure><p></p>\n<h3 id=\"section-006-マニュアルモード\">マニュアルモード</h3>\n<p>フライトコントローラーのアルゴリズムやジャイロの機能をせず、すべての飛行動作は手動で実現され、最も高度なスキルが必要となります。</p>\n<p>マニュアルモードでは、ジャイロスコープがないため、送信機を操作しないとサーボが動きません。</p>",
+          "sha256": "5a2e7422af7e3afb78a8f08056317f259fed3ab8702ac5cecd2826dc7b97e943",
           "source_locator": {
             "file": "docx/byme-d取扱説明書_20240116.docx",
             "paragraph_range": [103, 120]
@@ -18059,7 +18092,7 @@
             {
               "source_section": "section-005",
               "start": 43,
-              "end": 542
+              "end": 534
             }
           ]
         },
@@ -18069,14 +18102,14 @@
           "depth": 3,
           "heading": {
             "source_section": "section-005",
-            "start": 542,
-            "end": 581
+            "start": 534,
+            "end": 573
           },
           "blocks": [
             {
               "source_section": "section-005",
-              "start": 581,
-              "end": 904
+              "start": 573,
+              "end": 896
             }
           ]
         },
@@ -18086,14 +18119,14 @@
           "depth": 3,
           "heading": {
             "source_section": "section-005",
-            "start": 904,
-            "end": 943
+            "start": 896,
+            "end": 935
           },
           "blocks": [
             {
               "source_section": "section-005",
-              "start": 943,
-              "end": 1029
+              "start": 935,
+              "end": 1021
             }
           ]
         },
@@ -18103,14 +18136,14 @@
           "depth": 3,
           "heading": {
             "source_section": "section-005",
-            "start": 1029,
-            "end": 1066
+            "start": 1021,
+            "end": 1058
           },
           "blocks": [
             {
               "source_section": "section-005",
-              "start": 1066,
-              "end": 2173
+              "start": 1058,
+              "end": 2165
             }
           ]
         },
@@ -18120,14 +18153,14 @@
           "depth": 3,
           "heading": {
             "source_section": "section-005",
-            "start": 2173,
-            "end": 2212
+            "start": 2165,
+            "end": 2204
           },
           "blocks": [
             {
               "source_section": "section-005",
-              "start": 2212,
-              "end": 3088
+              "start": 2204,
+              "end": 3068
             }
           ]
         },
@@ -18161,7 +18194,7 @@
             {
               "source_section": "section-006",
               "start": 170,
-              "end": 1652
+              "end": 473
             }
           ]
         },
@@ -18171,14 +18204,14 @@
           "depth": 3,
           "heading": {
             "source_section": "section-006",
-            "start": 1652,
-            "end": 1693
+            "start": 473,
+            "end": 514
           },
           "blocks": [
             {
               "source_section": "section-006",
-              "start": 1693,
-              "end": 1989
+              "start": 514,
+              "end": 810
             }
           ]
         },
@@ -18188,14 +18221,14 @@
           "depth": 3,
           "heading": {
             "source_section": "section-006",
-            "start": 1989,
-            "end": 2032
+            "start": 810,
+            "end": 853
           },
           "blocks": [
             {
               "source_section": "section-006",
-              "start": 2032,
-              "end": 2157
+              "start": 853,
+              "end": 978
             }
           ]
         },
