@@ -228,6 +228,24 @@ test('Byme-A V2.0 displays source-based corrections without superseded snapshots
   assert.doesNotMatch(rendered, /モード1.{0,24}読み替えて/);
   assert.doesNotMatch(rendered, /page-(01|04|07|08|11|13|18|19)\.webp/);
   assert.match(rendered, /page-05\.webp/);
+  const officialBySection = [
+    ['manual-introduction', ['p1-f2']],
+    ['section-004-概要', ['p4-f3']],
+    ['section-006-フライトモードの設定', ['p7-f2']],
+    ['section-007-校正', ['p7-f3', 'p8-f3', 'p8-f4']],
+    ['section-011-topic-2', ['p10-f3']],
+    ['section-011-topic-4', ['p12-f3']],
+    ['section-017-topic-1', ['p17-f2']],
+  ];
+  for (const [section, ids] of officialBySection) {
+    const html = renderSemanticSection(manual, section);
+    for (const id of ids)
+      assert.ok(
+        html.includes(`official-${id}.`),
+        `Missing ${id} in ${section}`,
+      );
+  }
+  assert.equal((rendered.match(/official-p\d+-f\d+\./g) ?? []).length, 9);
   for (const count of [1, 2, 4])
     assert.ok(rendered.includes(`位相変更ボタンを${count}回短押し`));
   const index = readFileSync(
