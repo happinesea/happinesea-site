@@ -3,6 +3,11 @@ import catalogue from '../../src/data/product-catalogue.json' with { type: 'json
 import { categoryIds } from '../../src/lib/radiolink-categories.mjs';
 import GithubSlugger from 'github-slugger';
 
+const modelNameOrder = new Intl.Collator('ja', {
+  numeric: true,
+  sensitivity: 'base',
+});
+
 export function manualChapters(manual) {
   const chapters = [];
   for (const section of manual.semantic_sections) {
@@ -116,7 +121,7 @@ export function catalogueManualSidebar({
     // A second edition remains available at its existing URL. The menu points
     // to the existing main manual for the same model.
     if (
-      entry.product_id.endsWith('-official-edition') &&
+      !routes.has(slug) &&
       groups.get(product.category).some((item) => item.label === product.name)
     )
       continue;
@@ -126,7 +131,9 @@ export function catalogueManualSidebar({
     .filter(([, items]) => items.length)
     .map(([label, items]) => ({
       label,
-      items,
+      items: items.sort((left, right) =>
+        modelNameOrder.compare(left.label, right.label),
+      ),
       collapsed: true,
     }));
 }

@@ -92,7 +92,7 @@ test('sidebar uses reviewed topics, and old source/semantic anchors resolve to t
 
 test('catalogue categories separate preview manuals from public manual links', () => {
   const legacy = ['rc4gs-v2', 'rc8x', 'rc8p'].map((slug) => ({
-    label: slug,
+    label: { 'rc4gs-v2': 'RC4GS V2', rc8x: 'RC8X', rc8p: 'RC8P' }[slug],
     items: [{ label: 'はじめに・目次', slug: `manuals/${slug}` }],
   }));
   const input = {
@@ -107,6 +107,27 @@ test('catalogue categories separate preview manuals from public manual links', (
     Object.keys(categoryIds),
   );
   assert.ok(preview.every((group) => group.collapsed));
+  const modelOrder = new Intl.Collator('ja', {
+    numeric: true,
+    sensitivity: 'base',
+  });
+  for (const groups of [preview, published]) {
+    for (const group of groups) {
+      const names = group.items.map(({ label }) => label);
+      assert.deepEqual(names, names.toSorted(modelOrder.compare), group.label);
+      assert.equal(new Set(names).size, names.length, group.label);
+    }
+    const transmitters = groups.find(({ label }) => label === '送信機').items;
+    const names = transmitters.map(({ label }) => label);
+    assert.ok(names.includes('AT9S Pro') && names.includes('AT10 II'));
+    assert.ok(names.indexOf('AT9S Pro') < names.indexOf('AT10 II'));
+    assert.equal(names.indexOf('RC4GS V3'), names.indexOf('RC4GS V2') + 1);
+    const current = transmitters.find(({ label }) => label === 'RC4GS V3');
+    const manual = inventory.manuals.find(
+      ({ route }) => route === '/manuals/rc4gs-v3/',
+    );
+    assert.deepEqual(current.items, manualSidebar(manual).items);
+  }
   const receiver = preview.find((group) => group.label === '受信機');
   assert.ok(receiver.items.some((item) => item.slug === 'manuals/r6f'));
   assert.ok(!receiver.items.some((item) => item.slug === 'manuals/d16pro-200'));
@@ -138,7 +159,7 @@ test('catalogue categories separate preview manuals from public manual links', (
     assert.equal(items.filter((item) => item.label === 'RC6GS V3').length, 1);
     assert.ok(items.some((item) => item.label === 'Byme-A V2.0'));
   }
-  assert.ok(links.find((item) => item.label === 'rc8p'));
+  assert.ok(links.find((item) => item.label === 'RC8P'));
   assert.equal(
     preview
       .flatMap((group) => group.items)

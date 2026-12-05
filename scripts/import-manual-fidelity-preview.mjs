@@ -10,6 +10,10 @@ import { basename, join, resolve } from 'node:path';
 
 const root = process.argv[2];
 const releaseCandidates = process.argv[3] === '--release-candidates';
+const explicitCandidates =
+  process.argv[3] === '--candidates' ? process.argv.slice(4) : [];
+if (process.argv[3] === '--candidates' && explicitCandidates.length === 0)
+  throw new Error('Supply one or more candidate receipt paths');
 if (!root || process.env.CI || process.env.PUBLICATION_MODE === 'production')
   throw new Error(
     'Usage in local staging: node scripts/import-manual-fidelity-preview.mjs <RadiolinkManual worktree>',
@@ -52,19 +56,46 @@ function verify(bytes, expected, label) {
     throw new Error(`SHA mismatch: ${label}`);
   return bytes;
 }
-const rows = ['manifest.json', 'earlier-batches.json'].flatMap(
-  (name) => read(join(drafts, name)).drafts,
-);
+const rows = explicitCandidates.length
+  ? []
+  : ['manifest.json', 'earlier-batches.json'].flatMap(
+      (name) => read(join(drafts, name)).drafts,
+    );
 const t16d = existsSync(join(drafts, 't16d.json'))
   ? read(join(drafts, 't16d.json'))
   : null;
-if (t16d)
+if (t16d && !explicitCandidates.length)
   rows.push({
     ...t16d,
     slug: 't16d',
     units: t16d.unit_ids.length,
     figure_placements: t16d.figures.length,
   });
+for (const path of explicitCandidates) {
+  const dir = resolve(upstream, path, '..');
+  const receipt = read(resolve(upstream, path));
+  const manifest = read(join(dir, 'manifest.json'));
+  const slug = receipt.route?.match(/^\/manuals\/([a-z0-9-]+)\/$/)?.[1];
+  if (
+    !slug ||
+    receipt.publication_status !== 'UNPUBLISHED' ||
+    receipt.canonical_sha256 !== manifest.canonical_sha256 ||
+    receipt.source?.sha256 !== manifest.source.sha256
+  )
+    throw new Error(`Invalid unpublished candidate: ${path}`);
+  verify(
+    readFileSync(resolve(upstream, manifest.source.repository_path)),
+    manifest.source.sha256,
+    slug,
+  );
+  rows.push({
+    ...receipt,
+    slug,
+    units: receipt.unit_ids.length,
+    figure_placements: receipt.figures.length,
+    explicitScope: { dir, manifest },
+  });
+}
 if (new Set(rows.map((row) => row.slug)).size !== rows.length)
   throw new Error('Duplicate preview slug');
 
@@ -88,7 +119,11 @@ for (const row of rows) {
   if (!/^[a-z0-9-]+$/.test(slug))
     throw new Error(`Invalid preview slug: ${slug}`);
   const mdx = verify(
-    readFileSync(join(drafts, `${slug}.mdx`)),
+    readFileSync(
+      row.explicitScope
+        ? join(row.explicitScope.dir, 'full-source-candidate.mdx')
+        : join(drafts, `${slug}.mdx`),
+    ),
     row.mdx_sha256,
     slug,
   ).toString('utf8');
@@ -97,8 +132,24 @@ for (const row of rows) {
     !mdx.includes('content: noindex, nofollow')
   )
     throw new Error(`Missing draft controls: ${slug}`);
-  const scope = manifests.get(row.canonical_sha256);
-  const figures = slug === 't16d' ? t16d.figures : scope.manifest.figures;
+  if (row.explicitScope) {
+    const units = Array.from(
+      mdx.matchAll(/data-translation-unit="([^"]+)"/g),
+      (match) => match[1],
+    );
+    if (
+      units.length !== row.unit_ids.length ||
+      new Set(units).size !== units.length ||
+      units.some((id, index) => id !== row.unit_ids[index])
+    )
+      throw new Error(`Unit identity mismatch: ${slug}`);
+  }
+  const scope = row.explicitScope ?? manifests.get(row.canonical_sha256);
+  const figures = row.explicitScope
+    ? row.figures
+    : slug === 't16d'
+      ? t16d.figures
+      : scope.manifest.figures;
   if (releaseCandidates) {
     const identity = slug === 't16d' ? t16d.source : scope.manifest.source;
     const sourcePath = join(upstream, identity.repository_path);
