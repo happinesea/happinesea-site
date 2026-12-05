@@ -302,6 +302,22 @@ test('Byme-D guidance retains the fixture warning without an unsupported calibra
   );
   assert.deepEqual(
     manual.technical_changes.map((r) => r.evidence.physical_pages),
-    [[3], [7], [4, 9, 10], [5], [7], [7, 8], [9], [9], [10], [12]],
+    [
+      [3],
+      [7],
+      [4, 9, 10],
+      [5],
+      [7],
+      [7, 8],
+      [9],
+      [9],
+      [10],
+      [12],
+      [5],
+      [5],
+      [10],
+      [11],
+      [3],
+    ],
   );
 });
