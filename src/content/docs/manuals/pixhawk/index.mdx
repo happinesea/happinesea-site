@@ -75,9 +75,7 @@ RadiolinkのフライトコントローラーPIXHAWKをお買い上げいただ�
 
 <span id="pixhawk-p2-body-rain" data-translation-unit="pixhawk-p2-body-rain"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+大会などで雨天時の操作が避けられない場合は、ビニール袋または防水布で送信機を覆ってください。
 
 <span id="pixhawk-p2-body-after" data-translation-unit="pixhawk-p2-body-after"></span>
 
@@ -87,11 +85,11 @@ RadiolinkのフライトコントローラーPIXHAWKをお買い上げいただ�
 
 <span id="pixhawk-p2-f1-unit" data-translation-unit="pixhawk-p2-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p2-f1.jpeg" width={260} height={260} figureId="pixhawk-p2-f1" alt={"PIXHAWK原典物理2頁の図1"} caption={"PIXHAWK原典物理2頁の図1"} />
 
 <span id="pixhawk-p2-f2-unit" data-translation-unit="pixhawk-p2-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p2-f2.jpeg" width={260} height={260} figureId="pixhawk-p2-f2" alt={"PIXHAWK原典物理2頁の図2"} caption={"PIXHAWK原典物理2頁の図2"} />
 
 <span id="pixhawk-p3-body" data-translation-unit="pixhawk-p3-body"></span>
 
@@ -178,42 +176,129 @@ Radiolink Electronic Ltd www.radiolink.com
 
 表面実装からはんだ付けまで静電気対策を施した自動工程により、部品間の干渉を減らしています。基板の表面実装から裏面のはんだ付けまで自動化し、地磁気センサーへの干渉を低減して、製造検査を効率化しています。プロセッサーやセンサーなどのチップは一次代理店からパッケージごと輸入し、防じん・環境配慮型の作業場で耐久性を確保すると説明されています。
 
+**注意**：原典では、 http://www.radiolink.com.cn/firmware/MissionPlanner/MissionPlanner-latest.msi から入手するMission Plannerでファームウェアの書き込みとパラメーター設定ができると記載しています。
 
 ### 1.1 コネクター
 
 <span id="pixhawk-p5-f1-unit" data-translation-unit="pixhawk-p5-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p5-f1.jpeg" width={1137} height={890} figureId="pixhawk-p5-f1" alt={"PIXHAWK原典物理5頁の図1"} caption={"PIXHAWK原典物理5頁の図1"} />
+
 <span id="pixhawk-p6-body" data-translation-unit="pixhawk-p6-body"></span>
 
+Radiolink Electronic Ltd www.radiolink.com
+
 ### パラメーター
+| 項目 | 仕様 |
+| --- | --- |
+| 寸法 | 82.2 × 51.8 × 16.5 mm |
+| 質量 | 38 g（PIXHAWK本体のみ） |
+| メインプロセッサー | STM32F427VIT6 |
+| 補助プロセッサー欄（原典表記「Conpressor」） | STM32F100C8T6 |
+| ジャイロ | MPU6000 |
+| 電子コンパス | QMC5883L |
+| 気圧センサー | MS5611 |
+| コネクター | XHソケット |
+| SPK／DSM | 1 |
+| MAVLink UART | 2（CTS／RTSあり） |
+| USB | 2 |
+| ブザー | 1 |
+| セーフティスイッチ | 1 |
+| ADC | 3.3 V ×1、6.6 V ×1 |
+| SERIAL4／5 | 1 |
+| GPS UART | 1 |
+| CAN | 1 |
+| SPI | 1 |
+| I2C | 1 |
+| RC入力（送信機信号） | SBUS／PPM |
+| RSSI入力 | PWM（3.3 V） |
+| PWM出力 | 8 OneShot。PWM出力を設定可能（原典表記） |
+| AUX出力 | 6 PWM出力（設定可能） |
+| SDポート | 1 |
+| 電源モジュール入力電圧 | 2〜12S（7.4〜44.4 V） |
+| 電源モジュール入力電流 | 90 A |
 
 <span id="pixhawk-p6-f1-unit" data-translation-unit="pixhawk-p6-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p6-f1.jpeg" width={1509} height={860} figureId="pixhawk-p6-f1" alt={"PIXHAWK原典物理6頁の図1"} caption={"PIXHAWK原典物理6頁の図1"} />
+
 <span id="pixhawk-p7-body" data-translation-unit="pixhawk-p7-body"></span>
 
+Radiolink Electronic Ltd www.radiolink.com
+
+| 項目 | 仕様 |
+| --- | --- |
+| 出力電圧 | 5.1 V |
+| 出力電流 | 2 A |
+| 入力電流（ESC 1台のみ接続する場合） | 90 A |
+| 対応機体 | 回転翼機、3〜8ローターのマルチローター、固定翼機、VTOL、車、船、ロボット、芝刈り機 |
+| USB電圧 | 5 V ±0.3 V |
+| サーボ電圧 | 入力非対応（原典表記） |
+| 動作温度 | −40〜80 °C |
+
+**電源モジュール**：入力は2〜12Sバッテリー、最大入力電流90 A、最大出力電圧5.1 V、最大出力電流2 Aです。
+
 ### 1.2 使用上の助言
+初めて使用する場合は次の順序を推奨しています。
+1. Mission Plannerとドライバーをインストールし、メニューを確認します。Mission Plannerは https://www.radiolink.com/pixhwak_missionplanner 、ドライバーとして案内される.NETは https://www.microsoft.com/net/download/dotnet-framework-runtime/net462 です。
+2. 通信方式とチャンネルを選び、機器とWindowsドライバーを設定します。USB、テレメトリー無線、Bluetooth、IP接続などを使用できます。
+3. 必要に応じUSB経由で更新用ファームウェアを取得します。
+4. Mission Plannerとフライトコントローラーをつなぎ、受信機をフライトコントローラーに接続して送信機・加速度センサー・コンパスのキャリブレーションを行います。
+5. 送信機のフライトモードを設定します。
+6. 機体を組み立て、飛行前チェックを完了します。
+7. PIDを使用します。
+8. 詳細設定を行います。
 
 ## 2. Mission Planner
-
 ### 2.1 Mission Plannerのインストール
+原典では先に.NET Framework 4.6.2をインストールします。 https://www.microsoft.com/net/download/thank-you/net462 を開くとファイルが自動でダウンロードされると記載されています。
 
 <span id="pixhawk-p8-body" data-translation-unit="pixhawk-p8-body"></span>
 
+Radiolink Electronic Ltd www.radiolink.com
+
+https://www.radiolink.com/pixhwak_missionplanner からMission Plannerをダウンロードします。Microsoftのインストーラーを開いて「Run」を選び、インストールを開始します。
+
 ### 2.2 Mission Plannerの概要
+インストール後、アイコンをクリックしてMission Plannerを開きます。ドライバーもインストールした後の初回起動時には、複数のダイアログが表示されます。原典では最初に「Yes」、残りに「NO」を選びます。
+
+メインメニューには6つのボタンがあります。
+- **FLIGHTDATA**：飛行中の姿勢とデータをMission Plannerにリアルタイムで表示します。
 
 <span id="pixhawk-p8-f1-unit" data-translation-unit="pixhawk-p8-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p8-f1.jpeg" width={998} height={428} figureId="pixhawk-p8-f1" alt={"PIXHAWK原典物理8頁の図1"} caption={"PIXHAWK原典物理8頁の図1"} />
+
 <span id="pixhawk-p8-f2-unit" data-translation-unit="pixhawk-p8-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p8-f2.jpeg" width={503} height={391} figureId="pixhawk-p8-f2" alt={"PIXHAWK原典物理8頁の図2"} caption={"PIXHAWK原典物理8頁の図2"} />
 
 <span id="pixhawk-p9-body" data-translation-unit="pixhawk-p9-body"></span>
 
+Radiolink Electronic Ltd www.radiolink.com
+
+- **FLIGHTPLAN**：飛行ミッションを計画します。
+- **INTIAL SETUP（原典表記）**：ファームウェアのインストール・更新、必須機器・オプション機器の設定を行います。
+- **CONFIG/TUNING**：PIDの詳細設定とパラメーターの変更を行います。
+- **SIMULATION**：専用のシミュレーション用ファームウェアに更新すると、PIXHAWKをシミュレーターとして使えます。
+- **HELP**：Mission Plannerのヘルプを参照します。
+
 ## 3. 初期設定
+初めて使用するときに、必要なファームウェアに更新します。RadiolinkのPIXHAWKは初期設定でクアッドコプター用のファームウェアを搭載しています。別のフレームを使う場合は、そのフレームに適したファームウェアをインストールします。
 
 ### 3.1 ファームウェアのダウンロードとインストール
+USBケーブルでPIXHAWKをPCにつなぎます。ほかの機器を接続する必要はありません。Mission Plannerを開き、必要なファームウェアをPIXHAWKに読み込みます。インストール前にPCがPIXHAWKのCOMポートを認識していることを確認します。Mission Planner（MP）を開き、画面右上の一覧にPIXHAWKのポートが表示されることを確認します。
 
 <span id="pixhawk-p9-f1-unit" data-translation-unit="pixhawk-p9-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p9-f1.jpeg" width={1669} height={1005} figureId="pixhawk-p9-f1" alt={"PIXHAWK原典物理9頁の図1"} caption={"PIXHAWK原典物理9頁の図1"} />
+
 <span id="pixhawk-p10-body-before" data-translation-unit="pixhawk-p10-body-before"></span>
+
+Radiolink Electronic Ltd www.radiolink.com
+
+**注意**
+1. 新しいファームウェアの書き込み前に「CONNECT」をクリックしないでください。すでに接続している場合は「DISCONNECT」をクリックします。接続したままでは書き込めません。
 
 <span id="pixhawk-p10-body-wireless-warning" data-translation-unit="pixhawk-p10-body-wireless-warning"></span>
 
@@ -221,89 +306,206 @@ Radiolink Electronic Ltd www.radiolink.com
 
 <span id="pixhawk-p10-body-after" data-translation-unit="pixhawk-p10-body-after"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+3. バージョン番号が表示されない場合は書き込みに失敗しています。ネットワークが原因の可能性があるため、番号が表示されるまで更新をやり直します。
+
+「SETUP」をクリックします。
 
 <span id="pixhawk-p10-f1-unit" data-translation-unit="pixhawk-p10-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p10-f1.jpeg" width={501} height={206} figureId="pixhawk-p10-f1" alt={"PIXHAWK原典物理10頁の図1"} caption={"PIXHAWK原典物理10頁の図1"} />
+
 <span id="pixhawk-p10-f2-unit" data-translation-unit="pixhawk-p10-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p10-f2.jpeg" width={454} height={256} figureId="pixhawk-p10-f2" alt={"PIXHAWK原典物理10頁の図2"} caption={"PIXHAWK原典物理10頁の図2"} />
 
 <span id="pixhawk-p11-body" data-translation-unit="pixhawk-p11-body"></span>
 
+Radiolink Electronic Ltd www.radiolink.com
+
+1. **Install firmware**：オンラインでファームウェアを書き込みます。機体のアイコンをクリックすると、MPがファームウェアを取得してフライトコントローラーに書き込みます。
+2. **Install Firmware Legacy（traditional）**：カスタムファームウェアを書き込みます。メーカー公式サイトから手動で取得し、この画面からPIXフライトコントローラーへ書き込みます。
+
+「INSTALL FIRMWARE」をクリックします。画面右側でネットワークから最新のファームウェアを取得し、名称と対応する機体を図示します。使用する機体の図をクリックすると、次頁のダイアログが表示されます。
+
 <span id="pixhawk-p11-f1-unit" data-translation-unit="pixhawk-p11-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p11-f1.jpeg" width={1123} height={538} figureId="pixhawk-p11-f1" alt={"PIXHAWK原典物理11頁の図1"} caption={"PIXHAWK原典物理11頁の図1"} />
 
 <span id="pixhawk-p11-f2-unit" data-translation-unit="pixhawk-p11-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p11-f2.jpeg" width={416} height={262} figureId="pixhawk-p11-f2" alt={"PIXHAWK原典物理11頁の図2"} caption={"PIXHAWK原典物理11頁の図2"} />
+
 <span id="pixhawk-p12-body" data-translation-unit="pixhawk-p12-body"></span>
+
+Radiolink Electronic Ltd www.radiolink.com
+
+「Yes」をクリックすると、次のダイアログが表示されます。
+
+原典では、PIXHAWK基板の版に応じてモデルを選択します。基板に「V3.0」の印がある場合は「fmuv3」、ない場合は「fmuv2」を選びます。「Upload Firmware」をクリックすると、MPが対応するファームウェアをサーバーから取得します。原典には、国外のサーバーのため時間がかかる場合があると記載されています。
+
+図のダイアログが表示されたら、USBケーブルを抜き、「OK」をクリックしてすぐにUSBをつなぎ直します。PIXへの接続、プログラムの書き込みと検証、接続解除を自動で行います。
 
 <span id="pixhawk-p12-f1-unit" data-translation-unit="pixhawk-p12-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p12-f1.jpeg" width={1125} height={573} figureId="pixhawk-p12-f1" alt={"PIXHAWK原典物理12頁の図1"} caption={"PIXHAWK原典物理12頁の図1"} />
+
 <span id="pixhawk-p12-f2-unit" data-translation-unit="pixhawk-p12-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p12-f2.jpeg" width={1115} height={539} figureId="pixhawk-p12-f2" alt={"PIXHAWK原典物理12頁の図2"} caption={"PIXHAWK原典物理12頁の図2"} />
 
 <span id="pixhawk-p13-body" data-translation-unit="pixhawk-p13-body"></span>
 
+Radiolink Electronic Ltd www.radiolink.com
+
+「Upload Done」が表示されるとインストールは完了です。完了後は右上の「CONNECT」をクリックし、PIXHAWKに接続してリアルタイムデータを確認できます。
+
 ### 3.2 フレームタイプ
+1. 「SETUP」を開きます。
+2. 「Mandatory Hardware」→「Frame Type」を開きます。
+3. Quad、Hexaなど、使用するフレームタイプを選びます。
 
 <span id="pixhawk-p13-f1-unit" data-translation-unit="pixhawk-p13-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p13-f1.jpeg" width={1131} height={491} figureId="pixhawk-p13-f1" alt={"PIXHAWK原典物理13頁の図1"} caption={"PIXHAWK原典物理13頁の図1"} />
+
 <span id="pixhawk-p13-f2-unit" data-translation-unit="pixhawk-p13-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p13-f2.jpeg" width={955} height={633} figureId="pixhawk-p13-f2" alt={"PIXHAWK原典物理13頁の図2"} caption={"PIXHAWK原典物理13頁の図2"} />
 
 <span id="pixhawk-p14-body" data-translation-unit="pixhawk-p14-body"></span>
 
+Radiolink Electronic Ltd www.radiolink.com
+
 ### 3.3 加速度センサーのキャリブレーション
+原典では、キャリブレーション中のPIXHAWKを水平に保つよう注意しています。
+1. 図のとおり機体を水平に置き、任意のキーを押して設定を保存します。
+2. 機体の左側面を下に向け、任意のキーを押して保存します。
+3. 機体の右側面を下に向け、任意のキーを押して保存します。
 
 <span id="pixhawk-p14-f1-unit" data-translation-unit="pixhawk-p14-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p14-f1.jpeg" width={906} height={402} figureId="pixhawk-p14-f1" alt={"PIXHAWK原典物理14頁の図1"} caption={"PIXHAWK原典物理14頁の図1"} />
+
 <span id="pixhawk-p14-f2-unit" data-translation-unit="pixhawk-p14-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p14-f2.jpeg" width={700} height={700} figureId="pixhawk-p14-f2" alt={"PIXHAWK原典物理14頁の図2"} caption={"PIXHAWK原典物理14頁の図2"} />
 
 <span id="pixhawk-p14-f3-unit" data-translation-unit="pixhawk-p14-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p14-f3.jpeg" width={700} height={700} figureId="pixhawk-p14-f3" alt={"PIXHAWK原典物理14頁の図3"} caption={"PIXHAWK原典物理14頁の図3"} />
+
 <span id="pixhawk-p14-f4-unit" data-translation-unit="pixhawk-p14-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p14-f4.jpeg" width={700} height={700} figureId="pixhawk-p14-f4" alt={"PIXHAWK原典物理14頁の図4"} caption={"PIXHAWK原典物理14頁の図4"} />
 
 <span id="pixhawk-p15-body" data-translation-unit="pixhawk-p15-body"></span>
 
+Radiolink Electronic Ltd www.radiolink.com
+
+4. 図に示す「DOWN」の姿勢で機体を置き、任意のキーを押して保存します。
+5. 図に示す「UP」の姿勢で機体を置き、任意のキーを押して保存します。
+6. 図のとおり機体の背面を下に向け、任意のキーを押して保存します。
+
 ### 3.4 コンパスのキャリブレーション
+原典では次の2通りに区別します。
+1. GPSを使わない場合は内蔵コンパスを使用します。
+2. GPSを使う場合は外付けと内蔵のコンパスを使用します。
+
+GPSを使う場合は図の画面が表示されます。GPSをフライトコントローラーと同じ方向に取り付けていれば、MPでGPSの向きを設定する必要はありません。PIXHAWKと異なる方向なら、MPで向きを設定します。
 
 <span id="pixhawk-p15-f1-unit" data-translation-unit="pixhawk-p15-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p15-f1.jpeg" width={636} height={468} figureId="pixhawk-p15-f1" alt={"PIXHAWK原典物理15頁の図1"} caption={"PIXHAWK原典物理15頁の図1"} />
+
 <span id="pixhawk-p15-f2-unit" data-translation-unit="pixhawk-p15-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p15-f2.jpeg" width={700} height={700} figureId="pixhawk-p15-f2" alt={"PIXHAWK原典物理15頁の図2"} caption={"PIXHAWK原典物理15頁の図2"} />
 
 <span id="pixhawk-p15-f3-unit" data-translation-unit="pixhawk-p15-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p15-f3.jpeg" width={700} height={700} figureId="pixhawk-p15-f3" alt={"PIXHAWK原典物理15頁の図3"} caption={"PIXHAWK原典物理15頁の図3"} />
+
 <span id="pixhawk-p15-f4-unit" data-translation-unit="pixhawk-p15-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p15-f4.jpeg" width={700} height={700} figureId="pixhawk-p15-f4" alt={"PIXHAWK原典物理15頁の図4"} caption={"PIXHAWK原典物理15頁の図4"} />
 
 <span id="pixhawk-p16-body" data-translation-unit="pixhawk-p16-body"></span>
 
+Radiolink Electronic Ltd www.radiolink.com
+
+前頁からの続き：Mission Plannerで設定します。PIXHAWKとTS100を固定し、「Start」をクリックします。Mag 1およびMag 2の進捗バーが最後まで進み、「MAG_CAL_SUCCESS」が表示されるまで回します。
+
+機体を持ち上げ、前、後ろ、左、右、上、下の各面が順に地面を向くよう、ゆっくり回しながら各姿勢で数秒保持します。
+
 <span id="pixhawk-p16-f1-unit" data-translation-unit="pixhawk-p16-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p16-f1.jpeg" width={700} height={394} figureId="pixhawk-p16-f1" alt={"PIXHAWK原典物理16頁の図1"} caption={"PIXHAWK原典物理16頁の図1"} />
 
 <span id="pixhawk-p16-f2-unit" data-translation-unit="pixhawk-p16-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p16-f2.jpeg" width={809} height={559} figureId="pixhawk-p16-f2" alt={"PIXHAWK原典物理16頁の図2"} caption={"PIXHAWK原典物理16頁の図2"} />
+
 <span id="pixhawk-p16-f3-unit" data-translation-unit="pixhawk-p16-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p16-f3.jpeg" width={700} height={394} figureId="pixhawk-p16-f3" alt={"PIXHAWK原典物理16頁の図3"} caption={"PIXHAWK原典物理16頁の図3"} />
 
 <span id="pixhawk-p16-f4-unit" data-translation-unit="pixhawk-p16-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p16-f4.jpeg" width={700} height={559} figureId="pixhawk-p16-f4" alt={"PIXHAWK原典物理16頁の図4"} caption={"PIXHAWK原典物理16頁の図4"} />
+
 <span id="pixhawk-p16-f5-unit" data-translation-unit="pixhawk-p16-f5-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p16-f5.jpeg" width={700} height={533} figureId="pixhawk-p16-f5" alt={"PIXHAWK原典物理16頁の図5"} caption={"PIXHAWK原典物理16頁の図5"} />
 
 <span id="pixhawk-p17-body" data-translation-unit="pixhawk-p17-body"></span>
 
+Radiolink Electronic Ltd www.radiolink.com
+
+Mission Plannerはコンパスのデータを記録し続けます。キャリブレーション中は進捗バーと達成率が変化します。達成率が変化しない場合はコンパスの接続を確認してください。正常に完了するとMission Plannerが通知します。
+
 <span id="pixhawk-p17-f1-unit" data-translation-unit="pixhawk-p17-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p17-f1.jpeg" width={895} height={728} figureId="pixhawk-p17-f1" alt={"PIXHAWK原典物理17頁の図1"} caption={"PIXHAWK原典物理17頁の図1"} />
 
 <span id="pixhawk-p17-f2-unit" data-translation-unit="pixhawk-p17-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p17-f2.jpeg" width={700} height={572} figureId="pixhawk-p17-f2" alt={"PIXHAWK原典物理17頁の図2"} caption={"PIXHAWK原典物理17頁の図2"} />
+
 <span id="pixhawk-p17-f3-unit" data-translation-unit="pixhawk-p17-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p17-f3.jpeg" width={700} height={553} figureId="pixhawk-p17-f3" alt={"PIXHAWK原典物理17頁の図3"} caption={"PIXHAWK原典物理17頁の図3"} />
 
 <span id="pixhawk-p17-f4-unit" data-translation-unit="pixhawk-p17-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p17-f4.jpeg" width={700} height={329} figureId="pixhawk-p17-f4" alt={"PIXHAWK原典物理17頁の図4"} caption={"PIXHAWK原典物理17頁の図4"} />
+
 <span id="pixhawk-p18-body" data-translation-unit="pixhawk-p18-body"></span>
 
+Radiolink Electronic Ltd www.radiolink.com
+
+「OK」をクリックしてPIXHAWKをPCに接続し直します。再起動するとコンパスのキャリブレーションが完了します。
+
+**注意**：進捗が100%に達した後に0%へ戻る場合、キャリブレーション操作が適切でないか、干渉の影響が考えられます。原典は、成功するまで再試行するか、「Fitness」を「Relaxed」に設定して再試行する方法を示しています。
+
 ### 3.5 送受信機のキャリブレーション
+Mission Plannerで行います。送信機は機体の動きと向きを操作します。CopterとPlaneでは少なくともスロットル、ピッチ、ロール、ヨーを制御し、Roverではスロットルとロールを制御すると原典は説明しています。各信号は送信機のスティックまたはスイッチに対応し、受信機からフライトコントローラーの各チャンネルに割り当てられます。有効な各スティック／スイッチを全範囲に動かして最大・最小位置を記録します。
+
+- Mode 1：左がピッチとヨー、右がスロットルとロール。
+- Mode 2：左がスロットルとヨー、右がピッチとロール。
+
+Copterの既定ではCH1がロール、CH2がピッチ、CH3がスロットル、CH4がヨー、CH5がフライトモードです。CH6は任意で、飛行中の調整またはカメラマウント用に送信機のつまみへ割り当てます。未使用チャンネルは追加の周辺機器に割り当てられます。
 
 <span id="pixhawk-p18-f1-unit" data-translation-unit="pixhawk-p18-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p18-f1.jpeg" width={700} height={475} figureId="pixhawk-p18-f1" alt={"PIXHAWK原典物理18頁の図1"} caption={"PIXHAWK原典物理18頁の図1"} />
+
 <span id="pixhawk-p18-f2-unit" data-translation-unit="pixhawk-p18-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p18-f2.jpeg" width={1301} height={639} figureId="pixhawk-p18-f2" alt={"PIXHAWK原典物理18頁の図2"} caption={"PIXHAWK原典物理18頁の図2"} />
+
 <span id="pixhawk-p19-body-before" data-translation-unit="pixhawk-p19-body-before"></span>
+
+Radiolink Electronic Ltd www.radiolink.com
 
 <span id="pixhawk-p19-body-calibration-warning" data-translation-unit="pixhawk-p19-body-calibration-warning"></span>
 
@@ -311,117 +513,393 @@ Radiolink Electronic Ltd www.radiolink.com
 
 <span id="pixhawk-p19-body-after" data-translation-unit="pixhawk-p19-body-after"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+送信機と受信機を事前にバインドし、PIXHAWKをUSBでPCに接続してから送信機の電源を入れます。受信機はPIXHAWKのRC端子に接続します。送信機の例はAT9Sです。
+
+1. Modeを約1秒押し「BASIC MENU」を開き、ダイヤルで「MODE TYPE」を「MULTIROTOR」にします。Pushを1秒押し、「Are you sure?」が表示されたら再度Pushを押します。「Please wait…」と表示され、「DDD」音が鳴り終わると設定完了です。
+3. 「REVERSE」で「CH3: THRO REV」を設定します。Modeを約1秒押して「BASIC MENU」を開き、ダイヤルで「REVERSE」を選び、Pushで開きます。ダイヤルで「3: THRO REV」を設定し、Endで「BASIC MENU」に戻ります。
 
 <span id="pixhawk-p19-f1-unit" data-translation-unit="pixhawk-p19-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p19-f1.jpeg" width={700} height={237} figureId="pixhawk-p19-f1" alt={"PIXHAWK原典物理19頁の図1"} caption={"PIXHAWK原典物理19頁の図1"} />
+
 <span id="pixhawk-p19-f2-unit" data-translation-unit="pixhawk-p19-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p19-f2.jpeg" width={700} height={475} figureId="pixhawk-p19-f2" alt={"PIXHAWK原典物理19頁の図2"} caption={"PIXHAWK原典物理19頁の図2"} />
 
 <span id="pixhawk-p19-f3-unit" data-translation-unit="pixhawk-p19-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p19-f3.jpeg" width={700} height={475} figureId="pixhawk-p19-f3" alt={"PIXHAWK原典物理19頁の図3"} caption={"PIXHAWK原典物理19頁の図3"} />
+
 <span id="pixhawk-p20-body" data-translation-unit="pixhawk-p20-body"></span>
+
+Radiolink Electronic Ltd www.radiolink.com
+
+**送受信機のキャリブレーション**
+1. Mission Plannerを開きます。
+2. 適切なCOMポートとボーレートを選びます。
+3. 「CONNECT」をクリックします。
+4. 「INITAIL SETUP」（原典表記）→「Mandatory Hardware」→「Radio Calibration」を選びます。
+5. 「Calibrate Radio」をクリックします。「OK」をクリックすると2つの確認ダイアログが表示されます。送受信機の電源が入り互いに接続され、モーターへの給電がなく、プロペラが取り外されていることを確認します。
 
 <span id="pixhawk-p20-f1-unit" data-translation-unit="pixhawk-p20-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p20-f1.jpeg" width={700} height={237} figureId="pixhawk-p20-f1" alt={"PIXHAWK原典物理20頁の図1"} caption={"PIXHAWK原典物理20頁の図1"} />
+
 <span id="pixhawk-p20-f2-unit" data-translation-unit="pixhawk-p20-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p20-f2.jpeg" width={1478} height={750} figureId="pixhawk-p20-f2" alt={"PIXHAWK原典物理20頁の図2"} caption={"PIXHAWK原典物理20頁の図2"} />
 
 <span id="pixhawk-p21-body" data-translation-unit="pixhawk-p21-body"></span>
 
+Radiolink Electronic Ltd www.radiolink.com
+
+「OK」をクリックして各スティックとスイッチを端まで動かし、赤いバーが限界に達するようにします。バーが変化しない場合は受信機の接続とSBUS出力を確認します。R9DSの場合、原典は青色LEDがSBUSを示すと説明しています。各チャンネルを次のとおり確認します。
+
+| チャンネル | バーが下 | バーが上 |
+| --- | --- | --- |
+| CH1 | 左ロール | 右ロール |
+| CH2 | 前ピッチ | 後ピッチ |
+| CH3 | 減速 | 加速 |
+| CH4 | 左ヨー | 右ヨー |
+
 <span id="pixhawk-p21-f1-unit" data-translation-unit="pixhawk-p21-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p21-f1.jpeg" width={571} height={159} figureId="pixhawk-p21-f1" alt={"PIXHAWK原典物理21頁の図1"} caption={"PIXHAWK原典物理21頁の図1"} />
 
 <span id="pixhawk-p21-f2-unit" data-translation-unit="pixhawk-p21-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p21-f2.jpeg" width={471} height={165} figureId="pixhawk-p21-f2" alt={"PIXHAWK原典物理21頁の図2"} caption={"PIXHAWK原典物理21頁の図2"} />
+
 <span id="pixhawk-p21-f3-unit" data-translation-unit="pixhawk-p21-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p21-f3.jpeg" width={1025} height={532} figureId="pixhawk-p21-f3" alt={"PIXHAWK原典物理21頁の図3"} caption={"PIXHAWK原典物理21頁の図3"} />
 
 <span id="pixhawk-p22-body" data-translation-unit="pixhawk-p22-body"></span>
 
+Radiolink Electronic Ltd www.radiolink.com
+
+「OK」でキャリブレーションデータを保存します。
+
 ### 3.6 フライトモード
+PIXHAWKには20のフライトモードが内蔵され、よく使われるのは10種類です。さまざまな飛行安定化、高度な自動操縦、追従などに対応します。送信機のスイッチ、ミッションコマンド、または地上局（GCS）やコンパニオンコンピューターのコマンドで制御します。一度に6種類を設定でき、AUX-CH（CH7、CH8）と組み合わせると最大8種類を設定できます。
+
+1. 受信機をPIXHAWKのRC端子につなぎ、SBUS出力を確認します。
+2. 送信機と受信機がバインド済みか確認します。
+3. PIXHAWKをMission Plannerに接続して「INITIAL SETUP」→「Mandatory Hardware」→「Flight modes」を開きます。
+
+画面で設定した6種類のモードとPWM範囲を確認でき、Simple Mode／Super Simple Modeの有無を選べます。原典では、多くの利用者はFlight Mode 1をStabilizeとし、残り5種類は飛行スタイルに合わせます。
+
+最初に送信機でフライトモードを設定します。手順は次頁に続きます。
 
 <span id="pixhawk-p22-f1-unit" data-translation-unit="pixhawk-p22-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p22-f1.jpeg" width={501} height={439} figureId="pixhawk-p22-f1" alt={"PIXHAWK原典物理22頁の図1"} caption={"PIXHAWK原典物理22頁の図1"} />
+
 <span id="pixhawk-p23-body" data-translation-unit="pixhawk-p23-body"></span>
+
+1. 送信機の電源を入れ、Modeボタンを2回押してADVANCEメニューを表示します。ダイヤルでATTITUDEを選び、Pushボタンを押します。
+
+2. 機体の姿勢モードを切り替えるチャンネルの初期設定はCH5です。3ポジションスイッチまたは2ポジションスイッチを設定します。
 
 <span id="pixhawk-p23-f1-unit" data-translation-unit="pixhawk-p23-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p23-f1.jpeg" width={1009} height={643} figureId="pixhawk-p23-f1" alt={"PIXHAWK原典物理23頁の図1"} caption={"PIXHAWK原典物理23頁の図1"} />
+
 <span id="pixhawk-p23-f2-unit" data-translation-unit="pixhawk-p23-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p23-f2.jpeg" width={700} height={915} figureId="pixhawk-p23-f2" alt={"PIXHAWK原典物理23頁の図2"} caption={"PIXHAWK原典物理23頁の図2"} />
 
 <span id="pixhawk-p24-body" data-translation-unit="pixhawk-p24-body"></span>
 
+3. Mission Plannerと送信機の両方で、Flight Mode 1にStabilizeを設定します。3ポジションまたは2ポジションのスイッチを使う場合、送信機の「-swt-」をオンにします。初期設定のPWM範囲からダイヤルで選択し、Pushボタンを押して確定します。
+
+Stabilizeモード
+Stabilizeモードでは機体を手動で飛行させます。ロールとピッチは自動で水平に戻ります。
+1. ロール／ピッチの入力は機体の傾き角を指令します。スティックを中立に戻すと機体は水平になります。位置は保持しないため、風による流れを操縦者が修正します。
+2. ヨー入力は機首の回転速度を指令します。中立に戻すと、その時点の機首方位を維持します。
+3. スロットル入力は通常、モーターの平均回転速度を制御します。高度を維持するには継続的な操作が必要です。スロットルが最小の場合、モーターは停止します。
+4. MOT_SPIN_ARMEDの設定により、アーム状態の最低回転を変更できます。飛行中にスロットルを最小にした場合、機体が転倒することがあります。
+
 <span id="pixhawk-p24-f1-unit" data-translation-unit="pixhawk-p24-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p24-f1.jpeg" width={1024} height={628} figureId="pixhawk-p24-f1" alt={"PIXHAWK原典物理24頁の図1"} caption={"PIXHAWK原典物理24頁の図1"} />
 
 <span id="pixhawk-p25-body" data-translation-unit="pixhawk-p25-body"></span>
 
+5. 機体の傾きが増すと、機体の上方への加速を一定に保つよう、スロットルが自動補正されます。オートパイロットが故障した場合に備え、常に手動モードへ切り替えられるようにしてください。
+
+Acroモード
+Acroモードではロール、ピッチ、ヨーのスティックで各軸の回転速度を指令します。スティックを中立にしても姿勢を自動で水平に戻しません。アクロバット飛行に使います。
+
+Acro Trainer
+ACRO_TRAINERで補助の程度を指定します。0は無効、1はロール／ピッチの自動水平復帰、2（初期値）は自動水平復帰と機体の傾斜角制限を有効にします。傾斜角の初期値は45°です。送信機の補助チャンネルにAcro Trainerを割り当てる場合、入力PWMが1200未満で無効、1200から1800の範囲で自動水平復帰、1800を超えると自動水平復帰と傾斜角制限が有効になります。
+
 <span id="pixhawk-p26-body" data-translation-unit="pixhawk-p26-body"></span>
+
+Radiolink Electronic Ltd
+www.radiolink.com
 
 #### 3.6.2 Acroモード（FPV）（続き）
 
+パラメーター設定
+
+- ACRO_RP_P：ロール・ピッチ軸の回転速度。初期値4.5では毎秒200°を指令します。値を上げると速くなり、下げると遅くなります。
+- ACRO_YAW_P：ヨー軸の回転速度。ロール・ピッチと同様に、初期値4.5では毎秒200°を指令します。
+- ACRO_RP_EXPO：ロール・ピッチExpo。スティック位置が端に近づくと、より速く回転できるようにします。
+- ACRO_Y_EXPO：ヨーExpo。スティック位置が端に近づくと、より速く回転できるようにします。
+- ACRO_EXPO：Acroモードでのみスティック入力に適用するエクスポネンシャル量です。初期状態ではスティック中央付近でも他のモードより応答が速いため、Stabilize、AltHold、PosHoldなどと同じ操作感に近づけるよう微調整できます。原典では初期値0で操縦者のロール・ピッチ入力に30%のExpoが適用されます。
+
 #### 3.6.3 Altitude Holdモード
+
+Altitude Holdモードでは、コプターの高度を一定に保ちながら、ロール、ピッチ、ヨーを通常どおり操作できます。ここではAltHoldの使用と調整に必要な情報を説明します。自動高度維持はLoiter、Sportなど、多くの飛行モードでも使われます。この説明はそれらにも当てはまります。
 
 <span id="pixhawk-p26-f1-unit" data-translation-unit="pixhawk-p26-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p26-f1.jpeg" width={1007} height={620} figureId="pixhawk-p26-f1" alt={"PIXHAWK原典物理26頁の図1"} caption={"PIXHAWK原典物理26頁の図1"} />
+
 <span id="pixhawk-p27-body" data-translation-unit="pixhawk-p27-body"></span>
+
+Radiolink Electronic Ltd
+www.radiolink.com
 
 #### 3.6.3 Altitude Holdモード（続き）
 
+注記：フライトコントローラーは主に気圧計で気圧を測定し、高度（気圧高度）を求めます。極端な気象条件でその場所の気圧が変化すると、実際の高度ではなく気圧の変化に従います。下向きのLiDARやSONARなどの測距センサーを取り付けて有効にすると、センサーの測定限界内で高度をより正確に維持できます。
+
+操作
+
+スロットルスティックで上昇率・降下率を制御します。中央付近（40〜60%）では現在の高度を維持します。40%未満または60%超では、その偏差に応じて降下または上昇します。最下位置で2.5 m/sで降下し、最上位置で2.5 m/sで上昇します。PILOT_VELZ_MAXで速度を調整できます。
+
+不感帯の幅はTHR_DZで調整できます（AC3.2以降のみ）。値の範囲は0〜400で、0は不感帯なしです。100では中央から上下10%、つまりスティック位置40〜60%が不感帯になります。
+
+AC3.1以降ではAltHoldモードでアームとディスアームができます。ディスアームする前に、着陸判定機能が着陸を検知できるよう、着陸姿勢のまま数秒待つ必要がある場合があります。
+
 #### 3.6.4 Autoモード
+
+Autoモードでは、オートパイロットに保存したミッションのスクリプトに従って飛行します。ミッションはウェイポイントなどの航法コマンドと、カメラのシャッター操作など位置に影響しない「do」コマンドで構成されます。
 
 <span id="pixhawk-p27-f1-unit" data-translation-unit="pixhawk-p27-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p27-f1.jpeg" width={800} height={600} figureId="pixhawk-p27-f1" alt={"PIXHAWK原典物理27頁の図1"} caption={"PIXHAWK原典物理27頁の図1"} />
+
 <span id="pixhawk-p28-body" data-translation-unit="pixhawk-p28-body"></span>
 
+Radiolink Electronic Ltd
+www.radiolink.com
+
 #### 3.6.4 Autoモード（続き）
+
+AUTOモードはAltHoldの高度制御とLoiterの位置制御を組み合わせています。これらのモードで安定して飛行できるようになるまでは、AUTOを試さないでください。振動やコンパスへの干渉が許容範囲であること、GPSが正常に機能してHDOPが2.0を下回っていることなど、同じ条件が適用されます。
+
+飛行モードスイッチの一つにAUTOを割り当てます。まず、GPSが測位済みであることを確認します。原典では、PIXHAWKのLEDは緑、GPSとコンパスを備えたモジュールのLEDは点滅と記載しています。
+
+地上からミッションを始めるときは、スロットルを下げてからAutoに切り替え、スロットルを上げます。スロットルがゼロを上回ると、ミッションが始まります。空中では、飛行モードスイッチをAutoに切り替えた時点で最初のコマンドから始まります。最初が離陸コマンドで、すでに指定された離陸高度を超えていれば離陸済みと扱い、次のウェイポイントに進みます。
+
+飛行モードをStabilizeやLoiterなどに戻すと、いつでも手動操縦へ戻せます。その後AUTOへ切り替えると、ミッションは最初のコマンドから再開します。
+
+ミッション中はロール、ピッチ、スロットルの入力が反映されませんが、ヨースティックで機首方向を変更できます。たとえば機首の向きを調整できます（なお機首に固定した機器がある場合については次頁へ続きます）。
 
 <span id="pixhawk-p28-f1-unit" data-translation-unit="pixhawk-p28-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p28-f1.jpeg" width={800} height={600} figureId="pixhawk-p28-f1" alt={"PIXHAWK原典物理28頁の図1"} caption={"PIXHAWK原典物理28頁の図1"} />
+
 <span id="pixhawk-p29-body" data-translation-unit="pixhawk-p29-body"></span>
+
+カメラを機首に固定した場合、その向きを調整できます。
+
+Radiolink Electronic Ltd
+www.radiolink.com
 
 #### 3.6.4 Autoモード（続き）
 
+次のウェイポイントを通過すると、オートパイロットはヨー制御を再開しようとします。
+
+ミッションの終了
+
+通常はミッション完了後に機体が帰還するよう、最後のコマンドにRTLを指定します。別の場所で着陸するLANDを最後に指定する方法もあります。
+
+最後にRTLまたはLANDがないと機体は最後のウェイポイントで停止し、操縦者は送信機で制御を取り戻す必要があります。
+
+RTLを使うと、機体はアームした位置であるホームへ戻ります。ミッション終了時に機体が接地したらスロットルをゼロにします。オートパイロットも着陸済みと判定するとモーターがディスアームします。
+
 #### 3.6.5 PosHoldモード
+
+PosHold（旧称「Hybrid」）はAC3.2で導入された飛行モードです。一定の位置、方位、高度を維持する点はLoiterと似ていますが、スティック入力が直接機体の傾きを制御するため、より自然に感じられ、好んで使われる傾向があります。
+
+PosHoldへ切り替えると、自動で現在位置、方位、高度の維持を試みます。良好なGPS測位、コンパスへの磁気干渉の少なさ、振動の少なさが重要です。
+
+操作
+
+ロールとピッチのスティックで水平方向の位置を操作します。最大傾き角の初期値は45°で、ANGLE_MAXで変更できます。スティックを離すと、機体は後ろへ傾いて停止します。高度はAltHoldと同様にスロットルで、方位はヨーのスティックで操作します。
+
+PosHoldでアームできるのはGPSが3D測位し、HDOPが2.0以下になった後です。Mission Plannerの「Quick」画面をダブルクリックし、チェックボックス一覧から「gpshdop」を選ぶとHDOPを見やすく表示できます。
+
+制動時の最大傾き角はPHLD_BRAKE_ANGLEで設定できます。例として3000では最大30°まで後傾します。PHLD_BRAKE_RATEは最大角度に至るまでの回転速度で、例として8では毎秒8°で後傾します。
 
 #### 3.6.6 RTLモード
 
+原典には、このモードはLoiter制御を使って速やかに機体を停止し、起動後は操縦者の入力を受け付けず、GPSを必要とすると記載されています。
+
+RTL（Return to Launch、離陸地点への帰還）は、コプターを現在位置からホーム上空へ戻してホバリングさせます（次頁へ続きます）。
+
 <span id="pixhawk-p30-body" data-translation-unit="pixhawk-p30-body"></span>
+
+ホーム上空でホバリングします。RTLの挙動は複数のパラメーターで調整できます。
+
+Radiolink Electronic Ltd
+www.radiolink.com
 
 #### 3.6.6 RTLモード（続き）
 
+RTLを選ぶと、機体はRTL_ALTまで上昇してからホームに戻ります。現在の高度がRTL_ALTより高ければ、その高度を維持します。RTL_ALTの初期値は15 mです。
+
+RTLはGPSに依存するため、使用を試みる前にGPSの位置が確定していることが必要です。アーム前にAPMの青色LEDが点滅せず点灯していることを確認します。コンパスを搭載しないGPSは測位確定時に青色LEDが点灯します。GPSとコンパス一体型のモジュールは測位確定時に青色LEDが点滅します。
+
+RTLはホーム、つまりアームした位置へ機体を戻します。ホームは障害物がなく人から離れた、コプターの実際のGPS離陸位置とします。GPS測位後にコプターをアームした位置がホームになり、RTLを実行するとその場所へ戻ります。
+
+RTLでは、フライトコントローラーは主に気圧計が測定した気圧で高度（気圧高度）を求めます。飛行区域の気圧が変化すると、機体は実高度ではなく気圧変化に従います。ただし、地表から20フィート以内でSONARを取り付けて有効にしている場合を除きます。
+
+調整可能なパラメーター
+
+1. RTL_ALT：帰還前に上昇する最低高度。0で現在の高度のまま帰還します。
+
 <span id="pixhawk-p30-f1-unit" data-translation-unit="pixhawk-p30-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p30-f1.jpeg" width={800} height={600} figureId="pixhawk-p30-f1" alt={"PIXHAWK原典物理30頁の図1"} caption={"PIXHAWK原典物理30頁の図1"} />
 
 <span id="pixhawk-p31-body" data-translation-unit="pixhawk-p31-body"></span>
 
+RTL_ALT（続き）：帰還高度は1〜8000 cmで設定でき、初期値は15 m（1500）です。
+
+Radiolink Electronic Ltd www.radiolink.com
+
+2. RTL_ALT_FINAL：RTLの最終段階、またはミッション完了後に移動する高度。0で自動着陸。最終帰還高度は0〜1000 cm。
+3. RTL_LOIT_TIME：最終降下の前にホーム上空で待機する時間（ms）。
+RTL_LOIT_TIMEで待機時間を0〜60,000 msに設定できます。
+
+4. WP_YAW_BEHAVIOR：ミッション中やRTL中のヨー制御。0は機首方向を変えません。1は次のウェイポイントを向き、RTL中はホームを向きます。
+
+4. WP_YAW_BEHAVIORの2は、RTL時を除いて次のウェイポイントへ機首を向けます。RTL中は最後の機首方向を保ちます。
+5. LAND_SPEED：着陸の最終段階の降下速度。20〜200 cm/sで設定できます。
+6. RTL_CLIMB_MIN：RTLの最初の段階で上昇する最低量（m）。初期値0。Copter-3.3以降のみ対応します。
+7. RTL_SPEED：ホームへ戻る水平速度（cm/s）。初期値0はWPNAV_SPEEDを使用します。Copter-3.4以降のみ対応します。
+8. RTL_CONE_SLOPE：ホーム上空の逆円すいの傾きを定義し、ホーム近くからRTLを開始する場合の上昇量を制限します。値が小さいほど円すいは広くなり、上昇量は減ります。値が大きいほど上昇量は増えます。Copter-3.4以降で対応します。
+
+注記
+
+1. WPNAV_ACCEL、WPNAV_SPEED_DN、WPNAV_SPEED_UPなど、ほかの航法設定もRTLに影響します。
+2. ホームまたは離陸位置を設定するため、RTLを使うにはアームと離陸の前にGPSを測位させます。原典はGPSとAPMの青色LEDの点灯（点滅なし）を条件として記載しています。
+3. 着陸して再アームするとホームが再設定され、飛行場などで便利です。
+4. 飛行中に初めてGPSが測位すると、その位置がホームに設定されます。
+5. RTL_ALTを0以外に設定すると、その高度に移動し、帰還中はその高度を維持します。
+6. RTLはWPNAV_SPEEDで移動速度を決めます。
+7. 機体はホームへ到着するとRTL_LOIT_TIMEのミリ秒数だけ待機し、時間が経過するとAUTO_LANDで着陸します。
+
 #### 3.6.7 SimpleモードとSuper Simpleモード
+
+機首がどの方向を向いていても、操縦者から見た方向を基準に機体を移動させられます。機首方向に応じてロールやピッチを調整する操作に慣れていない操縦者や、離れていて機首方向が分かりにくい場合に役立ちます。
+
+1. AcroとDriftを除く、ほぼすべての飛行モードと組み合わせられます。AcroとDriftでは設定が無視されます。
 
 <span id="pixhawk-p32-body" data-translation-unit="pixhawk-p32-body"></span>
 
+2. Simpleは離陸時の機首方向を基準に操作します。コンパスで正しい方位を取得できることが必要です。
+3. Super Simpleはホーム（アームした位置）から機体を見た方向を基準に操作します。良好なGPS測位が必要です。
+4. どちらのモードも、飛行モードスイッチの特定位置に割り当てるか、CH7／CH8のスイッチでオン・オフできます。
+
+通常モード：SimpleとSuper Simpleが無効なら、送信機のスティック入力は機体の向きを基準に反映されます。図の赤色の例では、右ロールを入力すると機体は自身の右に傾きます。機体と操縦者が同じ方向を向いていると操作しやすくなります。機体が操縦者を向くと、右ロール入力で操縦者から見た左へ動くため、慣れていない場合は操作が逆に感じられます。
+
+Simpleモード：他システムのヘッドレスモードと同様、現在の機首方位にかかわらず、アーム時の機首方位を基準に飛びます。ピッチスティックを前に倒すと機体は操縦者から離れ、後ろに引くとホームに近づきます。ヨー入力でどの方向を向いても、離陸時と同じ方向基準でスティックに反応します。アーム時には原則として機体の後方に立ち、機首を操縦者と反対の方向に向けます（次頁へ続きます）。
+
 <span id="pixhawk-p32-f1-unit" data-translation-unit="pixhawk-p32-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p32-f1.jpeg" width={700} height={457} figureId="pixhawk-p32-f1" alt={"PIXHAWK原典物理32頁の図1"} caption={"PIXHAWK原典物理32頁の図1"} />
 
 <span id="pixhawk-p32-f2-unit" data-translation-unit="pixhawk-p32-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p32-f2.jpeg" width={700} height={558} figureId="pixhawk-p32-f2" alt={"PIXHAWK原典物理32頁の図2"} caption={"PIXHAWK原典物理32頁の図2"} />
+
 <span id="pixhawk-p32-f3-unit" data-translation-unit="pixhawk-p32-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p32-f3.jpeg" width={700} height={457} figureId="pixhawk-p32-f3" alt={"PIXHAWK原典物理32頁の図3"} caption={"PIXHAWK原典物理32頁の図3"} />
 
 <span id="pixhawk-p33-body" data-translation-unit="pixhawk-p33-body"></span>
 
+飛行中は機体が開始位置より前方にとどまるようにしてください。機体が操縦者の後方へ回ると、操作が逆に感じられます。機体が遠くて機首の向きが分かりにくい緊急時にもSimpleモードは役立ちます。
+
+Super Simpleモード：アーム時の機首方向に代えて、ホームに対する機体位置を使います。どこにいてもピッチを後ろに引くと、実際の機首方向を問わずホームへ近づきます。機体が操縦者／ホームの後ろへ回っても、操縦者から見た方向で操作できます。右ロールを最大にすると、機体は操縦者の周りを時計回りに旋回します。応答の遅れにより、周回ごとに半径が少し広がる場合があります。離陸前のGPS測位が必要です。ホームから10 m以内では方向が更新されないため、ホーム付近の通過は避けます。離陸直後から方向を合わせるため、Simpleと同様、操縦者は機体の後ろに立ち、機体と同じ方向を向いてアームします。
+
+3.6.8 その他のフライトモード
+Guided：テレメトリー無線モジュールと地上局アプリで機体を目標地点へ誘導します。
+Loiter：現在の位置、機首方位、高度の維持を試みます。手動モードと同様に操作でき、スティックを離すと減速して位置を保持します。
+Circle：機体の前方CIRCLE_RADIUS cmにある点を、機首を中心に向けて周回します。
+
 <span id="pixhawk-p33-f1-unit" data-translation-unit="pixhawk-p33-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p33-f1.jpeg" width={700} height={553} figureId="pixhawk-p33-f1" alt={"PIXHAWK原典物理33頁の図1"} caption={"PIXHAWK原典物理33頁の図1"} />
 
 <span id="pixhawk-p34-body" data-translation-unit="pixhawk-p34-body"></span>
 
+3.6.8 その他のフライトモード（続き）
+Drift：操縦と機体調整のヒントを案内しています。
+Sport：角速度制御によるStabilizeと高度維持を組み合わせたモードです。
+Flip：ロール／ピッチのスティック位置に応じた軸で反転します。機体は1秒間上昇して急速に反転します。スイッチを低位置に戻してから高位置にするまで再反転しません。初めて試す際は10 m以上の高度を確保してください。
+AutoTune：大きな行き過ぎを生じず応答を最大にするよう、Stabilize P、Rate PおよびD、最大回転加速度を自動調整します。ロール／ピッチ軸を小刻みに動かすため、機体がAltHoldで基本的な飛行ができることが必要です。
+Land：機体が真下に降下するよう制御します。
+Break（原典表記）：Loiterコントローラーで機体を速やかに停止させ、作動後は操縦入力を受け付けません。GPSが必要です。
+Throw：機体を投げ上げるか落下させてモーターを始動する、危険を伴うモードです。空中では操縦入力を受け付けません。GPSが必要です。
+Avoid_ADSB：ADS-Bで有人機を回避します。操縦者が選択可能な飛行モードとして設定しないでください。
+Guided_NoGPS：開発者専用です。
+詳細（原典記載）：http://ardupilot.org/copter/docs/flight-modes.html 、http://www.ncnynl.com/archives/201608/417.html
+
+4. F/S（フェイルセーフ）設定
+4.1 無線フェイルセーフ設定
+送信機とフライトコントローラー側の受信機の通信が失われた場合、PIXHAWKはRTLを利用できます。この節ではその設定と試験を説明します。一部受信機でスロットルチャンネルを利用して通信断を通知するため、従来はスロットルフェイルセーフと呼ばれていました。送受信機が接続され、SBUS信号で動作することを確認します。
+
 <span id="pixhawk-p35-body" data-translation-unit="pixhawk-p35-body"></span>
+
+F/S設定手順
+送信機：トリムスイッチでスロットルトリムを−120にし、Modeボタンを1秒押してBASIC MENUを開き、F/Sメニューに入ります。スロットルスティックを最低位置にして3: THROを3%に設定します。設定後はトリムを0に戻してください。
+受信機とPIXHAWK：新品の受信機は通常、通信断時に各チャンネルの最後の位置を保持します。この状態ではフライトコントローラーは操縦者が制御を失ったことを検知できません。受信機から通信断を通知する設定が必要です。原典によれば方式は2つあり、受信機に依存します。低スロットル方式では、通常CH3のスロットルを通常範囲より低い値（通常975未満）に下げます。
+LiPoバッテリーを外した状態で行います。
+1. フライトコントローラーをMission Plannerに接続し、Initial Setup → Mandatory Hardware → Failsafeを選択します。
+2. Failsafe Optionsで次のいずれかを設定します。
+（1）Enabled always RTL：AUTOでミッション中でも常にRTL。
+（2）Enabled Continue with Mission in AUTO：送信範囲外になってもミッションを続けます（非推奨）。それ以外はRTL。
+（3）Enable always LAND：送信機との通信が失われたらすぐ着陸。
+FS PWM：スロットルスティックを最下位置にしたとき、送信機オフ時のCH3 PWMより10以上高く、送信機オン時のCH3 PWMより10以上低くします（次頁へ続きます）。
 
 <span id="pixhawk-p35-f1-unit" data-translation-unit="pixhawk-p35-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p35-f1.jpeg" width={700} height={466} figureId="pixhawk-p35-f1" alt={"PIXHAWK原典物理35頁の図1"} caption={"PIXHAWK原典物理35頁の図1"} />
+
 <span id="pixhawk-p36-body" data-translation-unit="pixhawk-p36-body"></span>
+
+FS PWM（続き）：910より大きくします。OKをクリックしてフェイルセーフ設定画面に入ります。受信機のフェイルセーフが設定できたかは送信機を切って確認できます（CH3のPWMが975未満）。
 
 <span id="pixhawk-p36-f1-unit" data-translation-unit="pixhawk-p36-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p36-f1.jpeg" width={1024} height={598} figureId="pixhawk-p36-f1" alt={"PIXHAWK原典物理36頁の図1"} caption={"PIXHAWK原典物理36頁の図1"} />
+
 <span id="pixhawk-p36-f2-unit" data-translation-unit="pixhawk-p36-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p36-f2.jpeg" width={1024} height={606} figureId="pixhawk-p36-f2" alt={"PIXHAWK原典物理36頁の図2"} caption={"PIXHAWK原典物理36頁の図2"} />
 
 <span id="pixhawk-p37-body" data-translation-unit="pixhawk-p37-body"></span>
 
+無線フェイルセーフが正しく有効化・設定されている場合、送信機の電源オフ、電波到達範囲外への移動、受信機の電源喪失（発生する可能性は低い）、または受信機とフライトコントローラーの間の断線（同）のいずれかで作動します。
+
+作動時は次のいずれかとなります。すでにディスアーム済みなら変化なし。着陸済み、またはStabilize／Acroでスロットルがゼロなら、モーターは直ちにディスアームします。GPS測位済みでホームから2 m超ならRTL。GPS未測位、ホームから2 m以内、またはFS_THR_ENABLEがEnabled Always LandならLANDです。
+
+送受信機の通信断が解消しても、機体は現在のモードを維持し、作動前のモードには自動復帰しません。たとえばLoiterからRTLに移行した場合、通信が戻ってもRTLのままです。Loiterで操縦を取り戻すには、飛行モードスイッチを別の位置へ移してからLoiterに戻します。Copterにはバッテリー、地上局、EKF／DCMのフェイルセーフもあります。
+
 <span id="pixhawk-p37-f1-unit" data-translation-unit="pixhawk-p37-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p37-f1.jpeg" width={1024} height={595} figureId="pixhawk-p37-f1" alt={"PIXHAWK原典物理37頁の図1"} caption={"PIXHAWK原典物理37頁の図1"} />
+
 <span id="pixhawk-p38-body-before" data-translation-unit="pixhawk-p38-body-before"></span>
+
+PIXHAWKをUSBケーブルまたはテレメトリーでMission Plannerに接続して試験できます。
 
 <span id="pixhawk-p38-body-test-warning" data-translation-unit="pixhawk-p38-body-test-warning"></span>
 
@@ -429,59 +907,147 @@ LiPoバッテリーを取り付けずに試験できます。接続する場合�
 
 <span id="pixhawk-p38-body-after" data-translation-unit="pixhawk-p38-body-after"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+試験1：低スロットル方式での通信断時の確認。送信機をオンにし、通信が確立した状態でスロットルを最下位置、飛行モードをStabilizeにします。CH3のPWMは第1図の値と多少違っても構いませんが、FS PWMより少なくとも10高くなければなりません。送信機をオフにするとFS PWMより少なくとも10低くなることを第2図と照合します。
+試験2：StabilizeまたはAcroでスロットルがゼロのときのディスアーム確認。Stabilizeでスロットルをゼロに保ち、モーターをアームします。送信機をオフにすると直ちにディスアームし、赤色LEDが点滅、Flight Data画面にDISARMEDが表示されます。
+試験3：スロットルがゼロを超える場合の確認。Stabilizeでモーターをアームし、スロットルを中間まで上げて送信機をオフにします。GPS測位済みならRTL、未測位ならLANDへ移行することを確認します。モードと測位状況はFlight Data画面で確認できます。
+試験4：通信回復後の操縦復帰。試験3に続いて送信機をオンにします。RTLまたはLANDでアーム中にモードスイッチを別の位置へ移し、Stabilizeへ戻します。Failsafe画面のモード表示が追従することを確認します。
+試験5（任意）：受信機電源の切断。Stabilizeでアームしてスロットルをゼロより上に保ち、受信機とAPMの間の電源線を慎重に外します。試験3と同様、RTLまたはLANDへ移行します。
+警告：受信機電源をつなぎ直す前に、APMのプラグを抜いて電源を切ってください。
+
+4.2 EKFフェイルセーフ
+FS_EKF_ACTION（上級者向け）：EKFフェイルセーフ作動時の挙動を設定します。
 
 <span id="pixhawk-p39-body" data-translation-unit="pixhawk-p39-body"></span>
 
+FS_EKF_ACTION（続き）：初期値は1で、原典では信号喪失時に着陸します。2に変更すると、信号喪失時にAltHoldとなります。
+FS_EKF_THRESH（上級者向け）：許容するコンパスおよび速度の分散の上限を設定します。
+
+5. オプションハードウェアの設定
+例としてX型クアッドコプターを組み立てた後、以下のようにPIXHAWKを取り付けます。
+1. 機体中央に水平に取り付けます。
+2. ファームウェアをダウンロードしてからMission Plannerに接続し、前述の手順で校正とパラメーター設定を行います。
+3. セーフティスイッチを押し、ディスアームできるか試します。ディスアームできた場合はプロペラを取り付け、飛行できます。
+
+5.1 PIXHAWKを機体へ取り付ける
+機体の重心に取り付け、PIXHAWKの矢印が機首を向いていることを確認します。
+
 <span id="pixhawk-p39-f1-unit" data-translation-unit="pixhawk-p39-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p39-f1.jpeg" width={700} height={481} figureId="pixhawk-p39-f1" alt={"PIXHAWK原典物理39頁の図1"} caption={"PIXHAWK原典物理39頁の図1"} />
 
 <span id="pixhawk-p39-f2-unit" data-translation-unit="pixhawk-p39-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p39-f2.jpeg" width={700} height={211} figureId="pixhawk-p39-f2" alt={"PIXHAWK原典物理39頁の図2"} caption={"PIXHAWK原典物理39頁の図2"} />
+
 <span id="pixhawk-p39-f3-unit" data-translation-unit="pixhawk-p39-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p39-f3.jpeg" width={700} height={393} figureId="pixhawk-p39-f3" alt={"PIXHAWK原典物理39頁の図3"} caption={"PIXHAWK原典物理39頁の図3"} />
 
 <span id="pixhawk-p40-body" data-translation-unit="pixhawk-p40-body"></span>
 
+GPSを使用する場合はPIXHAWKと同じ方向を向けます。初期設定の向きで設置できない場合は、取り付け方向に合わせてパラメーターを設定します。フライトコントローラーと機体の向きの違いに基づき、回転方向、角度、対応値を入力して保存します。再起動し、Mission Plannerのホーム画面でフライトコントローラーの動作が正しいか確認します。
+
+5.2 PIXHAWKを機体に接続する
+5.2.1 モーター順と回転方向の選択
+モーター順の図の凡例：緑がCW（時計回り）、青がCCW（反時計回り）です。
+
 <span id="pixhawk-p40-f1-unit" data-translation-unit="pixhawk-p40-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p40-f1.jpeg" width={700} height={109} figureId="pixhawk-p40-f1" alt={"PIXHAWK原典物理40頁の図1"} caption={"PIXHAWK原典物理40頁の図1"} />
 
 <span id="pixhawk-p40-f2-unit" data-translation-unit="pixhawk-p40-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p40-f2.jpeg" width={666} height={220} figureId="pixhawk-p40-f2" alt={"PIXHAWK原典物理40頁の図2"} caption={"PIXHAWK原典物理40頁の図2"} />
+
 <span id="pixhawk-p40-f3-unit" data-translation-unit="pixhawk-p40-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p40-f3.jpeg" width={700} height={393} figureId="pixhawk-p40-f3" alt={"PIXHAWK原典物理40頁の図3"} caption={"PIXHAWK原典物理40頁の図3"} />
 
 <span id="pixhawk-p41-body" data-translation-unit="pixhawk-p41-body"></span>
 
+機体フレーム別のモーター順と回転方向（続き）：クアッドコプター、ヘキサコプター、オクトコプター、Y6。
+
 <span id="pixhawk-p41-f1-unit" data-translation-unit="pixhawk-p41-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p41-f1.jpeg" width={700} height={287} figureId="pixhawk-p41-f1" alt={"PIXHAWK原典物理41頁の図1"} caption={"PIXHAWK原典物理41頁の図1"} />
 
 <span id="pixhawk-p41-f2-unit" data-translation-unit="pixhawk-p41-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p41-f2.jpeg" width={700} height={362} figureId="pixhawk-p41-f2" alt={"PIXHAWK原典物理41頁の図2"} caption={"PIXHAWK原典物理41頁の図2"} />
+
 <span id="pixhawk-p41-f3-unit" data-translation-unit="pixhawk-p41-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p41-f3.jpeg" width={700} height={362} figureId="pixhawk-p41-f3" alt={"PIXHAWK原典物理41頁の図3"} caption={"PIXHAWK原典物理41頁の図3"} />
 
 <span id="pixhawk-p41-f4-unit" data-translation-unit="pixhawk-p41-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p41-f4.jpeg" width={700} height={285} figureId="pixhawk-p41-f4" alt={"PIXHAWK原典物理41頁の図4"} caption={"PIXHAWK原典物理41頁の図4"} />
+
 <span id="pixhawk-p42-body" data-translation-unit="pixhawk-p42-body"></span>
+
+機体フレーム別のモーター順と回転方向（続き）：X8、トライコプター。
+注記：フライトコントローラーから電圧出力がないため、このフレームのサーボには別途BECモジュールを接続し、電源を供給する必要があります。
+
+5.2.2 時計回りと反時計回りのプロペラの見分け方
+図には2種類のプロペラが示されています。時計回り（プッシャー）と、反時計回り（次頁へ続く）です。
 
 <span id="pixhawk-p42-f1-unit" data-translation-unit="pixhawk-p42-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p42-f1.jpeg" width={700} height={405} figureId="pixhawk-p42-f1" alt={"PIXHAWK原典物理42頁の図1"} caption={"PIXHAWK原典物理42頁の図1"} />
+
 <span id="pixhawk-p42-f2-unit" data-translation-unit="pixhawk-p42-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p42-f2.jpeg" width={700} height={371} figureId="pixhawk-p42-f2" alt={"PIXHAWK原典物理42頁の図2"} caption={"PIXHAWK原典物理42頁の図2"} />
 
 <span id="pixhawk-p42-f3-unit" data-translation-unit="pixhawk-p42-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p42-f3.jpeg" width={700} height={466} figureId="pixhawk-p42-f3" alt={"PIXHAWK原典物理42頁の図3"} caption={"PIXHAWK原典物理42頁の図3"} />
+
 <span id="pixhawk-p43-body" data-translation-unit="pixhawk-p43-body"></span>
+
+反時計回りのプロペラはプラーと呼ばれます。プッシャーにはPと印字されていることがありますが、表示がないものもあり、どちらの種類にも両方の回転方向が用意されることがあります。原図の形状で識別するのが確実です。回転方向の前縁は緩やかで均一な曲線、後縁は大きくえぐれ、通常は薄くなっています。
+
+5.2.3 付属部品の接続
+ブザー：2ピンDF13をBUZZERへ。セーフティスイッチ：3ピンDF13をSWITCHへ。電源モジュール：6ピンDF13をPOWERへ。GPS・コンパス：6ピンDF13をGPS（例：TS100）、または4ピンDF13をI2Cへ。GPSはPIXHAWKと同じ方向を向けます。
+
+5.2.4 バッテリーモニターの設定
 
 <span id="pixhawk-p43-f1-unit" data-translation-unit="pixhawk-p43-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p43-f1.jpeg" width={700} height={613} figureId="pixhawk-p43-f1" alt={"PIXHAWK原典物理43頁の図1"} caption={"PIXHAWK原典物理43頁の図1"} />
+
 <span id="pixhawk-p44-body" data-translation-unit="pixhawk-p44-body"></span>
+
+バッテリーモニターモジュールは安定した5.37 V、2.25 Aの電源を供給し、電圧低下による停止の可能性を減らします。電圧・電流を監視し、低電圧時や飛行中の総消費量がバッテリー容量に近づいたとき、RTLを作動させられます。オートパイロットのファームウェアで、他の部品がコンパスに与える干渉をより正確に補償できます。6ピンケーブルを電源モジュールとPIXHAWK双方の6ピン端子へ接続します。
+
+Mission PlannerのINITIAL SETUP → Optional Hardware → Battery Monitorで設定します。MonitorはVoltage and CurrentまたはBattery Volts、Sensorは対応する電源モジュールまたはOther、APM verはフライトコントローラー（例：Pixhawk）、Battery Capacityは容量（mAh）を指定します。画面下部では電圧／電流測定を校正できます。SensorをOtherにして未登録の電源モジュールを設定することもできます。
+電圧の校正：1. 携帯電圧計または電力計でLiPoバッテリーの電圧を測定。2. PIXHAWKをPCにつなぎ、LiPoバッテリーを接続。3. Battery Monitor画面、またはFlight DataのHUD／Statusで電圧を確認。
 
 <span id="pixhawk-p44-f1-unit" data-translation-unit="pixhawk-p44-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p44-f1.jpeg" width={1024} height={447} figureId="pixhawk-p44-f1" alt={"PIXHAWK原典物理44頁の図1"} caption={"PIXHAWK原典物理44頁の図1"} />
+
 <span id="pixhawk-p45-body" data-translation-unit="pixhawk-p45-body"></span>
+
+携帯電圧計との差がたとえば0.2 Vを超える場合、APM／PX4の読み値を次の手順で補正します。1. Mission PlannerのINITIAL SETUP → Optional Hardware → Battery MonitorでSensorをOtherにします。2. Measured Battery Voltageに電圧計の値を入力します。3. Tabキーで移動するか欄外をクリックするとVoltage Divider (Calced)が更新され、Battery voltage (Calced)が実測値と一致します。電力計で電流を測り、Mission Plannerの表示と比較することもできます。
 
 <span id="pixhawk-p45-f1-unit" data-translation-unit="pixhawk-p45-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p45-f1.jpeg" width={928} height={841} figureId="pixhawk-p45-f1" alt={"PIXHAWK原典物理45頁の図1"} caption={"PIXHAWK原典物理45頁の図1"} />
+
 <span id="pixhawk-p45-f2-unit" data-translation-unit="pixhawk-p45-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p45-f2.jpeg" width={1024} height={554} figureId="pixhawk-p45-f2" alt={"PIXHAWK原典物理45頁の図2"} caption={"PIXHAWK原典物理45頁の図2"} />
+
 <span id="pixhawk-p46-body-before" data-translation-unit="pixhawk-p46-body-before"></span>
+
+5.3 LED表示、アーム、トラブルシューティング
+5.3.1 LED表示
+青と赤の点滅：初期化中。黄の2回点滅：エラー、アーム拒否。青の点滅：システムはロックされ、GPS信号を探索中。Auto／Loiter／RTLにはGPS測位が必要です。緑の点滅：システムとGPSがロックされ、アーム準備完了。ロックから解除への移行時に短いD音が2回鳴ります。緑の点灯と長いD音：アーム済み、離陸可能。黄の点滅：送信機フェイルセーフ。黄の点滅と短いD音の繰り返し：バッテリーフェイルセーフ。黄／青の点滅と高・高・低音：GPSデータ異常またはGPSフェイルセーフ。
+セーフティボタンの表示：連続した速い点滅は自己点検、間欠点滅は準備完了（ボタンで有効化）、点灯はアーム可能です。
+
+5.3.2 アームとディスアーム
+モーターをアームするとArduPilotが電力を供給し、モーターが回り始めます。
 
 <span id="pixhawk-p46-body-propeller-warning" data-translation-unit="pixhawk-p46-body-propeller-warning"></span>
 
@@ -489,21 +1055,49 @@ LiPoバッテリーを取り付けずに試験できます。接続する場合�
 
 <span id="pixhawk-p46-body-after" data-translation-unit="pixhawk-p46-body-after"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+アーム／ディスアームはStabilize、ACRO、AltHold、Loiter、PosHoldで可能です。AUTOではアームできません。
+1. 送信機の電源を入れます。2. LiPoを接続します。ジャイロ校正中は数秒間赤と青が点滅します。機体を動かさないでください。3. アーム前点検が自動で行われます。問題時、原典ではPIXHAWKの赤色アーム表示が2回点滅し、PixhawkのRGB LEDが黄色で点滅します。4. モードスイッチがStabilize、ACRO、AltHoldのいずれかであることを確認します。5. セーフティボタンを表示灯が点灯するまで押します。6. Loiter、RTL、Drift、Auto、Guidedなどを使う場合、GPSの3D測位から30秒待って位置を安定させます。PIXHAWKのRGB LEDが緑で点滅します。
 
 <span id="pixhawk-p46-f1-unit" data-translation-unit="pixhawk-p46-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p46-f1.jpeg" width={118} height={387} figureId="pixhawk-p46-f1" alt={"PIXHAWK原典物理46頁の図1"} caption={"PIXHAWK原典物理46頁の図1"} />
+
 <span id="pixhawk-p46-f2-unit" data-translation-unit="pixhawk-p46-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p46-f2.jpeg" width={111} height={138} figureId="pixhawk-p46-f2" alt={"PIXHAWK原典物理46頁の図2"} caption={"PIXHAWK原典物理46頁の図2"} />
 
 <span id="pixhawk-p47-body" data-translation-unit="pixhawk-p47-body"></span>
 
+7. スロットルを最下位置に保ち、ラダーを右へ5秒保持してモーターをアームします。初回はジャイロと気圧計の再初期化で約5秒かかります。15秒を超えて右に保持するとAutoTrimが始まります。8. アームすると赤色表示が点灯し、プロペラが回り始めます。9. スロットルを上げて離陸します。上記モードでスロットルを最下位置に15秒保つと自動でディスアームします。原典は長いD音を「ディスアームできなかった」表示と説明しています。PCに接続すると理由を確認できます。
+送受信機：RC not calibratedは未校正です。RC3_MINとRC3_MAXを初期値1100と1900から変更し、CH1〜4のMINを1300以下、MAXを1700以上にします。
+気圧計：Baro not healthyは気圧センサーの異常で、通常はハードウェア故障の兆候です。Alt disparityは気圧高度と慣性航法（気圧計＋加速度計）による高度推定の差が2 m超です。通電直後や強い衝撃で一時的に発生し、続く場合は加速度計校正または気圧計の点検が必要です。
+コンパス：Compass not healthyはセンサー異常でハードウェア故障の兆候です。Compass not calibratedは未校正で、COMPASS_OFS_X、Y、Zがゼロ、または前回校正後に接続したコンパスの数・種類が変わっています。Compass offsets too highは主コンパスのオフセットの大きさ√(x²+y²+z²)が500超です。近くの金属が原因の場合があります。内蔵コンパスのみ（非推奨）の場合、基板の金属が原因で実際の問題がなく、原典は点検無効化を選べると記載しています。Check mag fieldは磁場が想定より35%高いか低い状態で、原典は想定値530、範囲外を874超または185未満と記載しています。地域差はありますが、オフセットの不良を疑い再校正します。Compasses inconsistentは内蔵と外付けの方位差が45°超で、通常COMPASS_ORIENTの誤設定が原因です。
+GPS：GPS GlitchはLoiter／PosHoldなどのGPS依存モードまたは円形フェンス使用中の測位異常です。Need 3D Fixはその条件でGPSの3D測位が得られていません。
+
 <span id="pixhawk-p48-body" data-translation-unit="pixhawk-p48-body"></span>
+
+GPS（続き）：Bad Velocityは慣性航法上の機体速度が50 cm/s超です。実際の移動や落下、加速度計の校正不良、想定5 Hz未満のGPS更新が原因になり得ます。High GPS HDOPは、GPSを要するモードまたは円形フェンス使用中に、位置精度を表すHDOPが2.0を超えています。数分待つ、空が開けた場所へ移る、FPV機器などの干渉源を離すと解決することがあります。原典はGPS_HDOP_GOODを2.2または2.5へ上げる方法も記載しています。フェンスを無効にし、GPS不要のStabilizeまたはAltHoldで離陸してアーム後にLoiterへ切り替える方法は非推奨です。HDOPはMission PlannerのQuickタブで確認できます。
+
+INS（加速度計・ジャイロ）点検：INS not calibratedは加速度計の一部または全部のオフセットがゼロで、校正が必要です。Accels not healthyは加速度計の異常で、故障のほかファームウェア更新後の再起動前にも出ることがあります。Accels inconsistentは加速度の測定差が1 m/s²以上で、再校正またはハードウェアの点検が必要です。Gyros not healthyも故障や更新後の再起動前に発生します。Gyro cal failedはオフセット取得失敗です。赤と青が点滅する校正中に機体を動かしたことがよくある原因で、その場合は機体を揺らさずバッテリーをつなぎ直すと解消することがあります。センサーのハードウェア異常（スパイクなど）も原因です。Gyros inconsistentは2つのジャイロの角速度差が20°/s超で、故障か校正不良の可能性があります。
+
+基板電圧：Check Board Voltageは内部電圧が4.3 V未満または5.8 V超です。USB給電ではPCから必要な電流を供給できない場合があるため、USBケーブル交換を試します。バッテリー給電時は重大な問題であり、飛行前に電源モジュールとバッテリーなどを慎重に点検してください。
+設定値：Ch7&amp;Ch8 Opt cannot be sameは補助スイッチに同一機能が割り当てられています。混乱のおそれがあり認められません。Check FS_THR_VALUEは無線フェイルセーフPWMがCH3の最小値に近すぎます。Check ANGLE_MAXは最大傾斜角が10°（1000）未満または80°（8000）超です。ACRO_BAL_ROLL/PITCHはACRO_BAL_ROLLがStabilize Roll Pより大きいか、ACRO_BAL_PITCHがStabilize Pitch Pより大きい状態です（次頁へ続きます）。
 
 <span id="pixhawk-p49-body" data-translation-unit="pixhawk-p49-body"></span>
 
+この場合、Acro Trainerの姿勢安定化が操縦入力より強く作用し、ACROで傾斜角を制御できないおそれがあります。
+
+アーム前の安全点検の無効化：点検エラーに実際の問題がないと判断できる場合、Mission Plannerへ接続し、Config/Tuning → Standard ParamsでArming CheckをDisabled、または対象項目を外すSkipのいずれかに設定してWrite Paramsを押すと、原典では点検を無効にできます。本来は原因を特定し、解消できた場合はEnabledに戻します。
+
+モーターのディスアーム：1. モードがStabilize、ACRO、AltHoldのいずれかか確認します。2. スロットルを最下位置、ラダーを左に2秒保持し、プロペラが停止するまで待ちます。3. PIXHAWKのRGB LEDが緑に点滅します。4. セーフティボタンを表示灯が点滅するまで押します。5. LiPoを外します。6. 送信機をオフにします。LoiterまたはPosHoldでの飛行にはGPSが必要です。原典はアーム前にプロペラの停止を確認しないと機体が転倒し得ると注意しています。
+
+アーム時回転の無効化：ファームウェア3.1以降では、バッテリーを接続してアームするとスロットルがゼロでもモーターが回ります。PIXHAWKが作動中であることを知らせる安全機能です。原典ではSpin when Armedを0.100から0.000へ変更すると無効になります。
+
 <span id="pixhawk-p50-body-before" data-translation-unit="pixhawk-p50-body-before"></span>
+
+5.4 ESCの校正
+校正はメーカーによって異なり、音などの詳細は使用するESCの資料を参照します。通常は一括校正を試し、失敗したらESCごとの手動校正を行います。BLHeli／DShotは対応資料を参照します。DJI Optoなど必要も対応もないESCではこの頁の手順を行いません。校正に対応しない一部のESCは、送信機のスロットルのエンドポイントを最小約1000 PWM、最大約2000にしないとアームできません。変更後は送信機校正をやり直します。Copter-3.4以降ではMOT_PWM_MINを1000、MOT_PWM_MAXを2000に手動設定する方法もあります。OneShot用のMOT_PWM_TYPEは通常のOneShotが1、OneShot125が2で、Copter-3.4以降のみ対応します。
+送信機校正と組み立て説明のESC・モーター接続を済ませてから実施します。
 
 <span id="pixhawk-p50-body-esc-warning" data-translation-unit="pixhawk-p50-body-esc-warning"></span>
 
@@ -511,19 +1105,31 @@ LiPoバッテリーを取り付けずに試験できます。接続する場合�
 
 <span id="pixhawk-p50-body-after" data-translation-unit="pixhawk-p50-body-after"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+1. 送信機をオンにしてスロットルを最大にします。2. LiPoを接続します。赤・青・黄のLEDが順に点灯し、次回接続時に校正モードへ入る準備ができたことを示します。3. スロットルを上げたまま、バッテリーを外してつなぎ直します。4. PX4またはPixhawkではセーフティボタンを赤色点灯まで長押しします。5. オートパイロットはESC校正モードになります。APMでは赤色と青色が交互に点滅する場合があります。
 
 <span id="pixhawk-p50-f1-unit" data-translation-unit="pixhawk-p50-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p50-f1.jpeg" width={1021} height={480} figureId="pixhawk-p50-f1" alt={"PIXHAWK原典物理50頁の図1"} caption={"PIXHAWK原典物理50頁の図1"} />
+
 <span id="pixhawk-p51-body" data-translation-unit="pixhawk-p51-body"></span>
+
+ESC校正（続き）：6. メロディー音、バッテリーのセル数を示すビープ音（3Sなら3回、4Sなら4回）、最大スロットル取得を示す追加2回の音を待ちます。7. スロットルを最下位置まで下げます。8. 長音は最小スロットルが取得され、校正完了したことを示します。9. 長音後はESCが作動可能です。スロットルを少し上げてモーターが回ることを確認し、再度下げます。10. スロットルを最下位置にし、バッテリーを外すと校正モードを終了します。
+
+6. AutoTune
+大きな行き過ぎを抑え、最も高い応答を得るようStabilize P、Rate P・D、最大回転加速度を自動調整します。ロールとピッチ軸を小刻みに動かすため、機体がAltHoldで基本的な飛行ができることが必要です。調整中の位置保持はCopter 3.5以降に対応します。
+飛行前：1. 飛行モードスイッチにAltHoldを割り当てます。2. 補助スイッチにAutotuneを割り当てます。3. 飛行中に揺れるカメラジンバルなどを外します。4. AUTOTUNE_AXESで対象軸（ロール、ピッチ、ヨー）の組み合わせを選びます。5. AUTOTUNE_AGGRは0.1＝強、0.075＝中、0.050＝弱で、通常は初期値0.1から始めます。6. 直径13インチまたは33 cm以上のプロペラを装着した大型機では、ロール・ピッチのレートフィルターを10 Hzに設定します。Copter-3.3ではRATE_RLL_FILT_HZとRATE_PIT_FILT_HZ、3.4ではATC_RAT_RLL_FILTとATC_RAT_PIT_FILTです。7. バッテリー電圧によるPIDゲインのスケーリングが推奨されます。
 
 <span id="pixhawk-p52-body" data-translation-unit="pixhawk-p52-body"></span>
 
+AutoTuneの開始：1. 風の穏やかな日に広い空き地へ行きます。2. CH7またはCH8のスイッチはLOW位置にします。3. 離陸し、操作しやすい高度でAltHoldにします。4. 調整で機体が小刻みに動く方向が風向きと90°になるよう機首を向けます（ロールを先に調整するなら機首を風上へ）。5. CH7／CH8をHIGHにして調整を開始します。数分間左右に約20°ずつ傾き、その後前後に同じ動きを繰り返します。流された場合はロール／ピッチスティックで位置を戻せます。その間と試験の合間は元のPIDゲインが使われ、スティックを離すと調整を再開します。CH7／CH8をLOWにすれば途中でも中止し、元のPIDへ戻せます。スティック中立が伝わらない場合があるため送信機のトリムは設定しないでください。6. 調整終了後は元のPIDゲインに戻ります。7. スイッチをLOWからHIGHに戻し、調整したゲインを試します。8. LOWでは元のゲインで飛行します。9. 調整結果を保存する場合はHIGHのまま着陸・ディスアームします。結果を採用しない場合はLOWに戻すと、ディスアームしても新しいゲインは保存されません。
+
 <span id="pixhawk-p52-f1-unit" data-translation-unit="pixhawk-p52-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p52-f1.jpeg" width={1009} height={652} figureId="pixhawk-p52-f1" alt={"PIXHAWK原典物理52頁の図1"} caption={"PIXHAWK原典物理52頁の図1"} />
+
 <span id="pixhawk-p53-body-before" data-translation-unit="pixhawk-p53-body-before"></span>
+
+AutoTune後にStabilize、AltHold、PosHoldの応答が過敏で、Loiter、RTL、Autoでは問題がない場合、RC_FEELを0.25に下げると入力が滑らかになります。またはAUTOTUNE_AGGRを0.05〜0.10の範囲で下げて再試行します。応答が鈍い場合は0.10まで上げて再試行します。PIXHAWKのパラメーターはMission Plannerで設定できます。
 
 <span id="pixhawk-p53-body-flight-warning" data-translation-unit="pixhawk-p53-body-flight-warning"></span>
 
@@ -531,13 +1137,15 @@ PIXHAWKのパラメーターを飛行中に変更しないでください。
 
 <span id="pixhawk-p53-body-after" data-translation-unit="pixhawk-p53-body-after"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+Full Parameter List／Treeのボタン：Load from fileは設定済みファイルの読み込み、Save to fileはPCへの保存、Write Paramsは変更をPIXHAWKへ書き込み、Refresh Paramsは最新値をMission Plannerに表示、Compare Paramsは現在値と以前の値の比較、Load PresavedはRadiolinkが用意した210〜250フレームのレース機向け設定の読み込みです。
 
 <span id="pixhawk-p53-f1-unit" data-translation-unit="pixhawk-p53-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p53-f1.jpeg" width={1024} height={642} figureId="pixhawk-p53-f1" alt={"PIXHAWK原典物理53頁の図1"} caption={"PIXHAWK原典物理53頁の図1"} />
+
 <span id="pixhawk-p54-body-reset" data-translation-unit="pixhawk-p54-body-reset"></span>
+
+Reset to defaultはパラメーターを初期値へ戻します。リセット後は再校正し、すべての値を設定し直します。Searchでは設定したいパラメーター名を入力します。
 
 <span id="pixhawk-p54-body-after" data-translation-unit="pixhawk-p54-body-after"></span>
 
@@ -546,9 +1154,7 @@ PIXHAWKのパラメーターを飛行中に変更しないでください。
 
 <span id="pixhawk-p54-f1-unit" data-translation-unit="pixhawk-p54-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p54-f1.jpeg" width={1022} height={424} figureId="pixhawk-p54-f1" alt={"PIXHAWK原典物理54頁の図1"} caption={"PIXHAWK原典物理54頁の図1"} />
 
 <span id="pixhawk-p55-body" data-translation-unit="pixhawk-p55-body"></span>
 
@@ -556,8 +1162,8 @@ PIXHAWKおよびAPMの詳細について、原典はArduPilotのミッション�
 
 <span id="pixhawk-p55-f1-unit" data-translation-unit="pixhawk-p55-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p55-f1.jpeg" width={1024} height={717} figureId="pixhawk-p55-f1" alt={"PIXHAWK原典物理55頁の図1"} caption={"PIXHAWK原典物理55頁の図1"} />
 
 <span id="pixhawk-p55-f2-unit" data-translation-unit="pixhawk-p55-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pixhawk/web-ja-v1/pixhawk-p55-f2.jpeg" width={783} height={441} figureId="pixhawk-p55-f2" alt={"PIXHAWK原典物理55頁の図2"} caption={"PIXHAWK原典物理55頁の図2"} />

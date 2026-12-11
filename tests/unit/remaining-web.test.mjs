@@ -71,7 +71,10 @@ test('Remaining manual candidates isolate held units and images and preserve sou
       assert.match(mdx.toString(), /^title: F405 V1\.1 日本語クイックガイド$/m);
     }
     if (
-      ['f121', 'f121-pro', 'ts100-m10n', 'vds200'].includes(manual.product_id)
+      ['f121', 'f121-pro', 'ts100-m10n', 'vds200'].includes(
+        manual.product_id,
+      ) &&
+      manual.projection !== 'FULL_SOURCE_DRAFT'
     ) {
       assert(manual.withheld_notice_count > 0);
       assert(manual.withheld_notice_count < manual.withheld_unit_ids.length);
@@ -95,7 +98,9 @@ test('Remaining manual candidates isolate held units and images and preserve sou
     if (manual.product_id === 'd16pro-200') {
       const text = mdx.toString();
       assert.equal(manual.unit_ids.length, 74);
-      assert.equal(manual.withheld_unit_ids.length, 58);
+      assert.deepEqual(manual.withheld_unit_ids, [
+        'd16pro-p2-battery-removal-ambiguous',
+      ]);
       assert.equal(manual.source_figures_total, 42);
       assert.match(
         text,

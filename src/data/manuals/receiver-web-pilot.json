@@ -15,7 +15,7 @@
       },
       "canonical_revision": "web-ja-v1.1",
       "canonical_sha256": "a1f53e70fe787ea801179cca21e872cf5648757cbacc33706f2fccbc7609559e",
-      "mdx_sha256": "ffb6cbba422b885376ee134298234cfd6d7c702249861d895a2c69864399c2d4",
+      "mdx_sha256": "fb986be0b3930b407134abdb36e0442e77a8bf8b1d9ba9720c581dd1f4ae0094",
       "translation_qa_sha256": "55eae8ce6a689b7e08c6744674fa99d80a2961e01714af21c6a56ea6e08bbefc",
       "unit_ids": [
         "r6f-w007",
@@ -34,13 +34,9 @@
         "r6f-w013",
         "r6f-w014"
       ],
-      "withheld_unit_ids": [
-        "r6f-w009"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 4,
-      "withheld_figure_ids": [
-        "r6f-p1-f3"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "r6f-p1-f1",
@@ -73,6 +69,21 @@
           "sha256": "98c3a99f2bcce5984de0aa90afcb671e612ad0cf7c1e5747b35f360e72bf77c7"
         },
         {
+          "figure_id": "r6f-p1-f3",
+          "source_page": 1,
+          "source_bbox": [
+            90.0,
+            390.91998291015625,
+            505.0,
+            646.469970703125
+          ],
+          "source_xref": 15,
+          "width": 674,
+          "height": 415,
+          "path": "assets/r6f-p1-f3.jpeg",
+          "sha256": "30ed4a071ce10e792995ab540b10061e51f1edcd4673566b4fbb01f1ea954bbb"
+        },
+        {
           "figure_id": "r6f-p2-f1",
           "source_page": 2,
           "source_bbox": [
@@ -94,7 +105,10 @@
       "knowledge": "DEFERRED",
       "translation_qa_status": "WEB_TRANSLATION_QA_PASSED_WITH_SOURCE_HOLDS",
       "web_qa_status": "QA_REQUIRED",
-      "withheld_notice_count": 0
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "fb986be0b3930b407134abdb36e0442e77a8bf8b1d9ba9720c581dd1f4ae0094"
     },
     {
       "product_id": "r6dsm",
@@ -519,7 +533,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "23cf33809432192fc548e77202ca23e5f559ffe03d10f2f5b713d38203a0fc29",
-      "mdx_sha256": "48179aa6ab9859af3f3558fb2e14db8e73bd19797902a847be665848272489b6",
+      "mdx_sha256": "cc584df0f42edbe8f324eeb7b00a302ae9676b1089393fcff0879143044f82c2",
       "translation_qa_sha256": "38cb60842e0443dad7f87b6702b2c02d160c9348c4658e02d20f593fbf6a83d5",
       "unit_ids": [
         "r8ef-w001",
@@ -554,15 +568,9 @@
         "r8ef-w030",
         "r8ef-w031"
       ],
-      "withheld_unit_ids": [
-        "r8ef-w004",
-        "r8ef-w013"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 10,
-      "withheld_figure_ids": [
-        "r8ef-p1-f2",
-        "r8ef-p2-f2"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "r8ef-p1-f1",
@@ -580,6 +588,21 @@
           "sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618"
         },
         {
+          "figure_id": "r8ef-p1-f2",
+          "source_page": 1,
+          "source_bbox": [
+            90.0,
+            175.99996948242188,
+            522.75,
+            427.2499694824219
+          ],
+          "source_xref": 38,
+          "width": 577,
+          "height": 335,
+          "path": "assets/r8ef-p1-f2.jpeg",
+          "sha256": "e1fa96e8aac082cdcbc11c2b2f7a43b49bd28256566603a2f107d23e819608c2"
+        },
+        {
           "figure_id": "r8ef-p2-f1",
           "source_page": 2,
           "source_bbox": [
@@ -593,6 +616,21 @@
           "height": 58,
           "path": "assets/r8ef-p2-f1.png",
           "sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618"
+        },
+        {
+          "figure_id": "r8ef-p2-f2",
+          "source_page": 2,
+          "source_bbox": [
+            90.0,
+            245.71998596191406,
+            505.29998779296875,
+            494.2699890136719
+          ],
+          "source_xref": 42,
+          "width": 700,
+          "height": 419,
+          "path": "assets/r8ef-p2-f2.jpeg",
+          "sha256": "ed9519bc023f087e1109f9d521433344492b227e193b24fa12767cc2c72ac578"
         },
         {
           "figure_id": "r8ef-p3-f1",
@@ -691,7 +729,10 @@
       "knowledge": "DEFERRED",
       "translation_qa_status": "PASS_WITH_SOURCE_HOLDS",
       "web_qa_status": "QA_REQUIRED",
-      "withheld_notice_count": 0
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "cc584df0f42edbe8f324eeb7b00a302ae9676b1089393fcff0879143044f82c2"
     }
   ]
 }

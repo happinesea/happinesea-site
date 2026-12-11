@@ -16,10 +16,15 @@ test('RC8P unresolved receiver, fail-safe and update operations remain withheld'
     assert.match(section(receiver, id), /:::caution\[原典確認待ち\]/);
     assert.doesNotMatch(section(receiver, id), /<Manual(?:Figure|Video)/);
   }
-  for (const id of ['2.5', '2.7', '2.11', '2.15']) {
+  for (const id of ['2.7', '2.11', '2.15']) {
     assert.match(section(settings, id), /:::caution\[原典確認待ち\]/);
     assert.doesNotMatch(section(settings, id), /<ManualFigure/);
   }
+  assert.match(section(settings, '2.5'), /スイッチの各位置で異なる音声/);
+  assert.match(section(settings, '2.5'), /主に機能のオン・オフ/);
+  assert.match(section(settings, '2.5'), /音声ファイルを送信機にコピー/);
+  assert.match(section(settings, '2.5'), /RC8P-P017-I02/);
+  assert.doesNotMatch(section(settings, '2.5'), /原典確認待ち|未確認/);
   assert.match(section(settings, '2.8'), /Sub IDは16組/);
   assert.match(section(settings, '2.8'), /RC8P-P018-I01/);
   assert.doesNotMatch(

@@ -71,9 +71,7 @@ RadioLink F450をお買い上げいただき、ありがとうございます。
 
 <span id="f450-p2-body-battery" data-translation-unit="f450-p2-body-battery"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+原典は続いて「プロペラが止まるまでバッテリーを取り外してください」と記載しています。
 
 <span id="f450-p2-body-continued" data-translation-unit="f450-p2-body-continued"></span>
 
@@ -89,11 +87,31 @@ RadioLink F450をお買い上げいただき、ありがとうございます。
 
 <span id="f450-p3-body-tail" data-translation-unit="f450-p3-body-tail"></span>
 
+14. 飛行を始めるときはスロットルをゆっくり上げます。高度維持モードではスロットルを中央より少し上に動かすと、機体はゆっくり離陸し、そのままスロットルを上げ続けると上昇します。一定の高さに達したら、スロットルを上げるのをやめるとホバリングします。ロール、ピッチ、ヨーで向きや進行方向を変えられます。
+15. 初回飛行には経験者の立ち会いを推奨します。
+
 ## 機体仕様
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+| 項目 | 原典の仕様 |
+|---|---|
+| 名称 | F450 |
+| フレーム | カーボンファイバーおよび樹脂 |
+| 重量 | 1.1 kg（38.8 oz、バッテリーを含む） |
+| 対角寸法 | 450 mm（17.72インチ） |
+| 最大ホバリング時間（無風） | 14〜15分 |
+| 最大上昇速度 | 2.6 m/s（高度維持または位置維持）、11 m/s（スタビライズ） |
+| 最大下降速度 | 2.8 m/s（高度維持） |
+| 最大水平速度（海面高度、無風） | 47 km/h（30°）、63 km/h（35°） |
+| 最大離陸標高 | 4,000 m（原典併記：2.11マイル） |
+| 最大傾斜角 | 30°／35° |
+| 飛行距離 | 3,400 m（AT10II／AT9S Pro）、2,000 m（T8S／T8FB）。最大距離は障害物と干渉のない開けた場所で測定 |
+| 海面からの最大運用高度 | 原典では飛行距離と同じ値とし、Mission PlannerのGeoFenceで距離と高度を設定できると記載 |
+| 耐風性能 | レベル4 |
+| 飛行モード | 既定はスタビライズ、高度維持、位置維持、RTL。Mission Plannerで自動、ガイド、ウェイポイント飛行など13種類を設定可能 |
+| 位置精度 | 最大50 cm |
+| フライトコントローラー | RadioLink CrossFlight／Mini Pix |
+| 衛星測位 | TS100（BD1＋GPS/L1＋Galileo/E1＋GLonass/G1）。4つの衛星測位システムの同時使用が可能 |
+| 動作温度 | −30〜85 °C |
 
 <span id="f450-p4-body" data-translation-unit="f450-p4-body"></span>
 
@@ -167,43 +185,96 @@ RadioLink F450をお買い上げいただき、ありがとうございます。
 
 ### 1.1 主な特長
 
+原典ではF450はRadioLink Mini Pixフライトコントローラーを搭載し、位置維持、自動飛行、ウェイポイントモード、RTLに対応すると説明しています。RadioLink GPSとの組み合わせでは、センチメートル単位の位置精度が得られると記載されています。Mini Pixのカルマンフィルターにより安定性を高め、初心者もスタビライズ、高度維持、位置維持の順に練習できます。
+
+フレームには、カメラ、PTZ機器、投下装置、超音波センサー、オプティカルフローモジュールなどを取り付けられます。
+
+GEMFANプロペラ、FLYCOLOR ESC、SZ-SPEEDモーター、RadioLink送信機などを採用し、効率的で力強い飛行を目指した構成です。
+
 ### 1.2 F450について
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="f450-p6-f1-unit" data-translation-unit="f450-p6-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p6-f1.jpeg" width={2046} height={2308} figureId="f450-p6-f1" alt={"F450の各部を示す原図"} caption={"F450の各部を示す原図"} />
 
 <span id="f450-p7-body" data-translation-unit="f450-p7-body"></span>
 
 ### 1.3 F450の準備
 
+ARFセットはアルミケース入りで、付属品は取り付け済み、送信機とフライトコントローラーのパラメーターも設定済みです。原典では、満充電のリチウムバッテリーを送信機と機体に接続すれば飛行準備が整うと記載しています。
+
+長期間使用しない場合は、付属工具でプロペラを外し、バッテリーの損傷を防いで寿命を延ばすため、1セルあたり3.8 Vの保管状態になるよう充放電することを強く推奨します。
+
 ### 1.4 送信機の準備
+
+F450には機体単体版とARF版があります。
+
+1. 機体単体版では、受領後に使用する送信機の取扱説明書に従って受信機を取り付け、機体と送信機をバインドしてください。
+2. ARF版には8チャンネルのT8FBを使う標準版と、10／12チャンネルのAT9S Proを使う上位版があります。
+
+送信機の使用前に、バッテリーが適切に充電されていることを必ず確認してください。原典では、T8FBは2S〜4Sのリチウムバッテリーまたは単3形電池4本、AT9S Pro／AT10IIは2S〜4Sのリチウムバッテリーまたは単3形電池8本で動作します。過放電を避けるため、接続後に低電圧警報を設定できます。
+
+T8FBの警報は既定で自動判定され、使用している2Sまたは3Sのバッテリーに応じ、電圧が低下すると警報を発します。AT9S Pro／AT10IIでは「MODE」を押して「BASIC MENU」を開き、「PARAMETER」を選択し、バッテリーに合わせて「TX-ALARM」を設定します。原典の例では、2Sを満充電すると4.2 V × 2 = 8.4 Vとなり、1セル3.7 Vに基づき、通常の低電圧警報は3.7 V × 2 = 7.4 Vに設定します。
 
 ## 第2章 機体のセットアップ
 
+F450はフライトコントローラー、送受信機、GPS、電源、映像伝送の各システムで構成されます。本章では機体の構成と各機能を説明します。
+
 ### 2.1 ARF版のセットアップ
+
+F450には機体単体版とARF版があります。ARFはAlmost Ready to Flyの略です。原典では飛行前に送信機と機体の電源を入れ、双方のロックを解除すると説明しています。
 
 #### 2.1.1 送信機の基本操作
 
+機体の動作は送信機で制御するため、基本操作を理解しておくことが重要です。操縦者が持つ送信機と機体に搭載した受信機を組み合わせて制御します。原典では現在市販の送信機は2.4 GHz帯（2,400〜2,483.5 MHz）を使用すると説明しています。
+
 <span id="f450-p8-body" data-translation-unit="f450-p8-body"></span>
+
+原典は基本4チャンネルを、CH1（エルロン／ロール）、CH2（エレベーター／ピッチ）、CH3（スロットル）、CH4（ラダー）と説明しています。
+
+これらのチャンネルは、送信機の2本のスティックで操作します。多くの送信機は、飛行モードの切り替えやPTZ機器、カメラの操作などにスイッチを使います。送信機から機体の受信機へ無線信号で指令を送ります。基本4チャンネル以外を補助チャンネルと呼びます。
+
+左スティックを上下に倒すと、スロットルで垂直に上昇・下降します。左右に倒すと、ラダーで時計回り・反時計回りに旋回します。右スティックを上下に倒すとピッチで前進・後退し、左右に倒すとロールで水平に左・右へ移動します。
+
+原図はT8FBの例です。原典ではAT9S Pro／AT10IIも同様に操作すると説明しています。図の左スティックには上昇、下降、反時計回り、時計回り、右スティックには前進、後退、左、右を示します。
 
 <span id="f450-p8-f1-unit" data-translation-unit="f450-p8-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p8-f1.jpeg" width={4765} height={2421} figureId="f450-p8-f1" alt={"物理8頁の送信機・機体操作図1"} caption={"物理8頁の送信機・機体操作図1"} />
+
 <span id="f450-p8-f2-unit" data-translation-unit="f450-p8-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p8-f2.jpeg" width={757} height={378} figureId="f450-p8-f2" alt={"物理8頁の送信機・機体操作図2"} caption={"物理8頁の送信機・機体操作図2"} />
 
 <span id="f450-p8-f3-unit" data-translation-unit="f450-p8-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p8-f3.jpeg" width={91} height={69} figureId="f450-p8-f3" alt={"物理8頁の送信機・機体操作図3"} caption={"物理8頁の送信機・機体操作図3"} />
+
 <span id="f450-p8-f4-unit" data-translation-unit="f450-p8-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p8-f4.jpeg" width={91} height={69} figureId="f450-p8-f4" alt={"物理8頁の送信機・機体操作図4"} caption={"物理8頁の送信機・機体操作図4"} />
 
 <span id="f450-p8-f5-unit" data-translation-unit="f450-p8-f5-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p8-f5.jpeg" width={91} height={69} figureId="f450-p8-f5" alt={"物理8頁の送信機・機体操作図5"} caption={"物理8頁の送信機・機体操作図5"} />
+
 <span id="f450-p8-f6-unit" data-translation-unit="f450-p8-f6-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p8-f6.jpeg" width={91} height={69} figureId="f450-p8-f6" alt={"物理8頁の送信機・機体操作図6"} caption={"物理8頁の送信機・機体操作図6"} />
 
 <span id="f450-p9-body" data-translation-unit="f450-p9-body"></span>
 
+詳しい操作はT8FB（https://www.radiolink.com.cn/t8fb_bt_manual）およびAT9S Pro（https://www.radiolink.com.cn/at9spro_manual）の取扱説明書を参照してください。
+
 #### 2.1.2 アーム
+
+##### 2.1.2.1 F450のアーム
+
+送信機と機体の電源を入れ、スロットルスティックが最下位置にあることを確認します。安全ボタン（赤）を、LEDが点滅から連続点灯に変わるまで押します。
+
+##### 2.1.2.2 送信機のアーム
+
+F450の安全ボタンが連続点灯したら、
 
 <span id="f450-p9-body-warning" data-translation-unit="f450-p9-body-warning"></span>
 
@@ -213,29 +284,74 @@ RadioLink F450をお買い上げいただき、ありがとうございます。
 
 <span id="f450-p9-body-tail" data-translation-unit="f450-p9-body-tail"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+原典ではスタビライズモードと高度維持モードでのみアームできます。
+
+以下はT8FBの例です。原典ではAT9S Pro／AT10IIも同じ方法でアーム・ディスアームできると説明しています。
+
+- **左スロットルでアーム**：左スティック（スロットル）を右下に倒して2秒間保持すると機体から電子音が鳴り、フライトコントローラーのLEDが青色に点滅します。スタビライズモードでスロットルを少し上げます。高度維持モードでは中央より上に倒します。モーターとプロペラが回り始めるとアーム完了です。
+- **左スロットルでディスアーム**：スロットルを左下に倒して2秒間保持すると、モーターが停止します。
+
+注意：高度維持モードでアームした場合、スロットルスティックを中央より上に倒すと離陸します。一定の高さに達したら中央に戻すと、その高さを維持します。
 
 <span id="f450-p9-f1-unit" data-translation-unit="f450-p9-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p9-f1.jpeg" width={3804} height={2421} figureId="f450-p9-f1" alt={"物理9頁の送信機・機体操作図1"} caption={"物理9頁の送信機・機体操作図1"} />
+
 <span id="f450-p10-body" data-translation-unit="f450-p10-body"></span>
+
+図：左スロットルでのアーム、左スロットルでのディスアーム。
+
+- **右スロットルでアーム**：右スティック（スロットル）を最下位置にしたまま、左スティックを右下に倒して2秒間保持します。機体から電子音が鳴り、フライトコントローラーのLEDが青色に点滅します。スタビライズモードではスロットルを少し上げます。高度維持モードでは中央より上に倒します。モーターとプロペラが回り始めるとアーム完了です。
+- **右スロットルでディスアーム**：右スティック（スロットル）を最下位置にし、左スティック（ラダー）を左下に倒して2秒間保持すると、モーターが停止します。
+
+図：右スロットルでのアーム、右スロットルでのディスアーム。
+
+注意：着陸時はディスアームしやすいスタビライズモードに切り替えることを原典は推奨しています。スロットルを約5秒間最下位置にしてプロペラが止まるのを待ち、上記の手順で送信機をディスアームします。急いでディスアームすると、機体が上下を繰り返したり転倒したりするおそれがあります。ディスアーム後は機体の安全ボタンを長押しし、赤色LEDが点滅することを確認します。
 
 <span id="f450-p10-f1-unit" data-translation-unit="f450-p10-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p10-f1.jpeg" width={599} height={600} figureId="f450-p10-f1" alt={"物理10頁の送信機・機体操作図1"} caption={"物理10頁の送信機・機体操作図1"} />
+
 <span id="f450-p10-f2-unit" data-translation-unit="f450-p10-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p10-f2.jpeg" width={626} height={594} figureId="f450-p10-f2" alt={"物理10頁の送信機・機体操作図2"} caption={"物理10頁の送信機・機体操作図2"} />
 
 <span id="f450-p10-f3-unit" data-translation-unit="f450-p10-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p10-f3.jpeg" width={648} height={534} figureId="f450-p10-f3" alt={"物理10頁の送信機・機体操作図3"} caption={"物理10頁の送信機・機体操作図3"} />
+
 <span id="f450-p10-f4-unit" data-translation-unit="f450-p10-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p10-f4.jpeg" width={637} height={536} figureId="f450-p10-f4" alt={"物理10頁の送信機・機体操作図4"} caption={"物理10頁の送信機・機体操作図4"} />
 
 <span id="f450-p11-body" data-translation-unit="f450-p11-body"></span>
 
 #### 2.1.3 飛行モードの概要
 
+F450の既定の飛行モードはスタビライズ、高度維持、位置維持、RTLの4種類です。2.1.1で説明した補助チャンネルの用途の一つが飛行モードの切り替えです。
+
+- T8FB：右側の3位置スイッチSWBは、既定で上がスタビライズ、中央が高度維持、下が位置維持です。SWAを上から下に倒すとRTLになります。
+- AT9S Pro：右側の3位置スイッチSWCは、既定で上がスタビライズ、中央が高度維持、下が位置維持です。SWDを上から下に倒すとRTLになります。
+
+##### 2.1.3.1 スタビライズモード
+
+1. ロールとピッチで機体の傾きを制御します。スティックを離すと機体は自動で水平に戻ります。風がある場合は、位置を保つためロールとピッチを継続して補正します。
+2. ラダースティックで旋回速度を制御します。ラダーを離すと機首方向を維持します。
+3. スロットルでモーターの平均回転速度を制御し、高さを保つには継続して調整します。傾きによる高度変化を補うようスロットル入力も自動で調整され、機体の傾きが大きいときは入力が増えます。
+
+##### 2.1.3.2 高度維持モード
+
+フライトコントローラーがスロットルを自動調整して高さを維持します。ロール、ピッチ、ラダーによる傾きと方向の操作はスタビライズモードと同様です。
+
+上昇させた後にスロットルを中央に戻すと一定の高さを維持します。操縦者はロールとピッチで前後左右に移動させればよいため、スタビライズモードより初心者が練習しやすいと原典は説明しています。
+
 <span id="f450-p11-f1-unit" data-translation-unit="f450-p11-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p11-f1.jpeg" width={800} height={500} figureId="f450-p11-f1" alt={"物理11頁の送信機・機体操作図1"} caption={"物理11頁の送信機・機体操作図1"} />
+
 <span id="f450-p11-f2-unit" data-translation-unit="f450-p11-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p11-f2.jpeg" width={700} height={500} figureId="f450-p11-f2" alt={"物理11頁の送信機・機体操作図2"} caption={"物理11頁の送信機・機体操作図2"} />
 
 <span id="f450-p12-body-warning" data-translation-unit="f450-p12-body-warning"></span>
 
@@ -245,37 +361,104 @@ RadioLink F450をお買い上げいただき、ありがとうございます。
 
 <span id="f450-p12-body-tail" data-translation-unit="f450-p12-body-tail"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+原典には、超音波モジュールを取り付けて距離を測る場合の飛行高度として20フィート未満、超音波センサーがより正確に測れる高さとして26フィート未満と記載されています。
+
+**高度維持モードでのスティック操作**　スロットルで機体の上昇・下降速度を調整します。中央付近（40〜60%）では高さを維持します。この範囲を外れると、スロットル位置に応じて上昇または下降します。原典記載の最大値は2.5 m/sです。
+
+**離陸**　高度維持モードでは、スロットルを中央より上に倒すと離陸します。必要な高さに達したらスロットルを中央に戻すと、その高度を維持します。
+
+**着陸**　スロットルをゆっくり最下位置にして着陸させます。着陸してもモーターは直ちには停止しません。スロットルを外側の下端に倒してすぐにディスアームすると、機体が転倒するおそれがあります。原典は、機体が着陸を検知してモーターが完全に停止するまで、さらに10秒待ってからロックすることを推奨しています。
+
+##### 2.1.3.3 位置維持モード
+
+機体は自動で現在の位置、向き、高度を保持します。ロールとピッチで前後左右に移動する操作は他のモードと同様です。性能にはGPS、衛星の捕捉、電磁干渉と振動の少なさが関係します。
+
+位置維持モードまたはRTLモードでは、機体の電源投入後に約1分、GPSの捕捉衛星が14基以上になるまで待つと動作が改善すると原典は説明しています。捕捉状況は天候や地形によって変わります。原典によると、位置維持モードで衛星が9基未満、または測位精度の値が1.2 mを超える場合はアームできません。
+
+##### 2.1.3.4 RTLモード
+
+機体は初めに離陸した地点へ帰還します。原典では、既定でまず少なくとも15 mまで上昇し、開始時に15 mより高い場合は15 mまで下降してから帰還すると記載されています。15 mより高い障害物の周辺で飛行する場合は、Mission PlannerでRTL高度を設定するよう案内しています。詳細はRadioLink Mini Pix取扱説明書（https://www.radiolink.com.cn/minipix_manual）を参照してください。
 
 <span id="f450-p13-body" data-translation-unit="f450-p13-body"></span>
 
+RTLはGPSを使用するため、切り替える前に測位が必要です。機体は離陸した位置「HOME」へ帰還します。HOMEはGPSが測位した実際の離陸位置とし、障害物がなく、人混みから離れた場所を選んでください。
+
 #### 2.1.4 RTLの有効化
+
+原典によると、操縦者がT8FBのSWAまたはAT9S ProのSWDで手動設定するほか、信号喪失時と低電圧時に自動でRTLに入ります。
+
+F450には3Sリチウムバッテリーが付属し、既定では電圧が10.8 Vを下回るとRTLが有効になります。原典には、用途や飛行計画に応じてこの値を変更できると記載されています。
+
+飛行中に10.8 Vを下回ると機体は所定の高さ（既定15 m）まで上昇し、離陸地点に着陸します。この間はスティックを操作しても機体は応答しないと説明されています。着陸後の操作には、原典で「アームし、バッテリーを外して充電する」と記載されています。RTL中に操縦が必要な場合は、一度別の飛行モードに切り替え、元のモードに戻してRTLを終了すると説明しています。
 
 ### 2.2 機体単体版のセットアップ
 
+ARF版では送信機と機体の設定値が設定済みです。機体単体版に送信機は付属しないため、送信機の設定が別途必要です。機体単体版ではMission Plannerをインストールし、送信機と受信機をバインドして設定し、ESCを校正し、プロペラを取り付けます。
+
+注意：他社製の送信機・受信機も使用可能と記載されています。受信機がSBUSまたはPPMに対応することを確認してください。
+
 <span id="f450-p13-f1-unit" data-translation-unit="f450-p13-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p13-f1.jpeg" width={800} height={600} figureId="f450-p13-f1" alt={"原典物理13頁の図1"} caption={"原典物理13頁の図1"} />
 
 <span id="f450-p14-body" data-translation-unit="f450-p14-body"></span>
 
 #### 2.2.1 送信機とF450のバインディング
 
+送信機には固有のIDがあります。使用前に機体の受信機と送信機をバインドします。IDは受信機に保存されるので、再度バインドする必要はありません。機体単体版で送信機と受信機がバインド済みの場合は、受信機をMini Pixフライトコントローラーに接続します。バインディングをしなければ離陸できません。
+
+原典はAT9S Pro／AT10IIにR12DSE／R12DSM／R6DSM、T8FB／T8S／T16D／T12DにR8FMが対応すると記載しています。
+
+1. 送信機と受信機を1 m以内に置きます。
+2. 送信機と受信機の電源を入れます。受信機は最も近い送信機にバインドすると記載されています。
+3. 受信機側面のID SETを1秒より長く押します。LEDの点滅はバインディングの開始を示します。
+4. LEDの点滅が止まると完了です。失敗した場合は手順を繰り返します。
+
+完了後は受信機がSBUS／PPMを出力していることを確認します。一般にはSBUS信号を使用します。原典はRadioLink受信機のLEDが青／紫であると記載しており、説明は次頁に続きます。
+
 <span id="f450-p14-f1-unit" data-translation-unit="f450-p14-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p14-f1.jpeg" width={1435} height={551} figureId="f450-p14-f1" alt={"原典物理14頁の図1"} caption={"原典物理14頁の図1"} />
 
 <span id="f450-p14-f2-unit" data-translation-unit="f450-p14-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p14-f2.jpeg" width={1438} height={649} figureId="f450-p14-f2" alt={"原典物理14頁の図2"} caption={"原典物理14頁の図2"} />
+
 <span id="f450-p15-body" data-translation-unit="f450-p15-body"></span>
+
+前頁からの続き：青または紫のLEDはSBUS、赤はPWM出力を示すと原典に記載されています。バインドボタンを1秒以内に2回短く押すと受信機の出力信号が切り替わります。詳細は受信機の取扱説明書を参照してください。
 
 #### 2.2.2 Mission Plannerのインストール
 
+原典ではMicrosoft .NET Frameworkが必要と説明しています。原典の参照先は https://www.microsoft.com/net/download/thank-you/net462 です。Mini Pix用Mission Plannerのダウンロード先は https://www.radiolink.com.cn/minipix_firmware です。パラメーターを設定する前にMission Plannerをインストールします。手順は https://www.youtube.com/watch?v=twW9CaRlj-U の13:00以降を参照してください。
+
 #### 2.2.3 送信機の設定
+
+F450のフライトコントローラーは出荷前に必要な設定が済んでいます。機体単体版では、送信機のスティックの校正、飛行モード、フェイルセーフを設定します。
+
+##### 2.2.3.1 送信機の校正
+
+Mission Plannerでスティックを校正する前に、送信機のモデルタイプがマルチローターで、方向がリバースになっていることを確認します。以下はAT9S Proの例で、T8FBではスティックで直接校正できます。他社製送信機は該当の取扱説明書を参照してください。
+
+1. 「MODE」を1秒より長く押し、「BASIC MENU」で「MODEL TYPE」を選択します。ダイヤルで「MULTIROTORS」を選び、「PUSH」で保存し、「END」で終了します。
+2. AT9S ProのスロットルはREVに設定します。原典ではT8FBとAT10IIは既定でREVです。「MODE」を1秒押し、「BASIC MENU」で「STEERING REVERSE」を開き、「3: THROTTLE」を選択します。「PUSH」を押し、ダイヤルで「REV」を選んで「PUSH」で確定し、「END」で終了します。
+3. 送信機と受信機がバインド済みであることを確認し、Mini PixをUSBケーブルでパソコンに接続します。原典記載の通信速度はUSB接続が115200、データ伝送による接続が57600です。
+4. 送信機の電源を入れます。長時間操作せず待機状態になった場合は「PUSH」でロックを解除します。
+5. Mission Plannerを開き、通信速度とポートを選択して接続し、「INITIAL SETUP」→「MANDATORY HARDWARE」→「RADIO CALIBRATION」→「CALIBRATE RADIO」を選択します。
 
 <span id="f450-p15-f1-unit" data-translation-unit="f450-p15-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p15-f1.jpeg" width={607} height={455} figureId="f450-p15-f1" alt={"原典物理15頁の設定図1"} caption={"原典物理15頁の設定図1"} />
+
 <span id="f450-p15-f2-unit" data-translation-unit="f450-p15-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p15-f2.jpeg" width={609} height={457} figureId="f450-p15-f2" alt={"原典物理15頁の設定図2"} caption={"原典物理15頁の設定図2"} />
+
 <span id="f450-p16-body" data-translation-unit="f450-p16-body"></span>
+
+注意：接続ポートはパソコンによって異なります。適切なポートを選んでください。複数のポートを使用していて接続に失敗する場合は、ほかの接続を解除してください。
+
+「Calibrate Radio」を選ぶと図の安全確認が表示されます。「OK」を選ぶ前に内容を再確認してください。
 
 <span id="f450-p16-body-warning" data-translation-unit="f450-p16-body-warning"></span>
 
@@ -285,49 +468,138 @@ RadioLink F450をお買い上げいただき、ありがとうございます。
 
 <span id="f450-p16-body-tail" data-translation-unit="f450-p16-body-tail"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+「OK」を選んだ後、緑色のバーが限界位置（赤線）に達するまで、送信機のすべてのスティックとスイッチを可動範囲の端まで動かします。図のように左右のスティック（CH1〜CH4）を上下左右の端まで動かして校正します。原典では、AT9S Pro／AT10IIも図のT8FBと同様に校正できると説明しています。
 
 <span id="f450-p16-f1-unit" data-translation-unit="f450-p16-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p16-f1.jpeg" width={1595} height={548} figureId="f450-p16-f1" alt={"原典物理16頁の設定図1"} caption={"原典物理16頁の設定図1"} />
+
 <span id="f450-p16-f2-unit" data-translation-unit="f450-p16-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p16-f2.jpeg" width={523} height={144} figureId="f450-p16-f2" alt={"原典物理16頁の設定図2"} caption={"原典物理16頁の設定図2"} />
 
 <span id="f450-p16-f3-unit" data-translation-unit="f450-p16-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p16-f3.jpeg" width={442} height={144} figureId="f450-p16-f3" alt={"原典物理16頁の設定図3"} caption={"原典物理16頁の設定図3"} />
+
 <span id="f450-p17-body" data-translation-unit="f450-p17-body"></span>
+
+スティックを動かしても緑色のバーが動かない場合は、受信機が正しく接続されているか確認してください。原典は各チャンネルの低い位置と高い位置の対応を次のように示します。
+
+| チャンネル | 低い位置 | 高い位置 |
+|---|---|---|
+| CH1 | 左ロール | 右ロール |
+| CH2 | ピッチ上 | ピッチ下 |
+| CH3 | 減速（下） | 加速（上） |
+| CH4 | 反時計回りのヨー | 時計回りのヨー |
+
+各バーを限界位置（赤線）まで動かした後、右下の緑色のボタンを選び、送信機の校正を完了します。
+
+##### 2.2.3.2 飛行モードの設定
+
+**送信機側の設定**
+
+以下はRadioLink送信機（T8FB／AT9S Pro／AT10II）とMission Plannerを使った設定です。他社製送信機ではCH5を飛行モードに使い、受信機はSBUS出力とするよう原典は案内しています。
+
+Mini Pixには複数の飛行モードがあります。F450の工場設定はスタビライズ、高度維持、位置維持、RTLです。ほかのモードが不要なら、フライトコントローラーと対応するよう送信機を設定します。
 
 <span id="f450-p17-f1-unit" data-translation-unit="f450-p17-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p17-f1.jpeg" width={700} height={265} figureId="f450-p17-f1" alt={"原典物理17頁の設定図1"} caption={"原典物理17頁の設定図1"} />
+
 <span id="f450-p17-f2-unit" data-translation-unit="f450-p17-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p17-f2.jpeg" width={1597} height={550} figureId="f450-p17-f2" alt={"原典物理17頁の設定図2"} caption={"原典物理17頁の設定図2"} />
 
 <span id="f450-p18-body" data-translation-unit="f450-p18-body"></span>
 
+原典ではT8FBの既定設定はMini Pixと一致します。F450と一緒に購入したT8FBの場合は、飛行モードが設定済みのためこの項を省略でき、スティックとESCを校正します。
+
+以下はAT9S Proの例です。原典ではAT10IIも同様に設定できます。
+
+1. 送信機と機体側の受信機のバインディング後、Mission Plannerで「INITIAL SETUP」→「MANDATORY HARDWARE」→「FLIGHT MODES」を選択します。送信機の電源を入れ、「MODE」を長押しして「BASIC MENU」、短押しして「ADVANCED MENU」を開き、「PUSH」で「ATTITUDE」に入ります。
+
+既定のチャンネルはCH5です。3位置スイッチにSWC、2位置スイッチにSWAまたはSWDを設定し、操縦者の使い方に応じて調整できます。「SWT」が「ON」のとき、対応する「POSI」（例：UP-UP）のPWM値（「RATE」列）を変更できます。SWCとSWA／SWDの位置を切り替えて別の「POSI」を選びます。
+
+図中の「ATTITUDE」例では「CH: CH5」「SW3: SwC」「SW2: SwD」が表示され、モードの表示は「STABL.」「PHOLD」「LOITER」「ARCO」「AUTO」「HOVER」です。原典の表示名を保持しています。
+
 <span id="f450-p18-f1-unit" data-translation-unit="f450-p18-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p18-f1.jpeg" width={800} height={500} figureId="f450-p18-f1" alt={"原典物理18頁の設定図1"} caption={"原典物理18頁の設定図1"} />
 
 <span id="f450-p18-f2-unit" data-translation-unit="f450-p18-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p18-f2.jpeg" width={700} height={500} figureId="f450-p18-f2" alt={"原典物理18頁の設定図2"} caption={"原典物理18頁の設定図2"} />
+
 <span id="f450-p18-f3-unit" data-translation-unit="f450-p18-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p18-f3.jpeg" width={647} height={481} figureId="f450-p18-f3" alt={"原典物理18頁の設定図3"} caption={"原典物理18頁の設定図3"} />
 
 <span id="f450-p19-body" data-translation-unit="f450-p19-body"></span>
 
+2. Mission Plannerで飛行モード1がスタビライズの場合、送信機の「ATTITUDE」の最初のモードもスタビライズに合わせます。
+
+   1. 最初のモードの「POSI」が「UP-UP」か確認します。異なる場合は「SWT」がオンになるようにスイッチを操作し、所定の位置に合わせます。
+   2. ダイヤルで送信機の液晶画面のパーセント値を選び、「PUSH」を押し、ダイヤルで変更します。
+   3. Mission Plannerで対応する飛行モードのPWM値を確認します。
+
+送信機側のPWMを調整すると、Mission Planner側の値も変わります。各モードにはPWM範囲があり、値が範囲内に入ると選択中のモードが濃い緑で表示されます。送信機のダイヤルで「RATE」を変更して対応範囲に収めます。原典は「飛行モード2／3／4／5／5も同様」と記載しています。モード4〜6の設定には2位置スイッチを使用し、設定する位置に切り替えて手順3と同様に設定します。
+
+##### 2.2.3.3 フェイルセーフの設定
+
+Mini PixのフェイルセーフはMission Plannerのメニューで設定します。メニューを開くと、安全のためプロペラを取り付けないよう求める警告が表示されます。
+
 <span id="f450-p19-f1-unit" data-translation-unit="f450-p19-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p19-f1.jpeg" width={1596} height={608} figureId="f450-p19-f1" alt={"原典物理19頁の図1"} caption={"原典物理19頁の図1"} />
 
 <span id="f450-p19-f2-unit" data-translation-unit="f450-p19-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p19-f2.jpeg" width={1593} height={542} figureId="f450-p19-f2" alt={"原典物理19頁の図2"} caption={"原典物理19頁の図2"} />
+
 <span id="f450-p20-body" data-translation-unit="f450-p20-body"></span>
+
+「OK」を選んで設定します。
+
+Mini Pixのフェイルセーフは、スロットルのPWM値やバッテリー電圧などを使って設定します。PWM値や電圧が設定値を下回るなど、条件を満たすとフェイルセーフが作動し、離陸位置への帰還（RTL）、飛行継続、着陸など、設定した動作を実行します。機体の安全のため、原典では通常RTLを設定すると説明しています。
+
+**バッテリーのフェイルセーフ**
+
+機体の消費電力、バッテリー容量、飛行距離などに応じ、設定電圧を下回ったときに帰還するよう設定できます。原典では長距離飛行時の設定を1セルあたり3.7 Vとし、セル数を掛けて算出します。例では3Sで3.7 V × 3 = 11.1 Vです。11.1 Vを下回るとフェイルセーフが作動し、機体が自動で離陸位置へ帰還すると説明しています。
+
+低電圧でRTLを作動させるには、Mission Plannerでバッテリー検出を設定します。有効化の例は「Monitor: 4 Battery and voltage」「Sensor: 0 Other」「APM version: 4 The Cube or Pixhawk」です。
 
 <span id="f450-p20-f1-unit" data-translation-unit="f450-p20-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p20-f1.jpeg" width={1596} height={574} figureId="f450-p20-f1" alt={"原典物理20頁の図1"} caption={"原典物理20頁の図1"} />
+
 <span id="f450-p20-f2-unit" data-translation-unit="f450-p20-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p20-f2.jpeg" width={1597} height={556} figureId="f450-p20-f2" alt={"原典物理20頁の図2"} caption={"原典物理20頁の図2"} />
 
 <span id="f450-p21-body" data-translation-unit="f450-p21-body"></span>
 
+バッテリー検出を無効にするには「Monitor: 0 disable」を選びます。
+
+有効化後に値が表示されない場合は、フライトコントローラーをパソコンから外し、電源を入れ直してから画面を開き、実測電圧を入力します。「2. Battery Voltage (Calced)」の表示が入力値と一致して安定すれば設定完了です。異なる場合は画面を開き直して実測電圧を入力します。
+
+注意：設定に失敗すると機体をアームできない場合や、アーム後もブザーが鳴り続ける場合があります。設定をやり直してください。フェイルセーフが作動し続ける場合は低電圧保護が有効になり、電圧の検出値が不正確な可能性があります。実測電圧を入力してください。
+
+**スロットルのフェイルセーフ**
+
+送信機側：スロットルトリムを−120にし、「MODE」長押しで「BASIC MENU」を開きます。ダイヤルで「F/S (FAILSAFE)」を選んで押し、「CH3: THRO」を選びます。スロットルスティックを最下位置にし、「PUSH」を長押しして3%を設定します。「END」でメイン画面に戻り、スロットルトリムを0に戻します。原図のチャンネル表示はAILE、ELEV、THRO、RUDD、ATTI、AUX1、AUX2、AUX3です。
+
+Mission Planner側：送信機側設定後、送信機の電源を切り、「FAILSAFE」画面でCH3のPWM値が975未満になっているか確認します。未満であれば設定成功です。それ以外は手順を繰り返します。「RADIO」欄の有効時の動作を「always RTL」、しきい値「FS PWM」を975に設定します。
+
 <span id="f450-p21-f1-unit" data-translation-unit="f450-p21-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p21-f1.jpeg" width={588} height={448} figureId="f450-p21-f1" alt={"原典物理21頁の図1"} caption={"原典物理21頁の図1"} />
 
 <span id="f450-p22-body" data-translation-unit="f450-p22-body"></span>
 
 #### 2.2.4 ESCの校正（初回飛行）
+
+校正方法はESCのメーカーによって異なるため、ESCの取扱説明書を参照してください。
 
 <span id="f450-p22-body-warning" data-translation-unit="f450-p22-body-warning"></span>
 
@@ -337,13 +609,22 @@ RadioLink F450をお買い上げいただき、ありがとうございます。
 
 <span id="f450-p22-body-tail" data-translation-unit="f450-p22-body-tail"></span>
 
+1. 機体が正しく接続され、送信機の校正が完了し、アームできることを確認します。
+2. スロットルスティックを最上位置にして機体に電源を入れます。フライトコントローラーのLEDが赤・青・黄で点滅したら電源を切ります。点滅は次回起動時にESC校正モードへ入る準備ができたことを示します。
+3. 機体の電源を入れ直し、LEDの点滅を確認します（約30秒）。安全ボタンを長押しして電子音を待ちます。通常の電子音の回数はセル数（3Sは3回、4Sは4回）を、追加の2回は最大スロットルが記録されたことを示します。
+4. スロットルスティックを最下位置にします。最小スロットルが記録されると別の電子音が鳴り、校正が完了します。
+5. スロットルを少し上げ、原典の表現では「ESCが回転する」ことを確認します。確認できなければ再校正します。
+6. スロットルを最小に保ち、バッテリーを外してESC校正モードを終了します。
+
+パラメーター設定を終えたら、プロペラを取り付けて機体をアームできます。アーム手順は2.1.2を参照してください。
+
 #### 2.2.5 プロペラの取り付け
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+F450の機体単体版では梱包のためプロペラが取り付けられていません。設定とESC校正を終え、電源投入後にアームできることを確認してから取り付けます。正転・逆転用を正しく取り付けないと離陸できない場合があります。原図はカメラ側を前方とし、モーター1・2のプロペラを反時計回り、3・4を時計回りと示しています。
 
 <span id="f450-p22-f1-unit" data-translation-unit="f450-p22-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p22-f1.jpeg" width={1024} height={489} figureId="f450-p22-f1" alt={"原典物理22頁の図1"} caption={"原典物理22頁の図1"} />
 
 <span id="f450-p23-body-warning" data-translation-unit="f450-p23-body-warning"></span>
 
@@ -353,13 +634,20 @@ RadioLink F450をお買い上げいただき、ありがとうございます。
 
 <span id="f450-p23-body-tail" data-translation-unit="f450-p23-body-tail"></span>
 
+F450には出荷時にRadioLink MINI GPS TS100が装備されています。位置維持やRTLを使う場合は開けた場所に移動し、衛星を捕捉するまで待ちます。緑色LEDの点滅が衛星捕捉を示します。初回は約1分半〜2分待つことを推奨しています。曇天時はさらに時間がかかる場合があります。原典では18基以上を捕捉すると位置維持とRTLの精度を確保できるとしています。
+
 #### 2.2.6 飛行時の注意
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+- アーム完了後は安全のため機体から距離を取ってください。
+- 屋外の開けた場所で飛行させてください。
+- 飛行を始めるときはスロットルをゆっくり上げます。高度維持モードでは中央より少し上に動かすと離陸し、上げ続けると上昇します。一定の高さに達してスロットルを上げるのをやめるとホバリングします。方向はロール、ピッチ、ヨーで変えられます。
+- けがを防ぐため、プロペラの回転中は機体に近づかないでください。
+- ディスアームを確認するまで、電源を切るために機体に近づかないでください。
+- 初めて飛行させるときは、経験者の立ち会いを推奨します。
 
 <span id="f450-p23-f1-unit" data-translation-unit="f450-p23-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p23-f1.jpeg" width={3804} height={2421} figureId="f450-p23-f1" alt={"原典物理23頁の図1"} caption={"原典物理23頁の図1"} />
 
 <span id="f450-p24-body" data-translation-unit="f450-p24-body"></span>
 
@@ -367,10 +655,60 @@ RadioLink F450をお買い上げいただき、ありがとうございます。
 
 ### 3.1 目視飛行
 
+最初は目視で前進・後退・左右移動・ホバリングなどの基本動作を練習することを推奨します。原典は、初心者がスタビライズモードで機体を一定位置に保つ練習をした後、水平の8の字飛行を練習する例を示しています。
+
 ### 3.2 FPV飛行
+
+FPVはゴーグルや画面を使って機体からの一人称視点で操縦する方法です。原典では映像から旋回や前進のタイミングを判断しやすいと説明しています。
 
 #### 3.2.1 FPVゴーグル
 
+F450にはLONGSITE製FPVゴーグルを装備できます。
+
+1. キー1：短押しでメニュー、3秒を超える長押しで電源を入／切します。
+2. キー2：短押しで最も強いチャンネルを自動検索します。
+3. キー3：短押しでバンドをA→B→E→F→Rの順に切り替えます。
+4. キー4：短押しでチャンネルを1〜8の順に切り替えます。
+5. アイリング：目の周囲を保護し、装着感を高めます。
+6. Micro USB充電端子：DC 5 V専用です。
+7. アンテナ端子A：RP-SMAオスです。
+8. 充電表示灯：充電中は赤く点灯し、満充電になると消灯します。
+
 <span id="f450-p24-f1-unit" data-translation-unit="f450-p24-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f450/web-ja-v1/f450-p24-f1.jpeg" width={1268} height={896} figureId="f450-p24-f1" alt={"原典物理24頁の図1"} caption={"原典物理24頁の図1"} />
+
 <span id="f450-p25-body" data-translation-unit="f450-p25-body"></span>
+
+9. アンテナ端子B：RP-SMAオスです。
+10. AV端子：RF受信モードではAV信号を出力し、AVモードでは映像信号を入力できます。
+11. ヘッドバンド：長さを調整できます。
+
+**メニュー操作**
+
+通常モードではキー1でメニューを開きます。メニューではキー1で項目を選び、キー2で通常モードに戻り、キー3で値を減らし、キー4で値を増やします。
+
+| LONGSITE FPVゴーグル | 仕様 |
+|---|---|
+| 名称 | Mini FPV Goggles |
+| 液晶画面 | 3.0インチ、480 × 320、16:9 |
+| 視野方向 | 6時方向 |
+| 輝度 | 350 cd/m²、高輝度LEDバックライト |
+| 映像遅延 | 20 ms未満 |
+| レンズ | 4倍フレネルレンズ、透過率92%、光の歪みなし |
+| アンテナ | RP-SMAオス2本 |
+| 言語 | 英語、中国語 |
+| 電源アダプター | DC 5 V／1 A（USB） |
+| バッテリー | 3.7 V／1,200 mAh。満充電で約2.5時間動作 |
+
+**LONGSITE FPVゴーグルの周波数表（MHz）**
+
+| バンド | CH1 | CH2 | CH3 | CH4 | CH5 | CH6 | CH7 | CH8 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| A | 5865 | 5845 | 5825 | 5805 | 5785 | 5765 | 5745 | 5725 |
+| B | 5733 | 5752 | 5771 | 5790 | 5809 | 5828 | 5847 | 5866 |
+| E | 5705 | 5685 | 5665 | 5645 | 5885 | 5905 | 5925 | 5945 |
+| F | 5740 | 5760 | 5780 | 5800 | 5820 | 5840 | 5860 | 5880 |
+| R | 5658 | 5695 | 5732 | 5769 | 5806 | 5843 | 5880 | 5917 |
+
+RadioLink製品をお選びいただき、ありがとうございます。

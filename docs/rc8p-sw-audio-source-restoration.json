@@ -1,0 +1,31 @@
+{
+  "review_type": "INDEPENDENT_TARGETED_SOURCE_TRANSLATION_QA",
+  "scope": "RC8P 2026.7.17 physical page 17, section 2.5 SW AUDIO only",
+  "status": "PASS",
+  "source_pdf": "sources/en/RC8P Manual 2026.7.17.pdf",
+  "source_sha256": "8bc416963c7ce93c96cc5df362d93de14f62563e23dbc5f11b2ad45bbc19b76c",
+  "canonical": "manuals/rc8p/ja/chapter-02.md",
+  "canonical_sha256": "191652bc45f435ed22332670856e2d58b86bdeb1117ce003ee6aa3d10ea4be2e",
+  "physical_pages": [17],
+  "figure_id": "RC8P-P017-I02",
+  "web_asset": "/assets/radiolink/rc8p/full-manual/image-049.webp",
+  "web_asset_sha256": "7bc340689177dd77b0b588183e61c662a7181b56cdd1d37dfaecc5c4cdea7c1a",
+  "checks": {
+    "all_six_inputs": "SWA, SWB, PS1, PS2, PS3, TH (throttle trigger) preserved",
+    "position_and_on_off_meaning": "Different voice at each switch position and common on/off notification use preserved",
+    "customization": "Source instruction to copy voice file to transmitter preserved, without adding a filesystem path or firmware claim",
+    "chapter_reference": "Chapter 4 Customized Switch Audio Production retained",
+    "source_figure": "Rendered physical page 17 and existing WebP visually compared: same SW AUDIO screen, SWA and UP/MID/DW NULL controls",
+    "applicability": "Section 2.5 states no firmware or receiver-revision precondition; this finding is limited to this section"
+  },
+  "findings": [],
+  "excluded": [
+    "Chapter 4 file-copy paths and firmware applicability",
+    "Whole-manual technical validation",
+    "Publication approval"
+  ],
+  "site_page": "src/content/docs/manuals/rc8p/chapter-02.mdx",
+  "site_mdx_sha256": "4b410116c49939ddaaaf7e041838b783720d42bf2e6f9a8c43e9981f7b4a1361",
+  "publication_status": "manufacturer_review",
+  "source_commit": "4c42c09"
+}

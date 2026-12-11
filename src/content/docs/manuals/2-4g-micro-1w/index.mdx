@@ -91,9 +91,7 @@ RF出力：25 mW／50 mW／100 mW／250 mW／500 mW／1 W
 
 <span id="elrsmicro-p3-u05" data-translation-unit="elrsmicro-p3-u05"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+入力電圧：5～12 V（2S）
 
 <span id="elrsmicro-p3-u06" data-translation-unit="elrsmicro-p3-u06"></span>
 
@@ -125,15 +123,11 @@ USBポート：Type-C
 
 <span id="elrsmicro-p3-u13" data-translation-unit="elrsmicro-p3-u13"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p3-f1.jpeg" width={1472} height={1389} figureId="elrsmicro-p3-f1" alt={"前面の各部：アンテナ、LED表示灯、ファームウェア更新用USB Type-C、XT30ポート（図中表示6.5～12 V）。"} caption={"前面の各部：アンテナ、LED表示灯、ファームウェア更新用USB Type-C、XT30ポート（図中表示6.5～12 V）。"} />
 
 <span id="elrsmicro-p3-u14" data-translation-unit="elrsmicro-p3-u14"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p3-f2.jpeg" width={1487} height={1389} figureId="elrsmicro-p3-f2" alt={"背面の端子とDIPスイッチ。銘板は入力5～12 V（2S）、モジュール接点とBATの図示は6.5～12 Vです。PPM、NC、GND、CRSFの表示を原図のまま保持しています。"} caption={"背面の端子とDIPスイッチ。銘板は入力5～12 V（2S）、モジュール接点とBATの図示は6.5～12 Vです。PPM、NC、GND、CRSFの表示を原図のまま保持しています。"} />
 
 <span id="elrsmicro-p3-u15" data-translation-unit="elrsmicro-p3-u15"></span>
 
@@ -159,91 +153,63 @@ USBポート：Type-C
 
 ### 3. CRSFプロトコル
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrsmicro-p4-u02" data-translation-unit="elrsmicro-p4-u02"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+この章では、OpenTX搭載送信機とRadioLink T16D／T12Dを使用し、CRSFプロトコルとLUAスクリプトの設定方法を説明します。
 
 <span id="elrsmicro-p4-u03" data-translation-unit="elrsmicro-p4-u03"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+OpenTXでは、モデル選択（MODEL SELECTION）からモデル設定（MODEL SETUP）を開きます。「Internal RF」をOFFにし、「External RF」を有効にして、プロトコルを「CRSF」に設定します（下図参照）。
 
 <span id="elrsmicro-p4-u04" data-translation-unit="elrsmicro-p4-u04"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p4-f1.jpeg" width={531} height={202} figureId="elrsmicro-p4-f1" alt={"OpenTXの設定例。Internal RFはOFF、External RFのModeはCRSF、Channel RangeはCH1-16です。"} caption={"OpenTXの設定例。Internal RFはOFF、External RFのModeはCRSF、Channel RangeはCH1-16です。"} />
 
 <span id="elrsmicro-p4-u05" data-translation-unit="elrsmicro-p4-u05"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+T16D／T12D送信機を使用する場合は、T16D／T12Dにモジュールを取り付けます。受信機設定（Receiver Setting）からRF Protocolを開きます。モジュールを「External」に設定し、対応するプロトコルとボーレートを選択します（下図参照）。
 
 <span id="elrsmicro-p4-u06" data-translation-unit="elrsmicro-p4-u06"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p4-f2.jpeg" width={637} height={479} figureId="elrsmicro-p4-f2" alt={"RF SETTING画面の例。External、ELRS、400Kを選択し、Parameterが表示されています。"} caption={"原典4頁の図"} />
+
+RF SETTING画面の例。External、ELRS、400Kを選択し、Parameterが表示されています。
+
+図中の説明：TBSやELRSなど、CRSFプロトコルを使用するモジュールにのみ対応します。
 
 <span id="elrsmicro-p4-u07" data-translation-unit="elrsmicro-p4-u07"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p4-f3.jpeg" width={637} height={476} figureId="elrsmicro-p4-f3" alt={"Receiver SettingからRF SETTINGを選択する画面例。"} caption={"Receiver SettingからRF SETTINGを選択する画面例。"} />
 
 <span id="elrsmicro-p4-u08" data-translation-unit="elrsmicro-p4-u08"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p4-f4.jpeg" width={638} height={482} figureId="elrsmicro-p4-f4" alt={"メインメニューでReceiver Settingを選択する画面例。"} caption={"メインメニューでReceiver Settingを選択する画面例。"} />
 
 <span id="elrsmicro-p4-u09" data-translation-unit="elrsmicro-p4-u09"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+ATA ELRSモジュールをT16Dに接続する方法は、次のチュートリアルを参照してください。
+
+https://www.youtube.com/watch?v=64idhfqYJLA
 
 <span id="elrsmicro-p4-u10" data-translation-unit="elrsmicro-p4-u10"></span>
 
 ### 4. LUAスクリプト
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrsmicro-p4-u11" data-translation-unit="elrsmicro-p4-u11"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+出力や更新レートなどのパラメーターを変更するには、LUAスクリプトでモジュールを制御できます。
 
 <span id="elrsmicro-p4-u12" data-translation-unit="elrsmicro-p4-u12"></span>
 
 ### OpenTXでLUAスクリプトを変更する手順
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrsmicro-p4-u13" data-translation-unit="elrsmicro-p4-u13"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+- ELRS.luaスクリプトファイルを、送信機のSDカードにあるScripts/Toolsフォルダーへ保存します。
 
 <span id="elrsmicro-p4-u14" data-translation-unit="elrsmicro-p4-u14"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+- RadioMaster T16などの送信機では「SYS」ボタンを、Frsky Taranis X9Dなどでは「Menu」ボタンを長押しします。SD-HC CARDメニューを開くと、実行可能なELRSスクリプトを確認できます。
 
 <span id="elrsmicro-p4-u15" data-translation-unit="elrsmicro-p4-u15"></span>
 
@@ -251,107 +217,71 @@ USBポート：Type-C
 
 <span id="elrsmicro-p5-u01" data-translation-unit="elrsmicro-p5-u01"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+- 下図はLUAスクリプトが正常に動作した例です。
 
 <span id="elrsmicro-p5-u02" data-translation-unit="elrsmicro-p5-u02"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p5-f1.jpeg" width={503} height={254} figureId="elrsmicro-p5-f1" alt={"OpenTX上のLUAスクリプト動作例。Pkt Rateは250 Hz（−108 dBm）、TLM Ratioは1:64（78 bps）、Powerは500 mW、RF Freqは2.4G ISMです。BindとWifi Updateの選択肢があります。"} caption={"OpenTX上のLUAスクリプト動作例。Pkt Rateは250 Hz（−108 dBm）、TLM Ratioは1:64（78 bps）、Powerは500 mW、RF Freqは2.4G ISMです。BindとWifi Updateの選択肢があります。"} />
 
 <span id="elrsmicro-p5-u03" data-translation-unit="elrsmicro-p5-u03"></span>
 
 ### RadioLink T16D送信機でLUAスクリプトを変更する手順
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrsmicro-p5-u04" data-translation-unit="elrsmicro-p5-u04"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+受信機設定（Receiver Setting）からRF Protocolを開きます。モジュールを「External」に設定します。「Parameter」をクリックしてスクリプトを開きます（下図参照）。
 
 <span id="elrsmicro-p5-u05" data-translation-unit="elrsmicro-p5-u05"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p5-f2.jpeg" width={639} height={479} figureId="elrsmicro-p5-f2" alt={"T16DのParameterを選択する画面例。"} caption={"T16DのParameterを選択する画面例。"} />
 
 <span id="elrsmicro-p5-u06" data-translation-unit="elrsmicro-p5-u06"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p5-f3.jpeg" width={1249} height={936} figureId="elrsmicro-p5-f3" alt={"T16Dのスクリプト表示例。Packet Rateは50 Hz（−115 dBm）、Telem Ratioは1:8（166 bps）、Switch ModeはWide、Model MatchはOff（ID:0）、TX Powerは25 mWです。VTX Administrator、WiFi Connectivity、BLE Joystick、Bind、EXITが並び、3.3.0 ISM2G4という版表示があります。これを現在版・実機版とは扱いません。"} caption={"T16Dのスクリプト表示例。Packet Rateは50 Hz（−115 dBm）、Telem Ratioは1:8（166 bps）、Switch ModeはWide、Model MatchはOff（ID:0）、TX Powerは25 mWです。VTX Administrator、WiFi Connectivity、BLE Joystick、Bind、EXITが並び、3.3.0 ISM2G4という版表示があります。これを現在版・実機版とは扱いません。"} />
 
 <span id="elrsmicro-p5-u07" data-translation-unit="elrsmicro-p5-u07"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+LUAスクリプトでは、モジュールの各種設定を確認・変更できます。各パラメーターは次のとおりです。
 
 <span id="elrsmicro-p5-u08" data-translation-unit="elrsmicro-p5-u08"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+パケットレート（Packet Rate）：データパケットの周波数です。周波数が高いほどモジュールから送信するパケットの間隔が短くなり、受信機の応答が速くなります。
 
 <span id="elrsmicro-p5-u09" data-translation-unit="elrsmicro-p5-u09"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+テレメトリー比率（Telem Ratio）：受信機のテレメトリー比率
 
 <span id="elrsmicro-p5-u10" data-translation-unit="elrsmicro-p5-u10"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+スイッチモード（Switch Mode）：スイッチモード
 
 <span id="elrsmicro-p5-u11" data-translation-unit="elrsmicro-p5-u11"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+モデルマッチ（Model Match）：モデルマッチ。初期設定はOFFです。
 
 <span id="elrsmicro-p5-u12" data-translation-unit="elrsmicro-p5-u12"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+送信出力（TX Power）：RF送信モジュールの出力
 
 <span id="elrsmicro-p5-u13" data-translation-unit="elrsmicro-p5-u13"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+VTX管理（VTX Administrator）：RF送信モジュールとバインド済みのフライトコントローラーとゴーグルのVTXパラメーターを設定します。
 
 <span id="elrsmicro-p5-u14" data-translation-unit="elrsmicro-p5-u14"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+Wi-Fi接続（WiFi Connectivity）：RF送信モジュールまたは受信機のWi-Fi機能を有効にします。
 
 <span id="elrsmicro-p5-u15" data-translation-unit="elrsmicro-p5-u15"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+Bluetoothジョイスティック（BLE Joystick）：Bluetooth機能を有効にします。
 
 <span id="elrsmicro-p5-u16" data-translation-unit="elrsmicro-p5-u16"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+バインド（Bind）：RF送信モジュールをバインド状態にします。
 
 <span id="elrsmicro-p5-u17" data-translation-unit="elrsmicro-p5-u17"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+終了（Exit）：戻る、または終了します。
 
 <span id="elrsmicro-p5-u18" data-translation-unit="elrsmicro-p5-u18"></span>
 
@@ -361,77 +291,51 @@ USBポート：Type-C
 
 ### 5. バインド
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrsmicro-p6-u02" data-translation-unit="elrsmicro-p6-u02"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+（1）ELRS受信機の電源を、投入間隔1.5秒未満で連続して3回入れます。
 
 <span id="elrsmicro-p6-u03" data-translation-unit="elrsmicro-p6-u03"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+（2）受信機の表示灯が2回点滅し、バインド状態に入ったことを示します。
 
 <span id="elrsmicro-p6-u04" data-translation-unit="elrsmicro-p6-u04"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+（3）下図のように、送信機で「BIND」を選択します。
 
 <span id="elrsmicro-p6-u05" data-translation-unit="elrsmicro-p6-u05"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p6-f1.jpeg" width={431} height={323} figureId="elrsmicro-p6-f1" alt={"T16DでBindを選択した例。Packet Rateは50 Hz（−115 dBm）、Telem Ratioは1:8（166 bps）、TX Powerは25 mW、版表示は3.3.0 ISM2G4です。"} caption={"T16DでBindを選択した例。Packet Rateは50 Hz（−115 dBm）、Telem Ratioは1:8（166 bps）、TX Powerは25 mW、版表示は3.3.0 ISM2G4です。"} />
 
 <span id="elrsmicro-p6-u06" data-translation-unit="elrsmicro-p6-u06"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p6-f2.jpeg" width={637} height={477} figureId="elrsmicro-p6-f2" alt={"T12DでBindをBEGINにした例。Pkt Rateは50 Hz、TLM Ratioはoff、TX Powerは10mw、WIFIはDISABLE、firmwareはISM2G4ae9df3と表示されています。"} caption={"T12DでBindをBEGINにした例。Pkt Rateは50 Hz、TLM Ratioはoff、TX Powerは10mw、WIFIはDISABLE、firmwareはISM2G4ae9df3と表示されています。"} />
 
 <span id="elrsmicro-p6-u07" data-translation-unit="elrsmicro-p6-u07"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+T12DではBindをBEGINに設定します。
+
+T16DではBindを選択します。
 
 <span id="elrsmicro-p6-u08" data-translation-unit="elrsmicro-p6-u08"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+（4）受信機の表示灯が常灯すると、バインド成功です。
 
 <span id="elrsmicro-p6-u09" data-translation-unit="elrsmicro-p6-u09"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+（5）バインド成功後、プログラムはペアリングした送信機器を記録します。次回の電源投入時には最後のバインド記録が復元されるため、受信機の電源を入れるたびにバインドする必要はありません。
 
 <span id="elrsmicro-p6-u10" data-translation-unit="elrsmicro-p6-u10"></span>
 
 ### 6. LED表示
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrsmicro-p6-u11" data-translation-unit="elrsmicro-p6-u11"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+2.4G ELRS Microモジュールには、下図のLED表示灯があります。
 
 <span id="elrsmicro-p6-u12" data-translation-unit="elrsmicro-p6-u12"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p6-f3.jpeg" width={758} height={737} figureId="elrsmicro-p6-f3" alt={"送信機に取り付けたMicroモジュール。矢印は緑色のLED表示灯を示します。"} caption={"送信機に取り付けたMicroモジュール。矢印は緑色のLED表示灯を示します。"} />
 
 <span id="elrsmicro-p6-u13" data-translation-unit="elrsmicro-p6-u13"></span>
 
@@ -439,55 +343,46 @@ USBポート：Type-C
 
 <span id="elrsmicro-p7-u01" data-translation-unit="elrsmicro-p7-u01"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+LED表示は次のとおりです。
 
 <span id="elrsmicro-p7-u02" data-translation-unit="elrsmicro-p7-u02"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+|LEDの状態|意味|
+|---|---|
+|虹色が徐々に変化|起動中|
+|緑色のハートビート点滅|Web更新モードが有効|
+|青色のハートビート点滅|Bluetoothジョイスティックが有効|
+|赤色が100 ms間隔で点灯・消灯|無線チップを検出していない|
+|オレンジ色が毎秒1回点滅|送信機が接続されていない|
+|単色の常灯|受信機に接続済み。色はパケットレートを示す|
+|単色が徐々に明滅|受信機に未接続。色はパケットレートを示す|
+|消灯|電源OFF、またはブートローダーモード|
 
 <span id="elrsmicro-p7-u03" data-translation-unit="elrsmicro-p7-u03"></span>
 
 ### 7. ファームウェア更新
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrsmicro-p7-u04" data-translation-unit="elrsmicro-p7-u04"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+2.4G ELRS Microモジュールには、TXファームウェアとバックパックファームウェアの2種類があります。TXファームウェアはRF通信を担当し、受信機との通信、スティック信号の処理、周波数ホッピングを行います。一方、バックパックファームウェアは主に、ゴーグルの映像受信機など他の機器とのローカル無線通信に使用し、設定やバインドフレーズの同期、ヘッドトラッキングの処理を行います。通常は、TXファームウェアの更新のみが必要です。バックパックファームウェアの更新が必要になるのは、モジュールのハードウェアが更新された場合のみで、USB接続でのみ更新できます。
 
 <span id="elrsmicro-p7-u05" data-translation-unit="elrsmicro-p7-u05"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+モジュール用ファームウェアのダウンロード先：
+
+https://radiolink.com.cn/elrs1wMicro_firmwares
 
 <span id="elrsmicro-p7-u06" data-translation-unit="elrsmicro-p7-u06"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+2.4G ELRS Microモジュールは、Wi-Fi接続とUSB接続の2通りの方法でファームウェアを更新できます。それぞれの方法を以下に説明します。
 
 <span id="elrsmicro-p7-u07" data-translation-unit="elrsmicro-p7-u07"></span>
 
 ### 方法1：Wi-Fi接続（TXファームウェアの更新のみ）
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrsmicro-p7-u08" data-translation-unit="elrsmicro-p7-u08"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+（1）ELRSモジュールに電源を供給し、1分待ちます。モジュールのLEDが明るい緑色で点滅したら、Wi-Fi対応のパソコンやスマートフォンで「ExpressLRX TX」というWi-Fiネットワークを探します。このネットワークを選択し、パスワード「expresslrs」を入力して接続します。
 
 <span id="elrsmicro-p7-u09" data-translation-unit="elrsmicro-p7-u09"></span>
 
@@ -495,45 +390,33 @@ USBポート：Type-C
 
 <span id="elrsmicro-p8-u01" data-translation-unit="elrsmicro-p8-u01"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p8-f1.jpeg" width={351} height={290} figureId="elrsmicro-p8-f1" alt={"Wi-Fi一覧に表示された「ExpressLRS TX」。"} caption={"Wi-Fi一覧に表示された「ExpressLRS TX」。"} />
 
 <span id="elrsmicro-p8-u02" data-translation-unit="elrsmicro-p8-u02"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::caution[注意]
+注意：RadioLink T16D／T12D送信機からモジュールへ電源を供給する場合は、送信機側でWi-Fiモードを有効にしてください。モジュールのLEDが明るい緑色で点滅します。RadioLink T12DではWi-Fiモードを「ENABLE」に設定し、RadioLink T16Dでは「Wi-Fi Connectivity」から「Enable Wi-Fi」をクリックします。
 :::
 
 <span id="elrsmicro-p8-u03" data-translation-unit="elrsmicro-p8-u03"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p8-f2.jpeg" width={636} height={478} figureId="elrsmicro-p8-f2" alt={"T12DでWIFIをENABLEにした例。Pkt Rateは50 Hz、TLM Ratioはoff、TX Powerは10mw、BindはCANCEL、firmwareはISM2G4ae9df3と表示されています。"} caption={"T12DでWIFIをENABLEにした例。Pkt Rateは50 Hz、TLM Ratioはoff、TX Powerは10mw、BindはCANCEL、firmwareはISM2G4ae9df3と表示されています。"} />
 
 <span id="elrsmicro-p8-u04" data-translation-unit="elrsmicro-p8-u04"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+T12DではWIFIをENABLEに設定します。
 
 <span id="elrsmicro-p8-u05" data-translation-unit="elrsmicro-p8-u05"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p8-f3.jpeg" width={430} height={323} figureId="elrsmicro-p8-f3" alt={"T16DでEnable WiFiを選択する例。"} caption={"T16DでEnable WiFiを選択する例。"} />
 
 <span id="elrsmicro-p8-u06" data-translation-unit="elrsmicro-p8-u06"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p8-f4.jpeg" width={431} height={322} figureId="elrsmicro-p8-f4" alt={"T16DでWiFi Connectivityを選択する例。"} caption={"T16DでWiFi Connectivityを選択する例。"} />
 
 <span id="elrsmicro-p8-u07" data-translation-unit="elrsmicro-p8-u07"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+T16DではWiFi ConnectivityからEnable Wi-Fiを選択します。
 
 <span id="elrsmicro-p8-u08" data-translation-unit="elrsmicro-p8-u08"></span>
 
@@ -541,39 +424,35 @@ USBポート：Type-C
 
 <span id="elrsmicro-p9-u01" data-translation-unit="elrsmicro-p9-u01"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+（2）接続に成功したらブラウザーを開きます。ブラウザー上部の検索欄に「10.0.0.1」を入力してモジュールの設定ページを開き、右側の「UPDATE」をクリックします。
 
 <span id="elrsmicro-p9-u02" data-translation-unit="elrsmicro-p9-u02"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p9-f1.jpeg" width={763} height={859} figureId="elrsmicro-p9-f1" alt={"ExpressLRS設定ページでUPDATEを選択する例。"} caption={"原典9頁の図"} />
+
+ExpressLRS設定ページでUPDATEを選択する例。
+
+図中の注意：Runtime Optionsの変更は再起動後も保持されますが、ファームウェアを書き直すとリセットされます。バインドフレーズ自体は保存されず、バインドUIDの生成時に一時的に使用されます。
 
 <span id="elrsmicro-p9-u03" data-translation-unit="elrsmicro-p9-u03"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+（3）「Select File」をクリックします。最新ファームウェアを保存したフォルダーを開いてファームウェアを選択し、右側の「UPDATE」をクリックして更新します。
 
 <span id="elrsmicro-p9-u04" data-translation-unit="elrsmicro-p9-u04"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p9-f2.jpeg" width={629} height={276} figureId="elrsmicro-p9-f2" alt={"ファームウェア選択画面の例。"} caption={"原典9頁の図"} />
+
+ファームウェア選択画面の例。
+
+図中の警告：EWRF_TX_2400_TXに合った正しい.binファイルを選択してください。誤ったファイルでは書き込み不良が起きるおそれがあり、その場合はUSB／シリアル経由の復旧が必要です。現在動作中のファームウェアをダウンロードすることもできます。
 
 <span id="elrsmicro-p9-u05" data-translation-unit="elrsmicro-p9-u05"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+（4）更新に成功すると「Update Succeeded」が表示されます。「Update Error」または「Update Failed」が表示された場合は、ファームウェアのエラー、またはWi-Fi信号が不安定であることを示します。上記の手順に従い、再度ファームウェアを書き込んでください。
 
 <span id="elrsmicro-p9-u06" data-translation-unit="elrsmicro-p9-u06"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p9-f3.jpeg" width={1254} height={1254} figureId="elrsmicro-p9-f3" alt={"更新成功画面。「Update Succeeded」と表示され、デバイスの再起動を数秒待つよう案内されています。"} caption={"更新成功画面。「Update Succeeded」と表示され、デバイスの再起動を数秒待つよう案内されています。"} />
 
 <span id="elrsmicro-p9-u07" data-translation-unit="elrsmicro-p9-u07"></span>
 
@@ -625,35 +504,25 @@ Flash Download Toolを探し、右側のダウンロードアイコンをクリ�
 
 <ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p11-f1.jpeg" width={688} height={423} figureId="elrsmicro-p11-f1" alt={"展開後のフォルダーとflash_download_tool_3.9.10アプリケーションの例。"} caption={"展開後のフォルダーとflash_download_tool_3.9.10アプリケーションの例。"} />
 
-:::note[原典について]
-スクリプト画面は3.3.0、Web画面は3.3.2、書き込みツールは3.9.10の例です。原典記載の画面と手順を保持し、現在の最新版や実機ファームウェア確認済みとは扱いません。
-:::
-
 <span id="elrsmicro-p11-u03" data-translation-unit="elrsmicro-p11-u03"></span>
 
 ### （3）DIPスイッチの設定
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrsmicro-p11-u04" data-translation-unit="elrsmicro-p11-u04"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+更新前に、DIPスイッチを正しく設定する必要があります。設定方法は次のとおりです。
 
 <span id="elrsmicro-p11-u05" data-translation-unit="elrsmicro-p11-u05"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+|機能|DIP 1|DIP 2|DIP 3|DIP 4|DIP 5|DIP 6|
+|---|---|---|---|---|---|---|
+|TXファームウェア更新|ON|ON|OFF|OFF|OFF|OFF|
+|バックパックファームウェア更新|OFF|OFF|ON|ON|OFF|OFF|
+|TXとバックパックファームウェアの相互接続|OFF|OFF|OFF|OFF|ON|ON|
 
 <span id="elrsmicro-p11-u06" data-translation-unit="elrsmicro-p11-u06"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+例：TXファームウェアを更新する場合は、DIPスイッチ1と2を上側のONにし、ほかのスイッチを下側のOFFにします。バックパックファームウェアを更新する場合は、DIPスイッチ3と4を上側のONにし、ほかのスイッチを下側のOFFにします。
 
 <span id="elrsmicro-p11-u07" data-translation-unit="elrsmicro-p11-u07"></span>
 
@@ -663,45 +532,31 @@ Flash Download Toolを探し、右側のダウンロードアイコンをクリ�
 
 ### （4）ファームウェアの更新（TXファームウェアの例）
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrsmicro-p12-u02" data-translation-unit="elrsmicro-p12-u02"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+「flash_download_tool_3.9.10.exe」を開くと、下図のウィンドウが表示されます。図のように「ESP32」と「Develop」を選択します。
 
 <span id="elrsmicro-p12-u03" data-translation-unit="elrsmicro-p12-u03"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::caution[注意]
+注：バックパックファームウェアを更新する場合は、「Chip Type」を「ESP8266」に設定する必要があります。
 :::
 
 <span id="elrsmicro-p12-u04" data-translation-unit="elrsmicro-p12-u04"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p12-f1.jpeg" width={215} height={204} figureId="elrsmicro-p12-f1" alt={"Flash Download Toolの起動画面。ChipTypeはESP32、WorkModeはDevelop、LoadModeはUARTです。"} caption={"Flash Download Toolの起動画面。ChipTypeはESP32、WorkModeはDevelop、LoadModeはUARTです。"} />
 
 <span id="elrsmicro-p12-u05" data-translation-unit="elrsmicro-p12-u05"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+「OK」をクリックすると、次の画面が開きます。
 
 <span id="elrsmicro-p12-u06" data-translation-unit="elrsmicro-p12-u06"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p12-f2.jpeg" width={420} height={686} figureId="elrsmicro-p12-f2" alt={"ESP32 Flash Download Tool V3.9.10の画面例。COM選択欄とBAUD 115200、IDLE、START、STOP、ERASEの表示。"} caption={"ESP32 Flash Download Tool V3.9.10の画面例。COM選択欄とBAUD 115200、IDLE、START、STOP、ERASEの表示。"} />
 
 <span id="elrsmicro-p12-u07" data-translation-unit="elrsmicro-p12-u07"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+Type-Cケーブルでモジュールをパソコンへ接続します。画面右下でモジュールのCOMポートを選択し、ボーレートは初期値のままにします。画面上部の「…」をクリックして更新するファームウェアを選択します。その行の先頭にある小さなチェックボックスをオンにし、「@」の後ろに「0x0」と入力します。
 
 <span id="elrsmicro-p12-u08" data-translation-unit="elrsmicro-p12-u08"></span>
 
@@ -709,27 +564,19 @@ Flash Download Toolを探し、右側のダウンロードアイコンをクリ�
 
 <span id="elrsmicro-p13-u01" data-translation-unit="elrsmicro-p13-u01"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p13-f1.jpeg" width={421} height={687} figureId="elrsmicro-p13-f1" alt={"ファームウェア行の選択、アドレス0x0、COM18の設定例。ファイル名末尾は画面で切れており、推測で補っていません。"} caption={"ファームウェア行の選択、アドレス0x0、COM18の設定例。ファイル名末尾は画面で切れており、推測で補っていません。"} />
 
 <span id="elrsmicro-p13-u02" data-translation-unit="elrsmicro-p13-u02"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+「ERASE」をクリックします。約30秒後、緑色の「IDLE」が青色の「FINISH」に変わります。
 
 <span id="elrsmicro-p13-u03" data-translation-unit="elrsmicro-p13-u03"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p13-f2.jpeg" width={420} height={688} figureId="elrsmicro-p13-f2" alt={"ERASEを選択する画面例。"} caption={"ERASEを選択する画面例。"} />
 
 <span id="elrsmicro-p13-u04" data-translation-unit="elrsmicro-p13-u04"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p13-f3.jpeg" width={423} height={684} figureId="elrsmicro-p13-f3" alt={"消去後にFINISHを表示する画面例。"} caption={"消去後にFINISHを表示する画面例。"} />
 
 <span id="elrsmicro-p13-u05" data-translation-unit="elrsmicro-p13-u05"></span>
 
@@ -737,27 +584,19 @@ Flash Download Toolを探し、右側のダウンロードアイコンをクリ�
 
 <span id="elrsmicro-p14-u01" data-translation-unit="elrsmicro-p14-u01"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+「START」をクリックすると、画面下部のプログレスバーが進み始めます。ダウンロード欄にモジュールの情報が表示されれば、更新は正常に進んでいます。プログレスバーが最後まで進むと「FINISH」が表示されます。
 
 <span id="elrsmicro-p14-u02" data-translation-unit="elrsmicro-p14-u02"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p14-f1.jpeg" width={421} height={689} figureId="elrsmicro-p14-f1" alt={"START実行後の書き込み進行表示例。"} caption={"START実行後の書き込み進行表示例。"} />
 
 <span id="elrsmicro-p14-u03" data-translation-unit="elrsmicro-p14-u03"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/2-4g-micro-1w/web-ja-v1/elrsmicro-p14-f2.jpeg" width={420} height={689} figureId="elrsmicro-p14-f2" alt={"書き込み完了時のFINISH表示例。"} caption={"書き込み完了時のFINISH表示例。"} />
 
 <span id="elrsmicro-p14-u04" data-translation-unit="elrsmicro-p14-u04"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+ファームウェア更新後は、モジュールの電源を切って再起動してください。
 
 <span id="elrsmicro-p14-u05" data-translation-unit="elrsmicro-p14-u05"></span>
 

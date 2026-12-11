@@ -118,7 +118,8 @@ for (const manual of data.manuals) {
         manual.batch_id === 'receiver-web-batch5' ||
         manual.batch_id === 'receiver-web-batch6' ||
         manual.batch_id === 'receiver-web-batch7' ||
-        manual.batch_id === 'receiver-web-batch8')
+        manual.batch_id === 'receiver-web-batch8' ||
+        manual.batch_id.startsWith('manual-continuation-'))
     )
       await captureManualPage(page, screenshot);
     else

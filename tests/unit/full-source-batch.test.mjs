@@ -1,0 +1,151 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import test from 'node:test';
+import batch from '../../docs/full-source-batch-dec12.json' with { type: 'json' };
+import data from '../../src/lib/receiver-manuals.mjs';
+const sha = (b) => createHash('sha256').update(b).digest('hex');
+test('full-source batch preserves complete unit bodies and all figures with only the recorded source-safety isolations', () => {
+  const established = [
+    '/manuals/at10-ii/',
+    '/manuals/pixhawk/',
+    '/manuals/crossrace/',
+    '/manuals/mini-pix/',
+    '/manuals/at9s-pro/',
+    '/manuals/ld-a40/',
+    '/manuals/2-4g-micro-1w/',
+    '/manuals/f722/',
+    '/manuals/elrs-915mhz/',
+    '/manuals/am32-70a/',
+    '/manuals/bds200/',
+    '/manuals/ld-b20/',
+    '/manuals/cl9030/',
+    '/manuals/cb86-plus/',
+    '/manuals/ts100-m10n/',
+    '/manuals/vds200/',
+    '/manuals/d16pro-200/',
+    '/manuals/r12dse/',
+    '/manuals/r4fgm/',
+    '/manuals/r16sm/',
+    '/manuals/r16f/',
+    '/manuals/r6fg/',
+    '/manuals/prm-03/',
+    '/manuals/su04/',
+    '/manuals/sui04/',
+    '/manuals/trainer-cable/',
+    '/manuals/cm120/',
+    '/manuals/2-4g-nano-1w/',
+    '/manuals/915mhz-1w/',
+    '/manuals/re15a-2s/',
+  ];
+  const approved = [
+    'crossrace-pro',
+    'crossflight',
+    'crossflight-ce',
+    't12d',
+    'wolf-qav250',
+    't8s-bt',
+    'm435',
+    'a560',
+    'f108',
+    'f450',
+    't16d',
+  ].map((slug) => `/manuals/${slug}/`);
+  established.push(
+    ...[
+      '/manuals/r6f/',
+      '/manuals/r8ef/',
+      '/manuals/r6ds/',
+      '/manuals/r9ds/',
+      '/manuals/r8xm/',
+      '/manuals/er16-2-4g/',
+      '/manuals/r12f/',
+      '/manuals/r8fgh/',
+      '/manuals/r7fg/',
+      '/manuals/ts100-m8n/',
+      '/manuals/prm-01/',
+    ],
+  );
+  const routes = batch.products.map((r) => r.route);
+  assert.equal(new Set(routes).size, routes.length);
+  assert(established.every((route) => routes.includes(route)));
+  assert(
+    routes.every(
+      (route) =>
+        established.includes(route) ||
+        approved.includes(route) ||
+        [
+          '/manuals/d460/',
+          '/manuals/su27/',
+          '/manuals/f125/',
+          '/manuals/f121/',
+          '/manuals/f121-pro/',
+          '/manuals/byme-db/',
+        ].includes(route),
+    ),
+  );
+  const isolated = batch.products.flatMap((r) => r.preserved_withheld_units);
+  assert.equal(isolated.length, 22);
+  assert(isolated.includes('d16pro-p2-battery-removal-ambiguous'));
+  const firmware = batch.products.find(
+    (r) => r.route === '/manuals/elrs-915mhz/',
+  );
+  assert.equal(firmware.specific_source_issue.id, 'elrs915receiver-ri02');
+  assert.equal(firmware.preserved_withheld_units.length, 21);
+  assert(
+    firmware.preserved_withheld_units.every((id) =>
+      /^elrs915receiver-p[789]-/.test(id),
+    ),
+  );
+  assert.equal(firmware.isolated_figure_ids.length, 10);
+  for (const receipt of batch.products) {
+    const manual = data.manuals.find((m) => m.route === receipt.route);
+    assert.equal(manual.canonical_sha256, receipt.canonical_sha256);
+    assert.equal(manual.source.sha256, receipt.source_sha256);
+    const bytes = readFileSync(`src/content/docs${receipt.route}index.mdx`);
+    assert.equal(sha(bytes), receipt.mdx_sha256);
+    assert.equal(manual.mdx_sha256, receipt.mdx_sha256);
+    assert.deepEqual(
+      manual.withheld_unit_ids,
+      receipt.preserved_withheld_units,
+    );
+    assert.deepEqual(
+      manual.withheld_figure_ids,
+      receipt.isolated_figure_ids ?? [],
+    );
+    if (!receipt.preserved_withheld_units.length)
+      assert.equal(sha(bytes), receipt.source_candidate_sha256);
+    const text = bytes.toString('utf8').replaceAll('\r\n', '\n');
+    const blocks = [
+      ...text.matchAll(
+        /<span id="([^"]+)" data-translation-unit="\1"><\/span>/g,
+      ),
+    ];
+    assert.equal(blocks.length, receipt.units);
+    const unisolated = blocks
+      .map((m, i) =>
+        receipt.preserved_withheld_units.includes(m[1])
+          ? ''
+          : text.slice(m.index, blocks[i + 1]?.index ?? text.length),
+      )
+      .join('');
+    assert.equal(sha(unisolated), receipt.nonisolated_unit_blocks_sha256);
+    assert.equal(
+      (text.match(/<ManualFigure\s/g) ?? []).length,
+      receipt.figures,
+    );
+    assert.equal(manual.figures.length, receipt.figures);
+    for (const figure of manual.figures)
+      assert.equal(
+        sha(
+          readFileSync(
+            `public/assets/radiolink${receipt.route.slice('/manuals'.length)}web-ja-v1/${figure.path.split('/').at(-1)}`,
+          ),
+        ),
+        figure.sha256,
+      );
+    assert.equal(manual.publication_status, 'UNPUBLISHED');
+    assert.match(text, /^status: draft$/m);
+    assert.match(text, /noindex, nofollow/);
+  }
+});

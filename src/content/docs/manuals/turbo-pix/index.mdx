@@ -1,0 +1,2419 @@
+---
+title: TURBO PiX 日本語取扱説明書
+description: Radiolink TURBO PiX の公式英語取扱説明書に対応する日本語版です。
+product: turbo-pix
+slug: manuals/turbo-pix
+status: draft
+tableOfContents:
+  maxHeadingLevel: 4
+source:
+  kind: publication_contract
+  url: https://www.radiolink.com/download/fbcd2b0e97d033e5d7c836840a08f379-3864
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, nofollow
+---
+
+import ManualFigure from '../../../../components/manuals/ManualFigure.astro';
+import { withBase } from '../../../../lib/urls';
+
+<a href={withBase('/radiolink/materials/turbo-pix/')}>製品ページへ戻る</a>
+
+この日本語版はhappinesea hobbyによる翻訳です。メーカー公式の日本語版ではありません。
+
+適用資料：Radiolink TURBO PiX 公式英語取扱説明書（58頁）。製品・Firmwareの適用範囲は原典記載によります。
+
+<span id="turbopix-p1-body" data-translation-unit="turbopix-p1-body"></span>
+
+Radiolink Electronic Ltd
+www.radiolink.com
+
+# TURBO PiX 取扱説明書
+
+固定翼機／グライダー／マルチローター／ヘリコプター／車／ボート／ロボットに対応
+
+CE・FCC・RoHS
+
+<span
+  id="turbopix-p1-f1-unit"
+  data-translation-unit="turbopix-p1-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p1-f1.png"
+  width={600}
+  height={180}
+  figureId="turbopix-p1-f1"
+  alt={'TURBO PiX 原典物理1頁の図1'}
+  caption={'TURBO PiX 原典物理1頁の図1'}
+/>
+
+<span
+  id="turbopix-p1-f2-unit"
+  data-translation-unit="turbopix-p1-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p1-f2.jpeg"
+  width={800}
+  height={800}
+  figureId="turbopix-p1-f2"
+  alt={'TURBO PiX 原典物理1頁の図2'}
+  caption={'TURBO PiX 原典物理1頁の図2'}
+/>
+
+<span id="turbopix-p2-body" data-translation-unit="turbopix-p2-body"></span>
+
+Radiolinkのフライトコントローラー TURBO PiX をお買い上げいただき、ありがとうございます。
+製品の機能を十分に活用し、安全にご使用いただくため、本書をよく読み、記載の手順に従って機器を設定してください。
+使用中に問題が生じた場合は、次のいずれかの方法で技術サポートを受けられます。
+
+1. after_service@radiolink.com.cn にメールをお送りください。できるだけ早く回答します。
+2. Facebookページにメッセージを送るか、YouTubeページにコメントを投稿してください。
+3. お近くの販売店で購入した場合は、その販売店にサポートや修理を依頼することもできます。
+   取扱説明書とファームウェアはすべてRadiolink公式サイト www.radiolink.com から入手できます。チュートリアルも随時掲載しています。最新情報はFacebookおよびYouTubeの公式ページでも確認できます。
+
+## 安全上の注意
+
+- 悪天候時は模型を操作しないでください。視界不良により方向感覚を失い、模型を制御できなくなるおそれがあります。
+- 人混みの中や使用が法令で禁止されている場所では、本製品を使用しないでください。
+- 使用前には毎回、すべてのサーボとその接続を点検してください。
+- 電源を切るときは、必ず受信機を送信機より先に切ってください。
+- 良好な無線通信を確保するため、高圧電線、通信基地局、送信塔などによる干渉のない場所で飛行・走行させてください。
+
+## 警告
+
+本製品は玩具ではなく、18歳未満には適していません。大人は本製品を子どもの手の届かない場所に保管し、子どもが近くにいる場合は使用時に十分注意してください。
+アンテナやスティックの隙間から水や湿気が送信機内に入り、模型の動作が不安定になったり、制御できなくなったりするおそれがあります。競技など、雨天時の使用を避けられない場合は、必ずビニール袋や防水布で送信機を覆ってください。
+
+## FCCに関する声明
+
+本機器は、FCC規則第15部に基づくクラスBデジタル機器の制限に適合することが試験で確認されています。この制限は、住宅環境での設置において有害な干渉から適切に保護するために設けられています。本機器は無線周波エネルギーを発生、使用し、放射することがあります。
+
+<span
+  id="turbopix-p2-f1-unit"
+  data-translation-unit="turbopix-p2-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p2-f1.png"
+  width={260}
+  height={260}
+  figureId="turbopix-p2-f1"
+  alt={'TURBO PiX 原典物理2頁の図1'}
+  caption={'TURBO PiX 原典物理2頁の図1'}
+/>
+
+<span
+  id="turbopix-p2-f2-unit"
+  data-translation-unit="turbopix-p2-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p2-f2.png"
+  width={260}
+  height={260}
+  figureId="turbopix-p2-f2"
+  alt={'TURBO PiX 原典物理2頁の図2'}
+  caption={'TURBO PiX 原典物理2頁の図2'}
+/>
+
+<span id="turbopix-p3-body" data-translation-unit="turbopix-p3-body"></span>
+
+指示に従って設置および使用しない場合、無線通信に有害な干渉を生じさせることがあります。ただし、特定の設置環境で干渉が発生しないことを保証するものではありません。本機器の電源を入切してラジオまたはテレビの受信に有害な干渉が生じることが確認された場合は、次の対策を一つ以上試してください。
+
+- 受信アンテナの向きまたは位置を変える。
+- 本機器と受信機の距離を広げる。
+- 受信機が接続されている回路とは異なる回路のコンセントに本機器を接続する。
+- 販売店または経験のあるラジオ・テレビ技術者に相談する。
+
+本機器はFCC規則第15部に適合しています。動作には、（1）有害な干渉を生じさせないこと、および（2）望ましくない動作を引き起こすおそれのある干渉を含め、受信したすべての干渉を受け入れること、の2条件が適用されます。
+適合性について責任を負う当事者が明示的に承認していない変更または改造を行うと、使用者が本機器を操作する権限を失う場合があります。
+
+## 同梱品
+
+| 番号 | 品目                                                    | 数量 | 番号 | ケーブル                                     | 数量 |
+| ---- | ------------------------------------------------------- | ---- | ---- | -------------------------------------------- | ---- |
+| 1    | TURBO PiX                                               | 1個  | 9    | SUI04–PIXHAWK接続ケーブル                    | 1本  |
+| 2    | 電源モジュール                                          | 1個  | 10   | SUI04–TURBO PiX接続ケーブル                  | 1本  |
+| 3    | ブザーと安全ボタン                                      | 1個  | 11   | ブザーと安全ボタンの接続ケーブル             | 1本  |
+| 4    | I2C Transfer Board                                      | 1個  | 12   | I2C Transfer Board接続ケーブル               | 1本  |
+| 5    | フライトコントローラー状態表示器                        | 1個  | 13   | 電源モジュール接続ケーブル                   | 1本  |
+| 6    | SUI04超音波測距センサートランシーバー                   | 1個  | 14   | 受信機・RSSI接続ケーブル                     | 1本  |
+| 7    | 両面粘着テープ                                          | 2枚  | 15   | OSD接続ケーブル                              | 1本  |
+| 8    | Turbo-EXT-8P拡張基板（モーター出力、ESC／モーター接続） | 1個  | 16   | フライトコントローラー状態表示器接続ケーブル | 1本  |
+
+本書はArduPilotを前提とし、Radiolinkの送信機AT9Sを設定例に使用します。PIXHAWKシリーズのフライトコントローラーの使い方については、次のページを参照してください。
+http://ardupilot.org/copter/docs/initial-setup.html
+
+<span id="turbopix-p4-body" data-translation-unit="turbopix-p4-body"></span>
+
+## 目次
+
+1. TURBO PiXの概要 — 1
+   - 1.1 コネクター — 1
+   - 1.2 使用上のアドバイス — 2
+2. Mission Planner — 3
+   - 2.1 Mission Plannerのインストール — 3
+   - 2.2 Mission Plannerの概要 — 4
+3. 初期設定 — 5
+   - 3.1 ファームウェアのダウンロードとインストール — 5
+   - 3.2 フレームタイプ — 8
+   - 3.3 加速度計の校正 — 8
+   - 3.4 コンパスの校正 — 10
+     - 3.4.1 Mission Plannerを使用する場合 — 10
+     - 3.4.2 送信機を使用する場合 — 14
+   - 3.5 送信機の校正 — 15
+   - 3.6 フライトモード — 19
+     - 3.6.1 Stabilizeモード — 21
+     - 3.6.2 Acroモード — 21
+     - 3.6.3 Altitude Holdモード — 22
+     - 3.6.4 Autoモード — 23
+     - 3.6.5 PosHoldモード — 25
+     - 3.6.6 RTLモード — 25
+     - 3.6.7 SimpleモードとSuper Simpleモード — 27
+     - 3.6.8 その他のフライトモード — 29
+4. F/S（フェイルセーフ）の設定 — 30
+   - 4.1 無線フェイルセーフの設定 — 30
+   - 4.2 EKFフェイルセーフ — 34
+5. オプションハードウェアの設定 — 35
+   - 5.1 機体へのTURBO PiXの取り付け — 35
+   - 5.2 TURBO PiXと機体の接続 — 36
+     - 5.2.1 モーターの順序と回転方向の選択 — 36
+     - 5.2.2 時計回り・反時計回りのプロペラの見分け方 — 38
+     - 5.2.3 付属部品の接続 — 38
+   - 5.3 LED表示、アーム、トラブルシューティング — 40
+     - 5.3.1 LED表示 — 40
+     - 5.3.2 アームとディスアーム — 41
+   - 5.4 ESCの校正 — 44
+   - 5.5 水平校正 — 45
+   - 5.6 ジオフェンス — 46
+6. AutoTune — 49
+7. DataFlashログのダウンロード — 52
+
+<span id="turbopix-p5-body" data-translation-unit="turbopix-p5-body"></span>
+
+## 1. TURBO PiXの概要
+
+Radiolinkの開発チームが開発したTURBO PiXは、PIXHAWKの全機能を維持しながら、高速時の高度保持（Alt-Hold）で制御が困難になる問題を解消します。ソフトウェアを最適化し、振動の抑制を改善して姿勢のずれを軽減しています。慣性航法と気圧計を組み合わせることで気流の影響を抑え、速度を上げた場合も安定性を高めています。寸法は39 × 39 × 12 mm、ケーブルを含む重量は27 gです。機体全体を軽量化し、バッテリーの消費を抑えて飛行時間を延ばせます。
+8チャンネル出力は、固定翼機、ヘリコプター、車、ボート、ローター3〜8基のマルチローター機などに対応します。SUI04（超音波測距センサートランシーバー）を6個搭載でき、前後・左右・上下（Alt-Hold）の水平方向および垂直方向の障害物回避が可能です。周囲をリアルタイムに検知し、高速飛行中に起こり得る衝突を回避します。
+
+**注記** TURBO PiX V1.1にファームウェアを書き込めるのはRadiolink版Mission Plannerのみです。公式版Mission Plannerからは書き込めません。
+https://www.radiolink.com/turbopix_missionplanner
+
+### 1.1 コネクター
+
+図中の接続先は、データ伝送機器／OSDモジュール／PRM-03、モーター、ブザーと安全ボタン、電源モジュール、パラメーター設定用PC、受信機、GPS／超音波センサー／拡張基板です。
+
+<span
+  id="turbopix-p5-f1-unit"
+  data-translation-unit="turbopix-p5-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p5-f1-source-composite.png"
+  width={1086}
+  height={868}
+  figureId="turbopix-p5-f1"
+  alt={'コネクターと接続先の配置'}
+  caption={'コネクターと接続先の配置'}
+/>
+
+<span
+  id="turbopix-p5-f2-unit"
+  data-translation-unit="turbopix-p5-f2-unit"
+></span>
+
+<span
+  id="turbopix-p5-f3-unit"
+  data-translation-unit="turbopix-p5-f3-unit"
+></span>
+
+<span
+  id="turbopix-p5-f4-unit"
+  data-translation-unit="turbopix-p5-f4-unit"
+></span>
+
+<span
+  id="turbopix-p5-f5-unit"
+  data-translation-unit="turbopix-p5-f5-unit"
+></span>
+
+<span
+  id="turbopix-p5-f6-unit"
+  data-translation-unit="turbopix-p5-f6-unit"
+></span>
+
+<span
+  id="turbopix-p5-f7-unit"
+  data-translation-unit="turbopix-p5-f7-unit"
+></span>
+
+<span
+  id="turbopix-p5-f8-unit"
+  data-translation-unit="turbopix-p5-f8-unit"
+></span>
+
+<span id="turbopix-p6-body" data-translation-unit="turbopix-p6-body"></span>
+
+### 仕様
+
+<span
+  id="turbopix-p6-f1-unit"
+  data-translation-unit="turbopix-p6-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p6-f1.png"
+  width={511}
+  height={579}
+  figureId="turbopix-p6-f1"
+  alt={'TURBO PiXの仕様'}
+  caption={'原典6頁の図'}
+/>
+
+TURBO PiXの仕様
+
+| 項目                     | 仕様                                                               |
+| ------------------------ | ------------------------------------------------------------------ |
+| プロセッサー             | STM32F405VGT6                                                      |
+| ジャイロ                 | MPU6500                                                            |
+| コンパス                 | QMC5883L                                                           |
+| 気圧計                   | LPS22HB                                                            |
+| コネクター               | JST GHコネクター                                                   |
+| MAVLink UART             | 2（CTS/RTS付き）                                                   |
+| GPS UART                 | 1                                                                  |
+| RC信号入力               | PPM／SBUS                                                          |
+| RSSI信号強度入力         | PWM／3.3 V                                                         |
+| I2C                      | 3                                                                  |
+| PWM出力                  | OneShot／PWM出力8系統                                              |
+| ブザー                   | 1                                                                  |
+| スイッチ                 | 1                                                                  |
+| 電源                     | 1                                                                  |
+| 対応機種                 | 固定翼機／ローター3〜8基のマルチコプター／ヘリコプター／車／ボート |
+| 電源モジュールの動作電圧 | 5.1 V                                                              |
+| USB電圧                  | 5 V ± 0.3 V                                                        |
+| 温度                     | −40〜80 °C                                                         |
+| 寸法                     | 39 × 39 × 12 mm                                                    |
+| 重量                     | 20 g（配線を除く）                                                 |
+
+<span
+  id="turbopix-p6-body-power-module"
+  data-translation-unit="turbopix-p6-body-power-module"
+></span>
+
+**電源モジュール V2.0**
+
+- 入力：2〜12S
+- 出力：5.1 V、2 A
+
+### 1.2 使用上のアドバイス
+
+初めてTURBO PiXを使う場合は、次の順に作業することを推奨します。
+
+1. Mission Plannerとドライバーをインストールし、メニューの操作に慣れてください。
+   - 最新版Mission Planner：https://www.radiolink.com/turbopix_missionplanner
+   - ドライバー：https://www.microsoft.com/net/download/dotnet-framework-runtime/net462
+
+<span id="turbopix-p7-body" data-translation-unit="turbopix-p7-body"></span>
+
+2. 接続するには、使用する通信方式・チャンネルを先に選択し、ハードウェアとWindowsのデバイスドライバーを設定します。PCとオートパイロットはUSBケーブル、テレメトリー無線、Bluetooth、IP接続などで接続できます。
+3. 必要に応じて、USBケーブルを使用して更新用ファームウェアをダウンロードします。
+4. Mission Plannerをオートパイロットに接続し、受信機をオートパイロットに接続して、送信機、加速度計、コンパスの校正を完了します。
+5. RC送信機でフライトモードを設定します。
+6. 機体を組み立て、飛行前のチェックリストをすべて確認します。
+7. PIDを使用します。
+8. 詳細設定を行います。
+
+## 2. Mission Planner
+
+### 2.1 Mission Plannerのインストール
+
+Mission Plannerより先に.NET Framework 4.6.2をインストールしてください。次のページからダウンロードできます。
+https://www.microsoft.com/net/download/thank-you/net462
+
+**注記** リンクを開くと、.NET Framework 4.6.2のファイルが自動的にダウンロードされます。
+
+続いて、次のページからMission Plannerをダウンロードします。
+http://radiolink.com.cn/doce/flightcontrollerfirmware.html
+
+<span
+  id="turbopix-p7-f1-unit"
+  data-translation-unit="turbopix-p7-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p7-f1.png"
+  width={998}
+  height={428}
+  figureId="turbopix-p7-f1"
+  alt={'TURBO PiX 原典物理7頁の図1'}
+  caption={'TURBO PiX 原典物理7頁の図1'}
+/>
+
+<span
+  id="turbopix-p7-f2-unit"
+  data-translation-unit="turbopix-p7-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p7-f2.png"
+  width={630}
+  height={252}
+  figureId="turbopix-p7-f2"
+  alt={'TURBO PiX 原典物理7頁の図2'}
+  caption={'TURBO PiX 原典物理7頁の図2'}
+/>
+
+<span id="turbopix-p8-body" data-translation-unit="turbopix-p8-body"></span>
+
+Microsoftのインストーラーファイルを開き、「Run」を選択してインストールユーティリティを実行します。
+
+### 2.2 Mission Plannerの概要
+
+インストールが完了したら、システムのアイコンをクリックしてMission Plannerを起動します。Mission Plannerとドライバーのインストールを終えて初めてMission Plannerを起動すると、ポップアップがいくつか表示されます。最初は「Yes」、以降は「NO」をクリックします。
+
+メインメニューには6つのボタンがあります。
+
+- FLIGHTDATA：飛行姿勢と飛行データをMission Plannerにリアルタイムで表示します。
+- FLIGHTPLAN：飛行ミッションを計画します。
+- INTIAL SETUP：ファームウェアのインストール・更新、必須ハードウェアとオプションハードウェアの設定を行います。
+- CONFIG/TUNING：詳細なPID設定とパラメーターの変更を行います。
+- SIMULATION：専用のシミュレーション用ファームウェアに更新したTURBO PiXを、シミュレーターとして動作させます。
+- HELP：Mission Plannerに関するヘルプを参照できます。
+
+<span
+  id="turbopix-p8-f1-unit"
+  data-translation-unit="turbopix-p8-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p8-f1.png"
+  width={503}
+  height={391}
+  figureId="turbopix-p8-f1"
+  alt={'TURBO PiX 原典物理8頁の図1'}
+  caption={'TURBO PiX 原典物理8頁の図1'}
+/>
+
+<span id="turbopix-p9-body" data-translation-unit="turbopix-p9-body"></span>
+
+## 3. 初期設定
+
+TURBO PiXを初めて使用する前に、必要なファームウェアに更新してください。出荷時にはクアッドコプター用ファームウェアが入っています。他のフレームを使用する場合は、対応するファームウェアをインストールしてください。
+
+### 3.1 ファームウェアのダウンロードとインストール
+
+TURBO PiXをUSBケーブルでコンピューターに接続します。Mission Plannerを開き、必要なファームウェアをTURBO PiXに読み込ませます。
+
+**注意**
+
+1. 新しいファームウェアをアップロードする前に「CONNECT」をクリックしないでください。すでに接続している場合は「DISCONNECT」をクリックしてください。接続した状態ではアップロードできません。
+2. 無線データ伝送ではリセット信号が伝わらないため、ファームウェアを無線でアップロードしないでください。
+3. ファームウェアのバージョン番号が表示されない場合は、アップロードに失敗しています。ネットワークに原因がある可能性があります。バージョン番号が表示されるまで更新をやり直してください。
+
+<span
+  id="turbopix-p9-f1-unit"
+  data-translation-unit="turbopix-p9-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p9-f1.jpeg"
+  width={1669}
+  height={1005}
+  figureId="turbopix-p9-f1"
+  alt={'TURBO PiX 原典物理9頁の図1'}
+  caption={'TURBO PiX 原典物理9頁の図1'}
+/>
+
+<span id="turbopix-p10-body" data-translation-unit="turbopix-p10-body"></span>
+
+「Yes」をクリックしてファームウェアをインストールします。
+
+USBケーブルを外し、「OK」をクリックしたら、直ちにUSBケーブルを接続し直します。COMポートが複数あるとTURBO PiXが接続できないため、接続できない場合は他の機器を取り外してください。
+ステータスLEDが赤色の場合、TURBO PiXはファームウェアを読み込んでいます。
+ファームウェアをバージョン3.1以降に更新すると、ディスアーム後にモーターがアイドル回転するという警告がポップアップ表示されます。
+
+ファームウェアが正常にインストールされたら、「CONNECT」をクリックしてTURBO PiXとコンピューターを接続します。緑色に変わると接続成功です。
+
+**注意** Mission Plannerのインストール時に次のいずれかの問題が生じた場合は、「CONFIG/TUNING」メニューの「Layout」を「Basic」から「Advanced」に変更してください。
+
+<span
+  id="turbopix-p10-f1-unit"
+  data-translation-unit="turbopix-p10-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p10-f1.png"
+  width={1305}
+  height={768}
+  figureId="turbopix-p10-f1"
+  alt={'TURBO PiX 原典物理10頁の図1'}
+  caption={'TURBO PiX 原典物理10頁の図1'}
+/>
+
+<span
+  id="turbopix-p10-f2-unit"
+  data-translation-unit="turbopix-p10-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p10-f2.png"
+  width={313}
+  height={109}
+  figureId="turbopix-p10-f2"
+  alt={'TURBO PiX 原典物理10頁の図2'}
+  caption={'TURBO PiX 原典物理10頁の図2'}
+/>
+
+<span
+  id="turbopix-p10-f3-unit"
+  data-translation-unit="turbopix-p10-f3-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p10-f3.png"
+  width={326}
+  height={105}
+  figureId="turbopix-p10-f3"
+  alt={'TURBO PiX 原典物理10頁の図3'}
+  caption={'TURBO PiX 原典物理10頁の図3'}
+/>
+
+<span id="turbopix-p11-body" data-translation-unit="turbopix-p11-body"></span>
+
+1. パラメーターの読み込みに時間がかかる。
+2. 「Load custom firmware」または「Pick previous firmware」の項目がない。
+3. 「INITIAL SETUP」に「Full Parameter List」がない。
+
+### 3.2 フレームタイプ
+
+<span
+  id="turbopix-p11-f1-unit"
+  data-translation-unit="turbopix-p11-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p11-f1.png"
+  width={1028}
+  height={768}
+  figureId="turbopix-p11-f1"
+  alt={'TURBO PiX 原典物理11頁の図1'}
+  caption={'TURBO PiX 原典物理11頁の図1'}
+/>
+
+<span
+  id="turbopix-p11-f2-unit"
+  data-translation-unit="turbopix-p11-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p11-f2.png"
+  width={809}
+  height={322}
+  figureId="turbopix-p11-f2"
+  alt={'TURBO PiX 原典物理11頁の図2'}
+  caption={'TURBO PiX 原典物理11頁の図2'}
+/>
+
+<span id="turbopix-p12-body" data-translation-unit="turbopix-p12-body"></span>
+
+次のように設定します。
+
+1. 「INITIAL SETUP」を開きます。
+2. 「Mandatory Hardware」→「Frame Type」を選択します。
+3. 機体に合わせて「Quad」「Hexa」などのフレームタイプを選択します。
+
+### 3.3 加速度計の校正
+
+加速度計を校正するときは、TURBO PiXが水平になっていることを確認してください。
+
+<span
+  id="turbopix-p12-f1-unit"
+  data-translation-unit="turbopix-p12-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p12-f1.jpeg"
+  width={1026}
+  height={635}
+  figureId="turbopix-p12-f1"
+  alt={'TURBO PiX 原典物理12頁の図1'}
+  caption={'TURBO PiX 原典物理12頁の図1'}
+/>
+
+<span
+  id="turbopix-p12-f2-unit"
+  data-translation-unit="turbopix-p12-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p12-f2.png"
+  width={906}
+  height={402}
+  figureId="turbopix-p12-f2"
+  alt={'TURBO PiX 原典物理12頁の図2'}
+  caption={'TURBO PiX 原典物理12頁の図2'}
+/>
+
+<span id="turbopix-p13-body" data-translation-unit="turbopix-p13-body"></span>
+
+1. 機体を水平に置き、任意のキーを押して設定を保存します。
+2. 機体を左側面を下にして置き、任意のキーを押して設定を保存します。
+3. 機体を右側面を下にして置き、任意のキーを押して設定を保存します。
+4. 機体の機首を下に向けて置き、任意のキーを押して設定を保存します。
+5. 機体の機首を上に向けて置き、任意のキーを押して設定を保存します。
+
+図の向きの表示は、正面、左、右、下、上です。水平姿勢ではTURBO PiXを水平に保ち、図で示す垂直姿勢では水平面に対して垂直に保ちます。
+
+<span
+  id="turbopix-p13-f4-unit"
+  data-translation-unit="turbopix-p13-f4-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p13-f4-source-composite.png"
+  width={524}
+  height={310}
+  figureId="turbopix-p13-f4"
+  alt={'加速度計の校正手順1：正面を向けて水平に置く'}
+  caption={'加速度計の校正手順1：正面を向けて水平に置く'}
+/>
+
+<span
+  id="turbopix-p13-f5-unit"
+  data-translation-unit="turbopix-p13-f5-unit"
+></span>
+
+<span
+  id="turbopix-p13-f6-unit"
+  data-translation-unit="turbopix-p13-f6-unit"
+></span>
+
+<span
+  id="turbopix-p13-f1-unit"
+  data-translation-unit="turbopix-p13-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p13-f1-source-composite.png"
+  width={477}
+  height={304}
+  figureId="turbopix-p13-f1"
+  alt={'加速度計の校正手順2：左側面を下にする'}
+  caption={'加速度計の校正手順2：左側面を下にする'}
+/>
+
+<span
+  id="turbopix-p13-f2-unit"
+  data-translation-unit="turbopix-p13-f2-unit"
+></span>
+
+<span
+  id="turbopix-p13-f3-unit"
+  data-translation-unit="turbopix-p13-f3-unit"
+></span>
+
+<span
+  id="turbopix-p13-f7-unit"
+  data-translation-unit="turbopix-p13-f7-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p13-f7-source-composite.png"
+  width={473}
+  height={314}
+  figureId="turbopix-p13-f7"
+  alt={'加速度計の校正手順3：右側面を下にする'}
+  caption={'加速度計の校正手順3：右側面を下にする'}
+/>
+
+<span
+  id="turbopix-p13-f8-unit"
+  data-translation-unit="turbopix-p13-f8-unit"
+></span>
+
+<span
+  id="turbopix-p13-f9-unit"
+  data-translation-unit="turbopix-p13-f9-unit"
+></span>
+
+<span
+  id="turbopix-p13-f10-unit"
+  data-translation-unit="turbopix-p13-f10-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p13-f10-source-composite.png"
+  width={344}
+  height={366}
+  figureId="turbopix-p13-f10"
+  alt={'加速度計の校正手順4：機首を下に向ける'}
+  caption={'加速度計の校正手順4：機首を下に向ける'}
+/>
+
+<span
+  id="turbopix-p13-f11-unit"
+  data-translation-unit="turbopix-p13-f11-unit"
+></span>
+
+<span
+  id="turbopix-p13-f12-unit"
+  data-translation-unit="turbopix-p13-f12-unit"
+></span>
+
+<span
+  id="turbopix-p13-f13-unit"
+  data-translation-unit="turbopix-p13-f13-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p13-f13-source-composite.png"
+  width={302}
+  height={179}
+  figureId="turbopix-p13-f13"
+  alt={'加速度計の校正手順5：機首を上に向ける'}
+  caption={'加速度計の校正手順5：機首を上に向ける'}
+/>
+
+<span
+  id="turbopix-p13-f14-unit"
+  data-translation-unit="turbopix-p13-f14-unit"
+></span>
+
+<span id="turbopix-p14-body" data-translation-unit="turbopix-p14-body"></span>
+
+6. 機体を背面を下にして置き、任意のキーを押して設定を保存します。図の指示は「TURBO PiXを水平に保つ」です。
+
+### 3.4 コンパスの校正
+
+#### 3.4.1 Mission Plannerを使用する場合
+
+コンパスは次の2通りで校正します。
+
+1. GPSを使用しない場合は、内蔵コンパスを使用します。
+2. GPSを使用する場合は、外付けコンパスと内蔵コンパスを使用します。
+
+GPS使用時の校正画面は下図のとおりです。GPSをフライトコントローラーと同じ向きに取り付けた場合、Mission PlannerでGPSの向きを設定する必要はありません。GPSをTURBO PiXと異なる向きに取り付けた場合は、Mission Plannerで設定してください。
+
+図の表示：コンパスの校正、測位表示。
+
+<span
+  id="turbopix-p14-f2-unit"
+  data-translation-unit="turbopix-p14-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p14-f2-source-composite.png"
+  width={344}
+  height={320}
+  figureId="turbopix-p14-f2"
+  alt={'加速度計の校正手順6：背面を下にする'}
+  caption={'加速度計の校正手順6：背面を下にする'}
+/>
+
+<span
+  id="turbopix-p14-f3-unit"
+  data-translation-unit="turbopix-p14-f3-unit"
+></span>
+
+<span
+  id="turbopix-p14-f1-unit"
+  data-translation-unit="turbopix-p14-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p14-f1.png"
+  width={636}
+  height={468}
+  figureId="turbopix-p14-f1"
+  alt={'TURBO PiX 原典物理14頁の図1'}
+  caption={'TURBO PiX 原典物理14頁の図1'}
+/>
+
+<span id="turbopix-p15-body" data-translation-unit="turbopix-p15-body"></span>
+
+Mission Plannerを使用してください。矢印は前方を示します。フライトコントローラーと同じ向きに合わせてください。TS100が測位すると、緑色の測位表示LEDが点滅します。
+
+TURBO PiXとTS100を固定し、「Start」をクリックします。「Mag 1」と「Mag 2」の進捗バーが最後まで進み、「MAG_CAL_SUCCESS」と表示されるまでTURBO PiXとTS100を回転させます。
+
+機体を空中で保持し、前、後ろ、左、右、上、下の各面が順番に地面を向くようにゆっくり回転させ、各向きを数秒間保ってください。
+
+<span
+  id="turbopix-p15-f1-unit"
+  data-translation-unit="turbopix-p15-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p15-f1.jpeg"
+  width={253}
+  height={277}
+  figureId="turbopix-p15-f1"
+  alt={'TURBO PiX 原典物理15頁の図1'}
+  caption={'TURBO PiX 原典物理15頁の図1'}
+/>
+
+<span
+  id="turbopix-p15-f2-unit"
+  data-translation-unit="turbopix-p15-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p15-f2.png"
+  width={809}
+  height={559}
+  figureId="turbopix-p15-f2"
+  alt={'TURBO PiX 原典物理15頁の図2'}
+  caption={'TURBO PiX 原典物理15頁の図2'}
+/>
+
+<span
+  id="turbopix-p15-f3-unit"
+  data-translation-unit="turbopix-p15-f3-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p15-f3.jpeg"
+  width={679}
+  height={509}
+  figureId="turbopix-p15-f3"
+  alt={'TURBO PiX 原典物理15頁の図3'}
+  caption={'TURBO PiX 原典物理15頁の図3'}
+/>
+
+<span id="turbopix-p16-body" data-translation-unit="turbopix-p16-body"></span>
+
+Mission Plannerはコンパスセンサーが取得したデータを記録し続けます。校正中は進捗バーと割合が変化します。割合が変化しない場合は、コンパスが接続されているか確認してください。
+
+<span
+  id="turbopix-p16-f1-unit"
+  data-translation-unit="turbopix-p16-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p16-f1.jpeg"
+  width={635}
+  height={502}
+  figureId="turbopix-p16-f1"
+  alt={'TURBO PiX 原典物理16頁の図1'}
+  caption={'TURBO PiX 原典物理16頁の図1'}
+/>
+
+<span
+  id="turbopix-p16-f2-unit"
+  data-translation-unit="turbopix-p16-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p16-f2.jpeg"
+  width={629}
+  height={502}
+  figureId="turbopix-p16-f2"
+  alt={'TURBO PiX 原典物理16頁の図2'}
+  caption={'TURBO PiX 原典物理16頁の図2'}
+/>
+
+<span
+  id="turbopix-p16-f3-unit"
+  data-translation-unit="turbopix-p16-f3-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p16-f3.jpeg"
+  width={639}
+  height={354}
+  figureId="turbopix-p16-f3"
+  alt={'TURBO PiX 原典物理16頁の図3'}
+  caption={'TURBO PiX 原典物理16頁の図3'}
+/>
+
+<span
+  id="turbopix-p16-f4-unit"
+  data-translation-unit="turbopix-p16-f4-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p16-f4.jpeg"
+  width={636}
+  height={499}
+  figureId="turbopix-p16-f4"
+  alt={'TURBO PiX 原典物理16頁の図4'}
+  caption={'TURBO PiX 原典物理16頁の図4'}
+/>
+
+<span
+  id="turbopix-p16-f5-unit"
+  data-translation-unit="turbopix-p16-f5-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p16-f5.jpeg"
+  width={630}
+  height={501}
+  figureId="turbopix-p16-f5"
+  alt={'TURBO PiX 原典物理16頁の図5'}
+  caption={'TURBO PiX 原典物理16頁の図5'}
+/>
+
+<span
+  id="turbopix-p16-f6-unit"
+  data-translation-unit="turbopix-p16-f6-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p16-f6.jpeg"
+  width={625}
+  height={353}
+  figureId="turbopix-p16-f6"
+  alt={'TURBO PiX 原典物理16頁の図6'}
+  caption={'TURBO PiX 原典物理16頁の図6'}
+/>
+
+<span id="turbopix-p17-body" data-translation-unit="turbopix-p17-body"></span>
+
+コンパスの校正が成功すると、Mission Plannerに通知が表示されます。
+
+「OK」をクリックし、TURBO PiXをコンピューターに接続し直します。TURBO PiXを再起動すると、コンパスの校正が完了します。
+
+**注意** 進捗バーが100に達してから0に戻る場合は、校正時の動かし方が正しくないか、干渉が生じている可能性があります。校正が成功するまでやり直すか、「Fitness」を「Relaxed」に設定して再校正してください。
+
+<span
+  id="turbopix-p17-f1-unit"
+  data-translation-unit="turbopix-p17-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p17-f1.png"
+  width={895}
+  height={728}
+  figureId="turbopix-p17-f1"
+  alt={'TURBO PiX 原典物理17頁の図1'}
+  caption={'TURBO PiX 原典物理17頁の図1'}
+/>
+
+<span
+  id="turbopix-p17-f2-unit"
+  data-translation-unit="turbopix-p17-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p17-f2.png"
+  width={1301}
+  height={639}
+  figureId="turbopix-p17-f2"
+  alt={'TURBO PiX 原典物理17頁の図2'}
+  caption={'TURBO PiX 原典物理17頁の図2'}
+/>
+
+<span id="turbopix-p18-body" data-translation-unit="turbopix-p18-body"></span>
+
+#### 3.4.2 送信機を使用する場合
+
+1. 送信機でコンパスを校正する前に、Mission Plannerを接続し、「INITIAL SETUP」の「Radio Calibration」を選択します。すでに実施済みの場合は再校正不要です。送信機を接続するときは対応するファームウェアを選択します。たとえば曲技機を設定する場合は、「BASIC MENU」の「Model Type」で同じ機体のファームウェアを選択し、送信機のスロットルチャンネルをリバースに設定します。受信機の信号出力はSBUS（青色表示）にします。
+2. 送信機でコンパスを校正するときは、TURBO PiXをMission Plannerに接続する必要はありません。送信機から直接校正できます。
+3. 送信機で校正するときの通知用として、ブザーを取り付けます。
+4. スロットルスティックを最下位置にして、送信機の電源を入れます。
+5. TURBO PiXの電源を入れ、自己診断の完了を待ちます。通常は、赤色表示が速く点滅し、ブザーが「DEE」と鳴り、赤・緑が速く点滅し、赤・緑・青の表示が間隔をおいて点滅し、最後に赤・緑が速く点滅して自己診断が完了します。
+6. スロットルスティックを最上位置（最大）、ヨーを右端に動かし、ブザーが「D」と鳴ってから2秒以上、その位置を保ちます。2〜3秒後に「D」が2回鳴り、その後、毎秒1回ほど「DD」が繰り返されれば、送信機によるコンパス校正モードに入っています。
+7. 下図のように機体を回転させます。
+
+<span
+  id="turbopix-p18-f1-unit"
+  data-translation-unit="turbopix-p18-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p18-f1.jpeg"
+  width={635}
+  height={502}
+  figureId="turbopix-p18-f1"
+  alt={'TURBO PiX 原典物理18頁の図1'}
+  caption={'TURBO PiX 原典物理18頁の図1'}
+/>
+
+<span
+  id="turbopix-p18-f2-unit"
+  data-translation-unit="turbopix-p18-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p18-f2.jpeg"
+  width={629}
+  height={502}
+  figureId="turbopix-p18-f2"
+  alt={'TURBO PiX 原典物理18頁の図2'}
+  caption={'TURBO PiX 原典物理18頁の図2'}
+/>
+
+<span
+  id="turbopix-p18-f3-unit"
+  data-translation-unit="turbopix-p18-f3-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p18-f3.jpeg"
+  width={639}
+  height={354}
+  figureId="turbopix-p18-f3"
+  alt={'TURBO PiX 原典物理18頁の図3'}
+  caption={'TURBO PiX 原典物理18頁の図3'}
+/>
+
+<span
+  id="turbopix-p18-f4-unit"
+  data-translation-unit="turbopix-p18-f4-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p18-f4.jpeg"
+  width={636}
+  height={499}
+  figureId="turbopix-p18-f4"
+  alt={'TURBO PiX 原典物理18頁の図4'}
+  caption={'TURBO PiX 原典物理18頁の図4'}
+/>
+
+<span
+  id="turbopix-p18-f5-unit"
+  data-translation-unit="turbopix-p18-f5-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p18-f5.jpeg"
+  width={630}
+  height={501}
+  figureId="turbopix-p18-f5"
+  alt={'TURBO PiX 原典物理18頁の図5'}
+  caption={'TURBO PiX 原典物理18頁の図5'}
+/>
+
+<span
+  id="turbopix-p18-f6-unit"
+  data-translation-unit="turbopix-p18-f6-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p18-f6.jpeg"
+  width={625}
+  height={353}
+  figureId="turbopix-p18-f6"
+  alt={'TURBO PiX 原典物理18頁の図6'}
+  caption={'TURBO PiX 原典物理18頁の図6'}
+/>
+
+<span id="turbopix-p19-body" data-translation-unit="turbopix-p19-body"></span>
+
+8. ブザーが「D」と3回鳴れば校正成功です。フライトコントローラーを再起動すると有効になります。
+
+**注記**
+
+1. 校正に失敗するとブザーが「D」と2回鳴り、続いて毎秒1回ほど「DD」が繰り返されます。フライトコントローラーが校正をやり直しているので、上記の手順を繰り返します。
+2. 数回試しても成功しない場合、または校正中に中止するよう求められた場合は、スロットルスティックを最上位置（最大）、ヨーを右端に動かし、2秒を超えて保持すると中止できます。
+3. 送信機で校正できない場合は、中止してMission Plannerで校正することを推奨します。
+
+### 3.5 送信機の校正
+
+Mission PlannerでRC送信機を校正する方法を説明します。RC送信機は機体の動きと向きを制御します。CopterとPlaneでは少なくともスロットル、ピッチ、ロール、ヨーを制御し、Roverではスロットルとロールだけを制御します。各制御信号は送信機のスティックやスイッチに割り当てられ、接続した受信機を通じてオートパイロットのチャンネルに割り当てられます。各操作部やチャンネルを校正するには、有効なスティックとスイッチを可動範囲全体に動かし、最大位置と最小位置を記録します。
+
+- Mode 1：左スティックでピッチとヨー、右スティックでスロットルとロールを制御します。
+- Mode 2：左スティックでスロットルとヨー、右スティックでピッチとロールを制御します。
+
+Copterの既定のチャンネル割り当ては、CH1がロール、CH2がピッチ、CH3がスロットル、CH4がヨー、CH5がフライトモード、CH6が飛行中の調整またはカメラマウント（任意、送信機の調整ノブに割り当て）です。未使用チャンネルは追加の周辺機器の制御に割り当てられます。
+
+**安全上の注意** 送信機の校正前に、バッテリーを外すか、プロペラを取り外すか、またはその両方を行ってください。
+
+<span
+  id="turbopix-p19-f1-unit"
+  data-translation-unit="turbopix-p19-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p19-f1.jpeg"
+  width={959}
+  height={614}
+  figureId="turbopix-p19-f1"
+  alt={'TURBO PiX 原典物理19頁の図1'}
+  caption={'TURBO PiX 原典物理19頁の図1'}
+/>
+
+<span
+  id="turbopix-p19-f2-unit"
+  data-translation-unit="turbopix-p19-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p19-f2.jpeg"
+  width={959}
+  height={614}
+  figureId="turbopix-p19-f2"
+  alt={'TURBO PiX 原典物理19頁の図2'}
+  caption={'TURBO PiX 原典物理19頁の図2'}
+/>
+
+<span id="turbopix-p20-body" data-translation-unit="turbopix-p20-body"></span>
+
+送信機の校正前に送信機と受信機をバインドしてください。USBケーブルでTURBO PiXをコンピューターに接続してから、送信機の電源を入れます。RC受信機はTURBO PiXのRCポートに接続します。ここでは送信機AT9Sを例に説明します。
+
+1. 「Mode」ボタンを約1秒押して「BASIC MENU」に入り、ダイヤルを回して「MODE TYPE」を「MULTIROTOR」に設定します。「Push」ボタンを1秒押し、「Are you sure?」が表示されたらもう一度「Push」を押します。「Please wait…」の表示とともに「DDD」と鳴り、音が止まると設定は完了です。
+   3\. 「REVERSE」メニューで「CH3: THRO REV」を設定します。「Mode」ボタンを約1秒押して「BASIC MENU」に入り、ダイヤルで「REVERSE」を選び、「Push」を押して入ります。ダイヤルを回して「3: THRO REV」を設定し、「End」を押して基本メニューに戻ります。
+
+#### 校正手順
+
+1. Mission Plannerを開きます。
+2. 対応するCOMポートとボーレートを選択します。
+3. 「CONNECT」をクリックします。
+4. 「INITAIL SETUP」→「Mandatory Hardware」→「Radio Calibration」を選択します。
+
+<span
+  id="turbopix-p20-f1-unit"
+  data-translation-unit="turbopix-p20-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p20-f1.jpeg"
+  width={1301}
+  height={521}
+  figureId="turbopix-p20-f1"
+  alt={'TURBO PiX 原典物理20頁の図1'}
+  caption={'TURBO PiX 原典物理20頁の図1'}
+/>
+
+<span
+  id="turbopix-p20-f2-unit"
+  data-translation-unit="turbopix-p20-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p20-f2.jpeg"
+  width={1311}
+  height={577}
+  figureId="turbopix-p20-f2"
+  alt={'TURBO PiX 原典物理20頁の図2'}
+  caption={'TURBO PiX 原典物理20頁の図2'}
+/>
+
+<span id="turbopix-p21-body" data-translation-unit="turbopix-p21-body"></span>
+
+5. 「Calibrate Radio」をクリックします。「OK」をクリックするとポップアップが2つ表示されます。そのうち1つでは、送信機と受信機の両方に電源が入り、接続されていること、機体のモーターに電源が供給されていないこと、プロペラが取り外されていることを確認します。
+
+続いて「OK」をクリックし、赤いバーが端に達するよう、送信機のすべてのスティックとスイッチを可動範囲の端まで動かします。
+
+<span
+  id="turbopix-p21-f1-unit"
+  data-translation-unit="turbopix-p21-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p21-f1.png"
+  width={1478}
+  height={750}
+  figureId="turbopix-p21-f1"
+  alt={'TURBO PiX 原典物理21頁の図1'}
+  caption={'TURBO PiX 原典物理21頁の図1'}
+/>
+
+<span
+  id="turbopix-p21-f2-unit"
+  data-translation-unit="turbopix-p21-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p21-f2.png"
+  width={571}
+  height={159}
+  figureId="turbopix-p21-f2"
+  alt={'TURBO PiX 原典物理21頁の図2'}
+  caption={'TURBO PiX 原典物理21頁の図2'}
+/>
+
+<span
+  id="turbopix-p21-f3-unit"
+  data-translation-unit="turbopix-p21-f3-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p21-f3.png"
+  width={471}
+  height={165}
+  figureId="turbopix-p21-f3"
+  alt={'TURBO PiX 原典物理21頁の図3'}
+  caption={'TURBO PiX 原典物理21頁の図3'}
+/>
+
+<span id="turbopix-p22-body" data-translation-unit="turbopix-p22-body"></span>
+
+スティックを動かしても赤いバーが変化しない場合は、受信機が接続されているかを確認し、受信機（R9DSなど）がSBUS信号を出力していることを確認します。R9DSでは青色LEDがSBUS信号出力を示します。各チャンネルの赤いバーは次のように確認できます。
+
+- CH1：下側＝左ロール、上側＝右ロール。
+- CH2：下側＝前進方向のピッチ、上側＝後退方向のピッチ。
+- CH3：下側＝減速、上側＝加速。
+- CH4：下側＝左ヨー、上側＝右ヨー。
+
+「OK」をクリックして送信機の校正データを保存します。
+
+<span
+  id="turbopix-p22-f1-unit"
+  data-translation-unit="turbopix-p22-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p22-f1.jpeg"
+  width={1025}
+  height={532}
+  figureId="turbopix-p22-f1"
+  alt={'TURBO PiX 原典物理22頁の図1'}
+  caption={'TURBO PiX 原典物理22頁の図1'}
+/>
+
+<span
+  id="turbopix-p22-f2-unit"
+  data-translation-unit="turbopix-p22-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p22-f2.png"
+  width={501}
+  height={439}
+  figureId="turbopix-p22-f2"
+  alt={'TURBO PiX 原典物理22頁の図2'}
+  caption={'TURBO PiX 原典物理22頁の図2'}
+/>
+
+<span id="turbopix-p23-body" data-translation-unit="turbopix-p23-body"></span>
+
+### 3.6 フライトモード
+
+TURBO PiXには20のフライトモードが内蔵され、そのうち10がよく使われます。飛行安定化の度合いや方式の違いに対応するモードのほか、高度な自動操縦や追従機能などがあります。フライトモードは、送信機のスイッチ、ミッションコマンド、地上局（GCS）またはコンパニオンコンピューターのコマンドで切り替えます。一度に6モードを設定でき、AUX-CH（CH7とCH8）と組み合わせると最大8モードを設定できます。
+
+1. TURBO PiXのRCポートに受信機を接続し、受信機がSBUS信号を出力することを確認します。
+2. 送信機と受信機のバインドを確認します。
+3. TURBO PiXがMission Plannerに接続されていることを確認し、「INITIAL SETUP」→「Mandatory Hardware」→「Flight modes」を開きます。ここで使用するフライトモードを設定できます。
+
+設定画面では、設定した6つのフライトモードとPWM値の範囲、Simple Mode／Super Simple Modeの選択状態を確認できます。多くのユーザーは「Flight Mode 1」を「Stabilize」に設定し、残り5モードを操縦の好みに合わせて設定します。
+
+まず送信機でフライトモードを設定します。
+
+1. 電源を入れ、送信機を起動します。受信機がSBUS信号を出力していること（青色LED）を確認します。
+
+<span
+  id="turbopix-p23-f2-unit"
+  data-translation-unit="turbopix-p23-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p23-f2-source-composite.png"
+  width={309}
+  height={368}
+  figureId="turbopix-p23-f2"
+  alt={'受信機のSBUS出力を青色LEDで確認'}
+  caption={'受信機のSBUS出力を青色LEDで確認'}
+/>
+
+<span
+  id="turbopix-p23-f3-unit"
+  data-translation-unit="turbopix-p23-f3-unit"
+></span>
+
+<span
+  id="turbopix-p23-f1-unit"
+  data-translation-unit="turbopix-p23-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p23-f1.png"
+  width={1009}
+  height={643}
+  figureId="turbopix-p23-f1"
+  alt={'TURBO PiX 原典物理23頁の図1'}
+  caption={'TURBO PiX 原典物理23頁の図1'}
+/>
+
+<span id="turbopix-p24-body" data-translation-unit="turbopix-p24-body"></span>
+
+2. 「Mode」を2回押して「ADVANCE MENU」に入り、「Push」を押して「ATTITUDE」設定画面を開きます。姿勢制御チャンネルの既定値はCH5です。3ポジションスイッチと2ポジションスイッチを1つずつ選び、姿勢制御に割り当ててください。
+3. Mission Plannerと送信機の両方で「Flight Mode 1」を「Stabilize」に設定します。3ポジションスイッチまたは2ポジションスイッチを操作して「-swt-」を「ON」にすると、PWM値を設定できます。既定の数値範囲に従ってダイヤルでPWM値を変更し、目的の値で「Push」を押します。
+
+<span
+  id="turbopix-p24-f1-unit"
+  data-translation-unit="turbopix-p24-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p24-f1.jpeg"
+  width={1325}
+  height={561}
+  figureId="turbopix-p24-f1"
+  alt={'TURBO PiX 原典物理24頁の図1'}
+  caption={'TURBO PiX 原典物理24頁の図1'}
+/>
+
+<span
+  id="turbopix-p24-f2-unit"
+  data-translation-unit="turbopix-p24-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p24-f2.png"
+  width={1024}
+  height={628}
+  figureId="turbopix-p24-f2"
+  alt={'TURBO PiX 原典物理24頁の図2'}
+  caption={'TURBO PiX 原典物理24頁の図2'}
+/>
+
+<span id="turbopix-p25-body" data-translation-unit="turbopix-p25-body"></span>
+
+#### 3.6.1 Stabilizeモード
+
+Stabilizeモードでは機体を手動で操縦しながら、ロール軸とピッチ軸の自動水平復帰が働きます。飛行を練習中の場合は、Stabilizeの代わりにAlt HoldまたはLoiterを試してください。同時に注意を払う操作が減り、墜落のリスクを抑えられます。
+
+1. 操縦者のロールとピッチの入力で機体の傾き角を制御します。スティックから手を離すと機体は自動で水平に戻ります。
+2. 風に流される機体をその場にとどめるには、ロールとピッチの入力をこまめに調整する必要があります。
+3. ヨー入力で機首方位の変化率を制御します。ヨースティックから手を離すと、その時点の機首方位を維持します。
+4. スロットル入力でモーターの平均回転数を制御するため、高度を維持するには絶えず調整が必要です。スロットルを最下位置にすると、モーターは最小回転数（MOT_SPIN_ARMED）になります。飛行中の機体は姿勢を制御できなくなり、転落します。
+5. モーターへのスロットル出力は機体の傾き角に合わせて自動調整されます。傾きが大きいほど出力が増し、姿勢変化に伴って操縦者が補正する量を抑えられます。
+
+オートパイロットで機体を制御できなくなった場合は、必ずStabilizeなどの手動操縦モードへ切り替えてください。マルチローター機の制御を維持する責任は操縦者にあります。
+
+#### 3.6.2 Acroモード（FPV）
+
+Acro（Rate）モードでは、RCスティックでマルチローター機の角速度を制御します。スティックから手を離すと現在の姿勢を維持し、水平には戻りません。フリップやロールなどの曲技、および滑らかで素早い操作が求められるFPVに適しています。
+
+**Acroモードの補助設定（ACRO_TRAINER）**
+
+- 0：無効。オートパイロットによる自動水平復帰や傾き角制限なしで、操縦者が角速度を制御します。
+- 1：自動水平復帰。スティックから手を離すと自動で水平に戻ります。復帰の強さは「ACRO_BAL_ROLL」「ACRO_BAL_PITCH」で調整できます。既定値1.0では最大30°/秒で復帰し、値を大きくすると速く戻ります。
+- 2：既定の自動水平復帰と傾き角制限。設定1の復帰機能に加え、傾きは45°に制限されます。「ANGLE_MAX」で変更できます。
+
+補助機能はCH7／CH8のスイッチで切り替えられます。3ポジションスイッチの場合、オフ位置（PWM &lt; 1200）で無効、中間位置で設定1、最上位置（PWM > 1800）で設定2になります。2ポジションスイッチでは、設定0と設定2のみ選べます。
+
+<span id="turbopix-p26-body" data-translation-unit="turbopix-p26-body"></span>
+
+**パラメーター設定**
+
+- ACRO_RP_P：ロール軸とピッチ軸の回転速度を制御します。既定値4.5で指令回転速度は200°/秒です。値を上げるほど回転が速くなり、下げるほど遅くなります。
+- ACRO_YAW_P：ヨー軸の回転速度を制御します。ロールとピッチと同様、既定値4.5で指令回転速度は200°/秒です。
+- ACRO_RP_EXPO：Acroのロール／ピッチ用Expo。スティックを端まで動かしたときに回転を速くできます。
+- ACRO_Y_EXPO：Acroのヨー用Expo。スティックを端まで動かしたときに回転を速くできます。
+- ACRO_EXPO：Acroモードでのみ、操縦者のスティック入力に適用する指数特性（Expo）の量です。既定のAcroモードは、スティック中央付近でも他モードより反応が敏感です。このパラメーターで応答を微調整し、Stabilize、AltHold、PosHoldなどの操作感に合わせられます。原典では、既定値0でロールとピッチの入力に30%のExpoを適用すると記載されています。
+
+#### 3.6.3 Altitude Holdモード
+
+高度維持モードでは、マルチローター機が一定高度を保ち、ロール、ピッチ、ヨーは通常どおり操作できます。ここではAltHoldの使用と調整に関する重要事項を説明します。自動高度維持はLoiterやSportなどにも備わっているため、以下の説明はそれらのモードにも当てはまります。
+
+<span
+  id="turbopix-p26-f1-unit"
+  data-translation-unit="turbopix-p26-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p26-f1.png"
+  width={1007}
+  height={620}
+  figureId="turbopix-p26-f1"
+  alt={'TURBO PiX 原典物理26頁の図1'}
+  caption={'TURBO PiX 原典物理26頁の図1'}
+/>
+
+<span id="turbopix-p27-body" data-translation-unit="turbopix-p27-body"></span>
+
+**注記** フライトコントローラーは主に気圧計で気圧を測り、高度（気圧高度）を求めます。極端な天候で飛行場所の気圧が変化していると、機体は実際の高度ではなく、気圧の変化に追従します。下向きのLiDARやソナーなどの距離センサーを取り付けて有効にすると、そのセンサーの測定範囲内で、より正確に高度を維持できます。
+
+**操作方法**
+スロットルスティックで上昇・下降速度を制御できます。中央範囲（40〜60%）では現在高度を維持します。この不感帯の外（40%未満または60%超）では、スティックの動かし方に応じて下降または上昇します。最下位置では2.5 m/sで下降し、最上位置では2.5 m/sで上昇します。この速度は「PILOT_VELZ_MAX」で調整できます。
+
+不感帯の幅は「THR_DZ」で調整できます（AC3.2以降のみ）。値の範囲は0〜400で、0では不感帯がありません。100では中央から上下各10%の不感帯になり、スロットル位置の40〜60%が該当します。
+
+AC3.1以降は高度維持モードでアームとディスアームが可能です。着陸判定機能が着陸を確認するまで、着陸姿勢で数秒間静置しないとディスアームできない場合があります。
+
+#### 3.6.4 Autoモード
+
+Autoモードでは、オートパイロットに保存したミッションを実行します。ミッションには、ウェイポイントなどの航法コマンドと、カメラのシャッターを切るといった機体位置を変えない「do」コマンドが含まれます。
+
+<span
+  id="turbopix-p27-f1-unit"
+  data-translation-unit="turbopix-p27-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p27-f1.jpeg"
+  width={800}
+  height={600}
+  figureId="turbopix-p27-f1"
+  alt={'TURBO PiX 原典物理27頁の図1'}
+  caption={'TURBO PiX 原典物理27頁の図1'}
+/>
+
+<span id="turbopix-p28-body" data-translation-unit="turbopix-p28-body"></span>
+
+AutoモードはAltHoldの高度制御とLoiterの位置制御を組み合わせたものです。両モードで安定して飛行できるようになるまでは使用しないでください。振動とコンパスへの干渉が許容範囲内にあり、GPSが正常に機能してHDOPが2.0未満であることなど、同じ条件が適用されます。フライトモードスイッチの選択肢の1つにAutoを設定してください。
+
+まずGPSの測位を確認します。
+
+- TURBO PiXのLEDが緑色です。
+- GPS・コンパスモジュールのLEDが点滅しています。
+
+地上からミッションを開始する場合は、スロットルが最下位置であることを確認し、Autoへ切り替えてからスロットルを上げます。スロットルがゼロを超えるとミッションが始まります。飛行中に開始する場合は、フライトモードスイッチをAutoに切り替えた時点で、最初のコマンドからミッションが始まります。最初のコマンドが離陸で、すでにそのコマンドの指定高度より高い場合、離陸は完了扱いとなり、次のウェイポイントへ移動します。
+
+いつでもフライトモードスイッチをStabilizeやLoiterなどへ切り替え、オートパイロットから操縦を引き継げます。その後、再びAutoへ切り替えると、最初のコマンドからミッションが再開します。ミッション中はロール、ピッチ、スロットルの入力が無視されますが、ヨーはスティックで上書きできます。たとえば、ミッション飛行中に固定式カメラを搭載した機体の機首を目的の方向へ向けられます。
+
+<span
+  id="turbopix-p28-f1-unit"
+  data-translation-unit="turbopix-p28-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p28-f1.jpeg"
+  width={800}
+  height={600}
+  figureId="turbopix-p28-f1"
+  alt={'TURBO PiX 原典物理28頁の図1'}
+  caption={'TURBO PiX 原典物理28頁の図1'}
+/>
+
+<span id="turbopix-p29-body" data-translation-unit="turbopix-p29-body"></span>
+
+次のウェイポイントを通過すると、オートパイロットはヨーの制御を取り戻そうとします。
+
+**ミッションの終了**
+通常、最後にRTLを指定し、ミッション完了後に帰還するようにします。別の地点で着陸する「LAND」を最終コマンドにすることもできます。最後にRTLもLANDもない場合は最終ウェイポイントで停止するため、送信機で操縦を引き継ぐ必要があります。RTLを使用した場合は、機体をアームした地点であるホーム位置に戻ります。ミッション終了時に接地したらスロットルをゼロにしてください。オートパイロットも着陸したと判定していれば、モーターをディスアームします。
+
+#### 3.6.5 PosHoldモード
+
+PosHold（旧称「Hybrid」）はAC3.2で追加されたモードです。Loiterと同様に位置、機首方位、高度を一定に保ちますが、スティック入力で傾き角を直接制御するため、より自然な操作感が得られ、一般に好まれます。切り替えると現在の位置、方位、高度を自動で維持しようとします。良好なGPS測位、コンパスへの磁気干渉の少なさ、振動の少なさが重要です。
+
+**操作方法**
+スティックで水平・垂直方向の位置を操作します。水平位置はロールとピッチで調整します。既定の最大傾き角は45°で、「ANGLE_MAX」で変更できます。手を離すと、機体は反対に傾いて停止します。スロットルで高度を制御する方法はAltHoldと同じです。ヨーで機首方位を設定します。
+
+GPSが3D測位し、HDOPが2.0以下になった後は、PosHoldでアームできます。Mission Plannerの「Quick」画面をダブルクリックし、チェックボックスの一覧から「gpshdop」を選択すると、HDOP値を明示できます。「PHLD_BRAKE_ANGLE」で最大制動角を設定できます（3000なら最大30°）。最大角まで傾く速さは「PHLD_BRAKE_RATE」で設定できます（8なら毎秒8°）。
+
+#### 3.6.6 RTLモード
+
+原典では、このフライトモードはLoiterコントローラーを使ってできるだけ早く機体を停止させ、作動中は操縦者の入力を受け付けず、GPSが必要であると説明しています。RTL（Return to Launch）は現在位置からホーム上空まで機体を誘導してホバリングさせます。複数のパラメーターで動作を調整できます。RTLを選ぶと、まず「RTL_ALT」まで上昇してから帰還します。現在高度が「RTL_ALT」より高ければ、その高度を維持します。「RTL_ALT」の既定値は15 mです。
+
+<span id="turbopix-p30-body" data-translation-unit="turbopix-p30-body"></span>
+
+RTLはGPSに依存するため、使用前にGPS測位を確立してください。アームする前に、APMの青色LEDが点滅せず点灯していることを確認してください。コンパスを内蔵していないGPSの場合は、測位すると青色LEDが点灯します。GPS・コンパスモジュールの場合は、測位すると青色LEDが点滅します。
+
+RTLは機体をアームしたホーム位置へ帰還させます。そのためホーム位置は、障害物がなく人から離れた場所で、実際にGPSで測位した離陸地点である必要があります。Copterでは、GPS測位後にアームすると、その時点の位置がホームになります。RTLを実行すればアームした位置へ戻ります。
+
+RTL中、フライトコントローラーは主に気圧計で高度（気圧高度）を求めます。飛行場所の気圧が変化すると、機体は実際の高度ではなく、気圧の変化に追従します。ただし、地上20フィート以内でソナーを取り付け、有効にしている場合を除きます。
+
+**設定できるパラメーター**
+
+1. 「RTL_ALT」：帰還する前に機体が移動する最低高度。0にすると現在高度で帰還します。帰還高度は1〜8000 cmに設定できます。既定は15 m（1500）です。
+2. 「RTL_ALT_FINAL」：RTLの最終段階、またはミッション完了後に移動する高度。0にすると自動着陸します。
+
+<span
+  id="turbopix-p30-f1-unit"
+  data-translation-unit="turbopix-p30-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p30-f1.jpeg"
+  width={800}
+  height={600}
+  figureId="turbopix-p30-f1"
+  alt={'TURBO PiX 原典物理30頁の図1'}
+  caption={'TURBO PiX 原典物理30頁の図1'}
+/>
+
+<span id="turbopix-p31-body" data-translation-unit="turbopix-p31-body"></span>
+
+「RTL_ALT_FINAL」の範囲は0〜1000 cmです。3. 「RTL_LOIT_TIME」：最終降下を始める前にホーム上空でホバリングして待機する時間。0〜60,000 msです。4. 「WP_YAW_BEHAVIOR」：ミッションとRTLのヨー制御。0はヨーを変えません。1は次のウェイポイントを向き、RTL中はホームを向きます。2はRTL以外で次のウェイポイントを向き、RTL中は最後の機首方位を維持します。5. 「LAND_SPEED」：最終着陸段階の降下速度。20〜200 cm/sに調整できます。6. 「RTL_CLIMB_MIN」：RTLの最初の段階で最低限上昇する高さ（m）。既定値は0です（Copter 3.3以降）。7. 「RTL_SPEED」：ホームへ戻るときの水平速度（cm/s）。既定値0の場合は「WPNAV_SPEED」を使用します（Copter 3.4以降）。8. 「RTL_CONE_SLOPE」：ホーム上空の逆円錐の勾配を決め、ホームの近くからRTLした場合の上昇量を制限します。値が小さいほど円錐が広がって上昇量が減り、値が大きいほど上昇量が増えます（Copter 3.4以降）。
+
+**注記**
+
+1. 「WPNAV_ACCEL」「WPNAV_SPEED_DN」「WPNAV_SPEED_UP」もRTLに影響します。
+2. RTLでホーム位置または離陸地点を記録するには、アームと離陸の前にGPS測位を確立します（GPSとAPMの青色LEDが点滅せず点灯）。
+3. 着陸してアームし直すと、ホーム位置が更新されます。飛行場での飛行に便利です。
+4. 飛行中に初めてGPS測位した場合は、その地点がホームになります。
+5. 「RTL_ALT」が0以外なら、帰還中にその高度まで移動し維持します。
+6. RTLでの移動速度は「WPNAV_SPEED」を使って決まります。
+7. ホーム位置に到達すると「RTL_LOIT_TIME」ミリ秒待機し、タイムアウト後（AUTO_LAND）に着陸します。
+
+#### 3.6.7 SimpleモードとSuper Simpleモード
+
+両モードでは、機首の向きにかかわらず、操縦者から見た方向に機体を操作できます。機体の向きに合わせたロール・ピッチ操作に慣れていない場合や、機体が遠く機首方位が分かりにくい場合に役立ちます。
+
+1. AcroとDriftを除き、ほぼすべてのフライトモードと組み合わせられます。AcroとDriftでは設定が無視されます。
+2. Simpleでは離陸時の機首方位を基準に操作します。良好なコンパス方位が必要です。
+3. Super Simpleではホーム（アーム地点）から見た機体の方向を基準に操作します。良好なGPS測位が必要です。
+4. どちらもフライトモードスイッチの所定位置に割り当てるか、CH7／CH8のスイッチで有効・無効を切り替えられます。
+
+<span id="turbopix-p32-body" data-translation-unit="turbopix-p32-body"></span>
+
+**通常モード**
+SimpleまたはSuper Simpleを有効にしていないとき、送信機のスティック入力は機体の向きを基準に適用されます。たとえば上図のように右ロール入力（赤）を与えると、機体は機体自身の右側へロールします。機体と操縦者が同じ方向を向いていれば比較的簡単に操作できますが、機体が操縦者の方を向くと、慣れていない操縦者には操作がすべて逆に感じられます。右ロールを入力すると、操縦者から見て機体は左へ移動します。
+
+**Simpleモード**
+他システムの「care free」モードと同様に、現在の機首方位によらず、アーム時の向きを基準に操縦できます。ピッチスティックを前に倒すと操縦者から遠ざかり、手前に引くとホームの方へ戻ります。ヨーで機体をどの方向へ旋回させても、機体の位置の移動とスティック入力の関係は離陸時と同じです。
+
+<span
+  id="turbopix-p32-f1-unit"
+  data-translation-unit="turbopix-p32-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p32-f1.jpeg"
+  width={1074}
+  height={722}
+  figureId="turbopix-p32-f1"
+  alt={'TURBO PiX 原典物理32頁の図1'}
+  caption={'TURBO PiX 原典物理32頁の図1'}
+/>
+
+<span
+  id="turbopix-p32-f2-unit"
+  data-translation-unit="turbopix-p32-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p32-f2.png"
+  width={1281}
+  height={959}
+  figureId="turbopix-p32-f2"
+  alt={'TURBO PiX 原典物理32頁の図2'}
+  caption={'TURBO PiX 原典物理32頁の図2'}
+/>
+
+<span id="turbopix-p33-body" data-translation-unit="turbopix-p33-body"></span>
+
+一般に、アームする際は機体の後ろに立ち、機首を操縦者から真っすぐ遠ざかる向きにしてください。飛行中は機体を出発位置より前方にとどめるようにしてください。操縦者の背後に回ると、操作がすべて逆に感じられます。Simpleモードは、機体が離れて機首方位を判断しにくい緊急時にも役立ちます。
+
+**Super Simpleモード**
+Simpleモードに似ていますが、アーム時の機首方位ではなくホームに対する機体位置を基準にします。そのため、機体がどこにいてどの方向を向いていても、ピッチスティックを手前に引くとホームへ戻る方向に進みます。機体が操縦者やホームの背後を飛んでも、操縦者から見た方向で操作できる点がSimpleモードとの違いです。右ロールを最大に保つと機体は操縦者の周囲を時計回りに旋回します。ただし応答の遅れで、周回するたびに半径が少し広がる場合があります。
+
+GPS測位が必要なので、離陸前に測位を確認してください。ホームから10 m以内では基準方位が更新されないため、ホームのすぐ近くを通過する飛行は避けてください。離陸直後から正しく操作できるよう、Simpleと同様、操縦者が機体の後ろに立ち、機体と同じ方向を向いてアームしてください。
+
+#### 3.6.8 その他のフライトモード
+
+**Guidedモード**：テレメトリー無線モジュールと地上局アプリを使い、Copterを無線で目標地点へ随時誘導できます。本頁はGuidedモードの使用方法を案内しています。
+
+<span
+  id="turbopix-p33-f1-unit"
+  data-translation-unit="turbopix-p33-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p33-f1.png"
+  width={1281}
+  height={959}
+  figureId="turbopix-p33-f1"
+  alt={'TURBO PiX 原典物理33頁の図1'}
+  caption={'TURBO PiX 原典物理33頁の図1'}
+/>
+
+<span id="turbopix-p34-body" data-translation-unit="turbopix-p34-body"></span>
+
+- **Loiterモード**：現在位置、機首方位、高度を自動で維持しようとします。より手動に近いフライトモードと同様に操縦でき、スティックから手を離すと機体は減速して停止し、位置を維持します。
+- **Circleモード**：機体の前方「CIRCLE_RADIUS」cmの点を周回し、機首をその中心に向けます。
+- **Driftモード**：Driftでの飛行のヒントや、機体を最適な飛び方に調整する方法を紹介しています。
+- **Sportモード**：角速度制御のStabilizeに高度維持を加えたモードです。
+- **Flipモード**：ロールとピッチのスティック位置に応じ、ロール軸またはピッチ軸で機体を反転させます。機体は1秒上昇してから素早く反転します。スイッチを下げて再び上げるまで次の反転は行いません。初めて試す前に少なくとも10 mの高度を確保してください。
+- **AutoTune**：Stabilize P、Rate PとD、最大回転加速度を自動調整し、大きなオーバーシュートを抑えつつ最大限の応答を得ようとします。調整ではロール・ピッチ軸に小さな動きを与えるため、実行前にAltHoldで基本的な飛行ができる必要があります。
+- **Landモード**：機体を真下に降下させようとします。
+- **Breakモード（原文表記）**：Loiterコントローラーを使い、機体をできるだけ早く停止させます。作動後は操縦者の入力を受け付けません。GPSが必要です。
+- **Throwモード**：多少の危険を伴うモードで、機体を空中へ投げる（または落とす）とモーターが始動します。空中では操縦者の入力を受け付けません。GPSが必要です。
+- **Avoid_ADSB**：ADS-Bに基づき有人航空機を回避します。操縦者が選択できるフライトモードには設定しないでください。
+- **Guided_NoGPS**：開発者専用です。
+
+フライトモードの詳細：
+http://ardupilot.org/copter/docs/flight-modes.html
+http://www.ncnynl.com/archives/201608/417.html
+
+## 4. F/S（フェイルセーフ）の設定
+
+### 4.1 無線フェイルセーフ
+
+操縦者のRC送信機とフライトコントローラーの受信機間で通信が途絶えた場合、TURBO PiXはRTLに対応します。ここでは設定と試験について説明します。一部の受信機がスロットルチャンネルで通信断を通知するため、「無線フェイルセーフ」は以前「スロットルフェイルセーフ」と呼ばれていました。送信機と受信機が接続され、SBUS信号で動作していることを確認してください。
+
+図のラベル：TX（送信機）、RX（受信機）、FC（フライトコントローラー）。
+
+<span
+  id="turbopix-p34-f1-unit"
+  data-translation-unit="turbopix-p34-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p34-f1-source-composite.png"
+  width={409}
+  height={507}
+  figureId="turbopix-p34-f1"
+  alt={'無線フェイルセーフの送信機・受信機・フライトコントローラー'}
+  caption={'無線フェイルセーフの送信機・受信機・フライトコントローラー'}
+/>
+
+<span
+  id="turbopix-p34-f2-unit"
+  data-translation-unit="turbopix-p34-f2-unit"
+></span>
+
+<span
+  id="turbopix-p34-f3-unit"
+  data-translation-unit="turbopix-p34-f3-unit"
+></span>
+
+<span
+  id="turbopix-p34-f4-unit"
+  data-translation-unit="turbopix-p34-f4-unit"
+></span>
+
+<span id="turbopix-p35-body" data-translation-unit="turbopix-p35-body"></span>
+
+**フェイルセーフの設定手順**
+
+送信機の設定：トリムスイッチでスロットルトリムを−120に設定します。「Mode」ボタンを1秒押して「BASIC MENU」を開き、「F/S」メニューに入ります。スロットルスティックを最下位置にして「3: THRO」を3%に設定します。設定できたら、スロットルトリムを0に戻します。
+
+受信機とTURBO PiXの設定：新品の受信機は既定で、送信機との通信が途絶えると全チャンネルの最後の値を保持します。この状態ではフライトコントローラーは操縦者が制御を失ったことを検知できません。受信機が通信断をフライトコントローラーに通知するよう設定する必要があります。原典では受信機に応じた2通りの方法があると記載しています。
+
+「Low-Throttle」方式では、受信機がスロットルチャンネル（通常CH3）の値を通常範囲の下限未満（通常は975未満）に下げます。
+
+**LiPoバッテリーを外した状態で作業します。**
+
+1. フライトコントローラーをMission Plannerに接続し、「Initial Setup」→「Mandatory Hardware」→「Failsafe」を選択します。
+2. 「Failsafe Options」を次のいずれかに設定します。
+   - 「Enabled always RTL」：Autoモードでミッション実行中でも常にRTLを行います。
+   - 「Enabled Continue with Mission in AUTO」：電波到達範囲外でもAutoのミッションを継続します（推奨されません）。それ以外の場合はRTLになります。
+   - 「Enable always LAND」：無線通信が途絶えたら直ちに着陸します。
+
+「FS PWM」の設定値は、次の条件を満たすようにします。
+
+<span
+  id="turbopix-p35-f1-unit"
+  data-translation-unit="turbopix-p35-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p35-f1.jpeg"
+  width={1129}
+  height={939}
+  figureId="turbopix-p35-f1"
+  alt={'TURBO PiX 原典物理35頁の図1'}
+  caption={'TURBO PiX 原典物理35頁の図1'}
+/>
+
+<span id="turbopix-p36-body" data-translation-unit="turbopix-p36-body"></span>
+
+1. スロットルスティックが最下位置で送信機の電源が切れているときのCH3のPWM値より10以上高い。
+2. スロットルスティックが最下位置で送信機の電源が入っているときのCH3のPWM値より10以上低い。
+3. 910より大きい。
+
+「OK」をクリックしてフェイルセーフ設定メニューに入ります。
+
+<span
+  id="turbopix-p36-f1-unit"
+  data-translation-unit="turbopix-p36-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p36-f1.png"
+  width={1024}
+  height={598}
+  figureId="turbopix-p36-f1"
+  alt={'TURBO PiX 原典物理36頁の図1'}
+  caption={'TURBO PiX 原典物理36頁の図1'}
+/>
+
+<span
+  id="turbopix-p36-f2-unit"
+  data-translation-unit="turbopix-p36-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p36-f2.png"
+  width={1024}
+  height={606}
+  figureId="turbopix-p36-f2"
+  alt={'TURBO PiX 原典物理36頁の図2'}
+  caption={'TURBO PiX 原典物理36頁の図2'}
+/>
+
+<span id="turbopix-p37-body" data-translation-unit="turbopix-p37-body"></span>
+
+送信機の電源を切り、フェイルセーフが設定できたか確認できます（CH3のPWM値が975未満）。
+
+<span
+  id="turbopix-p37-f1-unit"
+  data-translation-unit="turbopix-p37-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p37-f1.png"
+  width={1024}
+  height={595}
+  figureId="turbopix-p37-f1"
+  alt={'TURBO PiX 原典物理37頁の図1'}
+  caption={'TURBO PiX 原典物理37頁の図1'}
+/>
+
+<span
+  id="turbopix-p37-body-part-1"
+  data-translation-unit="turbopix-p37-body-part-1"
+></span>
+
+無線フェイルセーフが有効で正しく設定されている場合、次の条件で作動します。
+
+1. 操縦者がRC送信機の電源を切った。
+2. 機体が無線の到達範囲外へ出た。
+3. 受信機への給電が途絶えた（可能性は低い）。
+4. 受信機とフライトコントローラーを結ぶ配線が断線した（可能性は低い）。
+
+作動時には次のいずれかの動作になります。
+
+1. 機体がすでにディスアームされていれば何も起こりません。
+2. 着陸済みの場合、またはStabilizeかAcroでスロットルがゼロの場合は、直ちにモーターをディスアームします。
+3. GPS測位が成立し、ホーム位置から2 mより遠い場合はRTLになります。
+4. GPS測位が成立していない、ホームから2 m以内、または「FS_THR_ENABLE」が「Enabled Always Land」の場合はLANDになります。
+
+送信機と受信機の通信が回復してフェイルセーフが解除されても、機体は現在のフライトモードを維持し、作動前のモードには自動で戻りません。例えばLoiterから自動でRTLへ切り替わった場合、通信が回復してもRTLのままです。Loiterで操縦を取り戻すには、フライトモードスイッチを別の位置に動かしてからLoiterに戻す必要があります。Copterはバッテリー、地上局、EKF/DCMのフェイルセーフにも対応します。
+
+<span id="turbopix-p38-body" data-translation-unit="turbopix-p38-body"></span>
+
+TURBO PiXをUSBケーブルまたはテレメトリーリンクでMission Plannerに接続した状態で、次の試験を行えます。LiPoバッテリーを接続せずに試験できます。接続する場合は先にプロペラを取り外してください。
+
+**試験1：Low-Throttle方式で、通信断時にスロットルチャンネルの値が下がることを確認します。** 送信機を起動して接続し、スロットルを最下位置、フライトモードをStabilizeにします。CH3のPWM値は最初の図が目安です。図と値が異なる場合でも、必ず「FS PWM」の値より10以上高いことを確認します。送信機の電源を切ると、2番目の図のように、スロットルのPWM値は「FS PWM」より10以上低くなるはずです。
+
+**試験2：StabilizeまたはAcroでスロットルがゼロのときにディスアームされることを確認します。** Stabilizeにし、スロットルをゼロに保ったままモーターをアームします。送信機の電源を切るとモーターは直ちにディスアームされるはずです。赤色LEDが点滅し、Mission Plannerの「Flight Data」画面に「DISARMED」と表示されます。
+
+**試験3：スロットルがゼロより上のときにRTLまたはLANDへ切り替わることを確認します。** Stabilizeでモーターをアームし、スロットルを中央まで上げます。送信機の電源を切ると、GPS測位が成立していればRTL、成立していなければLANDへ切り替わるはずです。モードと測位状態はMission Plannerの「Flight Data」画面で確認できます。
+
+**試験4：フェイルセーフ解除後に制御を取り戻せることを確認します。** 試験3に続き、RTLかLANDでアームされたままの状態で送信機の電源を入れ直します。フライトモードスイッチを別の位置に動かしてからStabilizeに戻し、「Failsafe」画面のモード表示が適切に更新されることを確認します。
+
+**試験5（任意）：受信機への給電を切ります。** Stabilizeでモーターをアームし、スロットルをゼロより上に保ちます。受信機とAPMを結ぶ電源線を慎重に外します。試験3と同じように、RTLまたはLANDへ切り替わるはずです。
+
+**警告** 受信機の電源線を再接続する前にAPMの電源を外し、電源が切れていることを確認してください。
+
+### 4.2 EKFフェイルセーフ
+
+**FS_EKF_ACTION**（上級者向け）：EKFフェイルセーフが作動した場合の動作を設定します。原典では、既定値1では信号喪失時に着陸し、値2に変更すると信号喪失時にAltHoldになると記載しています。
+
+<span
+  id="turbopix-p38-f1-unit"
+  data-translation-unit="turbopix-p38-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p38-f1.png"
+  width={259}
+  height={178}
+  figureId="turbopix-p38-f1"
+  alt={'FS_EKF_ACTIONの設定値'}
+  caption={'原典38頁の図'}
+/>
+
+FS_EKF_ACTIONの設定値
+
+| 値  | 動作              |
+| --- | ----------------- |
+| 1   | Land              |
+| 2   | AltHold           |
+| 3   | StabilizeでもLand |
+
+<span id="turbopix-p39-body" data-translation-unit="turbopix-p39-body"></span>
+
+**FS_EKF_THRESH**（上級者向け）：コンパスと速度の許容分散の上限を設定します。
+
+<span
+  id="turbopix-p39-f1-unit"
+  data-translation-unit="turbopix-p39-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p39-f1.png"
+  width={232}
+  height={70}
+  figureId="turbopix-p39-f1"
+  alt={'FS_EKF_THRESHの値'}
+  caption={'原典39頁の図'}
+/>
+
+FS_EKF_THRESHの値
+
+| 値  | 判定   |
+| --- | ------ |
+| 0.6 | 厳格   |
+| 0.8 | 既定   |
+| 1.0 | 緩やか |
+
+<span
+  id="turbopix-p39-body-part-1"
+  data-translation-unit="turbopix-p39-body-part-1"
+></span>
+
+## 5. オプションハードウェアの設定
+
+例としてX型クアッドコプターを用意します。機体の組み立て後、次の手順でTURBO PiXを取り付けます。
+
+1. 機体中央にTURBO PiXを取り付け、水平であることを確認します。
+2. ファームウェアをダウンロードしてからMission Plannerに接続し、前述の校正とパラメーター設定を行います。
+3. 安全スイッチを押してディスアームを試します。ディスアームできたらプロペラを装着し、飛行へ進みます。
+
+### 5.1 機体へのTURBO PiXの取り付け
+
+TURBO PiXを機体の重心位置に取り付け、本体の矢印を前方に向けます。GPSを使う場合は、GPSの向きをTURBO PiXと揃えます。既定の向きに取り付けられない場合は、取り付け方向に合わせてパラメーターを設定します。
+
+<span
+  id="turbopix-p39-f3-unit"
+  data-translation-unit="turbopix-p39-f3-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p39-f3.jpeg"
+  width={248}
+  height={271}
+  figureId="turbopix-p39-f3"
+  alt={'TURBO PiX 原典物理39頁の図3'}
+  caption={'TURBO PiX 原典物理39頁の図3'}
+/>
+
+<span
+  id="turbopix-p39-body-part-1-part-2"
+  data-translation-unit="turbopix-p39-body-part-1-part-2"
+></span>
+
+フライトコントローラーと機体の方向の差に応じて、回転の向き・角度と対応する値を設定して保存します。再起動したら、Mission Plannerのホーム画面でフライトコントローラーの動きが正しいことを試験します。
+
+<span
+  id="turbopix-p39-f2-unit"
+  data-translation-unit="turbopix-p39-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p39-f2.png"
+  width={666}
+  height={220}
+  figureId="turbopix-p39-f2"
+  alt={'TURBO PiX 原典物理39頁の図2'}
+  caption={'TURBO PiX 原典物理39頁の図2'}
+/>
+
+<span id="turbopix-p40-body" data-translation-unit="turbopix-p40-body"></span>
+
+### 5.2 TURBO PiXと機体の接続
+
+#### 5.2.1 モーターの順序と回転方向の選択
+
+モーター順序図の凡例：緑は時計回り（CW）、青は反時計回り（CCW）です。
+
+図：クアッドコプター、ヘキサコプター、オクトコプター。
+
+<span
+  id="turbopix-p40-f1-unit"
+  data-translation-unit="turbopix-p40-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p40-f1.jpeg"
+  width={649}
+  height={97}
+  figureId="turbopix-p40-f1"
+  alt={'TURBO PiX 原典物理40頁の図1'}
+  caption={'TURBO PiX 原典物理40頁の図1'}
+/>
+
+<span
+  id="turbopix-p40-f2-unit"
+  data-translation-unit="turbopix-p40-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p40-f2.jpeg"
+  width={578}
+  height={263}
+  figureId="turbopix-p40-f2"
+  alt={'TURBO PiX 原典物理40頁の図2'}
+  caption={'TURBO PiX 原典物理40頁の図2'}
+/>
+
+<span
+  id="turbopix-p40-f3-unit"
+  data-translation-unit="turbopix-p40-f3-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p40-f3.jpeg"
+  width={613}
+  height={295}
+  figureId="turbopix-p40-f3"
+  alt={'TURBO PiX 原典物理40頁の図3'}
+  caption={'TURBO PiX 原典物理40頁の図3'}
+/>
+
+<span
+  id="turbopix-p40-f4-unit"
+  data-translation-unit="turbopix-p40-f4-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p40-f4.jpeg"
+  width={969}
+  height={313}
+  figureId="turbopix-p40-f4"
+  alt={'TURBO PiX 原典物理40頁の図4'}
+  caption={'TURBO PiX 原典物理40頁の図4'}
+/>
+
+<span id="turbopix-p41-body" data-translation-unit="turbopix-p41-body"></span>
+
+図：Y6、X8、トライコプター。
+
+**注記** フライトコントローラーから電圧が出力されないため、このフレームではサーボへの給電用に追加のBECモジュールを接続する必要があります。
+
+<span
+  id="turbopix-p41-f1-unit"
+  data-translation-unit="turbopix-p41-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p41-f1.jpeg"
+  width={643}
+  height={250}
+  figureId="turbopix-p41-f1"
+  alt={'TURBO PiX 原典物理41頁の図1'}
+  caption={'TURBO PiX 原典物理41頁の図1'}
+/>
+
+<span
+  id="turbopix-p41-f2-unit"
+  data-translation-unit="turbopix-p41-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p41-f2.jpeg"
+  width={489}
+  height={300}
+  figureId="turbopix-p41-f2"
+  alt={'TURBO PiX 原典物理41頁の図2'}
+  caption={'TURBO PiX 原典物理41頁の図2'}
+/>
+
+<span
+  id="turbopix-p41-f3-unit"
+  data-translation-unit="turbopix-p41-f3-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p41-f3.jpeg"
+  width={588}
+  height={260}
+  figureId="turbopix-p41-f3"
+  alt={'TURBO PiX 原典物理41頁の図3'}
+  caption={'TURBO PiX 原典物理41頁の図3'}
+/>
+
+<span id="turbopix-p42-body" data-translation-unit="turbopix-p42-body"></span>
+
+#### 5.2.2 時計回り・反時計回りのプロペラの見分け方
+
+前の図には、時計回り（プッシャー）と反時計回り（プラー）の2種類のプロペラが示されています。プッシャーには「P」の印が付いていることがあります。ただし、印がないプロペラもあり、いずれの種類も両方の回転方向で入手できることがあります。そのため、下図に示す形状で見分ける方法が最も確実です。
+図のプロペラでは、回転方向に向いた前縁は浅く一定の曲線で、後縁はより深く波打った形状（通常は薄い縁）です。これらの特徴で、適切な回転方向のプロペラを見分けられます。
+
+#### 5.2.3 付属部品の接続
+
+- 受信機：3ピン接続線で受信機のSBUS信号出力ポートをPIXHAWKの「RC IN」に接続します。
+- ブザーと安全スイッチ：5ピンGH接続線で安全スイッチとブザーをPIXHAWKの「SAFETY/BUZZER」に接続します。
+- 電源モジュール：6ピンGH線で電源モジュールをPIXHAWKの「POWER」に接続します。
+- GPSとコンパス：6ピンGH線でGPS（TS100など）をPIXHAWKの「GPS/I2C」に接続します。GPSの向きはPIXHAWKと同じにしてください。
+
+**バッテリーモニターの設定**
+バッテリーモニターモジュールは、安定した5.37 V・2.25 Aの電源を供給し、電圧低下によるリセットが起こる可能性を抑えます。
+
+<span
+  id="turbopix-p42-f1-unit"
+  data-translation-unit="turbopix-p42-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p42-f1.png"
+  width={1024}
+  height={447}
+  figureId="turbopix-p42-f1"
+  alt={'TURBO PiX 原典物理42頁の図1'}
+  caption={'TURBO PiX 原典物理42頁の図1'}
+/>
+
+<span
+  id="turbopix-p42-f2-unit"
+  data-translation-unit="turbopix-p42-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p42-f2.jpeg"
+  width={300}
+  height={200}
+  figureId="turbopix-p42-f2"
+  alt={'TURBO PiX 原典物理42頁の図2'}
+  caption={'TURBO PiX 原典物理42頁の図2'}
+/>
+
+<span id="turbopix-p43-body" data-translation-unit="turbopix-p43-body"></span>
+
+バッテリーの電圧と電流を監視でき、電圧が低くなった場合や飛行中の総消費量がバッテリー容量に近づいた場合に、RTLを作動させることができます。他の部品からコンパスへの干渉を、オートパイロットのファームウェアでより正確に補正することもできます。6ピンケーブルを電源モジュールとTURBO PiX双方の6ピンコネクターに接続します。
+
+**Mission Plannerの設定**
+バッテリー計測は主に「INITIAL SETUP」→「Optional Hardware」→「Battery Monitor」で設定します。モジュールで計測できる項目、モジュール種別、フライトコントローラー種別、バッテリー容量を入力します。
+
+- Monitor：Voltage and Current、またはBattery Volts
+- Sensor：対応する電源モジュール、または「Other」
+- APM ver：フライトコントローラー（例：PIXHAWK）
+- Battery Capacity：バッテリー容量（mAh）
+
+「Battery Monitor」画面の下部で電圧・電流の計測値を校正し、測定したバッテリー電圧が正しいことを確認できます。「Sensor」の一覧で「Other」を選択し、校正手順を使って未登録の電源モジュールを設定することもできます。
+
+電圧表示の校正手順：
+
+1. 手持ちの電圧計または電力測定器でLiPoバッテリーの電圧を確認します。
+2. TURBO PiXをコンピューターに接続し、LiPoバッテリーを接続します。
+3. Mission Plannerの「INITIAL SETUP」→「Optional Hardware」→「Battery Monitor」、または「Flight Data」画面のHUDか「Status」タブで電圧を確認します。
+
+<span id="turbopix-p44-body" data-translation-unit="turbopix-p44-body"></span>
+
+電圧表示が正しくない場合（例えば、手持ちの電圧計との差が約0.2 Vを超える場合）は、次の方法でAPM／PX4の表示を補正できます。
+
+1. Mission Plannerの「INITIAL SETUP」→「Optional Hardware」→「Battery Monitor」で、「Sensor」を「Other」に設定します。
+2. 手持ちの電圧計で測定した値を「Measured Battery Voltage」に入力します。
+3. Tabキーを押すか入力欄の外をクリックすると、「Voltage Divider (Calced)」が更新され、「Battery voltage (Calced)」が実測値と一致するはずです。
+
+<span
+  id="turbopix-p44-f1-unit"
+  data-translation-unit="turbopix-p44-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p44-f1.png"
+  width={928}
+  height={841}
+  figureId="turbopix-p44-f1"
+  alt={'TURBO PiX 原典物理44頁の図1'}
+  caption={'TURBO PiX 原典物理44頁の図1'}
+/>
+
+<span id="turbopix-p45-body" data-translation-unit="turbopix-p45-body"></span>
+
+電力計を使えば、電流も測定してMission Plannerの表示と比較できます。
+
+### 5.3 LEDインジケーター、アーム、トラブルシューティング
+
+#### 5.3.1 LEDインジケーター
+
+- 青と赤が点滅：初期化中。
+- 黄が2回点滅：エラー。アーム不可。
+- 青が点滅：Stabilize。アーム可能。RTLまたはPosHoldへ移行できません。
+- 緑が点滅：GPS測位済み。アームおよび離陸が可能。RTL。
+- 緑が連続点灯し、長い「ピー」音（原文表記：D）：アーム済みで離陸可能。
+- 黄が点滅：送信機フェイルセーフが作動。
+- 黄の点滅と繰り返し音：バッテリーフェイルセーフが作動。
+- 黄の点滅と高音・高音・低音：GPSデータエラー、またはGPSフェイルセーフが作動。
+
+セーフティーボタンのインジケーター
+
+- 高速で連続点滅：システムの自動チェック中。
+- 間隔を空けて点滅：システムの準備完了。ボタンを押して有効にします。
+- 連続点灯：アーム可能。
+
+#### 5.3.2 アームとディスアーム
+
+モーターをアームするとArduPilotがモーターに通電し、モーターが回転し始めます。アームする前に、人や物、手などの身体の一部がプロペラから離れていることを確認してください。その後、次の操作を行います。
+アームとディスアームができるのはStabilize、ACRO、AltHold、Loiter、PosHoldのみです。AUTOではアームできません。
+
+1. 送信機の電源を入れます。
+
+<span
+  id="turbopix-p45-f1-unit"
+  data-translation-unit="turbopix-p45-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p45-f1.png"
+  width={1024}
+  height={554}
+  figureId="turbopix-p45-f1"
+  alt={'TURBO PiX 原典物理45頁の図1'}
+  caption={'TURBO PiX 原典物理45頁の図1'}
+/>
+
+<span id="turbopix-p46-body" data-translation-unit="turbopix-p46-body"></span>
+
+2. LiPoバッテリーを接続します。ジャイロ校正中は赤と青のランプが数秒点滅します。機体を動かさないでください。
+3. アーム前チェックが自動で実行されます。問題が検出されると、Turbo PiXでは赤いアームランプが2回ずつ点滅し、PixhawkではRGB LEDが黄色に点滅します。
+4. フライトモードスイッチがStabilize、ACRO、AltHoldのいずれかに設定されていることを確認します。
+5. ランプが連続点灯するまでセーフティーボタンを押します。
+6. 自動操縦（Loiter、RTL、Drift、Auto、Guided）を使う場合は、GPSの3D測位成立後30秒待ち、位置が安定するのを待ちます。Turbo PiXのRGB LEDは緑に点滅します。
+7. スロットルを最下端、ラダーを右に5秒間保持してモーターをアームします。最初のアームはジャイロと気圧計の再初期化に約5秒かかります。ラダーを右に15秒を超えて保持するとAutoTrimが始まるため、長く保持しないでください。
+8. アームすると赤いアームランプが連続点灯し、プロペラが回転し始めます。
+9. スロットルを上げて離陸します。
+   上記のモードでスロットルを最小のまま15秒間保持すると、モーターは自動的にディスアームされます。長い「ピー」音（原文表記：D~~~~）はディスアームに失敗したことを示します。Turbo PiXをPCに接続して原因を確認できます。
+
+RC（送信機・受信機）の異常
+
+- RC not calibrated：送信機の校正が未実施です。RC3_MINとRC3_MAXは初期値（1100、1900）から変更されている必要があります。チャンネル1～4のMIN値は1300以下、MAX値は1700以上が必要です。
+
+気圧計の異常
+
+- Baro not healthy：気圧センサーが異常を報告しています。通常はハードウェア故障の兆候です。
+- Alt disparity：気圧計の高度と慣性航法（気圧計＋加速度計）による推定高度の差が2 mを超えています。通常は短時間の表示で、フライトコントローラーの接続直後や落下などの強い衝撃を受けた場合に生じます。解消しない場合は、加速度計の校正が必要か、気圧計のハードウェアに問題があります。
+
+コンパスの異常
+
+- Compass not healthy：コンパスセンサーが異常を報告しています。ハードウェア故障の兆候です。
+- Compass not calibrated：コンパスが未校正です。COMPASS_OFS_X、Y、Zがゼロ、または前回の校正後に接続されたコンパスの数や種類が変わっています。
+- Compass offsets too high：主コンパスのオフセットの大きさ（sqrt(x^2+y^2+z^2)）が500を超えています。付近の金属が原因の場合があります。内蔵コンパスのみを使用している場合（非推奨）は、基板の金属が原因で実際には問題がない場合もあり、その場合はコンパスチェックの無効化を検討できます。
+- Check mag field：検出した磁場が期待値より35%高いか低くなっています。期待値は530で、874を超えるか185未満です。磁場の強さは地域によって異なりますが、これほど広い許容範囲を外れる場合は、コンパス校正で適切なオフセットが得られなかった可能性が高く、校正をやり直してください。
+
+<span id="turbopix-p47-body" data-translation-unit="turbopix-p47-body"></span>
+
+- Compasses inconsistent：内蔵コンパスと外付けコンパスの方位差が45°を超えています。通常は外付けコンパスの向き（COMPASS_ORIENT）が正しく設定されていないことが原因です。
+
+GPS関連の異常
+
+- GPS Glitch：GPSの測位に異常があり、機体がGPSを必要とするフライトモード（Loiter、PosHoldなど）にあるか、円形フェンスが有効になっています。またはその両方です。
+- Need 3D Fix：GPSの3D測位が成立しておらず、機体がGPSを必要とするフライトモードにあるか、円形フェンスが有効になっています。またはその両方です。
+- Bad Velocity：慣性航法システムの推定速度が50 cm/sを超えています。機体の移動や落下、加速度計の校正不良、GPSの更新頻度が既定の5 Hzを下回っていることなどが原因になります。
+- High GPS HDOP：位置精度の指標であるGPSのHDOPが2.0を超え、機体がGPSを必要とするフライトモードにあるか円形フェンスが有効になっています。またはその両方です。数分待つ、空がよく見える場所に移動する、FPV機器などの干渉源がGPSから離れていることを確認する、といった対処で解消する場合があります。GPS_HDOP_GOODを2.2または2.5に上げて判定を緩めることもできます。最終手段としてフェンスを無効にし、GPS不要のモード（Stabilize、AltHoldなど）で離陸してアーム後にLoiterへ切り替える方法もありますが、推奨しません。
+  注：GPSのHDOPは、下図のとおりMission Plannerの「Quick」タブで確認できます。
+
+INS（加速度計およびジャイロ）のチェック
+
+- INS not calibrated：一部またはすべての加速度計のオフセットがゼロです。加速度計を校正してください。
+- Accels not healthy：加速度計の一つが異常を報告しています。ハードウェアの問題が考えられます。ファームウェア更新直後で、基板を再起動していない場合にも生じることがあります。
+- Accels inconsistent：加速度計の報告値に1 m/s²以上の差があります。加速度計の再校正が必要か、ハードウェアに問題があります。
+- Gyros not healthy：ジャイロの一つが異常を報告しています。ハードウェアの問題が考えられます。ファームウェア更新直後で、基板を再起動していない場合にも生じることがあります。
+- Gyro cal failed：校正でジャイロのオフセットを取得できませんでした。校正中（赤と青のランプが点滅している間）に機体を動かしたことが最も多い原因です。その場合は、機体を揺らさないようにしてバッテリーを抜き差しすると通常は解消します。信号のスパイクなどセンサーのハードウェア障害も原因になり得ます。
+- Gyros inconsistent：2つのジャイロが報告する機体の回転速度に20°/秒を超える差があります。ハードウェア故障か、ジャイロ校正不良が原因と考えられます。
+
+基板電圧のチェック
+
+- Check Board Voltage：基板内部の電圧が4.3 V未満または5.8 Vを超えています。作業台上などでUSBケーブルから給電している場合、PCが十分な電流を供給できていないことが考えられます。USBケーブルを交換してみてください。バッテリーで給電している場合は重大な問題です。飛行前に電源モジュールやバッテリーなど電源系統を入念に点検してください。
+
+パラメーターのチェック：
+
+<span id="turbopix-p48-body" data-translation-unit="turbopix-p48-body"></span>
+
+- Ch7&amp;Ch8 Opt cannot be same：補助機能スイッチに同じ機能が割り当てられています。混乱を招く可能性があるため、この設定は許可されません。
+- Check FS_THR_VALUE：送信機フェイルセーフのPWM値が、スロットルチャンネル（CH3）の最小値に近すぎます。
+- Check ANGLE_MAX：機体の最大傾斜角を決めるANGLE_MAXが10°（1000）未満、または80°（8000）を超えています。
+- ACRO_BAL_ROLL/PITCH：ACRO_BAL_ROLLがStabilize Roll Pより高いか、ACRO_BAL_PITCHがStabilize Pitch Pより高くなっています。Acro Trainerによる安定化が操縦入力を上回り、ACROモードで傾斜角を操作できなくなる場合があります。
+
+アーム前安全チェックの無効化
+アーム前チェックの失敗が実際の問題ではないと確信できる場合は、次の方法でチェックを無効にできます。フライトコントローラーをMission Plannerに接続し、「Config/Tuning」→「Standard Params」を開きます。「Arming Check」のドロップダウンを「Disabled」または原因となる項目を除外する「Skip」のいずれかに設定し、「Write Params」を押します。ただし、失敗の原因を特定し、解消できる場合は「Enabled」に戻すことが望まれます。
+
+モーターのディスアーム
+ディスアームするとモーターの回転が止まります。
+
+1. フライトモードスイッチがStabilize、ACRO、AltHoldのいずれかに設定されていることを確認します。
+2. プロペラの回転が止まるまで、スロットルを最小、ラダーを左に2秒間保持します。
+3. Turbo PiXのRGB LEDが緑に点滅し始めます。
+4. LEDが点滅し始めるまでセーフティーボタンを押します。
+5. LiPoバッテリーを取り外します。
+6. 送信機の電源を切ります。
+   LoiterまたはPosHoldでの飛行にはGPSが必要です。プロペラが停止したことを確認してからアームしてください。そうしないと機体が横転するおそれがあります。
+
+アーム時回転機能を無効にする（アーム済みかつスロットルがゼロのときにモーターを回転させない）
+ファームウェア3.1以降では、バッテリーを接続してアームすると、スロットルがゼロでもモーターは回転し始めます。Turbo PiXが作動中であることを示すものですので、安全に注意してください。この機能は安全上重要ですが、使用しない場合は無効にできます。下図のように「Spin when Armed」の値を0.100から0.000に変更します。
+
+<span id="turbopix-p49-body" data-translation-unit="turbopix-p49-body"></span>
+
+### 5.4 ESC校正
+
+ESCの校正方法はメーカーによって異なります。音の意味など詳細は使用するESCの説明書を参照してください。大半のESCで「全ESC一括」方式が使えるため、最初に試し、うまくいかなければ「ESC個別手動」方式を試してください。BLHeliまたはDShotのESCを使う場合は、「DShot and BLHeli ESC Support」を参照してください。
+DJI Opto ESCのように校正が不要で、校正に対応していない製品では、このページの作業はすべて省略してください。一部メーカーのESCは校正に対応せず、送信機のスロットルエンドポイントを最小PWM約1000、最大PWM約2000に調整しないとアームしません。エンドポイントを変更した場合は送信機の再校正が必要です。Copter 3.4以降では、代わりにMOT_PWM_MINを1000、MOT_PWM_MAXを2000に手動設定できます。OneShot ESCを使う場合は、MOT_PWM_TYPEを1（通常のOneShot）または2（OneShot125）に設定します。対応するのはCopter 3.4以降のみです。
+送信機の校正および組み立て手順のESCとモーターの接続を完了してから始めてください。
+ESCを校正する前に、機体のプロペラがすべて取り外され、Turbo PiXがUSBでPCに接続されておらず、LiPoバッテリーも取り外されていることを確認してください。
+
+ESC校正手順
+
+1. 送信機の電源を入れ、スロットルスティックを最大にします。
+2. LiPoバッテリーを接続します。自動操縦装置の赤、青、黄のLEDが順に点灯し、次回の接続時にESC校正モードに入る準備ができたことを示します。
+3. 送信機のスロットルスティックを上げたまま、バッテリーを抜き差しします。
+4. PX4またはPixhawkでは、赤の連続点灯に変わるまでセーフティーボタンを押し続けます。
+5. 自動操縦装置がESC校正モードに入ります。APMでは赤と青のLEDがパトカーのように交互に点滅することがあります。
+
+<span
+  id="turbopix-p49-f1-unit"
+  data-translation-unit="turbopix-p49-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p49-f1.png"
+  width={1021}
+  height={480}
+  figureId="turbopix-p49-f1"
+  alt={'TURBO PiX 原典物理49頁の図1'}
+  caption={'TURBO PiX 原典物理49頁の図1'}
+/>
+
+<span id="turbopix-p50-body" data-translation-unit="turbopix-p50-body"></span>
+
+6. ESCからメロディー音、バッテリーのセル数を示す規則的なビープ音（3Sなら3回、4Sなら4回）、最大スロットル値の記録を示す追加のビープ音2回が鳴るまで待ちます。
+7. 送信機のスロットルスティックを最小位置まで下げます。
+8. ESCが長い音を発し、最小スロットル値を記録して校正が完了したことを示します。
+9. 校正成功を示す長音が鳴ったらESCが作動状態になり、スロットルを少し上げるとモーターが回転します。少し上げて回転を確認し、再び下げます。
+10. スロットルを最小にしてバッテリーを取り外し、ESC校正モードを終了します。
+
+### 5.5 水平校正
+
+機体を水平に置いても図のようにMission Plannerの表示が水平でない場合は、次の設定を行ってください。「Initial Setup」→「Mandatory Hardware」を開き、左メニューの「Accel Calibration」を選び、「Calibrate Level」をクリックして校正を開始します。
+
+<span
+  id="turbopix-p50-f1-unit"
+  data-translation-unit="turbopix-p50-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p50-f1.png"
+  width={1024}
+  height={549}
+  figureId="turbopix-p50-f1"
+  alt={'TURBO PiX 原典物理50頁の図1'}
+  caption={'TURBO PiX 原典物理50頁の図1'}
+/>
+
+<span id="turbopix-p51-body" data-translation-unit="turbopix-p51-body"></span>
+
+### 5.6 ジオフェンス
+
+AC 3.0.1以降には、ホームを中心とした円筒状の簡易フェンスがあります。機体が遠くまで飛ばないよう、フェンスの境界で停止するか（LoiterでCopter 3.4以降の場合）、RTLを開始します。円形の最大距離、高度、境界到達時の機体動作はMission Plannerで設定できます。
+
+<span
+  id="turbopix-p51-f1-unit"
+  data-translation-unit="turbopix-p51-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p51-f1.png"
+  width={1024}
+  height={552}
+  figureId="turbopix-p51-f1"
+  alt={'TURBO PiX 原典物理51頁の図1'}
+  caption={'TURBO PiX 原典物理51頁の図1'}
+/>
+
+<span
+  id="turbopix-p51-f2-unit"
+  data-translation-unit="turbopix-p51-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p51-f2.jpeg"
+  width={1200}
+  height={699}
+  figureId="turbopix-p51-f2"
+  alt={'TURBO PiX 原典物理51頁の図2'}
+  caption={'TURBO PiX 原典物理51頁の図2'}
+/>
+
+<span id="turbopix-p52-body" data-translation-unit="turbopix-p52-body"></span>
+
+機体が境界を越えると、RTLまたはLANDに切り替わります。越えた時点で、さらに20 m外側（または上方）に予備のフェンスが設定されます。機体の設定が正しくない場合や、操縦者が操作を引き継いだもののホーム方向へ戻せなかった場合などに、機体がこの予備フェンスを越えると、再びRTLへ切り替わり、さらに20 m外側に次の予備フェンスが設定されます。設定したフェンスから100 m外に達するとLANDに切り替わります。これは、ホームへ戻すのが明らかに不可能と判断される場合にその場で降下させるためです。操縦者はフライトモードスイッチで操作を取り戻すことができます。機体がホームからさらに離れ続けた場合は、従来のフェンスと同様に20 m外側に次のフェンスが設定され、再びLANDに切り替わります。
+
+Mission Plannerでフェンスを有効化する
+
+1. Turbo PiXをMission Plannerに接続します。
+2. 「Config/Tuning」→「GeoFence」を開きます。
+3. 「Enable」をクリックします。
+4. 「Type」は「Altitude and Circle」のままにします。高度または円形範囲だけを制限する場合は、それぞれ「Altitude」または「Circle」を選べます。
+5. 「Action」は「RTL or Land」のままにします。
+6. 「Max Alt」で高度上限をm単位で設定します。
+7. 「Max Radius」でホームからの最大距離をm単位で設定します。通常は50 m以上とします。
+
+CH7またはCH8でフェンスを有効化する
+フェンスの有効・無効を切り替えるスイッチの設定は必須ではありません。スイッチで操作する場合は次の手順に従います。
+
+1. Mission Plannerの「Config/Tuning」→「Extended Tuning」を開き、「Ch7 Opt」または「Ch8 Opt」のいずれかを「Fence」に設定します。
+2. スイッチがHIGH（PWMが1800を超える）でフェンスは有効になり、LOW（1800未満）で無効になります。
+
+<span
+  id="turbopix-p52-f1-unit"
+  data-translation-unit="turbopix-p52-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p52-f1.png"
+  width={1011}
+  height={437}
+  figureId="turbopix-p52-f1"
+  alt={'TURBO PiX 原典物理52頁の図1'}
+  caption={'TURBO PiX 原典物理52頁の図1'}
+/>
+
+<span id="turbopix-p53-body" data-translation-unit="turbopix-p53-body"></span>
+
+警告
+
+1. 推奨される最小フェンス半径は30 mです。
+2. フェンスの利用には正常なGPS動作が必要です。フェンスが有効なときはGPSアームチェックやEKFフェイルセーフを無効にしないでください。いずれかを無効にする場合はフェンスも無効にしてください。
+3. 良好な結果を得るには、使用する機体でRTLが動作することを確認してください。
+4. フェンスが有効な場合、アーム前チェックにより、アームする前にGPS測位が必要になります。
+5. GPSフェイルセーフが無効でフェンスが有効な場合、飛行中にGPS測位を失うとフェンスが無効になります。
+6. GPSフェイルセーフとフェンスが有効な場合、飛行中にGPS測位を失うと、機体の位置が分からずフェンスから遠く離れるのを防ぐためLANDに切り替わります。フライトモードにかかわらず発生します。LANDを望まない場合はフライトモードスイッチを切り替えて操作を取り戻せます。
+7. 予備フェンスは機体の位置から20 m外側ではなく、最後に越えたフェンスから20 m外側に設定されます。フェンスを上書きする場合、RTL（またはLAND）に再び切り替わるまでに操作を取り戻せる余裕が20 m未満となる場合があります。フェンスの上書きが必要な場合は、フライトモードを2回切り替えられるように準備するか、フェンスの有効・無効スイッチを設定してください。
+
+円形と多角形：円形フェンスおよび高度フェンスとの組み合わせ
+多角形フェンスは円形フェンスおよび高度フェンスと併用できます。最初に到達した境界（下図の緑線）で、境界停止やRTLなどのフェイルセーフ動作が始まります。
+
+<span
+  id="turbopix-p53-f1-unit"
+  data-translation-unit="turbopix-p53-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p53-f1.png"
+  width={1008}
+  height={501}
+  figureId="turbopix-p53-f1"
+  alt={'TURBO PiX 原典物理53頁の図1'}
+  caption={'TURBO PiX 原典物理53頁の図1'}
+/>
+
+<span
+  id="turbopix-p53-f2-unit"
+  data-translation-unit="turbopix-p53-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p53-f2.png"
+  width={441}
+  height={295}
+  figureId="turbopix-p53-f2"
+  alt={'TURBO PiX 原典物理53頁の図2'}
+  caption={'TURBO PiX 原典物理53頁の図2'}
+/>
+
+<span id="turbopix-p54-body" data-translation-unit="turbopix-p54-body"></span>
+
+## 6. AutoTune
+
+AutoTuneは、大きな行き過ぎを起こさずに応答性を最大化するよう、Stabilize P、Rate PとD、最大回転加速度を自動調整します。ロール軸とピッチ軸に機体を小刻みに動かす必要があるため、開始前にAltHoldで基本的な飛行ができなければなりません。Copter 3.5以降ではAutoTune中に位置を保持できます。
+
+飛行前の設定
+
+1. フライトモードスイッチの1位置をAltHoldに設定します。
+2. スイッチで自動調整をオン・オフできるよう、補助機能スイッチにAutoTuneを割り当てます。
+3. カメラジンバルなど、飛行中に揺れる可能性のあるフレーム部品を取り外します。
+4. AUTOTUNE_AXESで調整する軸（ロール、ピッチ、ヨー）の組み合わせを選びます。
+5. AUTOTUNE_AGGRで調整の強さを設定します（0.1＝強、0.075＝中、0.050＝弱）。通常は初期値の0.1から始めます。
+6. 直径13インチまたは33 cm以上のプロペラを使う大型機は、ロールおよびピッチのレートフィルターを10 Hzに設定します（Copter 3.3はRATE_RLL_FILT_HZとRATE_PIT_FILT_HZ、Copter 3.4はATC_RAT_RLL_FILTとATC_RAT_PIT_FILT）。
+7. バッテリー電圧に応じたPIDゲインの補正を有効にすることを推奨します。
+
+AutoTuneの開始
+
+1. 風が穏やかな日を選び、広く開けた場所に行きます。
+2. CH7またはCH8のスイッチがLOW位置にあることを確認します。
+3. 離陸し、無理なく操縦できる高度でAltHoldに切り替えます。
+
+<span
+  id="turbopix-p54-f1-unit"
+  data-translation-unit="turbopix-p54-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p54-f1.png"
+  width={1009}
+  height={652}
+  figureId="turbopix-p54-f1"
+  alt={'TURBO PiX 原典物理54頁の図1'}
+  caption={'TURBO PiX 原典物理54頁の図1'}
+/>
+
+<span id="turbopix-p55-body" data-translation-unit="turbopix-p55-body"></span>
+
+4. 機体が風向と90°の方向に小刻みに動くよう、機首を向けます（ロールを先に調整する場合は機首を風上に向けます）。
+5. CH7／CH8スイッチをHIGHにして自動調整を開始します。
+   1. 機体が数分間にわたって左右に約20°小刻みに動き、その後、前後にも同様の動きを繰り返します。
+   2. 機体が流されたら、いつでもロールとピッチのスティックで位置を戻せます。位置の修正中と各テストの間は元のPIDゲインが使われます。スティックを放すと中断したところから自動調整が再開します。
+   3. いつでもスイッチをLOWにすると自動調整を中止し、元のPIDに戻せます。
+   4. 送信機のトリムは設定しないでください。AutoTuneがスティックの中立を検知できない場合があります。
+6. 調整が完了すると機体は元のPIDゲインに戻ります。
+7. 調整後のゲインを試すにはスイッチをLOWにし、再びHIGHにします。
+8. 元のゲインで飛行するにはスイッチをLOWにします。
+9. 調整後のゲインで問題がなければ、スイッチをHIGHのまま着陸してディスアームするとPIDが保存されます。適さなければLOWにして元のPIDに戻します。この場合、ディスアーム時に新しいゲインは保存されません。
+   AutoTune後、Stabilize、AltHold、PosHoldで機体の反応が過敏になった場合（Loiter、RTL、Autoなどの自律性の高いモードでは問題がない場合）、RC_FEELを0.25に下げてみてください。操縦入力が滑らかになります。AUTOTUNE_AGGRを下げ（常に0.05～0.10の範囲）、やり直す方法もあります。逆に機体の反応が鈍い場合は、AUTOTUNE_AGGRを最大0.10まで上げて再度試します。
+   Turbo PiXのすべてのパラメーターはMission Plannerで設定できます。飛行中はパラメーターを変更しないでください。
+
+<span id="turbopix-p56-body" data-translation-unit="turbopix-p56-body"></span>
+
+「Full Parameter List/Tree」の機能ボタン
+
+- Load from file：設定済みのパラメーターファイルを読み込みます。
+- Save to file：パラメーターをファイルとしてPCに保存します。
+- Write Params：変更したパラメーターをTurbo PiXに書き込みます。
+- Refresh Params：変更された最新のパラメーターをMission Plannerに表示します。
+- Compare Params：現在と以前のパラメーターを比較します。
+- Load Presaved：Radiolinkが更新した210～250フレームのレース用ドローン向けパラメーターファイルをTurbo PiXに読み込みます。
+
+<span
+  id="turbopix-p56-f1-unit"
+  data-translation-unit="turbopix-p56-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p56-f1.png"
+  width={1024}
+  height={642}
+  figureId="turbopix-p56-f1"
+  alt={'TURBO PiX 原典物理56頁の図1'}
+  caption={'TURBO PiX 原典物理56頁の図1'}
+/>
+
+<span
+  id="turbopix-p56-f2-unit"
+  data-translation-unit="turbopix-p56-f2-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p56-f2.png"
+  width={1022}
+  height={424}
+  figureId="turbopix-p56-f2"
+  alt={'TURBO PiX 原典物理56頁の図2'}
+  caption={'TURBO PiX 原典物理56頁の図2'}
+/>
+
+<span id="turbopix-p57-body" data-translation-unit="turbopix-p57-body"></span>
+
+- Reset to default：すべてのパラメーターを初期値に戻します。リセット後は再校正し、すべてのパラメーターを設定し直してください。
+- Search：設定するパラメーター名を入力します。キーボードショートカットの検索に近い機能です。
+
+## 7. DataFlashログのダウンロード
+
+飛行データを記録する方法は2つあります。一部を除き、記録されるデータは非常によく似ていますが、記録方法が異なります。
+
+- DataFlashログ：Turbo PiXの内蔵DataFlashメモリーを使用し、飛行後にダウンロードできます。PlaneとRoverでは起動後間もなく、Copterでは機体を最初にアームした後にログが作られます。
+- テレメトリーログ（tlog）：テレメトリーリンクでArduPilotをPCに接続したとき、Mission Plannerなどの地上局が記録します。
+  ログファイルの基本に不慣れな場合は、まず入門ページを参照し、ログの保存場所、ダウンロード方法、記録データの表示方法を確認してください。
+
+<span
+  id="turbopix-p57-f1-unit"
+  data-translation-unit="turbopix-p57-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p57-f1.jpeg"
+  width={1024}
+  height={717}
+  figureId="turbopix-p57-f1"
+  alt={'TURBO PiX 原典物理57頁の図1'}
+  caption={'TURBO PiX 原典物理57頁の図1'}
+/>
+
+<span id="turbopix-p58-body" data-translation-unit="turbopix-p58-body"></span>
+
+PIXHAWK、Turbo PiX、APMの使い方の詳細は、次のウェブサイトを参照してください。
+http://ardupilot.org/copter/docs/common-mission-planning.html
+
+<span
+  id="turbopix-p58-f1-unit"
+  data-translation-unit="turbopix-p58-f1-unit"
+></span>
+
+<ManualFigure
+  src="/assets/radiolink/turbo-pix/web-ja-v1/turbopix-p58-f1.png"
+  width={783}
+  height={441}
+  figureId="turbopix-p58-f1"
+  alt={'TURBO PiX 原典物理58頁の図1'}
+  caption={'TURBO PiX 原典物理58頁の図1'}
+/>

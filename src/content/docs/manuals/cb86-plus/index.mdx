@@ -27,7 +27,7 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="cb86plus-p1-f1-unit" data-translation-unit="cb86plus-p1-f1-unit"></span>
 
-<ManualFigure src="/assets/radiolink/cb86-plus/web-ja-v1/cb86plus-p1-f1.png" width={600} height={180} figureId="cb86plus-p1-f1" alt={"RadioLinkロゴ。"} caption={"RadioLinkロゴ。"} />
+<ManualFigure src="/assets/radiolink/cb86-plus/web-ja-v1/cb86plus-p1-f1.jpeg" width={600} height={180} figureId="cb86plus-p1-f1" alt={"RadioLinkロゴ。"} caption={"RadioLinkロゴ。"} />
 
 <span id="cb86plus-p1-title" data-translation-unit="cb86plus-p1-title"></span>
 
@@ -37,13 +37,9 @@ import { withBase } from '../../../../lib/urls';
 
 CE／FCC／RoHS表示。
 
-:::note[原典について]
-表紙はV2、設定画面はFirmware V2.5です。ハードウェア版・説明書版・Firmware版を同一視しません。
-:::
-
 <span id="cb86plus-p1-f2-unit" data-translation-unit="cb86plus-p1-f2-unit"></span>
 
-<ManualFigure src="/assets/radiolink/cb86-plus/web-ja-v1/cb86plus-p1-f2.png" width={1000} height={1000} figureId="cb86plus-p1-f2" alt={"CB86-PLUSの製品外観。充電ポート、表示画面、Start/Stop・＋・－・SETボタンを表示。"} caption={"CB86-PLUSの製品外観。充電ポート、表示画面、Start/Stop・＋・－・SETボタンを表示。"} />
+<ManualFigure src="/assets/radiolink/cb86-plus/web-ja-v1/cb86plus-p1-f2.jpeg" width={1000} height={1000} figureId="cb86plus-p1-f2" alt={"CB86-PLUSの製品外観。充電ポート、表示画面、Start/Stop・＋・－・SETボタンを表示。"} caption={"CB86-PLUSの製品外観。充電ポート、表示画面、Start/Stop・＋・－・SETボタンを表示。"} />
 
 <span id="cb86plus-p2-contents" data-translation-unit="cb86plus-p2-contents"></span>
 
@@ -213,9 +209,7 @@ CE／FCC／RoHS表示。
 
 <span id="cb86plus-p4-repair" data-translation-unit="cb86plus-p4-repair"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+6. 過放電セルを自動認識し、修復充電を開始します。セル電圧が3.0Vになると設定したパラメーターで通常充電へ移り、寿命を延ばすと説明しています。
 
 <span id="cb86plus-p4-functions" data-translation-unit="cb86plus-p4-functions"></span>
 
@@ -258,9 +252,16 @@ CE／FCC／RoHS表示。
 
 <span id="cb86plus-p5-settings" data-translation-unit="cb86plus-p5-settings"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+①SUPPLY：POWER／BATTERYの電源モード。
+②LOW PWER（原典表記）：最低動作電圧。これ未満の入力では自動停止します。
+③MODE：CHARGE／DISCHARGE／STORAGE。接続セルが3.0V未満なら修復充電が作動します。
+④VOLTAGE：充放電電圧。高電圧電池は最大4.35V、標準リチウムは4.2Vへ設定。
+⑤CURRENT：充電電流。
+⑥DCHARGE(FIX)：固定1.2Aの放電電流。
+⑦音量ボタン：オン／オフ。
+⑧V2.5：ファームウェア版。
+⑨TIME：充放電時間。設定時間に達すると自動停止。
+⑩①～⑧：充放電ポート。
 
 <span id="cb86plus-p5-f2-unit" data-translation-unit="cb86plus-p5-f2-unit"></span>
 
@@ -340,9 +341,7 @@ DC電源の場合はSUPPLYをPOWERに設定します。出力10.5～15V、電流
 
 <span id="cb86plus-p7-supply-mode-note" data-translation-unit="cb86plus-p7-supply-mode-note"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+注意：原典は電源モードの選択を誤っても充電器へ影響しないと記載します。BATTERY選択時には自動電流制限がなく、より高いレートで充電できると説明しています。
 
 <span id="cb86plus-p7-mode-setting" data-translation-unit="cb86plus-p7-mode-setting"></span>
 
@@ -370,7 +369,7 @@ DC電源の場合はSUPPLYをPOWERに設定します。出力10.5～15V、電流
 
 <span id="cb86plus-p8-f1-unit" data-translation-unit="cb86plus-p8-f1-unit"></span>
 
-<ManualFigure src="/assets/radiolink/cb86-plus/web-ja-v1/cb86plus-p8-f1.png" width={1000} height={1000} figureId="cb86plus-p8-f1" alt={"入力過電圧を示す画面。"} caption={"入力過電圧を示す画面。"} />
+<ManualFigure src="/assets/radiolink/cb86-plus/web-ja-v1/cb86plus-p8-f1.jpeg" width={1000} height={1000} figureId="cb86plus-p8-f1" alt={"入力過電圧を示す画面。"} caption={"入力過電圧を示す画面。"} />
 
 <span id="cb86plus-p8-undervoltage" data-translation-unit="cb86plus-p8-undervoltage"></span>
 
@@ -436,7 +435,7 @@ DC電源の場合はSUPPLYをPOWERに設定します。出力10.5～15V、電流
 
 <span id="cb86plus-p9-f3-unit" data-translation-unit="cb86plus-p9-f3-unit"></span>
 
-<ManualFigure src="/assets/radiolink/cb86-plus/web-ja-v1/cb86plus-p9-f3.png" width={700} height={197} figureId="cb86plus-p9-f3" alt={"(2) 4S1個＋2S1個の接続例。"} caption={"(2) 4S1個＋2S1個の接続例。"} />
+<ManualFigure src="/assets/radiolink/cb86-plus/web-ja-v1/cb86plus-p9-f3.jpeg" width={700} height={197} figureId="cb86plus-p9-f3" alt={"(2) 4S1個＋2S1個の接続例。"} caption={"(2) 4S1個＋2S1個の接続例。"} />
 
 <span id="cb86plus-p9-folio" data-translation-unit="cb86plus-p9-folio"></span>
 
@@ -472,9 +471,9 @@ DC電源の場合はSUPPLYをPOWERに設定します。出力10.5～15V、電流
 
 <span id="cb86plus-p11-mode-intro" data-translation-unit="cb86plus-p11-mode-intro"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+## 第4部 動作モード
+
+CHARGE、DISCHARGE、STORAGEの3モードがあります。接続セルが3.0V未満なら過放電と自動判定し、修復充電を開始します。
 
 <span id="cb86plus-p11-charge" data-translation-unit="cb86plus-p11-charge"></span>
 
@@ -504,9 +503,7 @@ DC電源の場合はSUPPLYをPOWERに設定します。出力10.5～15V、電流
 
 <span id="cb86plus-p11-higher-current" data-translation-unit="cb86plus-p11-higher-current"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+早く充電を終えるため、より大きな充電電流を設定することもできると原典は説明しています。
 
 <span id="cb86plus-p11-f2-unit" data-translation-unit="cb86plus-p11-f2-unit"></span>
 
@@ -554,7 +551,7 @@ DC電源の場合はSUPPLYをPOWERに設定します。出力10.5～15V、電流
 
 <span id="cb86plus-p12-f3-unit" data-translation-unit="cb86plus-p12-f3-unit"></span>
 
-<ManualFigure src="/assets/radiolink/cb86-plus/web-ja-v1/cb86plus-p12-f3.png" width={1000} height={1000} figureId="cb86plus-p12-f3" alt={"充電状態画面。満充電のセル電圧は緑色の背景で表示。"} caption={"充電状態画面。満充電のセル電圧は緑色の背景で表示。"} />
+<ManualFigure src="/assets/radiolink/cb86-plus/web-ja-v1/cb86plus-p12-f3.jpeg" width={1000} height={1000} figureId="cb86plus-p12-f3" alt={"充電状態画面。満充電のセル電圧は緑色の背景で表示。"} caption={"充電状態画面。満充電のセル電圧は緑色の背景で表示。"} />
 
 <span id="cb86plus-p12-folio" data-translation-unit="cb86plus-p12-folio"></span>
 
@@ -568,9 +565,7 @@ DC電源の場合はSUPPLYをPOWERに設定します。出力10.5～15V、電流
 
 <span id="cb86plus-p13-discharge-storage" data-translation-unit="cb86plus-p13-discharge-storage"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+長期間使わない場合は3.8Vまで放電して保管することを推奨します。高電圧のまま長期保管すると損傷する場合があります。設定方法は4.1の充電電圧設定と同じです。
 
 <span id="cb86plus-p13-f2-unit" data-translation-unit="cb86plus-p13-f2-unit"></span>
 
@@ -582,27 +577,23 @@ DC電源の場合はSUPPLYをPOWERに設定します。出力10.5～15V、電流
 
 <span id="cb86plus-p13-storage" data-translation-unit="cb86plus-p13-storage"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+## 4.3 ストレージ
+
+長期不使用時はこのモードで最適な保管状態へ充放電できます。標準1S電池では3.8Vです。全接続電池をセル当たり3.8Vへ順番に自動調整し、高いセルは放電、低いセルは充電します。充電電流は設定可能で放電電流は標準1.2Aです。電圧設定は4.1と同じです。
 
 <span id="cb86plus-p13-f4-unit" data-translation-unit="cb86plus-p13-f4-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/cb86-plus/web-ja-v1/cb86plus-p13-f4.jpeg" width={436} height={266} figureId="cb86plus-p13-f4" alt={"ストレージ3.80Vの設定例。"} caption={"ストレージ3.80Vの設定例。"} />
 
 <span id="cb86plus-p13-f3-unit" data-translation-unit="cb86plus-p13-f3-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/cb86-plus/web-ja-v1/cb86plus-p13-f3.jpeg" width={436} height={327} figureId="cb86plus-p13-f3" alt={"ストレージ動作中の表示例。"} caption={"ストレージ動作中の表示例。"} />
 
 <span id="cb86plus-p13-repair" data-translation-unit="cb86plus-p13-repair"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+## 4.4 修復充電
+
+接続セルが3.0V未満になると過放電と判定し、自動的に修復充電を開始します（次頁へ続く）。
 
 <span id="cb86plus-p13-folio" data-translation-unit="cb86plus-p13-folio"></span>
 
@@ -610,21 +601,15 @@ DC電源の場合はSUPPLYをPOWERに設定します。出力10.5～15V、電流
 
 <span id="cb86plus-p14-repair" data-translation-unit="cb86plus-p14-repair"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+画面に青いRepair Chargeを表示し、トリクル充電とも呼びます。修復中の電流は「現在の電池電圧の10%」、最低300mAと原典は記載します。設定電流にかかわらず修復用小電流を使い、セルが3.0Vを超えると通常充電します。
 
 <span id="cb86plus-p14-repair-note" data-translation-unit="cb86plus-p14-repair-note"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+注意：接続セルのいずれかが3.0V未満の場合だけ作動し、すべて3.0Vより高ければ作動しません。
 
 <span id="cb86plus-p14-f1-unit" data-translation-unit="cb86plus-p14-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/cb86-plus/web-ja-v1/cb86plus-p14-f1.jpeg" width={436} height={327} figureId="cb86plus-p14-f1" alt={"Repair Chargeを表示する例。過放電セルと修復電流を表示。"} caption={"Repair Chargeを表示する例。過放電セルと修復電流を表示。"} />
 
 <span id="cb86plus-p14-resistance" data-translation-unit="cb86plus-p14-resistance"></span>
 
@@ -660,9 +645,14 @@ DC電源の場合はSUPPLYをPOWERに設定します。出力10.5～15V、電流
 
 <span id="cb86plus-p15-firmware" data-translation-unit="cb86plus-p15-firmware"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+## 第5部 ファームウェア更新
+
+公式サイト https://www.radiolink.com/cb86plus_firmware から最新版と詳細手順を入手できます。
+1. Micro USBでパソコンへ接続。
+2. 通電するとディスクを認識。
+3. ディスクをフォーマット（原典はファームウェアのみを対象とし、パソコンの他のファイルは対象外と記載）。
+4. 新しいファームウェアをUディスクへコピー。
+5. USBを抜くと完了。
 
 <span id="cb86plus-p15-calibration-warning" data-translation-unit="cb86plus-p15-calibration-warning"></span>
 
@@ -743,9 +733,8 @@ CHARGER FAILURE!（充電器故障）ではRadioLinkへ連絡してください�
 
 <span id="cb86plus-p17-test08" data-translation-unit="cb86plus-p17-test08"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+1. 電源点検：0.8Aへ設定して充電し、正常なら電源不足・不安定を示します。電流を下げるか電源を交換します。
+2. 電池点検：0.8Aで正常に充電できなければ、電池を交換して再試行します。それでも異常なら故障の可能性があるためサポートへ連絡してください。
 
 <span id="cb86plus-p17-beep-intro" data-translation-unit="cb86plus-p17-beep-intro"></span>
 
@@ -759,15 +748,11 @@ CHARGER FAILURE!（充電器故障）ではRadioLinkへ連絡してください�
 
 <span id="cb86plus-p17-test1a" data-translation-unit="cb86plus-p17-test1a"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+2. 先に停止し、1A（1000mAh電池は1A）へ設定します。正常に充電できなければ電源の問題なので交換または電流低減します。
 
 <span id="cb86plus-p17-battery-test" data-translation-unit="cb86plus-p17-battery-test"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+3. 先に停止し、1A（1000mAh電池は1A）へ設定します。正常に充電できる場合は電池内蔵保護回路が原因とし、4.18Vへ設定すると解決すると説明しています。
 
 <span id="cb86plus-p17-contact" data-translation-unit="cb86plus-p17-contact"></span>
 
@@ -784,7 +769,7 @@ CHARGER FAILURE!（充電器故障）ではRadioLinkへ連絡してください�
 
 <span id="cb86plus-p18-f3-unit" data-translation-unit="cb86plus-p18-f3-unit"></span>
 
-<ManualFigure src="/assets/radiolink/cb86-plus/web-ja-v1/cb86plus-p18-f3.png" width={920} height={911} figureId="cb86plus-p18-f3" alt={"Facebook Messengerのアイコン。"} caption={"Facebook Messengerのアイコン。"} />
+<ManualFigure src="/assets/radiolink/cb86-plus/web-ja-v1/cb86plus-p18-f3.jpeg" width={920} height={911} figureId="cb86plus-p18-f3" alt={"Facebook Messengerのアイコン。"} caption={"Facebook Messengerのアイコン。"} />
 
 <span id="cb86plus-p18-f1-unit" data-translation-unit="cb86plus-p18-f1-unit"></span>
 

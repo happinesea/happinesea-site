@@ -34,7 +34,7 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="d16pro-p1-f3-unit" data-translation-unit="d16pro-p1-f3-unit"></span>
 
-<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-11.png" width={1280} height={1280} figureId="d16pro-p1-f3" alt={"原典表紙のロゴ図。原図表記を保持しています。"} caption={"原典表紙のロゴ図。原図表記を保持しています。"} />
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-11.jpeg" width={1280} height={1280} figureId="d16pro-p1-f3" alt={"原典表紙のロゴ図。原図表記を保持しています。"} caption={"原典表紙のロゴ図。原図表記を保持しています。"} />
 
 <span id="d16pro-p1-f2-unit" data-translation-unit="d16pro-p1-f2-unit"></span>
 
@@ -81,7 +81,7 @@ Facebook MessengerでRadioLink RLへ連絡。D16PRO-200取扱説明書、FAQ、�
 
 <span id="d16pro-p2-f1-unit" data-translation-unit="d16pro-p2-f1-unit"></span>
 
-<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-26.png" width={920} height={911} figureId="d16pro-p2-f1" alt={"Facebook Messengerの図。原典本文はRadioLink RLへの連絡を案内しています。着地点は未検証です。"} caption={"Facebook Messengerの図。原典本文はRadioLink RLへの連絡を案内しています。着地点は未検証です。"} />
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-26.jpeg" width={920} height={911} figureId="d16pro-p2-f1" alt={"Facebook Messengerの図。原典本文はRadioLink RLへの連絡を案内しています。着地点は未検証です。"} caption={"Facebook Messengerの図。原典本文はRadioLink RLへの連絡を案内しています。着地点は未検証です。"} />
 
 <span id="d16pro-p2-f2-unit" data-translation-unit="d16pro-p2-f2-unit"></span>
 
@@ -127,7 +127,6 @@ Facebook MessengerでRadioLink RLへ連絡。D16PRO-200取扱説明書、FAQ、�
 <span id="d16pro-p4-body" data-translation-unit="d16pro-p4-body"></span>
 
 ## 同梱品
-
 |名称|内容|PNP版|RTF版|
 |---|---|---:|---:|
 |機体|D16PRO-200機体（青／赤）|1|1|
@@ -136,13 +135,15 @@ Facebook MessengerでRadioLink RLへ連絡。D16PRO-200取扱説明書、FAQ、�
 |FC／ESC|LD-B20 AIO 40A 3-4S|1|1|
 |モーター|SZ-SPEED 1404-4600KV|4|4|
 |プロペラ|Gemfan 2.5インチ|4|4|
+|バッテリー|Gensace 3S 680mah 30C LiPo|1|1|
+|充電器|G.T. POWER A3（2S-3S）||1|
 |ケーブル|Type-Cケーブル|1|1|
 |六角レンチ|1.5mm六角レンチ|1|1|
 |送信機付属品|T8Sスロットルリターン部品||1|
 |梱包箱|梱包箱|1|1|
 
+注意：本書はT8Sを例にしています。他のRadioLink送信機も選択できます。T12Dの場合はTransmitter Setting → MODELで「D16PRO-200」を選びます。このモデルにはD16PRO-200の既定パラメーターがあり、機体を直接操作できると原典に記載されています。T12DのファームウェアはV1.9.8以上へ更新してください。
 ## 仕様
-
 |項目|内容|
 |---|---|
 |重量|バッテリー込み200g、なし150g|
@@ -151,81 +152,157 @@ Facebook MessengerでRadioLink RLへ連絡。D16PRO-200取扱説明書、FAQ、�
 |対応入力信号|CRSF、ELRS、SBUS|
 |動作モード|高度保持、安定、タートル|
 |飛行時間|5～6分|
+|低バッテリー警報|既定11.1V。11.1V未満でT8Sが「DDD」の音をひとまとまりにして警告|
 |LEDストリップ|後部に搭載。消灯可能|
 
 <span id="d16pro-p5-body" data-translation-unit="d16pro-p5-body"></span>
 
 ## 1. 飛行の原理
-
 ### 1.1 送信機
-
+T8Sの2本のスティックは基本4チャンネルに対応します。注意：以下はすべてT8SのMode 2（左スティックがスロットル）の例です。
+左スティック：スロットルを上下へ動かすと上昇／下降します。概要本文では、ヨーを左／右へ動かすと時計回り／反時計回りに旋回すると記載されています。
+右スティック：ピッチを上／下へ動かすと前進／後退し、ロールを左／右へ動かすと左／右へ移動します。
+図：Mode 2。YAWは旋回、THROTTLEは上昇／下降、ROLLは左右移動、PITCHは前進／後退。
 ### 1.2 スティックと機体の動き
+A. スロットル：上昇／下降／ホバリング（T8S Mode 2の例）。左スロットルスティックを上へ動かすとD16PRO-200が上昇し、下へ動かすと下降します。図はRise（上昇）、Hover（ホバリング）、Descend（下降）、Ground（地面）、高さ1m／2mを示します。
 
 <span id="d16pro-p5-f1-unit" data-translation-unit="d16pro-p5-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-140.jpeg" width={1935} height={609} figureId="d16pro-p5-f1" alt={"T8S Mode 2のスティック割当と上昇・ホバリング・下降の図。YAW、THROTTLE、ROLL、PITCH、1m、2m、Groundの意味は本文に収録。"} caption={"T8S Mode 2のスティック割当と上昇・ホバリング・下降の図。YAW、THROTTLE、ROLL、PITCH、1m、2m、Groundの意味は本文に収録。"} />
+
 <span id="d16pro-p5-f2-unit" data-translation-unit="d16pro-p5-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-141.jpeg" width={2397} height={2327} figureId="d16pro-p5-f2" alt={"T8S Mode 2のスティック割当と上昇・ホバリング・下降の図。YAW、THROTTLE、ROLL、PITCH、1m、2m、Groundの意味は本文に収録。"} caption={"T8S Mode 2のスティック割当と上昇・ホバリング・下降の図。YAW、THROTTLE、ROLL、PITCH、1m、2m、Groundの意味は本文に収録。"} />
 
 <span id="d16pro-p6-body" data-translation-unit="d16pro-p6-body"></span>
 
+B. ヨー：時計回り／反時計回り。左ヨースティックを左へ動かすとD16PRO-200が反時計回り、右へ動かすと時計回りに旋回します。図も、左操作で反時計回り、右操作で時計回りを示します。
+C. ピッチ：前進／後退。右ピッチスティックを上へ動かすと前進し、下へ動かすと後退します。図：ピッチスティックを上へ動かすとD16PRO-200が前進します。
+
 <span id="d16pro-p6-f1-unit" data-translation-unit="d16pro-p6-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-147.jpeg" width={2930} height={980} figureId="d16pro-p6-f1" alt={"左ヨー操作と反時計回り／時計回り、右ピッチ上操作と前進の原図。"} caption={"左ヨー操作と反時計回り／時計回り、右ピッチ上操作と前進の原図。"} />
 
 <span id="d16pro-p6-f2-unit" data-translation-unit="d16pro-p6-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-148.jpeg" width={2930} height={980} figureId="d16pro-p6-f2" alt={"左ヨー操作と反時計回り／時計回り、右ピッチ上操作と前進の原図。"} caption={"左ヨー操作と反時計回り／時計回り、右ピッチ上操作と前進の原図。"} />
+
 <span id="d16pro-p6-f3-unit" data-translation-unit="d16pro-p6-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-149.jpeg" width={2930} height={980} figureId="d16pro-p6-f3" alt={"左ヨー操作と反時計回り／時計回り、右ピッチ上操作と前進の原図。"} caption={"左ヨー操作と反時計回り／時計回り、右ピッチ上操作と前進の原図。"} />
 
 <span id="d16pro-p7-body" data-translation-unit="d16pro-p7-body"></span>
 
+図：ピッチスティックを下へ動かすとD16PRO-200が後退します。
+D. ロール：右／左。右ロールスティックを左へ動かすとD16PRO-200が左へ、右へ動かすと右へ移動します。図も左操作で左移動、右操作で右移動を示します。
+
 <span id="d16pro-p7-f1-unit" data-translation-unit="d16pro-p7-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-152.jpeg" width={2930} height={980} figureId="d16pro-p7-f1" alt={"右ピッチ下操作と後退、右ロール左右操作と左右移動の原図。"} caption={"右ピッチ下操作と後退、右ロール左右操作と左右移動の原図。"} />
 
 <span id="d16pro-p7-f2-unit" data-translation-unit="d16pro-p7-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-153.jpeg" width={2930} height={980} figureId="d16pro-p7-f2" alt={"右ピッチ下操作と後退、右ロール左右操作と左右移動の原図。"} caption={"右ピッチ下操作と後退、右ロール左右操作と左右移動の原図。"} />
+
 <span id="d16pro-p7-f3-unit" data-translation-unit="d16pro-p7-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-154.jpeg" width={2930} height={980} figureId="d16pro-p7-f3" alt={"右ピッチ下操作と後退、右ロール左右操作と左右移動の原図。"} caption={"右ピッチ下操作と後退、右ロール左右操作と左右移動の原図。"} />
 
 <span id="d16pro-p8-body" data-translation-unit="d16pro-p8-body"></span>
 
 ## 2. フライトコントローラーのチャンネル
+|チャンネル|機能|
+|---|---|
+|CH1|ロール|
+|CH2|ピッチ|
+|CH3|スロットル|
+|CH4|ヨー|
+|CH5|高度保持／安定モード|
+|CH6|LEDストリップ切替え|
+|CH7|ディスアーム／アーム|
+|CH8|タートルモード|
 
 ## 3. 送信機のスイッチ
+D16PRO-200にはRadioLink T8Sが付属します。
+CH5：上または中央で高度保持、下で安定モード。FCのCH5に対応します。
+CH6：LEDストリップ切替え。FCのCH6に対応します。
+CH7：上でアーム、下でディスアーム、中央はNULL。FCのCH7に対応します。
+CH8：ノブを時計回りいっぱいに回すとタートルモードON、反時計回りいっぱいでOFF。FCのCH8に対応します。
+原図の上面表示は、CH7側が上Disarm／中央空欄／下Arm、CH5側が上Stabilize Mode／中央Alt-Hold Mode／下Alt-Hold Modeで、本文と上下の記載が一致しません。図にはTurtle Mode、LED Strip Switchの位置も表示されています。
 
 <span id="d16pro-p8-f1-unit" data-translation-unit="d16pro-p8-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-157.jpeg" width={2000} height={1367} figureId="d16pro-p8-f1" alt={"T8Sスイッチ図。図示順はCH7がDisarm／空欄／Arm、CH5がStabilize／Alt-Hold／Alt-Hold。Turtle ModeとLED Strip Switchの位置を表示。本文の上下記載と矛盾するため保留。"} caption={"T8Sスイッチ図。図示順はCH7がDisarm／空欄／Arm、CH5がStabilize／Alt-Hold／Alt-Hold。Turtle ModeとLED Strip Switchの位置を表示。本文の上下記載と矛盾するため保留。"} />
+
 <span id="d16pro-p9-body" data-translation-unit="d16pro-p9-body"></span>
+
+D16PRO-200にRadioLink T12Dが付属する場合の既定スイッチ設定：
+SWC：上で安定、下または中央で高度保持。FCのCH5に対応します。
+SWB：最下位置にして1秒待ち、最上位置へ動かすとLEDの色を切り替えます。FCのCH6に対応します。
+SWA：上でディスアーム、下でアーム、中央はNULL。FCのCH7に対応します。
+SWD：上でタートルモードOFF、下でON。FCのCH8に対応します。
+T12D画面のトリム値が0でない場合は、図の4つのトリムボタンで0に調整してください。図はスロットル、ヨー、ピッチ、ロールのトリム位置、スイッチ機能、画面のトリム0を示します。詳細：https://www.radiolink.com/t12d_manual
 
 <span id="d16pro-p9-f1-unit" data-translation-unit="d16pro-p9-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-162.jpeg" width={391} height={279} figureId="d16pro-p9-f1" alt={"T12Dスイッチ・トリム位置図と画面のトリム0表示。SWAのDisarm／Null／Arm、SWDのTurtle Mode OFF／ON、SWCのStabilize／Alt-Holdを表示。"} caption={"T12Dスイッチ・トリム位置図と画面のトリム0表示。SWAのDisarm／Null／Arm、SWDのTurtle Mode OFF／ON、SWCのStabilize／Alt-Holdを表示。"} />
+
 <span id="d16pro-p9-f2-unit" data-translation-unit="d16pro-p9-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-163.jpeg" width={3993} height={1775} figureId="d16pro-p9-f2" alt={"T12Dスイッチ・トリム位置図と画面のトリム0表示。SWAのDisarm／Null／Arm、SWDのTurtle Mode OFF／ON、SWCのStabilize／Alt-Holdを表示。"} caption={"T12Dスイッチ・トリム位置図と画面のトリム0表示。SWAのDisarm／Null／Arm、SWDのTurtle Mode OFF／ON、SWCのStabilize／Alt-Holdを表示。"} />
 
 <span id="d16pro-p10-body" data-translation-unit="d16pro-p10-body"></span>
 
 ## 4. D16PRO-200のアームとディスアーム
-
 ### アーム
-
+付属の3S LiPoバッテリーで機体に通電します。通電後、自己点検のため機体を地面に置き、点検中は静止させます。モーターから音楽が鳴り、短い音楽が聞こえたら点検完了です。
+スロットルを最下位置にし、CH7を上へ動かしてアームします。プロペラがアイドル回転を始めるとアーム完了です。安全のため10秒間スロットル操作がないと自動でディスアームされます。飛行準備ができたら再度アームしてください。注意：アーム時はスロットルを必ず最下位置にしてください。
+図：プロペラのアイドル回転がアーム完了を示します。
 ### ディスアーム
+飛行終了後、CH7を下へ動かします。プロペラが停止するとディスアーム完了です。図は回転停止を示します。
+注意：飛行中にCH7を下へ動かすとモーター／プロペラが直ちに停止します。人への衝突や貴重品の損傷に注意してください。
 
 <span id="d16pro-p10-f1-unit" data-translation-unit="d16pro-p10-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-157.jpeg" width={2000} height={1367} figureId="d16pro-p10-f1" alt={"T8Sのアーム／ディスアーム操作図と、プロペラのアイドル回転／停止状態の機体。本文とスイッチ図の方向が未解決のため保留。"} caption={"T8Sのアーム／ディスアーム操作図と、プロペラのアイドル回転／停止状態の機体。本文とスイッチ図の方向が未解決のため保留。"} />
+
 <span id="d16pro-p10-f2-unit" data-translation-unit="d16pro-p10-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-157.jpeg" width={2000} height={1367} figureId="d16pro-p10-f2" alt={"T8Sのアーム／ディスアーム操作図と、プロペラのアイドル回転／停止状態の機体。本文とスイッチ図の方向が未解決のため保留。"} caption={"T8Sのアーム／ディスアーム操作図と、プロペラのアイドル回転／停止状態の機体。本文とスイッチ図の方向が未解決のため保留。"} />
 
 <span id="d16pro-p10-f3-unit" data-translation-unit="d16pro-p10-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-168.jpeg" width={1402} height={1402} figureId="d16pro-p10-f3" alt={"T8Sのアーム／ディスアーム操作図と、プロペラのアイドル回転／停止状態の機体。本文とスイッチ図の方向が未解決のため保留。"} caption={"T8Sのアーム／ディスアーム操作図と、プロペラのアイドル回転／停止状態の機体。本文とスイッチ図の方向が未解決のため保留。"} />
+
 <span id="d16pro-p10-f4-unit" data-translation-unit="d16pro-p10-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-169.jpeg" width={1384} height={1384} figureId="d16pro-p10-f4" alt={"T8Sのアーム／ディスアーム操作図と、プロペラのアイドル回転／停止状態の機体。本文とスイッチ図の方向が未解決のため保留。"} caption={"T8Sのアーム／ディスアーム操作図と、プロペラのアイドル回転／停止状態の機体。本文とスイッチ図の方向が未解決のため保留。"} />
 
 <span id="d16pro-p11-body" data-translation-unit="d16pro-p11-body"></span>
 
 ## 5. 3つの動作モード
-
 ### 5.1 高度保持モード
-
+アーム後、スロットルを軽く上げてモーターを始動します。中央より上では一定に上昇し、中央より下では下降します。地面から離陸するときは中央より上へ動かします。希望の高度に達したら中央に戻すと、その高度を維持します。
 ### 5.2 安定モード
-
+上昇、下降、前進、後退、左右移動の基本操作は高度保持モードと同じです。スロットルが機体の出力に対応し、上へ動かすほど上昇する力が大きくなります。FCは高度保持を補助しないため、同じ高度を保つには練習して操縦で実現する必要があります。
 ### 5.3 タートルモード
-
+衝突や操作ミスにより機体が任意の角度で裏返ったとき、片側のモーターを回して正常姿勢へ戻せます。スロットルを最下位置にし、CH8を時計回りいっぱいに回してONにします。スロットルを少し上げ、ロールまたはピッチを操作して機体を起こします。水平に戻ったらスロットルを最下位置に戻し、CH8を反時計回りいっぱいに回してOFFにします。その後アームして離陸します。
+注意：タートルモードのON／OFF時はスロットルを必ず最下位置にしてください。そうでないと切り替えられません。
 ## 6. LEDストリップの切替え
+ディスアーム中、後部LEDの色を切り替えられます。
+|機能|T8Sでの操作|共通の補足|
+|---|---|---|
+|色切替え|CH6を1秒長押し。赤、緑、青、黄、紫、シアン、白と7色点滅を切替え|1秒押しても切り替わらない場合は、CH6を5秒長押しして離してポートを切り替え、その後1秒長押しで操作|
+|点灯／消灯|7色点滅中にCH6を1秒長押しで消灯。消灯中に1秒長押しで点灯|同上|
 
 <span id="d16pro-p12-body-before-warning" data-translation-unit="d16pro-p12-body-before-warning"></span>
 
+|機能|T8Sでの操作|T12Dの場合|
+|---|---|---|
+|ポート切替え|CH6を5秒長押し。FCにはLED用ポートが2つあり、最大2本に対応。既定ではポート1へ接続|SWBを下へ動かして5秒待ち、上へ動かす|
+
 ## 7. 低バッテリー警報
+RTF版には機体バッテリー電圧のテレメトリーに対応するR16SMが付属します。飛行中の電圧はT8Sのパラメーター調整アプリで確認できます。既定警報値は11.1Vで、下回るとT8Sが「DDD」と鳴って警告します。
 
 <span id="d16pro-p12-low-battery-land-warning" data-translation-unit="d16pro-p12-low-battery-land-warning"></span>
 
@@ -235,9 +312,7 @@ Facebook MessengerでRadioLink RLへ連絡。D16PRO-200取扱説明書、FAQ、�
 
 <span id="d16pro-p12-body-autoland-held" data-translation-unit="d16pro-p12-body-autoland-held"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+飛び続けると9.9Vで自動着陸します。着陸中もヨー、ピッチ、ロールを操作でき、直接ディスアームすることもできます。
 
 <span id="d16pro-p12-after-landing-warning" data-translation-unit="d16pro-p12-after-landing-warning"></span>
 
@@ -247,39 +322,64 @@ Facebook MessengerでRadioLink RLへ連絡。D16PRO-200取扱説明書、FAQ、�
 
 <span id="d16pro-p12-body-rest" data-translation-unit="d16pro-p12-body-rest"></span>
 
+警報電圧はT8Sアプリで変更できます。詳細：https://www.radiolink.com/t8s_manual
 ## 8. モーターとプロペラの取り付け
-
+モーターはプロペラとともに時計回り（CW）または反時計回り（CCW）に回転します。図の回転方向を確認して取り付けてください。誤ると離陸できません。工場で組み立て済みなので通常は不要ですが、摩耗したモーターを交換するときはモーター／プロペラの回転方向を正しく確認してください。図の機首矢印に対して、モーター4と1は時計回り、2と3は反時計回りです。
 ## 9. バインド（R16SM）
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+RTF版にはT8S送信機とR16SM受信機が付属します。
 
 <span id="d16pro-p12-f1-unit" data-translation-unit="d16pro-p12-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-180.jpeg" width={2615} height={1130} figureId="d16pro-p12-f1" alt={"機首矢印に対しモーター4・1はClockwise、2・3はCounterclockwise。観察方向の補完なし。"} caption={"機首矢印に対しモーター4・1はClockwise、2・3はCounterclockwise。観察方向の補完なし。"} />
+
 <span id="d16pro-p13-body" data-translation-unit="d16pro-p13-body"></span>
 
+RTF版は工場で送信機とR16SMがバインド済みのため再作業は不要です。R16SMはT8SのほかT16D、T12D、T8FBにも対応します。送信機を変更する場合は先にバインドします。
+1. 送信機と機体内の受信機を50cm以内に近づけます。
+2. 送信機と受信機の電源を入れます。
+3. 受信機側面の黒いバインドボタンを1秒を超えて押します。LEDの点滅はバインド開始を示します。同じ場所に同型機が複数ある場合は、他の機器を先に切ってからバインドすることを推奨します。
+4. LEDが点灯し続ければ完了です。
+注意：R16SMのLEDが青色でCRSFプロトコルを示すことを必ず確認してください。赤色（SBUS）ならバインドボタンを1回押して青色へ切り替えます。他社製送受信機の手順は、その詳細説明書を参照してください。
 ## 10. 充電器
+RTF版にはG.T. POWER A3充電器が付属します。入力：AC100～240V、最大充電電流：900mA×3、対応バッテリー：2S～3S LiPo。
+バッテリーのバランス端子を充電器に接続してから、充電器を電源に接続して充電を開始します。赤色ランプは充電中、緑色は充電完了です。図に接続例があります。
 
 <span id="d16pro-p13-f1-unit" data-translation-unit="d16pro-p13-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-188.jpeg" width={2513} height={653} figureId="d16pro-p13-f1" alt={"R16SMのアンテナ・バインドボタン写真、Blue LED: CRSF／Red LED: SBUS等の表示と、充電器接続写真。本文A3に対して写真の銘板は別名に見えるため充電適用は保留。"} caption={"R16SMのアンテナ・バインドボタン写真、Blue LED: CRSF／Red LED: SBUS等の表示と、充電器接続写真。本文A3に対して写真の銘板は別名に見えるため充電適用は保留。"} />
+
 <span id="d16pro-p13-f2-unit" data-translation-unit="d16pro-p13-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-189.jpeg" width={2000} height={735} figureId="d16pro-p13-f2" alt={"R16SMのアンテナ・バインドボタン写真、Blue LED: CRSF／Red LED: SBUS等の表示と、充電器接続写真。本文A3に対して写真の銘板は別名に見えるため充電適用は保留。"} caption={"R16SMのアンテナ・バインドボタン写真、Blue LED: CRSF／Red LED: SBUS等の表示と、充電器接続写真。本文A3に対して写真の銘板は別名に見えるため充電適用は保留。"} />
 
 <span id="d16pro-p14-body" data-translation-unit="d16pro-p14-body"></span>
 
 ## 11. T8Sスティック校正
+スティックを操作していないのに離陸後に一方向へ偏る場合、送信機のスティック校正を試してください。
+1. 電源を切った状態で両スティックを中央にします。ラダートリムボタン（左側の1番目）を押しながら電源を入れます。4個の緑色LEDが点滅すると準備完了です。
+2. 可動範囲の校正：左右スティックを左上、左下、右下、右上の隅へ動かし、両方を中央へ戻します。図はRudder、Throttle、Elevator、Aileronの各トリム位置と外周操作を示します。
+3. 中央位置の校正：両スティックを中央にし、ラダートリムボタン（左側の2番目）を押します。「DD」と鳴り、点滅していた4個の緑色LEDが点灯に変われば完了です。
 
 <span id="d16pro-p14-f1-unit" data-translation-unit="d16pro-p14-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-193.jpeg" width={1280} height={896} figureId="d16pro-p14-f1" alt={"T8S校正図。開始時は左側1番目のラダートリムと電源、範囲校正は外周、終了時は左側2番目のラダートリム。Rudder／Throttle／Elevator／Aileron trimmer buttonsを表示。"} caption={"T8S校正図。開始時は左側1番目のラダートリムと電源、範囲校正は外周、終了時は左側2番目のラダートリム。Rudder／Throttle／Elevator／Aileron trimmer buttonsを表示。"} />
+
 <span id="d16pro-p14-f2-unit" data-translation-unit="d16pro-p14-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-194.jpeg" width={1800} height={1167} figureId="d16pro-p14-f2" alt={"T8S校正図。開始時は左側1番目のラダートリムと電源、範囲校正は外周、終了時は左側2番目のラダートリム。Rudder／Throttle／Elevator／Aileron trimmer buttonsを表示。"} caption={"T8S校正図。開始時は左側1番目のラダートリムと電源、範囲校正は外周、終了時は左側2番目のラダートリム。Rudder／Throttle／Elevator／Aileron trimmer buttonsを表示。"} />
 
 <span id="d16pro-p14-f3-unit" data-translation-unit="d16pro-p14-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-195.jpeg" width={1909} height={1337} figureId="d16pro-p14-f3" alt={"T8S校正図。開始時は左側1番目のラダートリムと電源、範囲校正は外周、終了時は左側2番目のラダートリム。Rudder／Throttle／Elevator／Aileron trimmer buttonsを表示。"} caption={"T8S校正図。開始時は左側1番目のラダートリムと電源、範囲校正は外周、終了時は左側2番目のラダートリム。Rudder／Throttle／Elevator／Aileron trimmer buttonsを表示。"} />
+
 <span id="d16pro-p14-f4-unit" data-translation-unit="d16pro-p14-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-196.jpeg" width={2689} height={1337} figureId="d16pro-p14-f4" alt={"T8S校正図。開始時は左側1番目のラダートリムと電源、範囲校正は外周、終了時は左側2番目のラダートリム。Rudder／Throttle／Elevator／Aileron trimmer buttonsを表示。"} caption={"T8S校正図。開始時は左側1番目のラダートリムと電源、範囲校正は外周、終了時は左側2番目のラダートリム。Rudder／Throttle／Elevator／Aileron trimmer buttonsを表示。"} />
 
 <span id="d16pro-p15-intro-held" data-translation-unit="d16pro-p15-intro-held"></span>
 
 ## 12. 水平校正
+出荷時に水平校正済みなので通常はそのまま飛行できます。フレームやFCを分解した場合は水平校正が必要です。FCは工場と同じ向きに取り付けてください。向きを誤るとアーム後に制御不能になります。
 
 <span id="d16pro-p15-battery-isolation-warning" data-translation-unit="d16pro-p15-battery-isolation-warning"></span>
 
@@ -289,39 +389,68 @@ Facebook MessengerでRadioLink RLへ連絡。D16PRO-200取扱説明書、FAQ、�
 
 <span id="d16pro-p15-typec-power-held" data-translation-unit="d16pro-p15-typec-power-held"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+Type-Cケーブルでフライトコントローラーに給電してください。
+
 
 <span id="d16pro-p15-body-rest" data-translation-unit="d16pro-p15-body-rest"></span>
 
+FCをType-CケーブルでPCへ接続します。Mission Plannerを開きます。RadioLink Mission Planner、ArduPilot Mission Planner、QGroundControlに対応し、ここではRadioLink版を例にします。ダウンロード先：www.radiolink.com/crossflight_missionplanner。FCのCOMポートを選び、ボーレート115200にして［Connect］をクリックします。
+注意：ポートはPCによって異なります。正しいポートを選んでください。複数ポートを使用中だと接続できない場合があります。他の接続を外すか、デバイスマネージャーでFCのポートを確認してください。原図はArduPilot (COM27)の例です。
+接続後、Setup → Mandatory Hardware → Accel Calibrationへ進み、機体を水平面に置いて［Calibrate Level］をクリックします。約2秒待ち、［Complete］が表示されれば水平校正完了です。
+
 <span id="d16pro-p15-f1-unit" data-translation-unit="d16pro-p15-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-200.jpeg" width={884} height={507} figureId="d16pro-p15-f1" alt={"デバイスマネージャーのArduPilot (COM27)例と、Mission PlannerのAccel Calibration／Calibrate Level画面。COM番号は例示。"} caption={"デバイスマネージャーのArduPilot (COM27)例と、Mission PlannerのAccel Calibration／Calibrate Level画面。COM番号は例示。"} />
+
 <span id="d16pro-p15-f2-unit" data-translation-unit="d16pro-p15-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-201.jpeg" width={1268} height={845} figureId="d16pro-p15-f2" alt={"デバイスマネージャーのArduPilot (COM27)例と、Mission PlannerのAccel Calibration／Calibrate Level画面。COM番号は例示。"} caption={"デバイスマネージャーのArduPilot (COM27)例と、Mission PlannerのAccel Calibration／Calibrate Level画面。COM番号は例示。"} />
 
 <span id="d16pro-p16-body" data-translation-unit="d16pro-p16-body"></span>
 
 ## 13. D16PRO-200 PNPの受信機接続
+PNP版では送信機と受信機を利用者が用意し、受信機をFCへ接続します。原図はFCのソケットとパッドを示します。Serial 1のR1／SBUS／4V5／G、Serial 4のR4／T4／4V5／G、LED strip 2の4V5／S2／G、LED strip 1のG／S1／4V5、モーター1～4、Battery＋／−、Capacitor＋／−を表示します。
+ELRS受信機の場合はFCのSerial 4パッドへはんだ付けできます。図は4V5、T4、R4、Gと受信機側R、T、V、Gの対応配線を示します。FCをMission Plannerへ接続し、CONFIG → Full Parameter ListでSERIAL1_PROTOCOLを検索します。値を23から0へ変更し、SERIAL4_PROTOCOLを23に設定して［Write Params］をクリックします。図はSERIAL1_PROTOCOL=0の画面です。
 
 <span id="d16pro-p16-f1-unit" data-translation-unit="d16pro-p16-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-207.jpeg" width={2520} height={1088} figureId="d16pro-p16-f1" alt={"FC端子・配線図とELRS設定画面。Serial 1: R1/SBUS/4V5/G、Serial 4: R4/T4/4V5/G、LED strip 1/2、Motor 1～4、Battery＋/−、Capacitor＋/−。ELRS配線は4V5/T4/R4/Gと受信機R/T/V/Gを図示。SERIAL1_PROTOCOL=0。"} caption={"FC端子・配線図とELRS設定画面。Serial 1: R1/SBUS/4V5/G、Serial 4: R4/T4/4V5/G、LED strip 1/2、Motor 1～4、Battery＋/−、Capacitor＋/−。ELRS配線は4V5/T4/R4/Gと受信機R/T/V/Gを図示。SERIAL1_PROTOCOL=0。"} />
+
 <span id="d16pro-p16-f2-unit" data-translation-unit="d16pro-p16-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-208.jpeg" width={1254} height={392} figureId="d16pro-p16-f2" alt={"FC端子・配線図とELRS設定画面。Serial 1: R1/SBUS/4V5/G、Serial 4: R4/T4/4V5/G、LED strip 1/2、Motor 1～4、Battery＋/−、Capacitor＋/−。ELRS配線は4V5/T4/R4/Gと受信機R/T/V/Gを図示。SERIAL1_PROTOCOL=0。"} caption={"FC端子・配線図とELRS設定画面。Serial 1: R1/SBUS/4V5/G、Serial 4: R4/T4/4V5/G、LED strip 1/2、Motor 1～4、Battery＋/−、Capacitor＋/−。ELRS配線は4V5/T4/R4/Gと受信機R/T/V/Gを図示。SERIAL1_PROTOCOL=0。"} />
 
 <span id="d16pro-p16-f3-unit" data-translation-unit="d16pro-p16-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-209.jpeg" width={2513} height={1789} figureId="d16pro-p16-f3" alt={"FC端子・配線図とELRS設定画面。Serial 1: R1/SBUS/4V5/G、Serial 4: R4/T4/4V5/G、LED strip 1/2、Motor 1～4、Battery＋/−、Capacitor＋/−。ELRS配線は4V5/T4/R4/Gと受信機R/T/V/Gを図示。SERIAL1_PROTOCOL=0。"} caption={"FC端子・配線図とELRS設定画面。Serial 1: R1/SBUS/4V5/G、Serial 4: R4/T4/4V5/G、LED strip 1/2、Motor 1～4、Battery＋/−、Capacitor＋/−。ELRS配線は4V5/T4/R4/Gと受信機R/T/V/Gを図示。SERIAL1_PROTOCOL=0。"} />
+
 <span id="d16pro-p17-body" data-translation-unit="d16pro-p17-body"></span>
+
+前頁に続く画面はSERIAL4_PROTOCOL=23を示します。
+SBUS受信機を使う場合は、FCのSBUS信号ポートへ接続します。図はRadioLink R8SMの例で、G、4V5、SBUS、R1、T1を表示します。
+FCをMission Plannerへ接続し、CONFIG → Full Parameter ListでSERIAL1_PROTOCOLを検索して23から0へ変更します。次にSERIAL2_PROTOCOLを検索して23に変更し、［Write Params］をクリックします。原図はSERIAL1_PROTOCOL=0、SERIAL2_PROTOCOL=23の例です。
 
 <span id="d16pro-p17-f1-unit" data-translation-unit="d16pro-p17-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-213.jpeg" width={2481} height={1209} figureId="d16pro-p17-f1" alt={"SERIAL4_PROTOCOL=23の前頁続き、R8SMとFCのG/4V5/SBUS/R1/T1接続図、SERIAL1_PROTOCOL=0とSERIAL2_PROTOCOL=23の設定画面。"} caption={"SERIAL4_PROTOCOL=23の前頁続き、R8SMとFCのG/4V5/SBUS/R1/T1接続図、SERIAL1_PROTOCOL=0とSERIAL2_PROTOCOL=23の設定画面。"} />
+
 <span id="d16pro-p17-f2-unit" data-translation-unit="d16pro-p17-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-214.jpeg" width={1254} height={378} figureId="d16pro-p17-f2" alt={"SERIAL4_PROTOCOL=23の前頁続き、R8SMとFCのG/4V5/SBUS/R1/T1接続図、SERIAL1_PROTOCOL=0とSERIAL2_PROTOCOL=23の設定画面。"} caption={"SERIAL4_PROTOCOL=23の前頁続き、R8SMとFCのG/4V5/SBUS/R1/T1接続図、SERIAL1_PROTOCOL=0とSERIAL2_PROTOCOL=23の設定画面。"} />
 
 <span id="d16pro-p17-f3-unit" data-translation-unit="d16pro-p17-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-208.jpeg" width={1254} height={392} figureId="d16pro-p17-f3" alt={"SERIAL4_PROTOCOL=23の前頁続き、R8SMとFCのG/4V5/SBUS/R1/T1接続図、SERIAL1_PROTOCOL=0とSERIAL2_PROTOCOL=23の設定画面。"} caption={"SERIAL4_PROTOCOL=23の前頁続き、R8SMとFCのG/4V5/SBUS/R1/T1接続図、SERIAL1_PROTOCOL=0とSERIAL2_PROTOCOL=23の設定画面。"} />
+
 <span id="d16pro-p17-f4-unit" data-translation-unit="d16pro-p17-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-215.jpeg" width={1255} height={400} figureId="d16pro-p17-f4" alt={"SERIAL4_PROTOCOL=23の前頁続き、R8SMとFCのG/4V5/SBUS/R1/T1接続図、SERIAL1_PROTOCOL=0とSERIAL2_PROTOCOL=23の設定画面。"} caption={"SERIAL4_PROTOCOL=23の前頁続き、R8SMとFCのG/4V5/SBUS/R1/T1接続図、SERIAL1_PROTOCOL=0とSERIAL2_PROTOCOL=23の設定画面。"} />
 
 <span id="d16pro-p18-radio-setup-held" data-translation-unit="d16pro-p18-radio-setup-held"></span>
 
 ## 14. ラジオ校正
+PNP版ではMission Plannerでラジオ校正が必要です。受信機をFCへ接続し、FCをMission Plannerへ接続します。SETUP → Mandatory Hardware → Radio Calibration → Calibrate Radioをクリックします。すべてのスティックとスイッチを端まで動かし、赤いバーが最大・最小の限界に達するようにします。その後、校正データを保存します。
+
 
 <span id="d16pro-p18-battery-prohibition-warning" data-translation-unit="d16pro-p18-battery-prohibition-warning"></span>
 
@@ -332,20 +461,46 @@ Facebook MessengerでRadioLink RLへ連絡。D16PRO-200取扱説明書、FAQ、�
 
 <span id="d16pro-p18-body-rest" data-translation-unit="d16pro-p18-body-rest"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+注意2：FCをType-Cケーブルで給電している場合、アームスイッチ操作でモーターがゆっくり回転するのは正常と原典に記載されています。図は［Calibrate Radio］と［Click when Done］の操作位置を示します。
 
 <span id="d16pro-p18-f1-unit" data-translation-unit="d16pro-p18-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-218.jpeg" width={1035} height={550} figureId="d16pro-p18-f1" alt={"Mission Planner Radio Calibration画面。Calibrate Radio／Click when Doneの操作位置を表示。"} caption={"Mission Planner Radio Calibration画面。Calibrate Radio／Click when Doneの操作位置を表示。"} />
+
 <span id="d16pro-p18-f2-unit" data-translation-unit="d16pro-p18-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-219.jpeg" width={1026} height={550} figureId="d16pro-p18-f2" alt={"Mission Planner Radio Calibration画面。Calibrate Radio／Click when Doneの操作位置を表示。"} caption={"Mission Planner Radio Calibration画面。Calibrate Radio／Click when Doneの操作位置を表示。"} />
 
 <span id="d16pro-p19-body" data-translation-unit="d16pro-p19-body"></span>
 
+注意：原典はPNP版に「送信機または送信機は付属しない」と記載し、続けて送信機と受信機を自分で用意するよう案内しています。CH5～CH8を次の値と送信機サーボ出力に設定します。
+|機能|チャンネル|値／サーボ出力|
+|---|---|---|
+|飛行モード|CH5|高度保持：1362us超（0%または100%）、安定：1362us未満（−100%）|
+|LED切替え|CH6|1秒長押しで色・点灯切替え、5秒長押しでポート切替え。自動復帰スイッチを推奨|
+|ディスアーム／アーム|CH7|アーム：1750us超（+100%または100%）、ディスアーム：1750us未満（−100%）|
+|タートルモード|CH8|ON：1750us超（+100%または100%）|
+
+Mission PlannerのRadio Calibration画面で値を確認できます。対応するスイッチを操作し、表の範囲に入れば該当モードやアームに切り替わります。
+飛行モードを変更する場合は、SETUP → Mandatory Hardware → Flight Modeへ進み、送信機のCH5スイッチを操作します。緑のバーがその位置のモードを示します。リストから希望のモードを選びます。選択できるのはStabilizeとAltHoldのみで、他のモードには対応しません。選択後に保存します。原図はCH5～CH8の値とスイッチ操作を示します。
+
 <span id="d16pro-p19-f1-unit" data-translation-unit="d16pro-p19-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-223.jpeg" width={974} height={502} figureId="d16pro-p19-f1" alt={"Radio Calibration画面でCH5～CH8値とスイッチ操作を確認する例。"} caption={"Radio Calibration画面でCH5～CH8値とスイッチ操作を確認する例。"} />
 
 <span id="d16pro-p20-body" data-translation-unit="d16pro-p20-body"></span>
 
+前頁に続くFlight Modes画面は、SETUP → Mandatory Hardware → Flight Modesと［Save Modes］を示します。
 ## 15. トラブルシューティング
+|症状|対処方法|
+|---|---|
+|アームできない|スロットルが最下位置か確認。電圧が低い場合は充電して再試行。誤ったMission Planner設定が原因の場合は、Full Parameter Listで［Reset to Default］をクリックし、加速度センサーを校正すれば解決し、FWの再書込みやファイル保存は不要と原典に記載されています|
+|離陸後に横転する|プロペラまたはモーターの取り付け方向が違う可能性があるため修正して再試行|
+|アーム後に異音|機体をアームし、プロペラを手で回して干渉する物や部品を確認し、取り除くよう原典は指示しています|
+|アーム後に振動|プロペラに損傷がないか確認し、必要なら交換|
+|離陸後に揺れる|プロペラに損傷がないか確認し、必要なら交換。FCをMission Plannerへ接続し水平校正を実施|
+|離陸後に一方向へ偏る|トリムを0へ調整。詳細は送信機の説明書を参照|
 
 <span id="d16pro-p20-f1-unit" data-translation-unit="d16pro-p20-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d16pro-200/web-ja-v1/xref-226.jpeg" width={942} height={501} figureId="d16pro-p20-f1" alt={"Mission Planner Flight Modes画面。SETUP／Mandatory Hardware／Flight Modes／Save Modesを表示。"} caption={"Mission Planner Flight Modes画面。SETUP／Mandatory Hardware／Flight Modes／Save Modesを表示。"} />

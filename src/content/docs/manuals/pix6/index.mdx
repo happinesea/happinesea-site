@@ -41,7 +41,7 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="pix6-mr-p1-f3-unit" data-translation-unit="pix6-mr-p1-f3-unit"></span>
 
-<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p1-f3.png" width={600} height={180} figureId="pix6-mr-p1-f3" alt={"原典物理1頁の図3"} caption={"原典物理1頁の図3"} />
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p1-f3.jpeg" width={600} height={180} figureId="pix6-mr-p1-f3" alt={"原典物理1頁の図3"} caption={"原典物理1頁の図3"} />
 
 <span id="pix6-mr-p2-body-safety" data-translation-unit="pix6-mr-p2-body-safety"></span>
 
@@ -67,11 +67,18 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="pix6-mr-p2-body" data-translation-unit="pix6-mr-p2-body"></span>
 
+原典では、競技などで雨天時の運用を避けられない場合は、送信機をビニール袋または防水布で覆うよう記載しています。
+
 ### FCCに関する記載
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+原典によると、この機器はFCC規則Part 15に基づくクラスBデジタル機器の制限に適合することが試験で確認されています。この制限は、住宅で使用するときの有害な干渉から合理的に保護するためのものです。この機器は高周波エネルギーを発生・使用し、放射することがあります。指示に従わず設置・使用した場合、無線通信に有害な干渉を生じるおそれがあります。特定の設置条件で干渉が起きないという保証はありません。本機器の電源を切ったり入れたりしてラジオやテレビの受信に有害な干渉を生じていることが分かった場合、原典は次の対策を挙げています。
+
+- 受信アンテナの向きまたは位置を変える。
+- 本機器と受信機の距離を広げる。
+- 受信機が接続されている回路とは別の回路のコンセントに本機器を接続する。
+- 販売店またはラジオ・テレビに詳しい技術者に相談する。
+
+この機器はFCC規則Part 15に適合し、次の2条件の下で動作すると原典に記載されています。（1）本機器は有害な干渉を生じてはなりません。（2）意図しない動作を引き起こす干渉を含め、受けたすべての干渉を受容しなければなりません。適合に責任を負う当事者が明示的に承認していない変更・改造により、ユーザーが本機器を操作する権限を失うことがあります。
 
 <span id="pix6-mr-p3-body" data-translation-unit="pix6-mr-p3-body"></span>
 
@@ -142,275 +149,854 @@ import { withBase } from '../../../../lib/urls';
 
 ### 1.1 付属品
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+原典図：PIX6の付属品。
 
 <span id="pix6-mr-p5-f1-unit" data-translation-unit="pix6-mr-p5-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p5-f1.jpeg" width={1141} height={1567} figureId="pix6-mr-p5-f1" alt={"原典物理5頁の図1"} caption={"原典物理5頁の図1"} />
 
 <span id="pix6-mr-p6-body" data-translation-unit="pix6-mr-p6-body"></span>
 
 ### 1.2 コネクターと仕様
 
+原典図：PIX6のコネクター。
+
 <span id="pix6-mr-p6-f1-unit" data-translation-unit="pix6-mr-p6-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p6-f1.jpeg" width={1265} height={1585} figureId="pix6-mr-p6-f1" alt={"原典物理6頁の図1"} caption={"原典物理6頁の図1"} />
 
 <span id="pix6-mr-p7-body" data-translation-unit="pix6-mr-p7-body"></span>
 
+**ピン配置**
+
+**PIX6の接続図**
+
 <span id="pix6-mr-p7-f1-unit" data-translation-unit="pix6-mr-p7-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p7-f1.jpeg" width={992} height={1195} figureId="pix6-mr-p7-f1" alt={"原典物理7頁の図1"} caption={"原典物理7頁の図1"} />
 
 <span id="pix6-mr-p7-f2-unit" data-translation-unit="pix6-mr-p7-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p7-f2.jpeg" width={1544} height={787} figureId="pix6-mr-p7-f2" alt={"原典物理7頁の図2"} caption={"原典物理7頁の図2"} />
+
 <span id="pix6-mr-p8-body" data-translation-unit="pix6-mr-p8-body"></span>
+
+**仕様**
+
+| 分類 | 項目 | 内容 |
+|---|---|---|
+| ハードウェア | メインプロセッサー | STM32F765VIT6 |
+| ハードウェア | コプロセッサー | STM32F100 |
+| センサー | ジャイロ・加速度センサー | BMI088、ICM-42688 |
+| センサー | 電子コンパス | IST8310 |
+| センサー | 気圧センサー | SPA06-003 |
+| メモリー | RAM | 512 KB |
+| メモリー | フラッシュメモリー | 2 MB |
+| メモリー | FRAM | 32 KB、FM25V02A |
+| コネクター | チャンネル出力 | 16チャンネル（MAIN出力8、AUX出力8） |
+| コネクター | 端子 | POWER1／2：HY-6P、DSM RC：XH1.25-3P、デバッグ：1.0-8P、その他：GH1.25 |
+| コネクター | CAN端子 | 2 |
+| コネクター | DSM RC | 1 |
+| コネクター | MAVLink USART | 2（RTS／CTS付き） |
+| コネクター | ADC | 3.3 V ×1、6.6 V ×1 |
+| コネクター | OSD | 1 |
+| コネクター | GPS | 2（GPS1：USART、GPS2：UART） |
+| コネクター | ブザー | 1 |
+| コネクター | 安全スイッチ | 1 |
+| コネクター | I2C端子 | 1 |
+| コネクター | SPI端子 | 1 |
+| コネクター | USB端子 | 1 |
+| コネクター | POWER端子 | 2。POWER1：電圧・電流モニター入力（アナログ）。POWER2：SMBus／I2C電源モジュール入力（I2C）。 |
+| コネクター | Type-C端子 | 1 |
+| コネクター | SDカード端子 | 1 |
+| コネクター | FMUリセット | 1 |
+| コネクター | デバッグ端子 | 1 |
 
 <span id="pix6-mr-p9-body" data-translation-unit="pix6-mr-p9-body"></span>
 
+**仕様（続き）**
+
+| 項目 | 内容 |
+|---|---|
+| I/Oリセットボタン | 1 |
+| RC入力信号 | PPM／SBUS |
+| 映像伝送 | HDデジタルおよびアナログ映像伝送に対応 |
+| RSSI信号入力 | PWM／3.3 V |
+| RSSI信号出力 | 対応 |
+| OneShot／DShot | 対応 |
+| OSDモジュール | 対応、内蔵 |
+| ESCプロトコル | PWM／OneShot／DShot |
+| NeoPix LED接続（原典表記） | 対応 |
+| RTK | 対応 |
+| 電源モジュール重量 | 24.5 g（0.86 oz、配線を除く） |
+| 電源モジュール入力電圧 | 2～12S |
+| 電源モジュール最大検出電流 | 90 A |
+| 電源モジュール出力電圧（BEC） | 5.3 V ±0.2 V |
+| 電源モジュール出力電流（BEC） | 2 A |
+| ESC 1台あたりの最大検出電流 | 22.5 A |
+| 対応ファームウェア | ArduPilot |
+| 対応機体 | 固定翼機、2～8ローター機、ヘリコプター、車、船、VTOL、潜水艇、レーダートラッカー、ロボット、芝刈り機 |
+| 寸法 | 95.5 × 51.5 × 15 mm |
+| 重量 | 50 g（配線を除く） |
+| USB電圧 | 5 V ±0.3 V |
+| 動作温度 | −30～85 ℃ |
+
 ### 1.3 使用の手引き
 
+PIX6を初めて使用する場合、原典は次の手順を案内しています。
+
+1. Mission Plannerとドライバーを原典のリンクからインストールし、メニューの使い方を確認します。接続するには、使用する通信方式とチャンネルを選択してから、機器とWindowsのデバイスドライバーを設定します。PCとオートパイロットは、USBケーブル、テレメトリー無線機、Bluetooth、IP接続などで接続できます。
+2. 必要に応じて、USBケーブルを使用して更新用ファームウェアをダウンロードします。
+
 <span id="pix6-mr-p10-body" data-translation-unit="pix6-mr-p10-body"></span>
+
+3. フライトコントローラーをMission Plannerに接続し、受信機を接続して、送信機、加速度センサー、コンパスの校正を済ませます。
+4. 送信機のフライトモードを設定します。
+5. 機体を組み立て、飛行前のチェックリストをすべて確認します。
+6. PIDの使用。
+7. 詳細設定。
 
 ## 2. Mission Planner
 
 ### 2.1 Mission Plannerのインストール
 
+Mission PlannerはもともとWindows向けに設計されています。Linuxにも対応していますが、問題が発生することがあります。Android用のベータ版もあります。
+
 #### 2.1.1 Windowsへのインストール
+
+WindowsのPCにインストールする手順です。原典のリンクから最新のMission Plannerインストーラーをダウンロードし、ダウンロードした`.msi`ファイルをダブルクリックします。画面の指示に従ってインストールしてください。必要なドライバーはインストーラーにより自動で導入されます。DirectXのインストールエラーが発生した場合は、WindowsダウンロードセンターからDirectXプラグインを更新してください。図に示す警告が表示された場合、原典では「このドライバー ソフトウェアをインストールします」を選択するよう記載しています。
 
 <span id="pix6-mr-p10-f1-unit" data-translation-unit="pix6-mr-p10-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p10-f1.jpeg" width={496} height={389} figureId="pix6-mr-p10-f1" alt={"原典物理10頁の図1"} caption={"原典物理10頁の図1"} />
+
 <span id="pix6-mr-p11-body" data-translation-unit="pix6-mr-p11-body"></span>
+
+通常のインストール先は`C:\Program Files (x86)\Mission Planner`です。インストール時の指定に従って、Mission Plannerを開くショートカットアイコンを作成します。インストール完了後、アイコンをクリックして開きます。
 
 #### 2.1.2 Androidへのインストール
 
+Android版は開発中で、Google Playストアからダウンロードできます。原典のリンクからも最新版を入手できます。端末にダウンロードし、ファイルをダブルクリックしてインストールします。
+
 #### 2.1.3 Linuxへのインストール
+
+多くのLinuxディストリビューションではMonoを使ってWindows向けプログラムの大半を実行できます。Mission PlannerはMonoで動作しますが、問題が起きたり、異常終了したりすることがあります。QGCとMAVProxyはLinuxで動作する安定した代替ソフトウェアだと原典は説明しています。Mission Plannerが必要な場合は次の手順に従います。
+
+1. 原典のリンクから最新のMonoをダウンロードしてインストールします。
+2. 原典のリンクからMission PlannerのZIPファイルをダウンロードし、ディレクトリーに展開します。
+3. ディレクトリーに移動し、`mono MissionPlanner.exe`を実行します。
 
 ### 2.2 Mission Plannerの概要
 
+インストール後、システムのアイコンをクリックしてMission Plannerを開きます。Mission Plannerとドライバーのインストール後、初回起動時には複数のポップアップが表示されます。原典では最初をYes、残りをNoにするよう記載しています。メインメニューには6個のボタンがあります。
+
+- **FLIGHTDATA**：飛行姿勢とデータをリアルタイムに表示します。
+- **FLIGHTPLAN**：飛行ミッションを計画します。
+- **INTIAL SETUP（原典表記）**：ファームウェアのインストールと更新、必須・オプションのハードウェアの設定を行います。
+- **CONFIG/TUNING**：PIDの詳細設定やパラメーターの変更を行います。
+
 <span id="pix6-mr-p11-f1-unit" data-translation-unit="pix6-mr-p11-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p11-f1.jpeg" width={516} height={310} figureId="pix6-mr-p11-f1" alt={"原典物理11頁の図1"} caption={"原典物理11頁の図1"} />
+
 <span id="pix6-mr-p12-body" data-translation-unit="pix6-mr-p12-body"></span>
+
+- **SIMULATION**：専用のシミュレーション用ファームウェアへ更新すると、PIX6をシミュレーターとして動作させられます。
+- **HELP**：Mission Plannerに関する疑問があるときにヘルプを参照できます。
 
 ## 3. 初期設定
 
 ### 3.1 ファームウェアのダウンロードとインストール
 
+RadiolinkのPIX6にはクアッドコプター用ファームウェアが標準で入っています。異なるフレームの機体で使用する場合は、該当するファームウェアをインストールしてください。
+
+インストール前に、PIX6をUSBケーブルでPCに接続します。PCがPIX6のCOMポートを認識したら、Mission Planner（以下MP）を開き、メイン画面右上のドロップダウンで対応するCOMポートを選び、ボーレートを115200に設定します。
+
+**注意**
+
+1. 新しいファームウェアをアップロードする前にCONNECTを押さないでください。すでに接続済みの場合はDISCONNECTを押してください。接続済みのままでは新しいファームウェアをアップロードできません。
+2. 無線データ伝送ではリセット信号が通らないため、新しいファームウェアを無線でアップロードしないでください。
+3. ファームウェアのバージョン番号が表示されない場合、アップロードに失敗しています。ネットワークの問題が原因となる場合があります。原典ではバージョンが表示されるまで再度更新するよう案内しています。
+4. CANインターフェースを備えたF7またはH7プロセッサーのオートパイロットは、通常のMAVLink接続用と、CANインターフェースの設定やファームウェア更新を行うSLCANシリアル接続用の2つのUSBインターフェースを備えたファームウェアを使用します。これはUSB複合デバイスと呼ばれます。既定では、MAVLinkのUSBインターフェースはSERIAL0、SLCANのUSBインターフェースは基板で最も番号の大きいSERIALxポートです。Mission PlannerとともにインストールされるWindowsドライバーでは、一方または…を使用するオプションがあります（次頁に続く）。
+
 <span id="pix6-mr-p12-f1-unit" data-translation-unit="pix6-mr-p12-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p12-f1.jpeg" width={1597} height={858} figureId="pix6-mr-p12-f1" alt={"原典物理12頁の図1"} caption={"原典物理12頁の図1"} />
 
 <span id="pix6-mr-p13-body" data-translation-unit="pix6-mr-p13-body"></span>
 
+（前頁からの続き）もう一方も使用できます。ArduPilotファームウェアでは両方が既定でMAVLinkプロトコルに設定されているため、どちらをCOMポートとして選択しても動作すると原典は説明しています。
+
+最初にRadiolink公式サイトからファームウェアをダウンロードします。カスタムファームウェアの読み込みを選択し、ファームウェアを指定するとインストールされます。
+
+フライトコントローラーが接続済みであることを示す画面が止まったように見えることがあります。この間にファームウェアの書き込みが行われています。インストール完了後に、アームが完了するとモーターがアイドル回転する旨を知らせる警告が表示されることがあります。
+
+インストール完了がDoneと表示されたら、画面右上の接続ボタンを押してフライトコントローラーに接続し、設定と校正を行えます。
+
+**注意**：Mission Plannerをインストールして以下の問題のいずれかが発生した場合、原典ではCONFIG/TUNINGメニューのLayoutをBasicからAdvancedに変更するよう記載しています。
+
+1. パラメーターの読み込みに時間がかかる。
+2. Load custom firmwareの項目がない。
+3. INITIAL SETUPにFull Parameter Listがない。
+
 <span id="pix6-mr-p13-f1-unit" data-translation-unit="pix6-mr-p13-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p13-f1.jpeg" width={1599} height={487} figureId="pix6-mr-p13-f1" alt={"原典物理13頁の図1"} caption={"原典物理13頁の図1"} />
+
 <span id="pix6-mr-p13-f2-unit" data-translation-unit="pix6-mr-p13-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p13-f2.jpeg" width={1281} height={655} figureId="pix6-mr-p13-f2" alt={"原典物理13頁の図2"} caption={"原典物理13頁の図2"} />
 
 <span id="pix6-mr-p14-body" data-translation-unit="pix6-mr-p14-body"></span>
 
 ### 3.2 フレームタイプ
 
+1. INITIAL SETUPを開きます。
+2. Mandatory HardwareでFrame Typeを開きます。
+3. 使用する機体に応じてQuad、Hexaまたはその他のフレームタイプを選択します。
+
 ### 3.3 加速度センサーの校正
+
+加速度センサーを校正する際は、PIX6が水平に保たれていることを確認してください。
 
 <span id="pix6-mr-p14-f1-unit" data-translation-unit="pix6-mr-p14-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p14-f1.jpeg" width={1593} height={613} figureId="pix6-mr-p14-f1" alt={"原典物理14頁の図1"} caption={"原典物理14頁の図1"} />
+
 <span id="pix6-mr-p14-f2-unit" data-translation-unit="pix6-mr-p14-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p14-f2.jpeg" width={1281} height={520} figureId="pix6-mr-p14-f2" alt={"原典物理14頁の図2"} caption={"原典物理14頁の図2"} />
 
 <span id="pix6-mr-p15-body" data-translation-unit="pix6-mr-p15-body"></span>
 
+1. 機体を水平に置き、任意のキーを押して設定を保存します。
+2. 機体を左側面が下になるように置き、任意のキーを押して設定を保存します。
+3. 機体を右側面が下になるように置き、任意のキーを押して設定を保存します。
+
 <span id="pix6-mr-p15-f1-unit" data-translation-unit="pix6-mr-p15-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p15-f1.jpeg" width={344} height={425} figureId="pix6-mr-p15-f1" alt={"原典物理15頁の図1"} caption={"原典物理15頁の図1"} />
 
 <span id="pix6-mr-p15-f2-unit" data-translation-unit="pix6-mr-p15-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p15-f2.jpeg" width={328} height={505} figureId="pix6-mr-p15-f2" alt={"原典物理15頁の図2"} caption={"原典物理15頁の図2"} />
+
 <span id="pix6-mr-p15-f3-unit" data-translation-unit="pix6-mr-p15-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p15-f3.jpeg" width={348} height={511} figureId="pix6-mr-p15-f3" alt={"原典物理15頁の図3"} caption={"原典物理15頁の図3"} />
 
 <span id="pix6-mr-p16-body" data-translation-unit="pix6-mr-p16-body"></span>
 
+4. 機体を下向きにし、任意のキーを押して設定を保存します。
+5. 機体を上向きにし、任意のキーを押して設定を保存します。
+6. 機体を背面が下になるように置き、任意のキーを押して設定を保存します。
+
 <span id="pix6-mr-p16-f1-unit" data-translation-unit="pix6-mr-p16-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p16-f1.jpeg" width={296} height={410} figureId="pix6-mr-p16-f1" alt={"原典物理16頁の図1"} caption={"原典物理16頁の図1"} />
 
 <span id="pix6-mr-p16-f2-unit" data-translation-unit="pix6-mr-p16-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p16-f2.jpeg" width={314} height={383} figureId="pix6-mr-p16-f2" alt={"原典物理16頁の図2"} caption={"原典物理16頁の図2"} />
+
 <span id="pix6-mr-p16-f3-unit" data-translation-unit="pix6-mr-p16-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p16-f3.jpeg" width={320} height={416} figureId="pix6-mr-p16-f3" alt={"原典物理16頁の図3"} caption={"原典物理16頁の図3"} />
 
 <span id="pix6-mr-p17-body" data-translation-unit="pix6-mr-p17-body"></span>
 
 ### 3.4 送信機の校正
 
+Mission Plannerで無線操縦の校正を行う手順です。RC送信機は機体の動きと向きを操作します。CopterとPlaneでは最低限、スロットル、ピッチ、ロール、ヨーを操作します。Roverでは原典上、スロットルとロールを操作すると記載されています。各制御信号は送信機のスティックまたはスイッチに割り当てられ、接続された受信機からオートパイロットのチャンネルに対応します。
+
+送信機の各操作部・チャンネルを校正するには、有効なスティックとスイッチを全動作範囲にわたって動かし、最大位置と最小位置を記録します。
+
+| モード | 左スティック | 右スティック |
+|---|---|---|
+| Mode 1 | ピッチとヨー | スロットルとロール |
+| Mode 2 | スロットルとヨー | ピッチとロール |
+
+Copterの既定のチャンネル割り当ては次のとおりです。
+
+- CH1：ロール
+- CH2：ピッチ
+- CH3：スロットル
+- CH4：ヨー
+- CH5：フライトモード
+- CH6：任意。飛行中の調整またはカメラマウント（送信機の調整用つまみに割り当て）。
+
+未使用チャンネルは、追加の周辺機器の操作に割り当てられます。
+
+**安全上の注意**：送信機の校正前にバッテリーを外すか、プロペラを取り外すか、またはその両方を行ってください。
+
+送信機の校正前に送信機と受信機をバインドします。PIX6をUSBケーブルでPCに接続してから、送信機の電源を入れます。RC受信機はPIX6のRC端子へ接続します。ここではAT9Sを例として説明しています。
+
+1. Modeボタンを約1秒押してBASIC MENUに入り、ダイヤルを回してMODE TYPEをMULTIROTORに設定します。Pushボタンを1秒押し、Are you sure?が表示されたら再度Pushボタンを押します。DDD音とPlease wait …が表示され、DDD音が止まると設定完了です。
+
 <span id="pix6-mr-p17-f1-unit" data-translation-unit="pix6-mr-p17-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p17-f1.jpeg" width={959} height={614} figureId="pix6-mr-p17-f1" alt={"原典物理17頁の図1"} caption={"原典物理17頁の図1"} />
 
 <span id="pix6-mr-p17-f2-unit" data-translation-unit="pix6-mr-p17-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p17-f2.jpeg" width={959} height={614} figureId="pix6-mr-p17-f2" alt={"原典物理17頁の図2"} caption={"原典物理17頁の図2"} />
+
 <span id="pix6-mr-p18-body" data-translation-unit="pix6-mr-p18-body"></span>
+
+2. REVERSEメニューでCH3をTHRO REVに設定します。Modeボタンを約1秒押してBASIC MENUに入り、ダイヤルでREVERSEを選んでPushを押します。ダイヤルで3: THRO REVに設定し、Endを押してBASIC MENUに戻ります。
+
+送信機の校正手順：
+
+1. Mission Plannerを開きます。
+2. 該当するCOMポートとボーレートを選択します。
+3. CONNECTを押します。
+4. INITIAL SETUP → Mandatory Hardware → Radio Calibrationを開きます。
+5. Calibrate Radioを押します。
 
 <span id="pix6-mr-p18-f1-unit" data-translation-unit="pix6-mr-p18-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p18-f1.jpeg" width={3906} height={1566} figureId="pix6-mr-p18-f1" alt={"原典物理18頁の図1"} caption={"原典物理18頁の図1"} />
+
 <span id="pix6-mr-p18-f2-unit" data-translation-unit="pix6-mr-p18-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p18-f2.jpeg" width={3936} height={1732} figureId="pix6-mr-p18-f2" alt={"原典物理18頁の図2"} caption={"原典物理18頁の図2"} />
 
 <span id="pix6-mr-p19-body" data-translation-unit="pix6-mr-p19-body"></span>
 
+OKを押すと2つの確認画面が表示されます。1つは送信機と受信機の両方に電源が入って接続されていること、および機体のモーターに電源が入っておらずプロペラが取り外されていることを確認する画面です。
+
+続けてOKを押し、赤いバーが端に達するよう、RC送信機のすべてのスティックとスイッチをそれぞれ両端まで動かします。
+
+スティックを動かしても赤いバーが変化しない場合は、受信機が正常に接続され、SBUS信号を出力していることを確認します。R9DSの例では青色LEDがSBUS信号で動作していることを示します。対応する赤いバーの動きを、チャンネルごとに以下と照合できます。
+
+| チャンネル | 低位置 | 高位置 |
+|---|---|---|
+| CH1 | ロール：左 | ロール：右 |
+| CH2 | ピッチ：前 | ピッチ：後 |
+| CH3 | 減速 | 加速 |
+| CH4 | ヨー：左 | ヨー：右 |
+
+完了したらボタンを押して送信機校正データを保存します。
+
 <span id="pix6-mr-p19-f1-unit" data-translation-unit="pix6-mr-p19-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p19-f1.jpeg" width={1598} height={554} figureId="pix6-mr-p19-f1" alt={"原典物理19頁の図1"} caption={"原典物理19頁の図1"} />
 
 <span id="pix6-mr-p19-f2-unit" data-translation-unit="pix6-mr-p19-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p19-f2.jpeg" width={571} height={159} figureId="pix6-mr-p19-f2" alt={"原典物理19頁の図2"} caption={"原典物理19頁の図2"} />
+
 <span id="pix6-mr-p19-f3-unit" data-translation-unit="pix6-mr-p19-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p19-f3.jpeg" width={471} height={165} figureId="pix6-mr-p19-f3" alt={"原典物理19頁の図3"} caption={"原典物理19頁の図3"} />
 
 <span id="pix6-mr-p20-body" data-translation-unit="pix6-mr-p20-body"></span>
 
 ### 3.5 コンパスの校正
 
+原典ではコンパスの校正を次の2つに区分しています。
+
+1. GPSなし：内蔵コンパスを使用します。
+2. GPSあり：外付けコンパスと内蔵コンパスを使用します。
+
+校正の動画： https://www.youtube.com/watch?v=XR_4e18F5W0
+
+コンパスの校正を開くと図の画面が表示されます。Startを押し、PIX6を回転させます。
+
 <span id="pix6-mr-p20-f1-unit" data-translation-unit="pix6-mr-p20-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p20-f1.jpeg" width={1590} height={576} figureId="pix6-mr-p20-f1" alt={"原典物理20頁の図1"} caption={"原典物理20頁の図1"} />
 
 <span id="pix6-mr-p20-f2-unit" data-translation-unit="pix6-mr-p20-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p20-f2.jpeg" width={1596} height={556} figureId="pix6-mr-p20-f2" alt={"原典物理20頁の図2"} caption={"原典物理20頁の図2"} />
+
 <span id="pix6-mr-p20-f3-unit" data-translation-unit="pix6-mr-p20-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p20-f3.jpeg" width={1598} height={532} figureId="pix6-mr-p20-f3" alt={"原典物理20頁の図3"} caption={"原典物理20頁の図3"} />
 
 <span id="pix6-mr-p21-body" data-translation-unit="pix6-mr-p21-body"></span>
 
+コンパスの校正中、Mission Plannerはセンサーから収集したデータの記録を続け、進捗バーと百分率が変化します。百分率が変化しない場合は、コンパスが正しく接続されているか確認してください。校正に成功すると、オートパイロットを再起動するようメッセージが表示されます。OKを押し、PIX6をPCに再接続します。再起動後にコンパスの校正が完了します。
+
+GPSをフライトコントローラーと同じ向きに取り付けた場合、Mission PlannerでGPSの向きを設定する必要はありません。異なる向きに取り付けた場合は、Mission Plannerで設定します。詳しくは5.1を参照してください。
+
+コンパスを校正するには、機体を空中で保持し、前、後、左、右、上、下の各面が地面を向くように順にゆっくり回し、各方向で数秒間保持します。
+
 <span id="pix6-mr-p21-f1-unit" data-translation-unit="pix6-mr-p21-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p21-f1.jpeg" width={1599} height={590} figureId="pix6-mr-p21-f1" alt={"原典物理21頁の図1"} caption={"原典物理21頁の図1"} />
 
 <span id="pix6-mr-p21-f2-unit" data-translation-unit="pix6-mr-p21-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p21-f2.jpeg" width={700} height={1000} figureId="pix6-mr-p21-f2" alt={"原典物理21頁の図2"} caption={"原典物理21頁の図2"} />
+
 <span id="pix6-mr-p22-body" data-translation-unit="pix6-mr-p22-body"></span>
+
+**注意**：進捗バーが100に達してから0に戻る場合、校正操作に誤りがあるか、干渉が起きている可能性があります。原典では校正に成功するまでやり直すか、FitnessをRelaxedに設定して再校正するよう説明しています。
 
 ### 3.6 フライトモードの設定
 
+この箇所では、原典にCrossRaceには多くのフライトモードがあり、通常はそのうち6つを選ぶと記載されています。6つでは足りない場合はCH7とCH8を併用し、最大8つを設定できるとしています。
+
+原典のフライトモード設定手順：
+
+1. PIX6のRC端子に受信機を接続し、受信機がSBUSを出力していることを確認します。
+2. 送信機と受信機がバインドされていることを確認します。
+3. PIX6がMission Plannerに接続されていることを確認し、INITIAL SETUP → Mandatory Hardware → Flight modesを開き、フライトモードを設定します。
+
+Flight modesメニューには選択したフライトモードと6モードのPWM範囲が表示されます。Simple／Super Simpleモードを使うか設定できます。原典では、多くの利用者がFlight Mode 1をStabilizeにし、ほかの5つは使い方に合わせて選ぶと説明しています。
+
+最初に送信機でフライトモードを設定します。
+
+1. 送信機の電源を入れます。
+2. Modeボタンを2回押してADVANCE MENUへ入り、Pushを押してATTITUDE設定を開きます。姿勢制御の既定チャンネルはCH5です。3ポジションスイッチと2ポジションスイッチを1つずつ選択して割り当てます。
+
 <span id="pix6-mr-p22-f1-unit" data-translation-unit="pix6-mr-p22-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p22-f1.jpeg" width={635} height={294} figureId="pix6-mr-p22-f1" alt={"原典物理22頁の図1"} caption={"原典物理22頁の図1"} />
+
 <span id="pix6-mr-p23-body" data-translation-unit="pix6-mr-p23-body"></span>
+
+3. Mission Plannerと送信機の両方でFlight Mode 1をStabilizeに設定します。3ポジションまたは2ポジションのスイッチを操作してON／OFFを切り替え、`-swt-`がONになっていることを確認するとPWM値を設定できます。既定の数値範囲に合わせ、ダイヤルで値を変更し、目的の値でPushを押します。
+4. Mode 4には2ポジションスイッチが必要です。該当モードの位置に切り替え、手順3と同じ方法で設定します。
+5. SimpleとSuper Simpleの説明を確認し、そのモードで有効にするか選択します。
 
 ### 3.7 フライトモードの概要
 
 #### 3.7.1 Stabilizeモード
 
+機体を手動で飛行させながら、ロール軸とピッチ軸を自動で水平に保ちます。学習中はStabilizeではなくAlt HoldまたはLoiterを試すと、一度に操作する項目が減り、墜落を減らせると原典は記載しています。
+
+- ロールとピッチの入力で機体の傾きを操作します。ロール・ピッチスティックを離すと自動で水平に戻ります。
+- 風で流される機体をその場に保つには、適宜ロールとピッチを操作する必要があります。
+- ヨー入力で機首方位が変化する速さを調整します。ヨースティックを離すと現在の機首方位を維持します。
+
 <span id="pix6-mr-p23-f1-unit" data-translation-unit="pix6-mr-p23-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p23-f1.jpeg" width={1596} height={531} figureId="pix6-mr-p23-f1" alt={"原典物理23頁の図1"} caption={"原典物理23頁の図1"} />
 
 <span id="pix6-mr-p23-f2-unit" data-translation-unit="pix6-mr-p23-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p23-f2.jpeg" width={3977} height={1685} figureId="pix6-mr-p23-f2" alt={"原典物理23頁の図2"} caption={"原典物理23頁の図2"} />
+
 <span id="pix6-mr-p24-body" data-translation-unit="pix6-mr-p24-body"></span>
+
+- スロットル入力でモーターの平均回転速度を調整します。高度を維持するには継続的にスロットルを調整する必要があります。スロットルを完全に下げるとモーターは最低回転（MOT_SPIN_ARMED）となり、飛行中なら姿勢制御を失って転倒・落下するおそれがあります。
+- 機体の傾きに応じてモーターへのスロットル出力が自動調整されます。傾きが大きいほど出力が増え、操縦者が姿勢変化に合わせて補正する量を減らします。
+
+オートパイロットで機体を制御できなくなった場合は、必ずStabilizeなどの手動モードへ切り替えてください。機体の制御を保つのは操縦者の責任です。
 
 #### 3.7.2 Acroモード（FPV）
 
+Acro（Rate）モードでは、RCスティックで機体の角速度を操作します。スティックを離すと現在の姿勢を保ち、水平には戻りません。フリップやロールなどの曲技や、滑らかで速い操作が求められるFPV飛行に適しています。
+
+**Acroモードのトレーナー（ACRO_TRAINER）**
+
+- 0：無効。オートパイロットによる自動水平復帰や傾き角の制限を行わない角速度制御です。
+- 1：自動水平復帰。スティックを離すと水平に戻ります。復帰の強さはACRO_BAL_ROLLとACRO_BAL_PITCHで調整します。初期値1.0では最大30度／秒で水平に戻り、値が大きいほど速くなります。
+- 2：既定値。自動水平復帰と傾き角の制限。1と同じ水平復帰に加え、傾きは45度以下に制限されます。ANGLE_MAXで角度を変更できます。
+
+トレーナーはCH7／CH8のスイッチで有効・無効を切り替えられます。3ポジションスイッチでは、OFF位置（PWMが1200未満）は無効、中間位置は1（自動水平復帰）、上端位置（PWMが1800超）は2（自動水平復帰と傾き角制限）です。2ポジションスイッチでは0（無効）と2（水平復帰と制限）のみ選択できます。
+
 <span id="pix6-mr-p25-body" data-translation-unit="pix6-mr-p25-body"></span>
+
+**パラメーター設定**
+
+- ACRO_RP_RATE：ロール軸とピッチ軸の回転速度を調整します。既定値4.5では200度／秒です。値を高くすると速く、低くすると遅くなります。
+- ACRO_Y_RATE：ヨー軸の回転速度を調整します。ロールとピッチと同様、既定値4.5では200度／秒です。
+- ACRO_RP_EXPO：Acroのロール・ピッチのエクスポネンシャルです。スティックが端にあるときに回転を速くできます。
+- ACRO_Y_EXPO：Acroのヨーのエクスポネンシャルです。スティックが端にあるときに回転を速くできます。
 
 #### 3.7.3 Altitude Holdモード
 
+Altitude Holdモードでは機体が一定の高度を維持し、ロール、ピッチ、ヨーは通常どおり操作できます。この節ではAltHoldの使い方と調整を説明します。高度の自動維持はLoiterやSportなど多くのモードにも含まれるため、この説明はそれらにも当てはまると原典は説明しています。
+
 <span id="pix6-mr-p25-f1-unit" data-translation-unit="pix6-mr-p25-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p25-f1.jpeg" width={1596} height={797} figureId="pix6-mr-p25-f1" alt={"原典物理25頁の図1"} caption={"原典物理25頁の図1"} />
 
 <span id="pix6-mr-p25-f2-unit" data-translation-unit="pix6-mr-p25-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p25-f2.jpeg" width={800} height={600} figureId="pix6-mr-p25-f2" alt={"原典物理25頁の図2"} caption={"原典物理25頁の図2"} />
+
 <span id="pix6-mr-p26-body" data-translation-unit="pix6-mr-p26-body"></span>
+
+**注意**：フライトコントローラーは気圧を測る気圧計を主に使って高度（気圧高度）を求めます。極端な天候で飛行場所の気圧が変化すると、機体は実際の高度ではなく、気圧の変化に追従します。下向きのLiDARやソナーなどの距離計を取り付けて有効にした場合、そのセンサーの測定限界まで、より正確な高度維持ができます。
+
+**操作方法**
+
+スロットルスティックで上昇・下降速度を調整します。中央付近（40～60%）では現在の高度を維持します。この不感帯を外れると、スティックの倒し量に応じて下降または上昇します。完全に下げると2.5 m/sで下降し、最上端では2.5 m/sで上昇します。不感帯はTHR_DZで調整できます（AC3.2以降のみ）。設定範囲は0～400で、0は不感帯なしです。100ではスロットル中央の上下に10%ずつ、すなわちスティック位置40～60%が不感帯になります。
+
+AC3.1以降では高度維持モードでもアームとディスアームが可能です。ディスアームの前に、着陸判定が着陸を認識するまで数秒間、着陸姿勢で静止する必要がある場合があります。
 
 #### 3.7.4 Autoモード
 
+Autoでは、オートパイロットに保存された事前設定済みのミッションに従って飛行します。ミッションはウェイポイントなどの航行コマンドと、カメラのシャッター作動など、機体位置に影響しないDOコマンドで構成されます。PIX6のマルチローター用ファームウェアは、ウェイポイント、コマンド、イベントを一度に最大2,617件保存できます。
+
+AutoにはAltHoldの高度制御とLoiterの位置制御が含まれます。これらのモードで安定して飛行できるようになるまで試さないでください。振動とコンパスへの干渉が許容範囲にあること、GPSが正常であることなど、同じ要件が適用されます（次頁に続く）。
+
 <span id="pix6-mr-p26-f1-unit" data-translation-unit="pix6-mr-p26-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p26-f1.jpeg" width={800} height={600} figureId="pix6-mr-p26-f1" alt={"原典物理26頁の図1"} caption={"原典物理26頁の図1"} />
 
 <span id="pix6-mr-p27-body" data-translation-unit="pix6-mr-p27-body"></span>
 
+（前頁からの続き）GPSのHDOPは2.0未満であることも確認します。
+
+フライトモードスイッチの設定にAutoを割り当てます。まずGPSが測位していることを確認します。原典では、PIX6のLEDは緑色、GPS・コンパスモジュールのLEDは点滅と説明しています。
+
+地上からミッションを開始する場合、操縦者はスロットルを下げ、Autoモードへ切り替えてからスロットルを上げます。スロットルがゼロを超えるとミッションが開始されます。空中から開始する場合、モードスイッチをAutoへ移した瞬間に最初のコマンドから開始します。最初のコマンドが離陸で、機体がすでにその離陸高度より高く飛んでいる場合は離陸が完了したと見なされ、次のウェイポイントへ進みます。
+
+操縦者は、モードスイッチをStabilizeやLoiterなどに戻すことでいつでもオートパイロットから制御を取り戻せます。その後Autoへ戻すと、ミッションは最初のコマンドから再開すると原典は説明しています。
+
+ミッション中はロール、ピッチ、スロットルの入力が無視されますが、ヨースティックで機首方位を上書きできます。例えば機首に固定カメラがある場合に、その向きを調整できます。次のウェイポイントを通過したとき、オートパイロットがヨー制御を取り戻そうとします。
+
+**ミッションの終了**
+
+終了後に機体を戻すため、通常は最終コマンドをRTLにします。別の場所を指定したLANDを最終コマンドにすることもできます。最終RTLまたはLANDがなければ機体は最終ウェイポイントで止まり、操縦者が送信機で制御を取り戻す必要があります。RTLのホーム位置はアームした場所です。ミッション終了時に接地したらスロットルをゼロにします。オートパイロットも着陸したと判断した場合、モーターがディスアームされます。
+
 #### 3.7.5 PosHoldモード
+
+PosHoldは以前Hybridと呼ばれたAC3.2の新しいモードです。位置、方位、高度を維持する点ではLoiterに似ていますが、スティック入力が機体の傾きを直接制御するため、より自然に感じられるとして一般に好まれると原典は説明しています。有効にすると現在の位置、方位、高度を自動で維持しようとします。良好な滞空性能には正確なGPS測位、コンパスへの小さい磁気干渉、小さい振動が重要です。
+
+**操作方法**
+
+- ロール・ピッチスティックで水平位置を調整します。最大傾き角の既定値は45度で、ANGLE_MAXで調整できます。スティックを離すと機体が逆方向に傾いて停止します。
+- スロットルスティックでAltHoldと同じように高度を操作できます。
 
 <span id="pix6-mr-p28-body" data-translation-unit="pix6-mr-p28-body"></span>
 
+- ヨースティックで機首方位を設定できます。
+- PosHoldでアームできるのは、GPSが3D測位し、HDOPが2.0以下になった後に限られます。
+- Mission PlannerのQuick画面をダブルクリックし、チェックボックスの一覧からgpshdopを選ぶとHDOPを表示できます。
+- 最大制動角はPHLD_BRAKE_ANGLEで設定できます。例：3000で最大30度逆方向に傾きます。
+- 最大角へ傾く速さはPHLD_BRAKE_RATEで設定できます。例：8で毎秒8度です。
+
 #### 3.7.6 RTLモード
+
+冒頭で原典は、Loiterコントローラーで機体をできるだけ早く停止させ、一度作動すると操縦者からの入力を受け付けないシンプルなモードで、GPSを必要とする、と記載しています。
+
+RTL（Return to Launch）は現在位置からホーム位置上空へ機体を誘導し、ホバリングさせます。動きは複数のパラメーターで調整できます。RTLを選択するとホームへ戻ります。その前にRTL_ALTまで上昇します。ただし現在の高度がRTL_ALTより高い場合はその高度を保ちます。RTL_ALTの既定値は15 mです。
+
+GPSに依存するため、使用する前にGPS測位が完了していることが不可欠です。原典では、アーム前にAPMの青色LEDが点滅しておらず点灯していることを確認するよう記載しています。コンパスなしのGPSは測位時に青色LEDが点灯し、GPS・コンパス一体型モジュールは測位時に青色LEDが点滅します。
+
+機体はホーム位置、つまりアームした位置に戻ります。ホームは機体が実際にGPSで測位して離陸する場所とし、障害物がなく人から離れている必要があります。CopterではGPS測位後にアームした場所がホームとなり、RTLの戻り先です。
+
+RTLではフライトコントローラーは気圧計を使って主に高度（気圧高度）を求めます。飛行場所の気圧が変化すると機体は実際の高度ではなく、気圧の変化に追従します。例外として、地面から20フィート以内でソナーを取り付けて有効にしている場合を原典は挙げています。
 
 <span id="pix6-mr-p28-f1-unit" data-translation-unit="pix6-mr-p28-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p28-f1.jpeg" width={800} height={600} figureId="pix6-mr-p28-f1" alt={"原典物理28頁の図1"} caption={"原典物理28頁の図1"} />
+
 <span id="pix6-mr-p29-body" data-translation-unit="pix6-mr-p29-body"></span>
+
+**調整可能なパラメーター**
+
+1. RTL_ALT：帰還前の最低高度。0では現在の高度で帰還します。設定範囲は1～8,000 cm、既定値は15 m（1500）です。
+2. RTL_ALT_FINAL：帰還の最終段階またはミッション終了後に移動する高度。0では自動着陸します。最終帰還高度は0～1,000 cmで調整できます。
+3. RTL_LOIT_TIME：最終降下前にホーム上空でホバリングして待機する時間。0～60,000 msで調整できます。
+4. WP_YAW_BEHAVIOR：ミッションやRTLでオートパイロットがヨーを制御する方法。0は方位変更なし、1は次のウェイポイントを向く（RTL中はホームを向く）、2はRTL以外は次のウェイポイントを向く（RTL中は直前の方位を維持）。
+5. LAND_SPEED：着陸の最終段階の降下速度。20～200 cm/sで調整できます。
+6. RTL_CLIMB_MIN：RTLの最初の段階で上昇する最低距離（m）。既定値は0です（Copter 3.3以降のみ）。
+7. RTL_SPEED：ホームへ戻る水平方向の速度（cm/s）。既定値は0で、WPNAV_SPEEDが使用されます（Copter 3.4以降のみ）。
+8. RTL_CONE_SLOPE：ホーム上空の逆円すいの傾斜を定義し、ホーム近くからRTLに入ったときの上昇量を制限します。値が低いと円すいが広くなって上昇量が小さくなり、高いと上昇量が大きくなります（Copter 3.4以降）。
+
+**注意**
+
+1. WPNAV_ACCEL、WPNAV_SPEED_DN、WPNAV_SPEED_UPなどの航行設定もRTLに影響します。
+2. RTLでは、アームと離陸の前にGPS測位を得てホームまたは離陸位置を設定する必要があります。原典は青色のGPS LEDとAPM LEDが点滅せず点灯している状態を挙げています。
+3. 着陸後の再アームでホーム位置がリセットされます。原典は飛行場で有用と説明しています。
+4. 飛行中に初めてGPS測位を得た場合は、その場所がホームになります。
+5. RTL_ALTが0以外なら、その高度に移動して維持しながら帰還します。
+6. RTLはWPNAV_SPEEDを移動速度の判定に使います。
+7. ホーム位置に到達したらRTL_LOIT_TIMEで指定した時間（ms）待機し、タイムアウト（AUTO_LAND）後に着陸します。
 
 #### 3.7.7 SimpleおよびSuper Simpleモード
 
+SimpleとSuper Simpleは、機体の向きにかかわらず操縦者から見た向きで機体の動きを操作できます。機体の向きに合わせてロールとピッチを操作することに慣れていない操縦者や、機体が遠くて方位が分かりにくい場合に役立ちます。
+
 <span id="pix6-mr-p30-body" data-translation-unit="pix6-mr-p30-body"></span>
+
+- SimpleとSuper Simpleは、AcroとDriftを除くほぼすべてのフライトモードと組み合わせられます。AcroとDriftでは設定が無視されます。
+- Simpleは離陸時の機体の方位を基準とし、コンパスが正確な方位を示すことが条件です。
+- Super Simpleはホーム（アームした場所）から機体を見た方位を基準とし、正確なGPS測位が条件です。
+- どちらもフライトモードスイッチの特定位置に割り当てるか、CH7／CH8スイッチでオン・オフを切り替えられます。
+
+**通常モード**：SimpleとSuper Simpleが無効な場合、送信機スティックの入力は機体の向きを基準として適用されます。図の例では、操縦者が右ロール（赤）を入力すると、機体から見て右にロールします。操縦者と機体が同じ方向を向いていれば比較的容易に操作できますが、機体が操縦者の方を向くと、慣れていない場合は操作がすべて逆に感じられます。右ロールを入力すると操縦者から見て機体は左へ動きます。
+
+**Simpleモード**（次頁に続く）。
 
 <span id="pix6-mr-p30-f1-unit" data-translation-unit="pix6-mr-p30-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p30-f1.jpeg" width={1074} height={722} figureId="pix6-mr-p30-f1" alt={"原典物理30頁の図1"} caption={"原典物理30頁の図1"} />
+
 <span id="pix6-mr-p30-f2-unit" data-translation-unit="pix6-mr-p30-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p30-f2.jpeg" width={1281} height={959} figureId="pix6-mr-p30-f2" alt={"原典物理30頁の図2"} caption={"原典物理30頁の図2"} />
 
 <span id="pix6-mr-p31-body" data-translation-unit="pix6-mr-p31-body"></span>
 
+ほかのシステムのcare freeに似たモードです。現在の機首方位にかかわらず、アーム時の向きのまま飛んでいるかのように操作できます。ピッチスティックを前へ倒すと機体が離れ、手前へ引くとホーム方向へ戻ります。ヨー入力で機体を回転させても、機体位置の動きとスティック入力の関係は離陸時のままです。
+
+通常は、機体の後ろに立ち、機首を操縦者から真っすぐ離れる向きにしてアームします。離陸位置の前方で飛行させるようにします。後方ではすべての操作が逆に感じられるためです。機体が遠くて方位を判断しにくい緊急時にも役立つと原典は説明しています。
+
+**Super Simpleモード**：Simpleと同様ですが、アームしたときの機首方位に代わり、ホームから見た機体位置を使います。機体の位置や機首方位を問わず、ピッチを引くとホーム方向へ戻ります。機体が操縦者／ホームの後方に飛んでも、操縦者から見た向きで操作できます。操縦者が右ロールをいっぱいに保持すると、機体は操縦者の周りを時計回りに旋回します。遅れにより周回ごとに半径が少し大きくなる傾向があります。
+
+このモードにはGPS測位が必要なので、離陸前に測位を確認します。ホームから10 m以内では方向が更新されないため、ホーム付近を通り過ぎる飛行は避けてください。離陸直後から操作方向が正しくなるよう、Simpleと同様に操縦者が機体の後ろに立ち、双方が同じ方向を向いてからアームします。
+
 <span id="pix6-mr-p31-f1-unit" data-translation-unit="pix6-mr-p31-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p31-f1.jpeg" width={1281} height={959} figureId="pix6-mr-p31-f1" alt={"原典物理31頁の図1"} caption={"原典物理31頁の図1"} />
 
 <span id="pix6-mr-p32-body" data-translation-unit="pix6-mr-p32-body"></span>
 
 #### 3.7.8 その他のフライトモード
 
+- **Guided**：テレメトリー無線機と地上局アプリを使い、無線で機体を目標地点へその都度誘導できるCopterの機能です。原典はGuidedの利用方法を案内しています。
+- **Loiter**：現在の位置、方位、高度を自動で保とうとします。手動モードのように飛ばせますが、スティックを離すと減速して停止し、その位置を保ちます。
+- **Circle**：機体前方CIRCLE_RADIUS cmの地点を中心に、機首を中心へ向けながら周回します。
+- **Drift**：このモードで飛行する際のヒントと、機体が適切に飛行するよう調整する方法が原典で案内されています。
+- **Sport**：「角速度を制御するStabilize」に高度維持を加えたモードです。
+- **Flip**：ロール・ピッチスティックの位置に応じてロール軸またはピッチ軸で宙返りします。機体は1秒間上昇して急速に反転し、スイッチを低→高へ入れ直すまで再実行しません。原典は初回に最低10 mの高度を確保するよう記載しています。
+- **AutoTune**：大きな行きすぎを生じさせず高い応答性を得るため、Stabilize P、Rate P／D、最大角加速度を自動調整します。ロール・ピッチ軸を短く動かす処理があるので、原典は事前にAltHoldで基本的に飛行できる状態を求めています。
+- **Land**：機体を真下に降下させようとします。
+- **Break（原典表記）**：Loiter制御を使って機体をできるだけ速く停止させます。作動後は操縦者の入力を受け付けず、GPSを必要とします。
+- **Throw**：機体を空中へ投げるか落とすことでモーターを始動させる、危険を伴うモードです。空中では操縦者の入力を受け付けず、GPSを必要とします。
+- **Avoid_ADSB**：ADS-Bに基づく有人航空機の回避用です。操縦者が選択できるモードとして設定しないでください。
+- **Guided_NoGPS**：開発者専用です。
+
+詳しくは http://ardupilot.org/copter/docs/flight-modes.html を参照してください。
+
 ## 4. フェイルセーフ（F/S）の設定
 
 ### 4.1 無線フェイルセーフの設定
 
+原典では、操縦者の送信機とフライトコントローラーに接続された受信機間の信号が失われた場合、PIX6はRTLに対応すると説明しています。この節はその設定と確認の説明です。受信機によってはスロットルチャンネルで信号喪失を伝えるため、無線フェイルセーフは以前スロットルフェイルセーフと呼ばれていました。
+
+**送信機側の設定**：トリムスイッチでスロットルトリムを−120にします。Modeを1秒押してBASIC MENUを開き、F/Sへ入り、スロットルスティックを最下端にして3: THROを3%に設定します。設定後はスロットルトリムを0に戻します。
+
 <span id="pix6-mr-p33-body" data-translation-unit="pix6-mr-p33-body"></span>
+
+**受信機とPIX6の設定**
+
+原典では、新品の受信機は初期状態で、送受信機間の信号を失った際に全チャンネルを最後の位置で保持すると説明しています。この状態では操縦不能をフライトコントローラーが検知できないため、受信機から信号喪失を通知する設定が必要です。原典は受信機に応じて2方法あると述べ、この箇所ではLow-Throttle方式を説明しています。受信機がスロットルチャンネル（通常CH3）の出力を通常範囲の下限未満（通常975未満）に下げます。
+
+LiPoバッテリーを外した状態で行います。
+
+1. フライトコントローラーをMission Plannerに接続し、Initial Setup → Mandatory Hardware → Failsafeを開きます。
+2. Failsafe Optionsを次のいずれかに設定します。
+   1. Enabled always RTL：AUTOでミッション実行中でも常にRTL。
+   2. Enabled Continue with Mission in AUTO：無線範囲外に出る場合もミッションを続行（原典では非推奨）。ほかの場合はRTL。
+   3. Enable always LAND：無線通信が失われたら直ちに着陸。
+
+FS PWMには、次のすべてを満たす値を設定します。
+
+- スティックが最下端かつ送信機がオフのときのCH3 PWM値より10以上大きい。
+- スティックが最下端かつ送信機がオンのときのCH3 PWM値より10以上小さい。
+- 910より大きい。
 
 <span id="pix6-mr-p33-f1-unit" data-translation-unit="pix6-mr-p33-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p33-f1.jpeg" width={1129} height={939} figureId="pix6-mr-p33-f1" alt={"原典物理33頁の図1"} caption={"原典物理33頁の図1"} />
+
 <span id="pix6-mr-p34-body" data-translation-unit="pix6-mr-p34-body"></span>
+
+OKを押してFailsafe設定メニューに入ります。原典は、送信機を切り、CH3のPWMが975未満となることを確認して設定の成否を調べると説明しています。無線フェイルセーフが有効で正しく設定されている場合、送信機を切ったとき、機体が無線範囲外に出たとき、受信機の電源が切れたとき（起こりにくい）、または受信機とフライトコントローラーの接続線が断線したとき（起こりにくい）に作動します。
+
+1. **バッテリーフェイルセーフ**：消費電力、バッテリー電圧、飛行距離に応じて設定します。電圧が設定値を下回っても帰還できるだけの電力が残る値にします。低電圧値はバッテリー電圧に合わせます。原典の例では遠距離飛行で1セル3.8 V、3Sなら3.8×3＝11.4 V、近距離では1セル3.6 Vとし、動作をRTLに設定します。
+2. **無線フェイルセーフ（スロットルフェイルセーフ）**：動作をRTLにし、フェイルセーフPWMを設定します（通常は変更不要と原典は説明しています）。スロットル値が975を下回ると作動する設定なので、送信機側のスロットルフェイルセーフ値を設定します。送信機のスロットルトリムボタンを押してフェイルセーフ時のCH3入力値を確認し、原典では「10未満または975超」と記載しています（次頁に続く）。
 
 <span id="pix6-mr-p34-f1-unit" data-translation-unit="pix6-mr-p34-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p34-f1.jpeg" width={1594} height={556} figureId="pix6-mr-p34-f1" alt={"原典物理34頁の図1"} caption={"原典物理34頁の図1"} />
+
 <span id="pix6-mr-p34-f2-unit" data-translation-unit="pix6-mr-p34-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p34-f2.jpeg" width={1598} height={535} figureId="pix6-mr-p34-f2" alt={"原典物理34頁の図2"} caption={"原典物理34頁の図2"} />
 
 <span id="pix6-mr-p35-body" data-translation-unit="pix6-mr-p35-body"></span>
 
+（前頁からの続き）Radiolink AT9S Proを例にします。Modeを押して基本メニューを開きFAIL SAFEを選びます。Pushを押してCH3のThrottleを選び、ダイヤルでF/Sを選んでPushを押します。値が表示されれば設定できています。トリムボタンを元の位置に戻してください。
+
+原典が挙げる無線フェイルセーフ作動時の挙動：
+
+- すでにディスアームされていれば何も起きません。
+- 着陸済み、またはStabilize／Acroでスロットルがゼロなら、モーターは直ちにディスアームされます。
+- GPS測位がありホームから2 mを超えて離れていればRTL。
+- GPS測位がない、ホームから2 m以内、またはFS_THR_ENABLEがEnabled Always LandならLAND。
+- Autoモードかつ設定がEnabled_continue_in_auto_modeなら任務を継続します。
+- フェイルセーフが解除されても（スロットルが975超）、設定済みのフェイルセーフに対応するフライトモードが継続され、直前の通常飛行のモードには自動復帰しません。
+
+例：フェイルセーフ動作をRTLに設定し、Stabilizeで通常飛行している場合、信号喪失でフェイルセーフが作動するとStabilizeからRTLへ自動で切り替わります。帰還中に送受信機間の信号が回復してフェイルセーフが解除されてもRTLが続きます。Stabilizeへ戻すにはモードスイッチを別の位置へ切り替えてからStabilizeの位置へ戻します。
+
+送信機で姿勢フェイルセーフを設定するには、フライトモード設定にフェイルセーフ用モードがあることが前提です。AT9S Proを例に、電源を入れ、設定スイッチをRTLまたは設定したいモードへ切り替えます。Modeで基本メニューを開きfail-safeを選び、Pushで5: Attitudeを選択し、F/Sを選んでPushを長押しすると下部の数値が変わります。Mission Plannerを開いて確認します。原典では、送信機を切ってMission Plannerの表示がRTLとなることを確認します。
+
 ### 4.2 EKFフェイルセーフ
 
+**FS_EKF_ACTION**（上級者向け）：EKFフェイルセーフ作動時の動作を設定します。既定値は1で、原典は信号喪失時に着陸すると説明しています。値を2にすると信号喪失時にAltHoldとなると記載されています。
+
+**FS_EKF_THRESH**（上級者向け）：コンパスと速度の分散の許容上限を設定します。
+
 <span id="pix6-mr-p35-f1-unit" data-translation-unit="pix6-mr-p35-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p35-f1.jpeg" width={259} height={178} figureId="pix6-mr-p35-f1" alt={"原典物理35頁の図1"} caption={"原典物理35頁の図1"} />
 
 <span id="pix6-mr-p36-body" data-translation-unit="pix6-mr-p36-body"></span>
 
 ## 5. ハードウェア設定
 
+以下はX型クアッドコプターの例です。機体を組み立てた後、次の順で取り付けます。
+
+1. PIX6を機体の中央に取り付け、機体上で水平になっていることを確認します。
+2. ファームウェアをダウンロードした後、Mission Plannerに接続し、上述の手順に沿って校正とパラメーター設定を済ませます。
+3. アームします。アームできる場合は、プロペラを取り付けて飛行させます。原典は設定・校正の問題を見つけて解決する側の条件も「アームできる場合」と記載しています。
+4. 初飛行でESCを校正するときは、プロペラを取り外してください。
+
 ### 5.1 機体へのPIX6の取り付け
+
+PIX6を機体の中央に取り付け、矢印が前を向くようにします。GPSと併用するときは、GPSとPIX6を同じ向きに取り付けます。既定の方向で取り付けられない場合は、取り付け方向に応じてパラメーターを設定します。
 
 <span id="pix6-mr-p36-f1-unit" data-translation-unit="pix6-mr-p36-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p36-f1.jpeg" width={232} height={70} figureId="pix6-mr-p36-f1" alt={"原典物理36頁の図1"} caption={"原典物理36頁の図1"} />
+
 <span id="pix6-mr-p36-f2-unit" data-translation-unit="pix6-mr-p36-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p36-f2.jpeg" width={313} height={432} figureId="pix6-mr-p36-f2" alt={"原典物理36頁の図2"} caption={"原典物理36頁の図2"} />
+
 <span id="pix6-mr-p37-body" data-translation-unit="pix6-mr-p37-body"></span>
+
+フライトコントローラーと機体の姿勢の差に合わせ、回転方向、角度、および該当する値を設定して保存します。再起動し、Mission Plannerのホーム画面でフライトコントローラーの動作が正しく表示されることを確認します。
 
 ### 5.2 機体へのPIX6の接続
 
 #### 5.2.1 モーターの順番・回転方向の選択
 
+図の凡例：緑はCW（時計回り）、青はCCW（反時計回り）です。
+
 <span id="pix6-mr-p37-f1-unit" data-translation-unit="pix6-mr-p37-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p37-f1.jpeg" width={498} height={359} figureId="pix6-mr-p37-f1" alt={"原典物理37頁の図1"} caption={"原典物理37頁の図1"} />
 
 <span id="pix6-mr-p37-f2-unit" data-translation-unit="pix6-mr-p37-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p37-f2.jpeg" width={649} height={97} figureId="pix6-mr-p37-f2" alt={"原典物理37頁の図2"} caption={"原典物理37頁の図2"} />
+
 <span id="pix6-mr-p37-f3-unit" data-translation-unit="pix6-mr-p37-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p37-f3.jpeg" width={666} height={220} figureId="pix6-mr-p37-f3" alt={"原典物理37頁の図3"} caption={"原典物理37頁の図3"} />
 
 <span id="pix6-mr-p38-body" data-translation-unit="pix6-mr-p38-body"></span>
 
+**モーター番号図の凡例**
+
+- クアッドコプター
+- ヘキサコプター
+- オクトコプター
+
 <span id="pix6-mr-p38-f1-unit" data-translation-unit="pix6-mr-p38-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p38-f1.jpeg" width={527} height={601} figureId="pix6-mr-p38-f1" alt={"原典物理38頁の図1"} caption={"原典物理38頁の図1"} />
 
 <span id="pix6-mr-p38-f2-unit" data-translation-unit="pix6-mr-p38-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p38-f2.jpeg" width={470} height={512} figureId="pix6-mr-p38-f2" alt={"原典物理38頁の図2"} caption={"原典物理38頁の図2"} />
+
 <span id="pix6-mr-p38-f3-unit" data-translation-unit="pix6-mr-p38-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p38-f3.jpeg" width={487} height={575} figureId="pix6-mr-p38-f3" alt={"原典物理38頁の図3"} caption={"原典物理38頁の図3"} />
 
 <span id="pix6-mr-p38-f4-unit" data-translation-unit="pix6-mr-p38-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p38-f4.jpeg" width={504} height={582} figureId="pix6-mr-p38-f4" alt={"原典物理38頁の図4"} caption={"原典物理38頁の図4"} />
+
 <span id="pix6-mr-p38-f5-unit" data-translation-unit="pix6-mr-p38-f5-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p38-f5.jpeg" width={526} height={562} figureId="pix6-mr-p38-f5" alt={"原典物理38頁の図5"} caption={"原典物理38頁の図5"} />
 
 <span id="pix6-mr-p38-f6-unit" data-translation-unit="pix6-mr-p38-f6-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p38-f6.jpeg" width={533} height={600} figureId="pix6-mr-p38-f6" alt={"原典物理38頁の図6"} caption={"原典物理38頁の図6"} />
+
 <span id="pix6-mr-p38-f7-unit" data-translation-unit="pix6-mr-p38-f7-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p38-f7.jpeg" width={515} height={591} figureId="pix6-mr-p38-f7" alt={"原典物理38頁の図7"} caption={"原典物理38頁の図7"} />
 
 <span id="pix6-mr-p39-body" data-translation-unit="pix6-mr-p39-body"></span>
 
+**機体タイプ（図の続き）**
+
+- Y6
+- X8
+- トライコプター
+
+注意：原典では、フライトコントローラーから電圧が出力されないため、この機体形式のサーボに給電するには別途BECモジュールを接続する必要があると記載しています。
+
 <span id="pix6-mr-p39-f1-unit" data-translation-unit="pix6-mr-p39-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p39-f1.jpeg" width={703} height={564} figureId="pix6-mr-p39-f1" alt={"原典物理39頁の図1"} caption={"原典物理39頁の図1"} />
 
 <span id="pix6-mr-p39-f2-unit" data-translation-unit="pix6-mr-p39-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p39-f2.jpeg" width={708} height={567} figureId="pix6-mr-p39-f2" alt={"原典物理39頁の図2"} caption={"原典物理39頁の図2"} />
+
 <span id="pix6-mr-p39-f3-unit" data-translation-unit="pix6-mr-p39-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p39-f3.jpeg" width={489} height={300} figureId="pix6-mr-p39-f3" alt={"原典物理39頁の図3"} caption={"原典物理39頁の図3"} />
 
 <span id="pix6-mr-p39-f4-unit" data-translation-unit="pix6-mr-p39-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p39-f4.jpeg" width={359} height={409} figureId="pix6-mr-p39-f4" alt={"原典物理39頁の図4"} caption={"原典物理39頁の図4"} />
+
 <span id="pix6-mr-p39-f5-unit" data-translation-unit="pix6-mr-p39-f5-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p39-f5.jpeg" width={364} height={477} figureId="pix6-mr-p39-f5" alt={"原典物理39頁の図5"} caption={"原典物理39頁の図5"} />
 
 <span id="pix6-mr-p40-body" data-translation-unit="pix6-mr-p40-body"></span>
 
 #### 5.2.2 時計回り・反時計回りのプロペラの見分け方
 
+プロペラには時計回り（CW）用と反時計回り（CCW）用があります。プロペラの高い側が回転方向を向きます。時計回りに回るものはCW、反時計回りに回るものはCCWです。
+
+図：CCWプロペラ（反時計回り）、CWプロペラ（時計回り）。
+
 #### 5.2.3 付属品の接続
+
+図に示すとおり、各機器をPIX6に接続します。
 
 <span id="pix6-mr-p40-f1-unit" data-translation-unit="pix6-mr-p40-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p40-f1.jpeg" width={1000} height={350} figureId="pix6-mr-p40-f1" alt={"原典物理40頁の図1"} caption={"原典物理40頁の図1"} />
+
 <span id="pix6-mr-p40-f2-unit" data-translation-unit="pix6-mr-p40-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p40-f2.jpeg" width={1000} height={350} figureId="pix6-mr-p40-f2" alt={"原典物理40頁の図2"} caption={"原典物理40頁の図2"} />
+
 <span id="pix6-mr-p40-f3-unit" data-translation-unit="pix6-mr-p40-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p40-f3.jpeg" width={992} height={1195} figureId="pix6-mr-p40-f3" alt={"原典物理40頁の図3"} caption={"原典物理40頁の図3"} />
 
 <span id="pix6-mr-p41-body" data-translation-unit="pix6-mr-p41-body"></span>
 
 #### 5.2.4 バッテリーモニターの設定
+
+Mission PlannerのINITIAL SETUP → Optional Hardware → Battery Monitor画面で主に設定します。モジュールで測定可能な項目、モジュールの種類、フライトコントローラーの種類、バッテリー容量を入力します。
+
+- Monitor：Voltage and Current（電圧と電流）またはBattery Volts（バッテリー電圧）
+- Sensor：0
+- APM ver：フライトコントローラー（例：Pixhawk）
+- Battery Capacity：バッテリー容量（mAh）
+
+Battery Monitor画面の下部で電圧・電流測定を校正し、測ったバッテリー電圧が正しいか確認できます。Sensorの選択肢をOtherに設定し、校正によって種類が不明な電源モジュールを設定することもできます。
+
+**電圧表示の校正**
+
+1. 手持ちの電圧計または電力測定器でLiPoバッテリーの電圧を確認します。
+2. PIX6をPCに接続し、LiPoバッテリーを接続します。
+3. Mission PlannerのINITIAL SETUP → Optional Hardware → Battery Monitor、またはFlight Data画面のHUD／Statusタブで電圧を確認します。
+
+設定をオンにしたらフライトコントローラーを切断し、電源を入れ直します。この画面を開き、測定したバッテリー電圧を入力します。原典表記の「2 battery voltage (calculated)」欄に表示される値が入力値と同じになり、変動しなくなれば正常です。
 
 ### 5.3 LED表示、アーム、トラブルシューティング
 
@@ -418,97 +1004,292 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="pix6-mr-p41-f1-unit" data-translation-unit="pix6-mr-p41-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p41-f1.jpeg" width={1595} height={692} figureId="pix6-mr-p41-f1" alt={"原典物理41頁の図1"} caption={"原典物理41頁の図1"} />
+
 <span id="pix6-mr-p42-body" data-translation-unit="pix6-mr-p42-body"></span>
+
+| 表示 | 原典の説明 |
+|---|---|
+| 青と赤が点滅 | 初期化中 |
+| 黄が2回点滅 | エラー、アーム拒否 |
+| 青が点滅 | Stabilize。アーム可能。RTLまたはPosHoldに失敗（原典表記） |
+| 緑が点滅 | GPS測位済み。アーム・離陸可能。RTL |
+| 緑が連続点灯し長いD音 | アーム済み。離陸準備完了 |
+| 黄が点滅 | 送信機フェイルセーフ作動 |
+| 黄が点滅し音が繰り返す | バッテリーフェイルセーフ作動 |
+| 黄と青が点滅し高・高・低の音 | GPSデータ異常またはGPSフェイルセーフ作動 |
 
 #### 5.3.2 アームとディスアーム
 
+原典ではフライトコントローラーのLEDが青または緑のときはアームでき、黄色の場合もアーム操作を試して異常原因を確認できると説明しています。
+
+**アーム操作**
+
+1. 図のとおり左スティックを操作します（Mode 2）。
+2. 5秒間保持します。
+3. ブザーの長音が鳴り、フライトコントローラーの表示灯が連続点灯すればアーム完了です。
+
+注意：Mode 2以外の送信機では、アーム時にCH3が最下端、CH4が最上端であることを確認します。動作はMission Plannerで確認できます。
+
 <span id="pix6-mr-p42-f1-unit" data-translation-unit="pix6-mr-p42-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p42-f1.jpeg" width={92} height={102} figureId="pix6-mr-p42-f1" alt={"原典物理42頁の図1"} caption={"原典物理42頁の図1"} />
 
 <span id="pix6-mr-p42-f2-unit" data-translation-unit="pix6-mr-p42-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p42-f2.jpeg" width={1599} height={543} figureId="pix6-mr-p42-f2" alt={"原典物理42頁の図2"} caption={"原典物理42頁の図2"} />
+
 <span id="pix6-mr-p43-body" data-translation-unit="pix6-mr-p43-body"></span>
+
+上の図ではCH3は最下端、CH4は最上端です。
+
+2. アーム操作時にブザーが鳴る場合は、アームに失敗しています。フライトコントローラーをMission Plannerへ接続し、ディスアーム時の通知を確認して、後述の項目に従い異常を解消してください。
+
+**ディスアーム操作**
+
+図に示された左スティック操作（原典本文ではarm actionと記載）を5秒間保持します（Mode 2）。フライトコントローラーのLEDが点滅し、プロペラの回転が止まればディスアーム完了です。
+
+注意：
+
+1. Mode 2以外の送信機では、ディスアームの際にCH3とCH4が最下端にあることを確認します。
+2. 原典でGPS支援モードの例とされているAlt-Hold、PosHold、Loiterでは、ディスアームの操作前にプロペラが止まるのを待ちます。さもないと機体が転倒するおそれがあります。
 
 #### 5.3.3 アーム時に回転させない設定
 
+バッテリーを接続してアームすると、スロットルをゼロにしてもモーターが回り始めます。PIX6が作動状態であることを知らせ、安全に注意するための機能です。原典は安全上重要と説明する一方、使用しない場合は図のとおりSpin when Armedを0.100から0.000に変更できるとしています。
+
 #### 5.3.4 アームできないときのトラブルシューティング
+
+**アーム前の安全確認**
+
+1. 送信機の校正
+2. 加速度センサーの校正
+3. コンパスの正常性
+4. コンパスのオフセット
+5. コンパスの校正
+6. コンパスの磁界強度（原典：Field length）
 
 <span id="pix6-mr-p43-f1-unit" data-translation-unit="pix6-mr-p43-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p43-f1.jpeg" width={91} height={115} figureId="pix6-mr-p43-f1" alt={"原典物理43頁の図1"} caption={"原典物理43頁の図1"} />
+
 <span id="pix6-mr-p43-f2-unit" data-translation-unit="pix6-mr-p43-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p43-f2.jpeg" width={1596} height={461} figureId="pix6-mr-p43-f2" alt={"原典物理43頁の図2"} caption={"原典物理43頁の図2"} />
 
 <span id="pix6-mr-p44-body" data-translation-unit="pix6-mr-p44-body"></span>
 
+7. 気圧センサーが正常であること
+8. ジオフェンスとGPSロック
+9. 基板電圧
+
+アーム前の安全チェックについて詳しくは、https://ardupilot.org/copter/docs/common-prearm-safety-checks.html を参照してください。
+
+アームできない場合はフライトコントローラーのLEDが黄色に点滅し、原典にはアーム操作を行うとブザーが鳴ると記載されています。フライトコントローラーをMission Plannerに接続して異常メッセージを確認します。接続後は図の画面を確認してください。
+
+赤字で「PreArm」から始まるメッセージが表示される場合、その時点での異常原因を示します。以下のメッセージの対訳を参照して原因を調べます。赤字の表示がない場合は原典では、アーム操作を行って表示を確認するか、メッセージ欄の最上行を確認するよう記載されています。原因を解消した後にフライトコントローラーの電源を入れ直します。正常に起動すると状態表示灯が青色に点滅し、アーム可能であることを示すと原典は説明しています。
+
 ### 異常メッセージの例
 
+- **safe switch**：セーフティスイッチが閉じていません。全パラメーター一覧でBRD_SAFETYENABLEを確認し、1の場合は0に変更すると原典に記載されています。
+- **safe switch**：セーフティスイッチが閉じていません。全パラメーター一覧でBRD_SAFETYENABLEを確認し、1の場合は0に変更すると原典に記載されています。
+- **RC not calibrated**：送受信機のキャリブレーションが実施されていません。RC3_MINとRC3_MAXは初期値（1100と1900）から変更されている必要があります。CH1〜CH4のMINは1300以下、MAXは1700以上である必要があります。
+
 <span id="pix6-mr-p44-f1-unit" data-translation-unit="pix6-mr-p44-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p44-f1.jpeg" width={1597} height={855} figureId="pix6-mr-p44-f1" alt={"PIX6原典物理44頁の図1"} caption={"PIX6原典物理44頁の図1"} />
 
 <span id="pix6-mr-p45-body" data-translation-unit="pix6-mr-p45-body"></span>
 
 ### 気圧センサー関連の異常
 
+- **Baro not healthy**：気圧センサーが異常を報告しています。通常はハードウェア故障の兆候です。
+- **Alt disparity**：気圧センサーによる高度と、慣性航法（気圧センサーと加速度センサー）による推定高度が2 mを超えて異なります。通常は一時的なメッセージで、フライトコントローラーの接続直後や、急な落下など強い衝撃を受けた場合に表示されます。消えない場合は、加速度センサーのキャリブレーションが必要か、気圧センサーにハードウェア異常がある可能性があります。
+
 ### コンパス関連の異常
+
+- **Compass not healthy**：コンパスが異常を報告しています。ハードウェア故障の兆候です。
+- **Compass not calibrated**：コンパスのキャリブレーションが実施されていません。COMPASS_OFS_X、Y、Zがゼロ、または前回のキャリブレーション以降に接続したコンパスの個数や種類が変わっています。
+- **Compass offsets too high**：メインコンパスのオフセットの大きさ（√(x²+y²+z²)）が500を超えています。金属がコンパスに近すぎる場合に生じることがあります。内蔵コンパスだけを使う場合（非推奨）は、基板内の金属が原因でオフセットが大きく、実際には問題でない場合もあり、その場合はコンパスチェックを無効にする選択肢があると原典に記載されています。
+- **Check mag field**：検出した磁界が想定値より35%高い、または低い状態です。想定値は530で、原典は874超または185未満と記載しています。磁界の強さは地域によって異なりますが、これほど広い範囲を外れた場合は適切なオフセットが得られなかった可能性が高く、コンパスのキャリブレーションをやり直す必要があります。
+- **Compasses inconsistent**：内蔵と外付けのコンパスの方位が45°を超えて異なります。通常は外付けコンパスの向き（COMPASS_ORIENT）が誤って設定されているためです。
 
 ### GPS関連の異常
 
+- **GPS Glitch**：GPSに一時的な異常があり、LoiterやPosHoldなどGPSを用いるフライトモード、または円形ジオフェンス（あるいは両方）が有効です。
+- **Need 3D Fix**：GPSが3D測位を完了していません。GPSが必要なフライトモード、または円形ジオフェンス（あるいは両方）が有効です。
+- **Bad Velocity**：慣性航法で推定した機体速度が50 cm/sを超えています。機体の移動・落下、加速度センサーのキャリブレーション異常、GPS更新が想定の5 Hz未満であることなどが原因になります。
+- **High GPS HDOP**：位置精度の指標HDOPが2.0を超え、GPSが必要なモード、または円形ジオフェンス（あるいは両方）が有効です。数分待つ、空がよく見える場所に移動する、FPV機器などの干渉源をGPSから遠ざけることで解消する場合があります。原典には、GPS_HDOP_GOODを2.2または2.5へ引き上げて判定を緩和する方法も記載されています。最終手段としてジオフェンスを無効にし、StabilizeやAltHoldなどGPSを必要としないモードで離陸し、アーム後にLoiterへ切り替える例も記載されていますが、原典では推奨されていません。
+
+**注意**：GPSのHDOPはMission Plannerの「Quick」タブで確認できます。
+
 ### INSのチェック（加速度センサー・ジャイロセンサー）
+
+- **INS not calibrated**：加速度センサーのオフセットの一部またはすべてがゼロです。加速度センサーのキャリブレーションが必要です。
 
 <span id="pix6-mr-p46-body" data-translation-unit="pix6-mr-p46-body"></span>
 
 ### INSのチェック（続き）
+- **Accels not healthy**：加速度センサーの一つが異常を報告しており、ハードウェア異常の可能性があります。ファームウェア更新直後、基板を再起動する前にも起こります。
+- **Accels inconsistent**：加速度センサー間で少なくとも1 m/s²の差があります。再キャリブレーションが必要か、ハードウェアに異常があります。
+- **Gyros not healthy**：ジャイロセンサーの一つが異常を報告しており、ハードウェア異常の可能性が高い状態です。ファームウェア更新直後、基板を再起動する前にも起こります。
+- **Gyro cal failed**：ジャイロのキャリブレーションでオフセットを取得できませんでした。最も多い原因はキャリブレーション中（赤と青のLEDが点滅中）に機体を動かしたことです。機体を揺らさずにバッテリーを接続し直すと解消する場合があります。センサーのハードウェア異常（スパイクなど）でも起こります。
+- **Gyros inconsistent**：二つのジャイロが報告する回転速度に20°/秒を超える差があります。ハードウェア故障または不適切なジャイロキャリブレーションが考えられます。
 
 ### 基板電圧のチェック
+**Check Board Voltage**：基板内部の電圧が4.3 V未満、または5.8 Vを超えています。作業台などでUSB給電している場合は、パソコンが十分な電流を供給していない可能性があります。USBケーブルを交換して確認してください。バッテリー給電時は重大な問題です。飛行前に電源モジュール、バッテリーなどの電源系を十分に点検してください。
 
 ### パラメーターのチェック
+- **Ch7&amp;Ch8 Opt cannot be same**：補助機能スイッチが同じ機能に割り当てられています。混乱を招くため、この設定はできません。
+- **Check FS_THR_VALUE**：無線フェイルセーフのPWM値がスロットルCH3の最小値に近すぎます。
+- **Check ANGLE_MAX**：最大傾斜角のANGLE_MAXが10°（1000）未満、または80°（8000）を超えています。
 
 ### 5.4 ESCのキャリブレーション
+機体が正しく接続され、キャリブレーションを終えてアームできることを確認した後、機体のプロペラを取り外すと原典に記載されています。
+1. 送信機のスロットルを最上位置にします。機体の電源を入れ、LEDが複数の色で点滅したら電源を切ります。
+2. 電源を入れ直します。ビープ音が鳴るまで送信機を操作しません。
+3. スロットルを最下位置にします。ビープ音の後で少し上げ、モーターが回転すれば完了です。回転しない場合は手順をやり直します。
 
 ### 5.5 水平キャリブレーション
+図のように機体を水平に置いてもMission Plannerで水平に表示されない場合は、次の設定で対処できます。
 
 <span id="pix6-mr-p47-body" data-translation-unit="pix6-mr-p47-body"></span>
 
+「Initial Setup」→「Mandatory Hardware」で左側の「Accel Calibration」を選び、「Calibrate Level」をクリックしてキャリブレーションを開始します。
+
 ### 5.6 GeoFence
+機体が設定範囲の外へ飛び出すのを防ぐ保護機能です。有効化する際にGPSが測位済みかを確認し、測位できていない場合は有効化できません。
+1. 「Config/Tuning」→「GeoFence」を開きます。
+2. 「Enable」をクリックします。
+
+次のパラメーターを「Full Parameter List」で検索して設定します。
+
+**FENCE_TYPE（ジオフェンスの種類）**
+- **Altitude**：高度制限です。設定高度を超えると保護動作を行います。
 
 <span id="pix6-mr-p47-f1-unit" data-translation-unit="pix6-mr-p47-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p47-f1.jpeg" width={1596} height={440} figureId="pix6-mr-p47-f1" alt={"PIX6原典物理47頁の図1"} caption={"PIX6原典物理47頁の図1"} />
+
 <span id="pix6-mr-p47-f2-unit" data-translation-unit="pix6-mr-p47-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p47-f2.jpeg" width={1596} height={350} figureId="pix6-mr-p47-f2" alt={"PIX6原典物理47頁の図2"} caption={"PIX6原典物理47頁の図2"} />
 
 <span id="pix6-mr-p47-f3-unit" data-translation-unit="pix6-mr-p47-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p47-f3.jpeg" width={1598} height={525} figureId="pix6-mr-p47-f3" alt={"PIX6原典物理47頁の図3"} caption={"PIX6原典物理47頁の図3"} />
+
 <span id="pix6-mr-p48-body" data-translation-unit="pix6-mr-p48-body"></span>
+
+- **Circle**：円形の保護範囲です。離陸地点を中心とし、設定した半径の円を超えると保護動作を行います。
+- **Altitude and Circle**：円柱状の保護範囲です。離陸地点を円の中心として半径と高度を設定し、範囲を超えると保護動作を行います。
+- **Polygon**：多角形の保護範囲です。フライトプランの地図に最大84点で描いた範囲を超えると保護動作を行います。
+- **Altitude and Polygon**：多角形の保護に高度制限を加えます。
+- **Circle and Polygon**：多角形の保護に円形の保護を加えます。図の緑色の範囲を超えると保護動作を行います。
+
+**FENCE_ACTION**
+- **All**：上記3種類の保護が関係すると原典に記載されています。
+- **Report Only**：制限範囲を超えるとMission Plannerにメッセージを表示するだけで、ほかの動作は行いません。
+- **RTL or Land**：帰還または着陸します。
 
 <span id="pix6-mr-p48-f1-unit" data-translation-unit="pix6-mr-p48-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p48-f1.jpeg" width={1200} height={699} figureId="pix6-mr-p48-f1" alt={"PIX6原典物理48頁の図1"} caption={"PIX6原典物理48頁の図1"} />
+
 <span id="pix6-mr-p48-f2-unit" data-translation-unit="pix6-mr-p48-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p48-f2.jpeg" width={441} height={295} figureId="pix6-mr-p48-f2" alt={"PIX6原典物理48頁の図2"} caption={"PIX6原典物理48頁の図2"} />
 
 <span id="pix6-mr-p49-body" data-translation-unit="pix6-mr-p49-body"></span>
 
+- **FENCE_ALT_MAX**：飛行の最高高度を制限します（10〜1000 m）。
+- **FENCE_RADIUS**：飛行の最大半径を制限します（30〜10000 m）。
+- **FENCE_ALT_MIN**：飛行の最低高度を制限します（−100〜100 m）。
+
 ### 5.7 内蔵OSD
+OSDはOn Screen Displayの略です。表示端末に文字、図形、画像を表示します。機体状態を送信映像に表示でき、各モジュールのデータをまとめ、監視データをFPVゴーグルや画面の受信映像に重ねます。PIX6にはOSDチップが内蔵されているため、外部OSDモジュールは不要です。映像伝送装置とカメラの対応する信号線をPIX6のOSD端子に接続して使用します。
 
 #### 5.7.1 設定の概要
+- **OSD_W_RESTVOLT**：RESTVOLTが点滅する警告値。0〜100。
+- **OSD_CELL_COUNT**：平均セル電圧表示用のセル数。−1で無効、0で接続時に十分に充電されたLiPo／Li-ionのセル数を自動検出、それ以外はセル数を手動設定します。
+- **OSD_CHAN**：OSD画面切り替えに使う送信機のチャンネル。値は0または5〜16。
+- **OSD_SW_METHOD**：画面の切り替え方式。0はチャンネル値が変わると次の画面、1は画面ごとのPWM範囲で選択、2はLowからHighに変わったときとHighを維持している間の毎秒に次の画面へ切り替えます。
+- **OSD_OPTIONS**：Decimal pack、Inverted Wind、Inverted AH Rollなどの表示オプション。
+- **OSD_FONT**：使用フォント。0から使用可能なフォント数までの整数です。
+- **OSD_V_OFFSET／OSD_H_OFFSET**：画像内のOSDの垂直／水平位置のオフセット。
+- **OSD_W_RSSI**：RSSI表示が点滅する値。0〜99。
+- **OSD_W_NSAT**：NSAT表示が点滅する値。0〜30。
+- **OSD_W_BATVOLT**：BAT_VOLT表示が点滅する値。0〜100 V。
+- **OSD_UNITS**：表示単位。0はメートル法（m、km、m/s、km/h）、1はヤード・ポンド法（ft、mile、ft/s、mph）、2はArduPilot標準（m、km、m/s）、3は航空用（ft、海里、ft/min、kt）。
+- **OSD_MSG_TIME**：メッセージを表示する秒数。
+- **OSD_ARM_SCR／OSD_DSARM_SCR／OSD_FS_SCR**：アーム／ディスアーム／フェイルセーフ時に表示する画面。それぞれ0で無効。
+- **OSD_BTN_DELAY**：スティックによるパラメーター操作の入力チャタリング抑制時間（ms）。
+- **OSD_W_TERR**：TER_HGTが点滅する地形警告のしきい値。−1で無効。
 
 <span id="pix6-mr-p50-body" data-translation-unit="pix6-mr-p50-body"></span>
 
+- **OSD_W_AVGCELLV**：AVGCELLV表示が点滅する警告値。
+- **OSD_TYPE**：1はOSDチップがMAX7456であることを示します。
+
 #### 5.7.2 表示画面の概要
+「Screen」では、実際に表示される画面の配置と表示項目を設定できます。
+1. 画面上のレイアウト領域です。項目をドラッグ＆ドロップして配置を変えられます。
+2. 画面に出す項目を選ぶ領域です。必要なものにチェックを付けます。
+3. 現在の画面設定をコピーしたり、別画面の配置をこの画面に貼り付けたりできます。
+4. 現在の設定をすべて書き込みます。
 
 <span id="pix6-mr-p50-f1-unit" data-translation-unit="pix6-mr-p50-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p50-f1.jpeg" width={1596} height={798} figureId="pix6-mr-p50-f1" alt={"PIX6原典物理50頁の図1"} caption={"PIX6原典物理50頁の図1"} />
+
 <span id="pix6-mr-p50-f2-unit" data-translation-unit="pix6-mr-p50-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p50-f2.jpeg" width={1583} height={834} figureId="pix6-mr-p50-f2" alt={"PIX6原典物理50頁の図2"} caption={"PIX6原典物理50頁の図2"} />
 
 <span id="pix6-mr-p51-body" data-translation-unit="pix6-mr-p51-body"></span>
 
 ## 6. AutoTune
+AutoTuneは、大きなオーバーシュートを抑え、応答を最大化するよう、Stabilize P、Rate PとD、および最大角加速度の自動調整を試みます。ロール軸とピッチ軸を小刻みに動かす必要があるため、使用を試みる前に、機体がAltHoldモードで基本的に飛行できることが必要です。AutoTune中の位置保持はCopter 3.5以降で利用できます。
 
 ### 飛行前の設定
+1. フライトモードスイッチの一つの位置にAltHoldを割り当てます。
+2. 補助機能スイッチにAutoTuneを割り当て、スイッチで自動調整をオン／オフできるようにします。
+3. カメラジンバルなど、飛行中にぐらつく可能性のある部品を取り外します。
+4. AUTOTUNE_AXESで、調整対象の軸（ロール、ピッチ、ヨー）の組み合わせを選びます。
+5. AUTOTUNE_AGGRで調整の強さを設定します（0.1＝強、0.075＝中、0.050＝弱）。通常は初期値の0.1から始めます。
+6. プロペラ直径が13インチまたは33 cm以上の大型機では、ロールとピッチのレートフィルターを10 Hzにします。Copter 3.3のパラメーター名はRATE_RLL_FILT_HZとRATE_PIT_FILT_HZ、Copter 3.4はATC_RAT_RLL_FILTとATC_RAT_PIT_FILTです。
+7. バッテリー電圧によるPIDゲインのスケーリングを有効にすることを推奨します。
 
 ### AutoTuneの開始
+1. 風の穏やかな日に、広い開けた場所で行います。
+2. CH7またはCH8のスイッチがLOWであることを確認します。
+3. 離陸し、適切な高度でAltHoldモードにします。
+4. 機体が風向に対して90°の方向に小刻みに動くよう機首を向けます。例えば先にロールを調整する場合は、機首を風上に向けます。
+5. CH7／CH8のスイッチをHIGHにして自動調整を開始します。
 
 <span id="pix6-mr-p51-f1-unit" data-translation-unit="pix6-mr-p51-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p51-f1.jpeg" width={1594} height={815} figureId="pix6-mr-p51-f1" alt={"PIX6原典物理51頁の図1"} caption={"PIX6原典物理51頁の図1"} />
+
 <span id="pix6-mr-p52-body" data-translation-unit="pix6-mr-p52-body"></span>
 
-## 7. パラメーター設定
+（1）機体が数分間左右に約20°ずつ小刻みに動いた後、前後にも同様の動きを繰り返します。
+（2）流された場合は、ロールとピッチのスティックで任意の時点に機体の位置を調整できます。位置調整中と試行の間は元のPIDゲインを使います。スティックを離すと、自動調整を中断した位置から再開します。
+（3）CH7／CH8のスイッチをいつでもLOWにでき、自動調整を中止して元のPIDに戻せます。
+（4）送信機にトリムが設定されていないことを確認します。設定されていると、スティックが中央にあることを自動調整側が検出できない場合があります。
 
+6. 調整後、機体は元のPIDゲインに戻ります。
+7. CH7／CH8をLOWにしてからHIGHに戻し、調整後のPIDゲインを試します。
+8. 元のPIDゲインで飛ばすには、CH7／CH8をLOWにします。
+9. 自動調整後のPIDゲインで問題なければCH7／CH8をHIGHのまま着陸し、ディスアームしてPIDを保存します。
+
+新しいPIDを使わない場合は、CH7／CH8をLOWにして元のPIDへ戻します。この場合、ディスアームしても調整後のゲインは保存されません。
+
+AutoTune後、Loiter、RTL、Autoなどの自動制御が多いモードでは問題がなく、Stabilize、AltHold、PosHoldで機体の反応が過敏な場合は、RC_FEELを0.25に下げると操縦入力が滑らかになります。別の方法としてAUTOTUNE_AGGRを下げ、もう一度試します。範囲は0.05〜0.10です。AutoTune後の反応が鈍い場合は、AUTOTUNE_AGGRを最大0.10まで上げて再度試してください。
+
+## 7. パラメーター設定
 ### 7.1 パラメーター画面の概要
+PIX6のパラメーターはMission Plannerで設定できます。
 
 <span id="pix6-mr-p52-body-safety" data-translation-unit="pix6-mr-p52-body-safety"></span>
 
@@ -518,23 +1299,45 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="pix6-mr-p52-f1-unit" data-translation-unit="pix6-mr-p52-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p52-f1.jpeg" width={1597} height={800} figureId="pix6-mr-p52-f1" alt={"PIX6原典物理52頁の図1"} caption={"PIX6原典物理52頁の図1"} />
 
 <span id="pix6-mr-p53-body" data-translation-unit="pix6-mr-p53-body"></span>
 
 ### 左側の項目
+- **GeoFence**：5.6節「GeoFence」を参照してください。
+- **Basic Tuning**：ロール／ピッチの感度を設定します。
+- **Extended Tuning**：PID、CH7とCH8の機能を調整します。
+- **Standard Params**：ログ、追加機能、チャンネル機能などの基本設定です。
+- **Advanced Params**：PIDなどの詳細設定です。
+- **Onboard OSD**：5.7節「内蔵OSD」を参照してください。
+- **MAVFtp**：ファームウェア4.1以降では統合FTP（File Transfer Protocol）で、SDカード（装着時）と内部フラッシュのファイルシステムにアクセスできます。ログの取得には推奨されません。より速い方法は第8章を参照してください。
+- **User Params**：送信機の補助チャンネルの機能を素早く設定します。
+- **All parameter trees**：関連パラメーターをまとめて表示します。項目を展開するとその機能に関連するパラメーターが表示されます。
+- **Planner**：Mission Plannerの関連設定です。
 
 ### 右側の項目
+- **Load from file**：設定済みのパラメーターファイルを読み込みます。
+- **Save to file**：パラメーターファイルをPCに保存します。
+- **Write Params**：変更したパラメーターをPIX6へ書き込みます。
+- **Refresh Params**：Mission Plannerに変更後の最新パラメーターを表示します。
+- **Compare Params**：現在と以前のパラメーターを比較します。
+- **Load Presaved**：Radiolinkが210〜250フレームのレーシングドローン向けに更新したパラメーターファイルをPIX6に読み込みます。
+- **Reset to default**：すべてのパラメーターを既定値に戻します。リセット後は、再度キャリブレーションを行い、すべてのパラメーターを再設定してください。
+- **Search**：設定したいパラメーター名を入力して検索します。キーボードのショートカットによる検索と同様です。
 
 ### 7.2 パラメーターの調整
+フライトコントローラーのすべての設定は変更または調整できます。「Full Parameter List」で変更するパラメーターを検索し、変更後は右側の「Write Params」をクリックしてください。
 
 <span id="pix6-mr-p53-f1-unit" data-translation-unit="pix6-mr-p53-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p53-f1.jpeg" width={1599} height={623} figureId="pix6-mr-p53-f1" alt={"PIX6原典物理53頁の図1"} caption={"PIX6原典物理53頁の図1"} />
 
 <span id="pix6-mr-p54-body" data-translation-unit="pix6-mr-p54-body"></span>
 
 ### 7.3 パラメーターの手動調整
+フライトコントローラーの初期パラメーターが機体に適さず、手動調整が必要な場合があります。原典で案内されている「PID Paramater Adjustment Setup Tutorial」（PIDパラメーター調整のチュートリアル）を参照して微調整できます。良い飛行をお楽しみください。
+
+
 
 <span id="pix6-mr-p54-body-initial-scope" data-translation-unit="pix6-mr-p54-body-initial-scope"></span>
 
@@ -543,11 +1346,11 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="pix6-mr-p54-f1-unit" data-translation-unit="pix6-mr-p54-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p54-f1.jpeg" width={1597} height={857} figureId="pix6-mr-p54-f1" alt={"PIX6原典物理54頁の図1"} caption={"PIX6原典物理54頁の図1"} />
 
 <span id="pix6-mr-p54-f2-unit" data-translation-unit="pix6-mr-p54-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6/web-ja-v1/pix6-mr-p54-f2.jpeg" width={783} height={441} figureId="pix6-mr-p54-f2" alt={"PIX6原典物理54頁の図2"} caption={"PIX6原典物理54頁の図2"} />
 
 <span id="pix6-mr-p55-body" data-translation-unit="pix6-mr-p55-body"></span>
 
