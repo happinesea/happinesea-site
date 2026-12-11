@@ -16,10 +16,16 @@ test('RC8P unresolved receiver, fail-safe and update operations remain withheld'
     assert.match(section(receiver, id), /:::caution\[原典確認待ち\]/);
     assert.doesNotMatch(section(receiver, id), /<Manual(?:Figure|Video)/);
   }
-  for (const id of ['2.5', '2.7', '2.8', '2.11', '2.15']) {
+  for (const id of ['2.5', '2.7', '2.11', '2.15']) {
     assert.match(section(settings, id), /:::caution\[原典確認待ち\]/);
     assert.doesNotMatch(section(settings, id), /<ManualFigure/);
   }
+  assert.match(section(settings, '2.8'), /Sub IDは16組/);
+  assert.match(section(settings, '2.8'), /RC8P-P018-I01/);
+  assert.doesNotMatch(
+    section(settings, '2.8'),
+    /原典確認待ち|受信機の版・製造日/,
+  );
   assert.doesNotMatch(settings, /CH8の左右を120|スロットル出力を停止|4096/);
   assert.match(section(settings, '2.11'), /制御不能に前進または後退/);
   assert.match(receiver, /入力電圧は5 Vを超えない/);
