@@ -9,5 +9,21 @@
   "original_figure_id": "RC8P-P018-I01",
   "image_sha256": "f31c030d8c184dcd50b9728ee61f479a2f7f65834894a8a60fb755f807f072f9",
   "web_asset_sha256": "37c38d2d1659bdda51cd6f3239042f3d403ebccb6b8659b6b6c08511a36b01f8",
-  "web_asset": "/assets/radiolink/rc8p/full-manual/image-052.webp"
+  "web_asset": "/assets/radiolink/rc8p/full-manual/image-052.webp",
+  "site_mdx_sha256": "4d0b8d7fc885227d30d5f0019080194e031c044665786eaabaa95d1c38654dbe",
+  "validation": {
+    "production_validate": "PASS",
+    "unit_tests": 219,
+    "generated_artifact_tests": 43,
+    "browser_profiles": ["Desktop Chrome", "Pixel 7"],
+    "browser_checks": [
+      "HTTP_200",
+      "RESTORED_TEXT",
+      "EXISTING_ANCHOR",
+      "SOURCE_IMAGE_DECODE",
+      "NOINDEX",
+      "NO_VIEWPORT_OVERFLOW"
+    ],
+    "publication_status": "manufacturer_review"
+  }
 }
