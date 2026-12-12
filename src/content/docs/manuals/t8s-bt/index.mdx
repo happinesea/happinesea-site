@@ -33,11 +33,11 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="t8s-p1-f2-unit" data-translation-unit="t8s-p1-f2-unit"></span>
 
-<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p1-f2.png" width={600} height={180} figureId="t8s-p1-f2" alt={"RadioLinkのロゴ"} caption={"RadioLinkのロゴ"} />
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p1-f2.jpeg" width={600} height={180} figureId="t8s-p1-f2" alt={"RadioLinkのロゴ"} caption={"RadioLinkのロゴ"} />
 
 <span id="t8s-p1-f3-unit" data-translation-unit="t8s-p1-f3-unit"></span>
 
-<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p1-f3.png" width={1065} height={677} figureId="t8s-p1-f3" alt={"T8S（BT）送信機の正面写真"} caption={"T8S（BT）送信機の正面写真"} />
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p1-f3.jpeg" width={1065} height={677} figureId="t8s-p1-f3" alt={"T8S（BT）送信機の正面写真"} caption={"T8S（BT）送信機の正面写真"} />
 
 <span id="t8s-p1-f1-unit" data-translation-unit="t8s-p1-f1-unit"></span>
 
@@ -107,9 +107,7 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="t8s-p4-body-damp-weather" data-translation-unit="t8s-p4-body-damp-weather"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+原典は競技などで湿気の多い環境での使用が避けられない場合、送信機と受信機を防水布で覆うよう記載しています。
 
 <span id="t8s-p4-body-weather-and-power-safety" data-translation-unit="t8s-p4-body-weather-and-power-safety"></span>
 
@@ -126,9 +124,10 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="t8s-p4-body-battery-compatibility" data-translation-unit="t8s-p4-body-battery-compatibility"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+9. T8Sは動作電圧3.7～4.2 Vのリチウムバッテリーを内蔵しています。自身で交換する場合は、この範囲外のバッテリーを使用しないでください。
+10. 原典記載の対応受信機はR8EF、R8F、R8FM、R8XM、R8SM、R8FG、R7FG、R6FG、R6F、R4FGM、R4Fです。他社の受信機は使用できません。
+11. スロットルを操作する手の変更と、スティックをセンター復帰式に変更する方法については https://www.youtube.com/watch?v=b-97TUi3_Rw を参照してください。
+12. 本製品の注意事項と使用手順を守ってください。誤使用による損害は利用者の負担となります。
 
 <span id="t8s-p5-body" data-translation-unit="t8s-p5-body"></span>
 
@@ -136,29 +135,90 @@ import { withBase } from '../../../../lib/urls';
 
 #### 1.2.1 仕様
 
+| T8S送信機 | 原典記載値 |
+|---|---|
+| 寸法 | 162.5 × 95.5 × 57 mm（6.4 × 3.76 × 2.24インチ） |
+| 重量（R8EF込み） | 142 g（5.0 oz） |
+| チャンネル数 | 8 |
+| 操縦距離 | 空中2,000 m、地上500 m（環境により異なる） |
+| 動作電流 | 150（±5）mA未満 |
+| 動作電圧 | 3.7～4.2 V |
+| 周波数 | 2.4 GHz ISM帯（2,400～2,483.5 MHz） |
+| 変調方式 | GFSK |
+| チャンネル帯域幅 | 400 kHz |
+| チャンネル間隔 | 1,200 kHz |
+| スペクトラム拡散 | FHSS、67チャンネルの疑似ランダム周波数ホッピング |
+| 隣接チャンネル除去 | 36 dBM超（原典表記） |
+| 送信出力 | 100 mW未満（20 dBM、原典表記） |
+| 受信感度 | −104 dBM（原典表記） |
+| 通信速度 | 38 kbps |
+| PWM出力範囲 | 1.0～2.0 ms |
+| 分解能 | 4,096段階、1段階0.5 µs |
+| 周期 | 1フレームあたり15 ms |
+| 対応受信機 | R8EF（標準）、R8SM、R8FM、R8XM、R8F、R8FG、R7FG、R6FG、R6F、R4FGM、R4F |
+
+| R8EF受信機 | 原典記載値 |
+|---|---|
+| 寸法 | 41.5 × 21.5 × 11.5 mm（1.63 × 0.85 × 0.45インチ） |
+| 重量 | 7 g |
+| アンテナ長 | 210 mm（8.26インチ） |
+| チャンネル数 | 8 |
+| 操縦距離 | 空中2,000 m、地上500 m（環境により異なる） |
+| 動作電流 | 5 V時38～45 mA |
+| 動作電圧 | DC 3～15 V |
+| 出力信号 | PWM（赤色LED）、PWM／SBUS／PPM（青色／紫色LED） |
+| 分解能 | 4,096段階、1段階0.25 µs |
+| 対応送信機 | T8FB、T8S、RC8X、RC6GS V3、RC4GS V3、RC6GS V2、RC4GS V2、RC6GS、RC4GS |
+
 <span id="t8s-p6-body" data-translation-unit="t8s-p6-body"></span>
 
 #### 1.2.2 同梱品
 
+T8S送信機、R8EF受信機、更新・充電用USBケーブル、スロットル復帰用部品、取扱説明書、梱包箱が各1点です。
+
 #### 1.2.3 送信機の各部
+
+原図はMode 2のT8Sです。電源ボタンを長押しして電源を入／切します。スロットル、ラダー、エルロン、エレベーターの各操作に対応し、既定ではCH1からCH4で順に機体のロール、ピッチ、スロットル、ヨーを制御します。
 
 <span id="t8s-p6-f1-unit" data-translation-unit="t8s-p6-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p6-f1.jpeg" width={441} height={256} figureId="t8s-p6-f1" alt={"T8S（BT）原典物理6頁の図1"} caption={"T8S（BT）原典物理6頁の図1"} />
+
 <span id="t8s-p6-f2-unit" data-translation-unit="t8s-p6-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p6-f2.jpeg" width={178} height={233} figureId="t8s-p6-f2" alt={"T8S（BT）原典物理6頁の図2"} caption={"T8S（BT）原典物理6頁の図2"} />
 
 <span id="t8s-p6-f3-unit" data-translation-unit="t8s-p6-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p6-f3.jpeg" width={700} height={625} figureId="t8s-p6-f3" alt={"T8S（BT）原典物理6頁の図3"} caption={"T8S（BT）原典物理6頁の図3"} />
+
 <span id="t8s-p6-f4-unit" data-translation-unit="t8s-p6-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p6-f4.jpeg" width={236} height={217} figureId="t8s-p6-f4" alt={"T8S（BT）原典物理6頁の図4"} caption={"T8S（BT）原典物理6頁の図4"} />
 
 <span id="t8s-p6-f5-unit" data-translation-unit="t8s-p6-f5-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p6-f5.jpeg" width={289} height={175} figureId="t8s-p6-f5" alt={"T8S（BT）原典物理6頁の図5"} caption={"T8S（BT）原典物理6頁の図5"} />
+
 <span id="t8s-p6-f6-unit" data-translation-unit="t8s-p6-f6-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p6-f6.jpeg" width={308} height={129} figureId="t8s-p6-f6" alt={"T8S（BT）原典物理6頁の図6"} caption={"T8S（BT）原典物理6頁の図6"} />
 
 <span id="t8s-p6-f7-unit" data-translation-unit="t8s-p6-f7-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p6-f7.jpeg" width={206} height={199} figureId="t8s-p6-f7" alt={"T8S（BT）原典物理6頁の図7"} caption={"T8S（BT）原典物理6頁の図7"} />
+
 <span id="t8s-p7-body" data-translation-unit="t8s-p7-body"></span>
 
+T8Sには左右一組のトリムボタンが4組あり、ロール、ピッチ、スロットル、ヨーをそれぞれ微調整します。飛行中の調整にも使用します。
+
+- 3位置スイッチ：CH7（SWA）、CH5（SWB）。設定アプリで補助チャンネルに割り当て、接続機器を操作できます。T8Sが付属するRadioLinkのRTF固定翼機やレース用ドローンでは、既定で飛行モードの切り替えに使用します。
+- つまみ（CH8、VRA）：アプリで設定できます。主にパン／チルト／ズーム調整に使用します。
+- 押しボタン（CH6、VRB）：アプリで設定できます。主にカメラのシャッター制御に使用します。
+
 #### 1.2.4 送信機のバッテリー
+
+T8Sは1S LiPoを内蔵しています。電圧が低下すると緑色ランプが点滅し、「DD」と警報音が鳴ります。
 
 <span id="t8s-p7-body-overdischarge-warning" data-translation-unit="t8s-p7-body-overdischarge-warning"></span>
 
@@ -168,29 +228,60 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="t8s-p7-body-continued" data-translation-unit="t8s-p7-body-continued"></span>
 
+付属USBケーブルでT8Sとパソコンを接続します。1番目のLEDが赤から青に変わると満充電です。
+
 ### 1.3 R8EF受信機
 
 #### 1.3.1 受信機モードと出力信号の切り替え
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+標準のR8EFは8チャンネルの受信機で、PWMとSBUS／PPMの出力に対応します。PWMモードでは表示灯が赤く点灯し、8チャンネルすべてがPWMを出力します。
 
 <span id="t8s-p7-f1-unit" data-translation-unit="t8s-p7-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p7-f1.jpeg" width={700} height={419} figureId="t8s-p7-f1" alt={"T8S（BT）原典物理7頁の図1"} caption={"T8S（BT）原典物理7頁の図1"} />
+
 <span id="t8s-p8-body" data-translation-unit="t8s-p8-body"></span>
+
+**SBUS／PPMモード**　受信機の表示灯は青色（紫色）です。出力は合計8チャンネルで、CH1はSBUS、CH2はPPM、CH3～CH8はPWMを出力します。原図はフライトコントローラーを装備した固定翼機の例です。
 
 <span id="t8s-p8-f1-unit" data-translation-unit="t8s-p8-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p8-f1.jpeg" width={900} height={582} figureId="t8s-p8-f1" alt={"T8S（BT）原典物理8頁の図1"} caption={"T8S（BT）原典物理8頁の図1"} />
+
 <span id="t8s-p8-f2-unit" data-translation-unit="t8s-p8-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p8-f2.jpeg" width={700} height={419} figureId="t8s-p8-f2" alt={"T8S（BT）原典物理8頁の図2"} caption={"T8S（BT）原典物理8頁の図2"} />
 
 <span id="t8s-p8-f3-unit" data-translation-unit="t8s-p8-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p8-f3.jpeg" width={1251} height={677} figureId="t8s-p8-f3" alt={"T8S（BT）原典物理8頁の図3"} caption={"T8S（BT）原典物理8頁の図3"} />
+
 <span id="t8s-p9-body" data-translation-unit="t8s-p9-body"></span>
+
+**SBUS／PPMとPWMの切り替え**　原典では、受信機のバインドボタンを1秒以内に2回短く押すとSBUS／PPM出力からPWM出力へ切り替わると説明しています。
 
 #### 1.3.2 受信機の取り付け
 
+1. 操縦前にRSSI（受信信号強度）を確認してください。方法は https://www.radiolink.com/newsinfo/477894.html を参照してください。
+2. 受信機のアンテナが損傷した場合は、速やかにアンテナまたは受信機を交換してください。
+3. 操縦距離が短くなるのを防ぐため、アンテナをできるだけまっすぐに保ってください。アンテナが機体より長い場合も、折ったり縮めたりして収めないでください。
+4. 大型模型の金属部品は電波に影響するため、原典ではアンテナを機体の両側に配置するよう案内しています。
+5. 金属導体やカーボンファイバーから少なくとも0.5インチ離し、強く曲げないでください。
+6. モーター、ESCなど干渉源になりうる機器から離してください。
+7. 精密な電子部品があるため、強い振動と高温を避けてください。
+8. 発泡材やゴム布などRC用の防振材で保護します。原典では密閉したビニール袋で湿気、ほこり、燃料、異物の侵入を防ぐよう説明しています。
+
 #### 1.3.3 バインディング
+
+同梱のT8SとR8EFは出荷時にバインド済みです。別途購入した対応受信機はバインドが必要です。受信機固有のIDはバインド後に送信機へ保存され、再度バインドする必要はありません。
+
+1. 送信機と受信機を平行に置き、約50 cmに近づけます。
+2. T8Sの電源を入れます。
+3. R8EFの電源を入れます。LEDがゆっくり点滅します。
+4. 受信機側面のID SETを、点滅が速くなるまで押して離します。バインド処理が進行します。
+5. 点滅から連続点灯に変わると完了です。ゆっくり点滅が続く場合は手順を繰り返します。
+
+参考動画：https://www.youtube.com/watch?v=D2cwvloIMDM
 
 <span id="t8s-p10-body" data-translation-unit="t8s-p10-body"></span>
 
@@ -200,27 +291,72 @@ import { withBase } from '../../../../lib/urls';
 
 #### 2.1.1 インストール
 
+Android版は https://www.radiolink.com/t8s_apps から入手でき、Bluetooth接続でT8Sを設定します。原典では、アプリは利用者の情報を収集せず、インターネットなしでも使え、位置情報の権限は接続とテレメトリーにのみ使うと説明しています。
+
+Apple版はApp Storeで「Radiolink」を検索し、原図のアプリをダウンロードしてください。
+
 #### 2.1.2 接続
+
+Android版とApple版は同じ手順です。
+
+1. アプリのインストールを終えたら、T8Sの電源を入れます。
+2. アプリを起動するとBluetoothの使用許可を求めるメッセージが表示されます。
+3. 画面左上の「CONNECT」を選び、機器の一覧を表示します。
+4. RadioLink機器を選びます。右端のLED2灯が点滅し、「DD」と音が鳴ります。
 
 <span id="t8s-p10-f1-unit" data-translation-unit="t8s-p10-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p10-f1.jpeg" width={1485} height={465} figureId="t8s-p10-f1" alt={"T8S（BT）原典物理10頁の図1"} caption={"T8S（BT）原典物理10頁の図1"} />
+
 <span id="t8s-p10-f2-unit" data-translation-unit="t8s-p10-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p10-f2.jpeg" width={724} height={310} figureId="t8s-p10-f2" alt={"T8S（BT）原典物理10頁の図2"} caption={"T8S（BT）原典物理10頁の図2"} />
 
 <span id="t8s-p10-f3-unit" data-translation-unit="t8s-p10-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p10-f3.jpeg" width={424} height={339} figureId="t8s-p10-f3" alt={"T8S（BT）原典物理10頁の図3"} caption={"T8S（BT）原典物理10頁の図3"} />
+
 <span id="t8s-p11-body" data-translation-unit="t8s-p11-body"></span>
+
+5. いずれかのトリムボタンを押すと「DD」音が止まり、アプリにサーボの可動範囲が表示され、接続が完了します。
+
+表示されない場合は再接続してください。「CONNECT」を選んでも「RadioLink」というBluetooth機器を見つけられない場合は、スマートフォンの位置情報が有効か確認してください。有効でも表示されなければ、スマートフォンの設定にあるアプリ管理で「T8S&amp;T8FB」の位置情報権限を一度禁止し、「使用中のみ許可」に戻します。それでも接続できない場合は、原典ではV603をダウンロードするよう案内しています。
 
 #### 2.1.3 設定メニュー
 
+Android版とApple版の設定は共通です。「SERVO」「BASIC」「ADVANCE」「PROG.MIX」があります。原典では「PROG.MIX」から4つのミキシング設定と「SYSTEM」「TH/CURE」「DR/CURE」「RESET」に移動でき、詳しい設定は3.2を参照するよう記載されています。
+
 <span id="t8s-p11-f1-unit" data-translation-unit="t8s-p11-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p11-f1.jpeg" width={2329} height={987} figureId="t8s-p11-f1" alt={"T8S（BT）原典物理11頁の図1"} caption={"T8S（BT）原典物理11頁の図1"} />
 
 <span id="t8s-p11-f2-unit" data-translation-unit="t8s-p11-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p11-f2.jpeg" width={443} height={275} figureId="t8s-p11-f2" alt={"T8S（BT）原典物理11頁の図2"} caption={"T8S（BT）原典物理11頁の図2"} />
+
 <span id="t8s-p11-f3-unit" data-translation-unit="t8s-p11-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p11-f3.jpeg" width={2499} height={1059} figureId="t8s-p11-f3" alt={"T8S（BT）原典物理11頁の図3"} caption={"T8S（BT）原典物理11頁の図3"} />
 
 <span id="t8s-p11-f4-unit" data-translation-unit="t8s-p11-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p11-f4.jpeg" width={746} height={272} figureId="t8s-p11-f4" alt={"T8S（BT）原典物理11頁の図4"} caption={"T8S（BT）原典物理11頁の図4"} />
+
 <span id="t8s-p12-body" data-translation-unit="t8s-p12-body"></span>
+
+設定画面の上部に操作ボタンがあります。
+
+- **CONNECT／DISCONNECT**：T8Sの電源を入れアプリを起動し、「CONNECT」からRadioLink機器を選びます。右端2灯のLEDが点滅し「DD」音が出ます。いずれかのトリムボタンで音が止まり、アプリにサーボ可動範囲が表示されます。失敗した場合は「DISCONNECT」を選んでから再接続します。
+- **READ**：「READ」を選ぶと短い「D」音が2回鳴り、T8Sの設定を読み込みます。アプリの再起動時は初期値が表示されるため、変更済みの設定を確認するには再度「READ」を選びます。
+- **WRITE**：「WRITE」を選び、ゆっくりと「D」音が3回鳴れば書き込み完了です。鳴らない場合は再接続して書き込み直してください。設定を変更するたびに「WRITE」を選んでください。工場出荷時の設定に戻すにはアプリへ再接続して「Reset」を選びます。
+- **LOAD**：モデルデータの読み込み、新規作成、削除に使用します。
+  1. 読み込み：「LOAD」のダイアログからモデルを選び「SELECT」で読み込みます。保存済みデータがなければダイアログは空欄です。
+  2. 新規作成：「NEW」を選び、例えば「RacingDrone1」と名付け、「YES」で保存します。そのモデルを選び、ダイアログの灰色の見出しが名前に変わったら「SELECT」を選びます。機体に合わせて設定し、「STORE」を選びます。「/mode/RacingDrone1.txt」と表示されると保存完了です。
+  3. 削除：ダイアログでモデル名を選び、該当名が灰色の見出しに表示されたら「DELECT」（原典表記）を選び、確認の「YES」で削除します。
+- **STORE**：設定をスマートフォン内のファイルとして保存します。原典では保存できるモデル数に上限がなく、端末から検索できると説明しています。ファイル名を変更せず「Model-New」で保存して同名モデルを作ると、古い内容が消去されます。
+- **CLOSE**：アプリを終了します。
+
+原典では、各画面に送信機電圧、受信機電圧、RSSI、動力用バッテリー電圧のテレメトリーを表示できるとしています（対応受信機R8FG、R7FG、R8F、R8XM使用時）。
 
 <span id="t8s-p13-body" data-translation-unit="t8s-p13-body"></span>
 
@@ -228,15 +364,37 @@ import { withBase } from '../../../../lib/urls';
 
 #### 2.2.1 インストール
 
+公式サイト https://www.radiolink.com/t8s_apps からパソコン用アプリを入手し、原図のプログラムを起動します。初めて使う場合は先にドライバーが必要です。原典の入手先は https://www.radiolink.com/filedownload/39598 です。メールでのお問い合わせ先は after_service@radiolink.com.cn です。
+
 #### 2.2.2 接続
+
+1. T8Sの電源を入れ、USBデータケーブルでパソコンに接続します。
+2. ダウンロードした設定ソフトを起動し、「Port Number」で対応するCOMポートを選び、「OPEN」で接続します。
+
+注意：ドライバーを正常に導入してもT8SのCOMポートを検出できない場合は、別のUSBデータケーブルを試してください。充電専用ケーブルは使用しないでください。
 
 <span id="t8s-p13-f1-unit" data-translation-unit="t8s-p13-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p13-f1.jpeg" width={1099} height={706} figureId="t8s-p13-f1" alt={"T8S（BT）原典物理13頁の設定図1"} caption={"T8S（BT）原典物理13頁の設定図1"} />
+
 <span id="t8s-p13-f2-unit" data-translation-unit="t8s-p13-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p13-f2.jpeg" width={771} height={307} figureId="t8s-p13-f2" alt={"T8S（BT）原典物理13頁の設定図2"} caption={"T8S（BT）原典物理13頁の設定図2"} />
 
 <span id="t8s-p14-body" data-translation-unit="t8s-p14-body"></span>
 
+3. T8Sで「DD」と鳴ったら、いずれかのトリムボタンを押して止めます。
+
+- **READ**：「READ」を選ぶと短い「D」が2回鳴り、T8Sの設定を読み込みます。アプリの再起動時は初期値が出るため、変更後の値を見るには再度読み込みます。
+- **WRITE**：「WRITE」を選んだ後にゆっくりした「D」が3回鳴れば書き込み成功です。鳴らない場合は接続し直して再試行します。設定の変更後は毎回書き込んでください。「Factory Settings」で工場出荷時の値に戻せます。
+- **LOAD**：「Model Select」を表示します。保存データがなければ空欄です。新規ファイルを作成するか、保存済みファイルを選択できます。
+- **SAVE**：設定をパソコン内のファイルに保存します。
+
+画面には送信機電圧、受信機電圧、RSSI、対応受信機（R8FG、R7FG、R8F、R8XM）使用時の動力用バッテリー電圧が表示されます。
+
 <span id="t8s-p14-f1-unit" data-translation-unit="t8s-p14-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p14-f1.jpeg" width={1101} height={709} figureId="t8s-p14-f1" alt={"T8S（BT）原典物理14頁の設定図1"} caption={"T8S（BT）原典物理14頁の設定図1"} />
 
 <span id="t8s-p15-body" data-translation-unit="t8s-p15-body"></span>
 
@@ -244,15 +402,25 @@ import { withBase } from '../../../../lib/urls';
 
 ### 3.1 SERVO
 
+8個の矩形は左からCH1～CH8のサーボ可動範囲をリアルタイムに示します。CH1はエルロン、CH2はエレベーター、CH3はスロットル、CH4はラダー、CH5～CH8は補助チャンネルです。スイッチを操作すると表示も変わるため、複雑なミキシング設定に適しています。原図はスマートフォン版とパソコン版です。
+
 <span id="t8s-p15-f1-unit" data-translation-unit="t8s-p15-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p15-f1.jpeg" width={1106} height={712} figureId="t8s-p15-f1" alt={"T8S（BT）原典物理15頁の設定図1"} caption={"T8S（BT）原典物理15頁の設定図1"} />
+
 <span id="t8s-p15-f2-unit" data-translation-unit="t8s-p15-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p15-f2.jpeg" width={2499} height={1059} figureId="t8s-p15-f2" alt={"T8S（BT）原典物理15頁の設定図2"} caption={"T8S（BT）原典物理15頁の設定図2"} />
 
 <span id="t8s-p16-body" data-translation-unit="t8s-p16-body"></span>
 
 ### 3.2 BASIC
 
 #### 3.2.1 REVERSE（動作方向の反転）
+
+送信機入力に対するサーボの動作方向を反転します。各サーボが意図した方向へ動くことを必ず確認してください。固定翼機やグライダーでV-TAILなど複数のサーボをプログラムミキシングする場合は、混乱を避けるため先に方向を確認・設定してください。
+
+原図はスマートフォン版とパソコン版です。
 
 <span id="t8s-p16-body-direction-warning" data-translation-unit="t8s-p16-body-direction-warning"></span>
 
@@ -262,135 +430,299 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="t8s-p16-f1-unit" data-translation-unit="t8s-p16-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p16-f1.jpeg" width={956} height={617} figureId="t8s-p16-f1" alt={"T8S（BT）原典物理16頁の設定図1"} caption={"T8S（BT）原典物理16頁の設定図1"} />
 
 <span id="t8s-p16-f2-unit" data-translation-unit="t8s-p16-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p16-f2.jpeg" width={1481} height={542} figureId="t8s-p16-f2" alt={"T8S（BT）原典物理16頁の設定図2"} caption={"T8S（BT）原典物理16頁の設定図2"} />
 
 <span id="t8s-p17-body" data-translation-unit="t8s-p17-body"></span>
 
 #### 3.2.2 SUB-TRIM
 
+各サーボの中立位置をわずかに補正します。出荷時の既定値は0で、補正はかかっていません。範囲は−100～＋100です。原図はスマートフォン版とパソコン版です。
+
+原典では、舵面を水平にするためではなく、サーボの中立位置を設定するために使います。手順は次のとおりです。
+
+1. サーボを舵面につないでいない状態でSUB-TRIMを0にし、SUB-TRIMでサーボの中立位置を調整します。
+2. SUB-TRIMを0に戻します。
+3. 舵面ができるだけ中立になるようサーボホーンとリンケージを取り付けます。
+4. SUB-TRIMを小範囲で調整して微修正します。
+
 <span id="t8s-p17-f1-unit" data-translation-unit="t8s-p17-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p17-f1.jpeg" width={1101} height={707} figureId="t8s-p17-f1" alt={"T8S（BT）原典物理17頁の設定図1"} caption={"T8S（BT）原典物理17頁の設定図1"} />
+
 <span id="t8s-p17-f2-unit" data-translation-unit="t8s-p17-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p17-f2.jpeg" width={1481} height={542} figureId="t8s-p17-f2" alt={"T8S（BT）原典物理17頁の設定図2"} caption={"T8S（BT）原典物理17頁の設定図2"} />
 
 <span id="t8s-p18-body" data-translation-unit="t8s-p18-body"></span>
 
 #### 3.2.3 エンドポイント調整（EPA）
 
+チャンネルに接続したサーボの可動範囲を設定します。機体設定時や初飛行後、スティックを端まで動かしても機体の動きが小さい場合は、対応するチャンネルのサーボ可動範囲の割合を増やせます。原典記載の上限は120、既定値は96です。EPA-LとEPA-Rは中立点の両側を表します。原図はスマートフォン版とパソコン版です。
+
 #### 3.2.4 フェイルセーフ（F/S）
+
+操縦距離の限界、強い電波干渉、送受信機の間の障害物、T8Sの低電圧などで操縦を失うおそれがあります。原典では、事前に各チャンネルのF/S値を設定して、操縦不能時に設定値へ移行させると説明しています。
 
 <span id="t8s-p18-f1-unit" data-translation-unit="t8s-p18-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p18-f1.jpeg" width={936} height={605} figureId="t8s-p18-f1" alt={"T8S（BT）原典物理18頁の設定図1"} caption={"T8S（BT）原典物理18頁の設定図1"} />
+
 <span id="t8s-p18-f2-unit" data-translation-unit="t8s-p18-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p18-f2.jpeg" width={1273} height={466} figureId="t8s-p18-f2" alt={"T8S（BT）原典物理18頁の設定図2"} caption={"T8S（BT）原典物理18頁の設定図2"} />
 
 <span id="t8s-p19-body" data-translation-unit="t8s-p19-body"></span>
 
+チャンネルから出力するサーボ可動範囲を設定します。原典では、受信機が送信機からの信号を失うと、設定値で出力を続けると説明しています。原図はスマートフォン版とパソコン版です。
+
+1. 原典ではスロットルのF/Sはバッテリー低電圧時にも適用され、0はスティック最下位置、50は中央位置を示します。
+2. 原典は競技によっては飛び去りや落下の前に着陸させるため使用できるとし、すべてのサーボを中立にして飛行時間を延ばす用途も挙げています。
+
 <span id="t8s-p19-f1-unit" data-translation-unit="t8s-p19-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p19-f1.jpeg" width={1097} height={707} figureId="t8s-p19-f1" alt={"T8S（BT）原典物理19頁の設定図1"} caption={"T8S（BT）原典物理19頁の設定図1"} />
+
 <span id="t8s-p19-f2-unit" data-translation-unit="t8s-p19-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p19-f2.jpeg" width={1481} height={542} figureId="t8s-p19-f2" alt={"T8S（BT）原典物理19頁の設定図2"} caption={"T8S（BT）原典物理19頁の設定図2"} />
 
 <span id="t8s-p20-body" data-translation-unit="t8s-p20-body"></span>
 
 #### 3.2.5 DELAY
 
+サーボ位置と操作との同期の割合を調整します。工場出荷時の100は遅延なしを示します。原図はスマートフォン版とパソコン版です。
+
 ### 3.3 ADVANCED
 
 #### 3.3.1 D/R（デュアルレート）
 
+スイッチによりサーボ可動範囲を変えられます。使用する前に「Mix」を「INH」から「ON」にします。CH1～CH4を個別に設定でき、スイッチにはSWAまたはSWBを選べます。「Up」「Down」はスイッチの位置に対応し、それぞれに可動範囲の最大値を設定します。
+
 <span id="t8s-p20-f1-unit" data-translation-unit="t8s-p20-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p20-f1.jpeg" width={1099} height={706} figureId="t8s-p20-f1" alt={"T8S（BT）原典物理20頁の設定図1"} caption={"T8S（BT）原典物理20頁の設定図1"} />
 
 <span id="t8s-p20-f2-unit" data-translation-unit="t8s-p20-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p20-f2.jpeg" width={1481} height={542} figureId="t8s-p20-f2" alt={"T8S（BT）原典物理20頁の設定図2"} caption={"T8S（BT）原典物理20頁の設定図2"} />
+
 <span id="t8s-p21-body" data-translation-unit="t8s-p21-body"></span>
+
+CH1～CH4は個別に異なるサーボ可動範囲を設定できます。1チャンネルを設定するときは対象のD/Rを設定して「WRITE」を選びます。全4チャンネルを設定するときも、各チャンネルを設定するたびに「WRITE」で保存してから次のチャンネルへ切り替えます。
+
+**DR/CURE**　原典が「指数」と呼ぶ値です。未設定時の既定値は0で、サーボ出力はスティックの動きに比例します。範囲は−100%～＋100%で、可動範囲の最大・最小は変わりません。機体の操縦では通常負の値を設定すると原典は説明しています。負方向へ大きくするほど中立付近は鈍く、両端付近は敏感になります。正方向へ大きくするほど中立付近は敏感に、両端付近は鈍くなります。原図はスマートフォン版です。
 
 <span id="t8s-p21-f1-unit" data-translation-unit="t8s-p21-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p21-f1.jpeg" width={1481} height={542} figureId="t8s-p21-f1" alt={"T8S（BT）原典物理21頁の設定図1"} caption={"T8S（BT）原典物理21頁の設定図1"} />
+
 <span id="t8s-p21-f2-unit" data-translation-unit="t8s-p21-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p21-f2.jpeg" width={1481} height={542} figureId="t8s-p21-f2" alt={"T8S（BT）原典物理21頁の設定図2"} caption={"T8S（BT）原典物理21頁の設定図2"} />
 
 <span id="t8s-p22-body" data-translation-unit="t8s-p22-body"></span>
 
+前頁の続き：パソコン版の設定画面。
+
 #### 3.3.2 ATTITUDE
+
+CH5～CH8からチャンネルを選びます。原典では、PIXHAWK、MINI PIX、CrossFlight、APM、TURBO PIXを接続した場合、マルチローター用ファームウェアの既定はCH5、固定翼用の既定はCH8、DJI製フライトコントローラーの既定はCH7です。既定の切り替えチャンネルはフライトコントローラーの説明書を参照してください。
+
+「Attitude」を有効にすると、既定でCH5とCH7のスイッチが該当チャンネルの出力を制御します。数値は出力信号に対応する割合です。原典では、対象のフライトコントローラーの値とT8Sの既定値は対応しており、Mission Plannerでモードを選択して、個別の値の設定を省けると記載されています。ATTI 1～6に別々の値を設定でき、CH5／CH7で切り替えます。
 
 <span id="t8s-p22-f1-unit" data-translation-unit="t8s-p22-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p22-f1.jpeg" width={1112} height={713} figureId="t8s-p22-f1" alt={"T8S（BT）原典物理22頁の設定図1"} caption={"T8S（BT）原典物理22頁の設定図1"} />
+
 <span id="t8s-p22-f2-unit" data-translation-unit="t8s-p22-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p22-f2.jpeg" width={1111} height={713} figureId="t8s-p22-f2" alt={"T8S（BT）原典物理22頁の設定図2"} caption={"T8S（BT）原典物理22頁の設定図2"} />
 
 <span id="t8s-p23-body" data-translation-unit="t8s-p23-body"></span>
 
+前頁の続き：スマートフォン版およびパソコン版の設定画面。
+
 #### 3.3.3 ELEVON
+
+エレベーターミキシングはデルタウイングミキシングとも呼ばれます。デルタ翼機では、2つのサーボが左右の舵面を個別に動かし、エルロンとエレベーターとして働きます。「MIX」を「INH」から「ON」にすると「AILE」「ELEV」が有効になり、CH1・CH2の両方が応答します。サーボ可動範囲は個別に調整できます。
+
+- 「AILE 1」「ELEV 2」は、エルロンとエレベーター操作に対するCH1の応答率です。
+- 「AILE 2」「ELEV 1」は、エルロンとエレベーター操作に対するCH2の応答率です。
 
 <span id="t8s-p23-f1-unit" data-translation-unit="t8s-p23-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p23-f1.jpeg" width={1113} height={714} figureId="t8s-p23-f1" alt={"T8S（BT）原典物理23頁の設定図1"} caption={"T8S（BT）原典物理23頁の設定図1"} />
+
 <span id="t8s-p23-f2-unit" data-translation-unit="t8s-p23-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p23-f2.jpeg" width={1375} height={503} figureId="t8s-p23-f2" alt={"T8S（BT）原典物理23頁の設定図2"} caption={"T8S（BT）原典物理23頁の設定図2"} />
 
 <span id="t8s-p24-body" data-translation-unit="t8s-p24-body"></span>
 
+数値は該当チャンネルがエルロンまたはエレベーター操作に応じて動くサーボ可動量を表します。正負は動作方向の違いを示します。原図はスマートフォン版とパソコン版です。
+
 #### 3.3.4 V-TAIL
+
+V尾翼を持つ固定翼機に使います。原典では、2つのサーボが機体の左右の舵面を個別に制御し、エルロンとエレベーターとして働くと説明しています。一方、設定画面で「MIX」を「INH」から「ON」にすると「ELEV」と「RUDD」が有効になり、CH2とCH4が応答します。サーボの可動範囲は個別に調整できます。
 
 <span id="t8s-p24-f1-unit" data-translation-unit="t8s-p24-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p24-f1.jpeg" width={1111} height={712} figureId="t8s-p24-f1" alt={"T8S（BT）原典物理24頁の図1"} caption={"T8S（BT）原典物理24頁の図1"} />
+
 <span id="t8s-p24-f2-unit" data-translation-unit="t8s-p24-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p24-f2.jpeg" width={1422} height={521} figureId="t8s-p24-f2" alt={"T8S（BT）原典物理24頁の図2"} caption={"T8S（BT）原典物理24頁の図2"} />
+
 <span id="t8s-p25-body" data-translation-unit="t8s-p25-body"></span>
+
+原図はスマートフォン版の設定画面です。「ELEV 1」と「RUDD 2」はエレベーターとラダーの操作に対するCH2の応答率、「ELEV 2」と「RUDD 1」はCH4の応答率です。数値は操作時のサーボ可動量で、正負は動作方向の違いを示します。パソコン版も原図に示します。
 
 ### 3.4 PROG.MIX
 
 #### 3.4.1 PROG.MIX
 
+プログラムミキシングではマスターチャンネルとスレーブチャンネルを個別に選択し、任意の組み合わせを設定できます。主に機体の姿勢変化を補正するために使います。
+
 <span id="t8s-p25-f1-unit" data-translation-unit="t8s-p25-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p25-f1.jpeg" width={1110} height={713} figureId="t8s-p25-f1" alt={"T8S（BT）原典物理25頁の図1"} caption={"T8S（BT）原典物理25頁の図1"} />
 
 <span id="t8s-p25-f2-unit" data-translation-unit="t8s-p25-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p25-f2.jpeg" width={1333} height={488} figureId="t8s-p25-f2" alt={"T8S（BT）原典物理25頁の図2"} caption={"T8S（BT）原典物理25頁の図2"} />
+
 <span id="t8s-p26-body" data-translation-unit="t8s-p26-body"></span>
+
+プログラムミキシングの用途：
+
+1. ラダー操作にロールを連動させるなど、機体の姿勢変化を組み合わせる。
+2. 2個のラダーサーボなど、複数のサーボで一つの軸を制御する。
+3. フラップとエレベーターを同時に下げるなど、特定の操作を自動補正する。
+4. 1番目のチャンネルに2番目のチャンネルを連動させる。原典の例はスモークスイッチが有効なとき、速度に合わせてスモークオイルを増やす設定です。
+5. 条件によって主操作を止める。原典の例は、双発機で片方のモーターを止めたり増減速させたりして、ラダーによる旋回を補助する設定です。
+
+「MAS」はマスターチャンネルで、他のチャンネルがその動作に連動します。「SLA」はスレーブチャンネルです。一つのマスターで複数のミキシングが制御されます。
+
+「MIX」を「INH」から「ON」にし、マスターとスレーブを選びます。原典では「UP」と「DOWN」を同じ値に設定します。これらの値はスレーブの可動量と動作方向を決めます。スマートフォン版では4組設定できます。
 
 <span id="t8s-p26-f1-unit" data-translation-unit="t8s-p26-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p26-f1.jpeg" width={1112} height={714} figureId="t8s-p26-f1" alt={"T8S（BT）原典物理26頁の図1"} caption={"T8S（BT）原典物理26頁の図1"} />
+
 <span id="t8s-p26-f2-unit" data-translation-unit="t8s-p26-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p26-f2.jpeg" width={1481} height={542} figureId="t8s-p26-f2" alt={"T8S（BT）原典物理26頁の図2"} caption={"T8S（BT）原典物理26頁の図2"} />
 
 <span id="t8s-p27-body" data-translation-unit="t8s-p27-body"></span>
 
+パソコン版も4組のプログラムミキシングを設定できます。
+
 #### 3.4.2 TH/CURE
+
+スロットルカーブは、スロットル操作とモーターの応答の関係を調整します。横軸がスティック位置、縦軸がスロットル出力です。「TH-SW」を「OFF」から「ON」にすると有効になります。調整点は7か所で、各点は0～100の範囲です。値を大きくするほど、対応するスティック位置での出力が増えます。原図はスマートフォン版とパソコン版です。
 
 <span id="t8s-p27-f1-unit" data-translation-unit="t8s-p27-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p27-f1.jpeg" width={1112} height={714} figureId="t8s-p27-f1" alt={"T8S（BT）原典物理27頁の図1"} caption={"T8S（BT）原典物理27頁の図1"} />
+
 <span id="t8s-p27-f2-unit" data-translation-unit="t8s-p27-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p27-f2.jpeg" width={1481} height={542} figureId="t8s-p27-f2" alt={"T8S（BT）原典物理27頁の図2"} caption={"T8S（BT）原典物理27頁の図2"} />
 
 <span id="t8s-p28-body" data-translation-unit="t8s-p28-body"></span>
 
 #### 3.4.3 DR/CURE
 
+3.3「ADVANCE」を参照してください。
+
 #### 3.4.4 SYSTEMメニュー
+
+##### 3.4.4.1 AUX.CH
+
+CH1～CH4は基本チャンネルで、割り当てを変更できません。CH5～CH8は補助チャンネルで、原典では餌容器の開閉やスモークの切り替えなどに使う例を挙げています。各補助チャンネルに3位置スイッチ、切替つまみ、押しボタンを割り当てられます。一つの操作部を複数のチャンネルへ割り当てることもできます。動作は「SERVO MENU」で確認してください。
+
+一つの操作部を動かしたときに2チャンネルが変化する場合は、同じ操作部を両チャンネルに割り当てていないか確認してください。CH5～CH8の設定で「SWA」「SWB」「VrA」「VrB」「NULL」から選択できます。「NULL」は操作部の割り当てなしです。原図はスマートフォン版です。
 
 <span id="t8s-p28-f1-unit" data-translation-unit="t8s-p28-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p28-f1.jpeg" width={1164} height={426} figureId="t8s-p28-f1" alt={"T8S（BT）原典物理28頁の図1"} caption={"T8S（BT）原典物理28頁の図1"} />
+
 <span id="t8s-p28-f2-unit" data-translation-unit="t8s-p28-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p28-f2.jpeg" width={1327} height={486} figureId="t8s-p28-f2" alt={"T8S（BT）原典物理28頁の図2"} caption={"T8S（BT）原典物理28頁の図2"} />
 
 <span id="t8s-p29-body" data-translation-unit="t8s-p29-body"></span>
 
+パソコン版の設定画面も原図に示します。
+
+##### 3.4.4.2 ALARM
+
+- **TX-ALARM（送信機）**：既定の低電圧しきい値は3.7 Vで変更できません。3.7 V未満になると「D」と連続して鳴ります。
+- **RX-ALARM（受信機）**：既定では4 Vに自動設定され、微調整できます。対応受信機で受信機電圧のテレメトリーを使う場合、設定値を下回ると「DDDDD」を1組として鳴らします。R8EFは受信機電圧のテレメトリーに対応しません。
+- **EXT-ALARM（機体）**：動力用バッテリー電圧を表示するにはR8XM、R8FG、R7FG、R8Fなど対応受信機が必要です。微調整でき、設定値を下回ると「DDD」を1組として鳴らします。原典記載の例は2Sで7.4 V、3Sで11.1 V、4Sで14.8 Vです。
+- **RSSI-ALARM**：既定値は−100 dBmです。信号が弱くなり制御を失うのを防ぐため、使用条件に合わせて設定できます。設定値を下回ると「DDDD」を1組として鳴らします。
+
 <span id="t8s-p29-f1-unit" data-translation-unit="t8s-p29-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p29-f1.jpeg" width={1096} height={703} figureId="t8s-p29-f1" alt={"T8S（BT）原典物理29頁の図1"} caption={"T8S（BT）原典物理29頁の図1"} />
 
 <span id="t8s-p30-body" data-translation-unit="t8s-p30-body"></span>
 
+原典では飛行場所での操縦距離試験に基づきRSSIの警報値を決めます。例として、測定した操縦距離が2,000 mで、そのときRSSIが−86 dBmを示した場合、警報値を−86 dBmに設定できると記載しています。原図はスマートフォン版とパソコン版です。
+
+##### 3.4.4.3 Version MODE
+
+**STK-MODE**　T8Sは4つのスティックモードに対応します。原典でMode 1は日本式、Mode 2は米国式、Mode 3は中国式、Mode 4はその他と記載されています。出荷時はMode 1またはMode 2です。使い方に合わせて変更できます。
+
+- Mode 1：左がラダーとエレベーター、右がエルロンとスロットル。
+- Mode 2：左がラダーとスロットル、右がエルロンとエレベーター。
+
 <span id="t8s-p30-f1-unit" data-translation-unit="t8s-p30-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p30-f1.jpeg" width={1388} height={508} figureId="t8s-p30-f1" alt={"T8S（BT）原典物理30頁の図1"} caption={"T8S（BT）原典物理30頁の図1"} />
 
 <span id="t8s-p30-f2-unit" data-translation-unit="t8s-p30-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p30-f2.jpeg" width={1112} height={714} figureId="t8s-p30-f2" alt={"T8S（BT）原典物理30頁の図2"} caption={"T8S（BT）原典物理30頁の図2"} />
+
 <span id="t8s-p30-f3-unit" data-translation-unit="t8s-p30-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p30-f3.jpeg" width={1660} height={1825} figureId="t8s-p30-f3" alt={"T8S（BT）原典物理30頁の図3"} caption={"T8S（BT）原典物理30頁の図3"} />
 
 <span id="t8s-p31-body" data-translation-unit="t8s-p31-body"></span>
 
+- Mode 3：左がエルロンとエレベーター、右がラダーとスロットル。
+- Mode 4：左がエルロンとスロットル、右がラダーとエレベーター。
+
+**VERSION**　表示値は現在のファームウェアバージョンです。原典の参照先は「第2章」です。
+
+**APP-VERSION**　表示値は現在の設定アプリのバージョンです。原図はスマートフォン版とパソコン版です。
+
 <span id="t8s-p31-f1-unit" data-translation-unit="t8s-p31-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p31-f1.jpeg" width={1111} height={712} figureId="t8s-p31-f1" alt={"T8S（BT）原典物理31頁の図1"} caption={"T8S（BT）原典物理31頁の図1"} />
 
 <span id="t8s-p31-f2-unit" data-translation-unit="t8s-p31-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p31-f2.jpeg" width={1386} height={507} figureId="t8s-p31-f2" alt={"T8S（BT）原典物理31頁の図2"} caption={"T8S（BT）原典物理31頁の図2"} />
+
 <span id="t8s-p32-body" data-translation-unit="t8s-p32-body"></span>
+
+##### 3.4.4.4 RESET
+
+必要に応じて工場出荷時の設定へ戻す機能です。「RESET」を選ぶと、T8Sでゆっくりした「D」が3回鳴り、初期設定へ戻ったことを示します。原図はスマートフォン版とパソコン版です。
 
 <span id="t8s-p32-f1-unit" data-translation-unit="t8s-p32-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p32-f1.jpeg" width={1478} height={541} figureId="t8s-p32-f1" alt={"T8S（BT）原典物理32頁の図1"} caption={"T8S（BT）原典物理32頁の図1"} />
+
 <span id="t8s-p32-f2-unit" data-translation-unit="t8s-p32-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p32-f2.jpeg" width={1113} height={716} figureId="t8s-p32-f2" alt={"T8S（BT）原典物理32頁の図2"} caption={"T8S（BT）原典物理32頁の図2"} />
 
 <span id="t8s-p33-body" data-translation-unit="t8s-p33-body"></span>
 
@@ -398,21 +730,41 @@ import { withBase } from '../../../../lib/urls';
 
 ### 4.1 ファームウェアのバージョン
 
+スマートフォンまたはパソコンで現在のバージョンを確認し、更新の要否を判断します。原図は各設定画面です。
+
 ### 4.2 更新手順
+
+原典の参照先 https://www.radiolink.com/t8s_firmwares からT8Sのファームウェアと詳しい更新手順を入手してください。
 
 <span id="t8s-p33-f1-unit" data-translation-unit="t8s-p33-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p33-f1.jpeg" width={1481} height={542} figureId="t8s-p33-f1" alt={"T8S（BT）原典物理33頁の図1"} caption={"T8S（BT）原典物理33頁の図1"} />
+
 <span id="t8s-p33-f2-unit" data-translation-unit="t8s-p33-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p33-f2.jpeg" width={1112} height={713} figureId="t8s-p33-f2" alt={"T8S（BT）原典物理33頁の図2"} caption={"T8S（BT）原典物理33頁の図2"} />
 
 <span id="t8s-p34-body" data-translation-unit="t8s-p34-body"></span>
 
 ## 第5章 T8Sのスティック校正
 
+スティックが中央に戻らない場合や、移動量の差が大きい場合に校正します。原典の手順は次のとおりです。
+
+1. 電源が切れた状態で両スティックを中央に置きます。左側の1番目のラダートリムボタンを押しながら電源を入れます。緑色LEDが4灯点滅すると校正の準備が整います。
+2. 可動範囲の校正：原図のように両スティック（CH1～CH4）を最大・最小位置まで動かし、中央に戻します。
+3. 中央位置の校正：スティックを中央に置いた状態で左側の2番目のラダートリムボタンを押します。「DD」音が鳴り、緑色LED4灯が点滅から点灯に変わると完了です。
+
 <span id="t8s-p34-f1-unit" data-translation-unit="t8s-p34-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p34-f1.jpeg" width={959} height={610} figureId="t8s-p34-f1" alt={"T8S（BT）原典物理34頁の図1"} caption={"T8S（BT）原典物理34頁の図1"} />
 
 <span id="t8s-p34-f2-unit" data-translation-unit="t8s-p34-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p34-f2.jpeg" width={647} height={453} figureId="t8s-p34-f2" alt={"T8S（BT）原典物理34頁の図2"} caption={"T8S（BT）原典物理34頁の図2"} />
+
 <span id="t8s-p34-f3-unit" data-translation-unit="t8s-p34-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p34-f3.jpeg" width={637} height={446} figureId="t8s-p34-f3" alt={"T8S（BT）原典物理34頁の図3"} caption={"T8S（BT）原典物理34頁の図3"} />
 
 <span id="t8s-p35-body" data-translation-unit="t8s-p35-body"></span>
 
@@ -422,12 +774,12 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="t8s-p35-f1-unit" data-translation-unit="t8s-p35-f1-unit"></span>
 
-<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p35-f1.png" width={271} height={268} figureId="t8s-p35-f1" alt={"RadioLink RLのFacebook Messenger連絡先表示"} caption={"RadioLink RLのFacebook Messenger連絡先表示"} />
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p35-f1.jpeg" width={271} height={268} figureId="t8s-p35-f1" alt={"RadioLink RLのFacebook Messenger連絡先表示"} caption={"RadioLink RLのFacebook Messenger連絡先表示"} />
 
 <span id="t8s-p35-f3-unit" data-translation-unit="t8s-p35-f3-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p35-f3.jpeg" width={271} height={271} figureId="t8s-p35-f3" alt={"T8S取扱説明書のQRコード"} caption={"T8S取扱説明書のQRコード"} />
 
 <span id="t8s-p35-f2-unit" data-translation-unit="t8s-p35-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8s-bt/web-ja-v1/t8s-p35-f2.jpeg" width={277} height={277} figureId="t8s-p35-f2" alt={"T8SチュートリアルのQRコード"} caption={"T8SチュートリアルのQRコード"} />

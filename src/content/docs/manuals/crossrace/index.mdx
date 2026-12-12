@@ -33,7 +33,7 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="crossrace-p1-f1-unit" data-translation-unit="crossrace-p1-f1-unit"></span>
 
-<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p1-f1.png" width={600} height={180} figureId="crossrace-p1-f1" alt={"CrossRace原典物理1頁の図1"} caption={"CrossRace原典物理1頁の図1"} />
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p1-f1.jpeg" width={600} height={180} figureId="crossrace-p1-f1" alt={"CrossRace原典物理1頁の図1"} caption={"CrossRace原典物理1頁の図1"} />
 
 <span id="crossrace-p1-f2-unit" data-translation-unit="crossrace-p1-f2-unit"></span>
 
@@ -61,9 +61,9 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="crossrace-p2-body-wet-weather" data-translation-unit="crossrace-p2-body-wet-weather"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+大会などで雨天時の操作が避けられない場合は、ビニール袋または防水布で送信機を覆ってください。
+
+
 
 <span id="crossrace-p2-body-fcc" data-translation-unit="crossrace-p2-body-fcc"></span>
 
@@ -156,117 +156,301 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="crossrace-p5-f1-unit" data-translation-unit="crossrace-p5-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p5-f1.jpeg" width={1576} height={1600} figureId="crossrace-p5-f1" alt={"CrossRace原典物理5頁の図1"} caption={"CrossRace原典物理5頁の図1"} />
 
 <span id="crossrace-p6-body" data-translation-unit="crossrace-p6-body"></span>
 
 ### 1.2 コネクター
 
+はんだ付けパッドの各端子の定義
+
 <span id="crossrace-p6-f1-unit" data-translation-unit="crossrace-p6-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p6-f1.jpeg" width={1226} height={831} figureId="crossrace-p6-f1" alt={"CrossRace原典物理6頁の図1"} caption={"CrossRace原典物理6頁の図1"} />
 
 <span id="crossrace-p7-body" data-translation-unit="crossrace-p7-body"></span>
 
+ソケットの各端子の定義
+
 <span id="crossrace-p7-f1-unit" data-translation-unit="crossrace-p7-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p7-f1.jpeg" width={843} height={596} figureId="crossrace-p7-f1" alt={"CrossRace原典物理7頁の図1"} caption={"CrossRace原典物理7頁の図1"} />
 
 <span id="crossrace-p8-body" data-translation-unit="crossrace-p8-body"></span>
 
+マルチローターにCrossRaceを接続する場合の配線図。
+
+CrossRaceにはTELEM1〜TELEM5の5つのシリアルポートがあります。1、2はカスタム用、3は初期設定でGPS用、4はデジタル映像伝送用、5はESCテレメトリー用です。
+
+| シリアルポート | 機能 |
+| --- | --- |
+| TELEM1 | カスタムシリアルポート |
+| TELEM2 | カスタムシリアルポート |
+| TELEM3 | GPS |
+| TELEM4 | デジタル映像伝送 |
+| TELEM5 | ESCテレメトリー |
+
 <span id="crossrace-p8-f1-unit" data-translation-unit="crossrace-p8-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p8-f1.jpeg" width={649} height={797} figureId="crossrace-p8-f1" alt={"CrossRace原典物理8頁の図1"} caption={"CrossRace原典物理8頁の図1"} />
 
 <span id="crossrace-p9-body" data-translation-unit="crossrace-p9-body"></span>
 
+**外部機器への給電**
+
+CrossRaceの外部機器向け給電には5 V、12 V、B+の3種類があります。
+- B+：ESCおよびフライトコントローラーを給電するバッテリー電圧がB+ピンから出力されます。過電圧で外部機器を破損しないよう、バッテリー電圧が接続機器の動作電圧範囲を超えないことを確認してください。
+- 5 V：ESCとフライトコントローラーのバッテリー電圧にかかわらず、原典では5 Vピンから外部機器に5 Vを出力します。
+- 12 V：バッテリー電圧が12 Vを超えると、12 Vピンからは12 Vを出力します。12 V未満の場合は実際のバッテリー電圧を出力します。
+
 ### 1.3 仕様
+
+| 項目 | 仕様 |
+| --- | --- |
+| 取り付け穴間隔 | 30.5 × 30.5 mm |
+| 質量 | 12.2 g（0.43 oz）、接続ケーブル一式を含めると42.8 g（1.5 oz） |
+| プロセッサー | HC32F4A0PITB |
+| ジャイロ | BMI323 |
+| コンパス | なし |
+| 気圧センサー | SPL06 |
+| FRAM | 128M。マルチローター用のウェイポイントを最大2617件保存 |
+| ブザー | 1 |
+| セーフティスイッチ | なし |
+| 接続部 | ソケットとはんだ付けパッドの併用 |
+| ESCコネクター | 10ピン。電圧・電流監視とESCテレメトリーに対応 |
+| チャンネル出力 | 12チャンネル |
+| MAVLink UART | 2（CTS／RTSなし） |
+| USB | 1（Type-C） |
+| GPS UART／I2Cポート | 1 |
 
 <span id="crossrace-p10-body" data-translation-unit="crossrace-p10-body"></span>
 
+| 項目 | 仕様 |
+| --- | --- |
+| RC入力信号 | PPM／SBUS |
+| デジタル映像伝送のプラグアンドプレイ | DJI／CADDXのHDデジタル映像伝送に対応 |
+| RSSI出力 | 対応 |
+| OSD | 内蔵 |
+| ESCプロトコル | PWM、DShot、OneShot |
+| RTK | 対応 |
+| 再開発 | 対応 |
+| 入力電圧 | 2〜6S |
+| 入力電流 | 5 A |
+| 対応機体 | 2〜8ローターのマルチローター |
+| USB電圧 | 5 V ±0.3 V |
+| 動作温度 | −30〜85°（原典表記） |
+
 ### 1.4 使用上の助言
+1. Mission Plannerとドライバーをインストールし、メニューを確認します。接続方式とチャンネルを選び、機器およびWindowsドライバーを設定します。USB、テレメトリー無線、Bluetooth、IP接続などでPCとフライトコントローラーを接続できます。
+2. 必要に応じてUSBケーブルを使って更新用ファームウェアを取得します。
+3. フライトコントローラーをMission Plannerに接続し、受信機をつないで送信機、加速度センサー、コンパスのキャリブレーションを完了します。
+4. 送信機のフライトモードを設定します。
+5. 機体を組み立て、飛行前チェックを完了します。
+6. PIDを使用します。
+7. 詳細設定を行います。
+
+**注意**：AltHoldやPosHoldなどの自動スロットルモードからACROへ切り替えるときは、原典ではスロットルスティックが最下位置か確認するよう指示しています。中央にあると機体が急上昇し、制御喪失、墜落、死傷事故につながるおそれがあります。
 
 <span id="crossrace-p11-body" data-translation-unit="crossrace-p11-body"></span>
 
 ## 2. Mission Planner
-
 ### 2.1 Mission Plannerのインストール
+原典では先に.NET Framework 4.6.2をインストールします。その後 https://www.radiolink.com/crossrace_missionplanner からCrossRace用Mission Plannerをダウンロードします。Microsoftのインストーラーを開き、「Run」でインストールを開始します。
 
 ### 2.2 Mission Plannerの概要
+インストール後はアイコンをクリックして開きます。初回起動時には複数のダイアログが表示され、原典では最初に「Yes」、残りは「NO」を選びます。
+
+| ボタン | 機能 |
+| --- | --- |
+| FLIGHTDATA | 機体の姿勢とデータをリアルタイム表示。 |
+| FLIGHTPLAN | 飛行ミッションを計画。 |
+| INTIAL SETUP（原典表記） | ファームウェアのインストール・更新と必須／オプション機器の設定。 |
+| CONFIG/TUNING | PIDの詳細設定とパラメーター変更。 |
+| SIMULATION | 専用ファームウェアに更新するとCrossRaceをシミュレーターとして動作させる。 |
+| HELP | Mission Plannerのヘルプ。 |
 
 <span id="crossrace-p11-f1-unit" data-translation-unit="crossrace-p11-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p11-f1.jpeg" width={503} height={391} figureId="crossrace-p11-f1" alt={"CrossRace原典物理11頁の図1"} caption={"CrossRace原典物理11頁の図1"} />
 
 <span id="crossrace-p12-body" data-translation-unit="crossrace-p12-body"></span>
 
 ## 3. 初期設定
+- Radiolink Mission Planner、ArduPilot Mission Planner、QGC Mission Plannerでパラメーター設定または更新ができます。
+- 書き込み可能なのはRadiolinkのファームウェアだけで、オープンソース版は書き込めません。マルチローター用のみに対応し、初期設定では5インチ機向けパラメーターが読み込まれています。
+
+配布先： https://www.radiolink.com/crossrace_firmware
 
 ### 3.1 ファームウェアのダウンロードとインストール
+USBケーブルでPCに接続し、Mission Plannerを開いて必要なファームウェアを読み込みます。
+
+**注意**
+1. 書き込み前に「CONNECT」を押さず、接続済みなら「DISCONNECT」を押します。接続済みのままでは更新できません。
+2. 無線データ伝送ではリセット信号が失われるため、無線で書き込まないでください。
+3. バージョン番号がない場合は書き込み失敗です。原典ではネットワークの問題が考えられ、番号が表示されるまで更新をやり直します。
+
+オンラインでのインストールには2通りあります。1. 「Install Firmware」をクリックしてフライトコントローラーをUSBでPCに接続します。図①の表示がない場合の案内は次頁へ続きます。
 
 <span id="crossrace-p12-f1-unit" data-translation-unit="crossrace-p12-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p12-f1.jpeg" width={1584} height={856} figureId="crossrace-p12-f1" alt={"CrossRace原典物理12頁の図1"} caption={"CrossRace原典物理12頁の図1"} />
+
 <span id="crossrace-p13-body" data-translation-unit="crossrace-p13-body"></span>
+
+USBケーブルを抜き差しし、図①の表示が出るまで繰り返します。使用する機体のファームウェアを選び、「Yes」をクリックしてインストールします。図②の表示が出たら、使用するフライトコントローラーを選び、「Upload Firmware」をクリックして完了を待ちます。
+
+図①、図②
+
+2. 「Install Firmware Legacy」をクリックします。ウィンドウの右側で最新のファームウェアを自動取得し、名称と対象の機体タイプを図で表示します。使用する機体タイプの図を選ぶと、Mission Plannerがファームウェアをダウンロードします。原典の確認画面が表示されたら「Yes」をクリックし、インストール完了を待ちます。
 
 <span id="crossrace-p13-f1-unit" data-translation-unit="crossrace-p13-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p13-f1.jpeg" width={551} height={404} figureId="crossrace-p13-f1" alt={"CrossRace原典物理13頁の図1"} caption={"CrossRace原典物理13頁の図1"} />
+
 <span id="crossrace-p13-f2-unit" data-translation-unit="crossrace-p13-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p13-f2.jpeg" width={1592} height={550} figureId="crossrace-p13-f2" alt={"CrossRace原典物理13頁の図2"} caption={"CrossRace原典物理13頁の図2"} />
 
 <span id="crossrace-p14-body" data-translation-unit="crossrace-p14-body"></span>
 
+下図の通知はフライトコントローラーを認識していないことを示します。USBケーブルを抜き差しして認識されたことを確認します。その後、使用する機体タイプの図をクリックして、インストール完了を待ちます。
+
+インストール後、適切なCOMポートとボーレートを選びます。原典の指定はUSB接続で115200、テレメトリーモジュールで57600です。「CONNECT」をクリックしてMission Plannerに接続します。
+
+**注意**
+1. パラメーターの読み込みに時間がかかる。
+2. Mission Plannerに「Load custom firmware」がない。
+
 <span id="crossrace-p14-f1-unit" data-translation-unit="crossrace-p14-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p14-f1.jpeg" width={1037} height={473} figureId="crossrace-p14-f1" alt={"CrossRace原典物理14頁の図1"} caption={"CrossRace原典物理14頁の図1"} />
 
 <span id="crossrace-p14-f2-unit" data-translation-unit="crossrace-p14-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p14-f2.jpeg" width={242} height={137} figureId="crossrace-p14-f2" alt={"CrossRace原典物理14頁の図2"} caption={"CrossRace原典物理14頁の図2"} />
+
 <span id="crossrace-p14-f3-unit" data-translation-unit="crossrace-p14-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p14-f3.jpeg" width={1596} height={546} figureId="crossrace-p14-f3" alt={"CrossRace原典物理14頁の図3"} caption={"CrossRace原典物理14頁の図3"} />
 
 <span id="crossrace-p15-body" data-translation-unit="crossrace-p15-body"></span>
 
+3. 「INITIAL SETUP」に「Full Parameter List」がない。
+
+Mission Plannerのインストール中に上記3項目のいずれかに該当する場合は、「CONFIG/TUNING」の「Layout」を「Basic」から「Advanced」に変更します。
+
 ### 3.2 フレームタイプ
+1. 「INITIAL SETUP」を開きます。
+2. 「Mandatory Hardware」→「Frame Type」を選びます。
+3. 必要に応じてQuad、Hexaなどのフレームタイプを選びます。
+
+**注意**：4-in-1 ESCを使用する場合は、上記3手順を実行し、「Full Parameter List」で「FRAME_TYPE」を検索してモーターの取り付け方に合う値を選びます。プロペラが上側にある正向きの取り付けでは12（BetaFlightX）、下側にある逆向きの取り付けでは18（BetaFlightXReversed）に変更し、Betaflightのモーター番号順に合わせます。
 
 <span id="crossrace-p15-f1-unit" data-translation-unit="crossrace-p15-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p15-f1.jpeg" width={1594} height={677} figureId="crossrace-p15-f1" alt={"CrossRace原典物理15頁の図1"} caption={"CrossRace原典物理15頁の図1"} />
+
 <span id="crossrace-p15-f2-unit" data-translation-unit="crossrace-p15-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p15-f2.jpeg" width={1595} height={649} figureId="crossrace-p15-f2" alt={"CrossRace原典物理15頁の図2"} caption={"CrossRace原典物理15頁の図2"} />
 
 <span id="crossrace-p16-body" data-translation-unit="crossrace-p16-body"></span>
 
 ### 3.3 加速度センサーのキャリブレーション
+原典では、加速度センサーのキャリブレーションを行うときにCrossRaceを水平にしておくよう注意しています。
+1. 図のように機体を水平に置き、任意のキーを押して設定を保存します。
 
 <span id="crossrace-p16-f1-unit" data-translation-unit="crossrace-p16-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p16-f1.jpeg" width={1576} height={1600} figureId="crossrace-p16-f1" alt={"CrossRace原典物理16頁の図1"} caption={"CrossRace原典物理16頁の図1"} />
+
 <span id="crossrace-p16-f2-unit" data-translation-unit="crossrace-p16-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p16-f2.jpeg" width={1597} height={481} figureId="crossrace-p16-f2" alt={"CrossRace原典物理16頁の図2"} caption={"CrossRace原典物理16頁の図2"} />
 
 <span id="crossrace-p16-f3-unit" data-translation-unit="crossrace-p16-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p16-f3.jpeg" width={1595} height={517} figureId="crossrace-p16-f3" alt={"CrossRace原典物理16頁の図3"} caption={"CrossRace原典物理16頁の図3"} />
+
 <span id="crossrace-p17-body" data-translation-unit="crossrace-p17-body"></span>
+
+2. 図のように機体の左側面を下にし、任意のキーを押して保存します。
+3. 図のように機体の右側面を下にし、任意のキーを押して保存します。
 
 <span id="crossrace-p17-f1-unit" data-translation-unit="crossrace-p17-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p17-f1.jpeg" width={1576} height={1600} figureId="crossrace-p17-f1" alt={"CrossRace原典物理17頁の図1"} caption={"CrossRace原典物理17頁の図1"} />
+
 <span id="crossrace-p17-f2-unit" data-translation-unit="crossrace-p17-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p17-f2.jpeg" width={1576} height={1600} figureId="crossrace-p17-f2" alt={"CrossRace原典物理17頁の図2"} caption={"CrossRace原典物理17頁の図2"} />
 
 <span id="crossrace-p18-body" data-translation-unit="crossrace-p18-body"></span>
 
+4. 図の「DOWN」の姿勢に機体を置き、任意のキーを押して保存します。
+5. 図の「UP」の姿勢に機体を置き、任意のキーを押して保存します。
+
 <span id="crossrace-p18-f1-unit" data-translation-unit="crossrace-p18-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p18-f1.jpeg" width={1576} height={1600} figureId="crossrace-p18-f1" alt={"CrossRace原典物理18頁の図1"} caption={"CrossRace原典物理18頁の図1"} />
 
 <span id="crossrace-p18-f2-unit" data-translation-unit="crossrace-p18-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p18-f2.jpeg" width={1576} height={1600} figureId="crossrace-p18-f2" alt={"CrossRace原典物理18頁の図2"} caption={"CrossRace原典物理18頁の図2"} />
+
 <span id="crossrace-p19-body" data-translation-unit="crossrace-p19-body"></span>
 
+6. 図のように機体の背面を下にし、任意のキーを押して保存します。
+
 ### 3.4 コンパスのキャリブレーション
+CrossRaceに内蔵コンパスはありません。原典では、GPSをCrossRaceに接続して使う場合にのみコンパスをキャリブレーションします。
+
+GPSを使用するときのキャリブレーション画面は図のとおりです。「Use Compass 1」にチェックを入れます。GPSとフライトコントローラーを同じ方向に取り付けていれば、Mission PlannerでGPSの方向を設定する必要はありません。CrossRaceと異なる方向に取り付けた場合は、Mission Plannerで方向を設定します。5.1節を参照してください。
 
 <span id="crossrace-p19-f1-unit" data-translation-unit="crossrace-p19-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p19-f1.jpeg" width={1589} height={585} figureId="crossrace-p19-f1" alt={"CrossRace原典物理19頁の図1"} caption={"CrossRace原典物理19頁の図1"} />
+
 <span id="crossrace-p19-f2-unit" data-translation-unit="crossrace-p19-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p19-f2.jpeg" width={1576} height={1600} figureId="crossrace-p19-f2" alt={"CrossRace原典物理19頁の図2"} caption={"CrossRace原典物理19頁の図2"} />
 
 <span id="crossrace-p20-body" data-translation-unit="crossrace-p20-body"></span>
 
+CrossRaceとTS100を固定し、「Start」をクリックします。Mag 1の進捗バーが最後まで進み、「Please reboot the autopilot」と表示されるまでCrossRaceとTS100を回します。「OK」をクリックしてCrossRaceをPCに接続し直します。原典では、CrossRaceを再起動するとコンパスのキャリブレーションが完了します。
+
+**注意**：進捗が100%に達した後に0%へ戻る場合、操作が適切でないか、干渉の影響が考えられます。原典は、完了するまで再試行するか、「Fitness」を「Relaxed」に設定して再度実施する方法を示しています。
+
 <span id="crossrace-p20-f1-unit" data-translation-unit="crossrace-p20-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p20-f1.jpeg" width={989} height={1442} figureId="crossrace-p20-f1" alt={"CrossRace原典物理20頁の図1"} caption={"CrossRace原典物理20頁の図1"} />
 
 <span id="crossrace-p20-f2-unit" data-translation-unit="crossrace-p20-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p20-f2.jpeg" width={1589} height={593} figureId="crossrace-p20-f2" alt={"CrossRace原典物理20頁の図2"} caption={"CrossRace原典物理20頁の図2"} />
+
 <span id="crossrace-p21-body" data-translation-unit="crossrace-p21-body"></span>
+
+下図の順にコンパスをキャリブレーションします。機体を持ち上げ、前、後ろ、左、右、上、下の各面が順に地面を向くようゆっくり回し、各姿勢で数秒保持します。
 
 <span id="crossrace-p21-f1-unit" data-translation-unit="crossrace-p21-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p21-f1.jpeg" width={700} height={1000} figureId="crossrace-p21-f1" alt={"CrossRace原典物理21頁の図1"} caption={"CrossRace原典物理21頁の図1"} />
+
 <span id="crossrace-p21-f2-unit" data-translation-unit="crossrace-p21-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p21-f2.jpeg" width={646} height={303} figureId="crossrace-p21-f2" alt={"CrossRace原典物理21頁の図2"} caption={"CrossRace原典物理21頁の図2"} />
 
 <span id="crossrace-p22-body-setup" data-translation-unit="crossrace-p22-body-setup"></span>
 
 ### 3.5 送受信機のキャリブレーション
+受信機を接続した後でキャリブレーションします。受信機の接続は5.2.3節を参照してください。一般的な送信機のスティックモードは2種類あります。
+- Mode 1：左スティックでピッチとヨー、右スティックでスロットルとロールを操作します。
+- Mode 2：左スティックでスロットルとヨー、右スティックでピッチとロールを操作します。
+
+Copterの初期チャンネル割り当てはCH1がロール、CH2がピッチ、CH3がスロットル、CH4がヨー、CH5がフライトモードです。CH6は任意で、飛行中の調整またはカメラマウントに使い、送信機の調整用つまみに割り当てます。未使用チャンネルには追加の周辺機器を割り当てられます。
+
+
 
 <span id="crossrace-p22-body-warning" data-translation-unit="crossrace-p22-body-warning"></span>
 
@@ -278,121 +462,366 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="crossrace-p22-body-operation" data-translation-unit="crossrace-p22-body-operation"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+キャリブレーション前に送信機と受信機をバインドし、CrossRaceをUSBケーブルでPCに接続してから送信機の電源を入れます。RC受信機をCrossRaceのRC端子に接続します。本書ではAT9Sを例に用います。
+1. Modeボタンを約1秒押して「BASIC MENU」に入り、ダイヤルで「MODE TYPE」を「MULTIROTOR」にします。Pushボタンを1秒押し、「Are you sure?」と表示されたら再度押します。「Please wait…」と表示されて「DDD」音が鳴り、止まると設定が完了します。
 
 <span id="crossrace-p22-f1-unit" data-translation-unit="crossrace-p22-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p22-f1.jpeg" width={959} height={614} figureId="crossrace-p22-f1" alt={"CrossRace原典物理22頁の図1"} caption={"CrossRace原典物理22頁の図1"} />
+
 <span id="crossrace-p22-f2-unit" data-translation-unit="crossrace-p22-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p22-f2.jpeg" width={959} height={614} figureId="crossrace-p22-f2" alt={"CrossRace原典物理22頁の図2"} caption={"CrossRace原典物理22頁の図2"} />
 
 <span id="crossrace-p23-body" data-translation-unit="crossrace-p23-body"></span>
 
+2. 「REVERSE」で「CH3: THRO REV」を設定します。Modeボタンを約1秒押して「BASIC MENU」に入り、ダイヤルで「REVERSE」を選びPushを押します。ダイヤルで「3: THRO REV」に設定し、Endを押して「BASIC MENU」に戻ります。
+
+**送受信機のキャリブレーション手順**
+1. Mission Plannerを開きます。
+2. 適切なCOMポートとボーレートを選びます。
+3. 「CONNECT」をクリックします。
+4. 「INITAIL SETUP」（原典表記）→「Mandatory Hardware」→「Radio Calibration」を選びます。
+5. 「Calibrate Radio」をクリックします。
+
 <span id="crossrace-p23-f1-unit" data-translation-unit="crossrace-p23-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p23-f1.jpeg" width={3906} height={1566} figureId="crossrace-p23-f1" alt={"CrossRace原典物理23頁の図1"} caption={"CrossRace原典物理23頁の図1"} />
 
 <span id="crossrace-p23-f2-unit" data-translation-unit="crossrace-p23-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p23-f2.jpeg" width={3936} height={1732} figureId="crossrace-p23-f2" alt={"CrossRace原典物理23頁の図2"} caption={"CrossRace原典物理23頁の図2"} />
+
 <span id="crossrace-p24-body" data-translation-unit="crossrace-p24-body"></span>
+
+「OK」をクリックすると2つの確認ダイアログが表示されます。送信機・受信機の電源が入って互いに接続されていること、モーターに給電されておらずプロペラが外れていることを確認します。
+
+「OK」をクリックし、各RCスティックとスイッチを端まで動かして赤いバーがそれぞれの限界に達するようにします。スティック操作でバーが変化しない場合は、受信機の接続を点検し、受信機（例：R9DS）がSBUSを出力していることを確認してください。原典では、R9DSの青色LEDはSBUS動作を示します。
+
+| チャンネル | バーが下 | バーが上 |
+| --- | --- | --- |
+| CH1 | 左ロール | 右ロール |
+| CH2 | 前ピッチ | 後ピッチ |
+| CH3 | 減速 | 加速 |
+| CH4 | 左ヨー | 右ヨー |
 
 <span id="crossrace-p24-f1-unit" data-translation-unit="crossrace-p24-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p24-f1.jpeg" width={1595} height={548} figureId="crossrace-p24-f1" alt={"CrossRace原典物理24頁の図1"} caption={"CrossRace原典物理24頁の図1"} />
+
 <span id="crossrace-p24-f2-unit" data-translation-unit="crossrace-p24-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p24-f2.jpeg" width={571} height={159} figureId="crossrace-p24-f2" alt={"CrossRace原典物理24頁の図2"} caption={"CrossRace原典物理24頁の図2"} />
 
 <span id="crossrace-p24-f3-unit" data-translation-unit="crossrace-p24-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p24-f3.jpeg" width={471} height={165} figureId="crossrace-p24-f3" alt={"CrossRace原典物理24頁の図3"} caption={"CrossRace原典物理24頁の図3"} />
+
 <span id="crossrace-p25-body" data-translation-unit="crossrace-p25-body"></span>
+
+「OK」をクリックし、送受信機のキャリブレーションデータを保存します。
 
 <span id="crossrace-p25-f1-unit" data-translation-unit="crossrace-p25-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p25-f1.jpeg" width={1597} height={550} figureId="crossrace-p25-f1" alt={"CrossRace原典物理25頁の図1"} caption={"CrossRace原典物理25頁の図1"} />
+
 <span id="crossrace-p25-f2-unit" data-translation-unit="crossrace-p25-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p25-f2.jpeg" width={488} height={381} figureId="crossrace-p25-f2" alt={"CrossRace原典物理25頁の図2"} caption={"CrossRace原典物理25頁の図2"} />
+
 <span id="crossrace-p25-f3-unit" data-translation-unit="crossrace-p25-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p25-f3.jpeg" width={1593} height={526} figureId="crossrace-p25-f3" alt={"CrossRace原典物理25頁の図3"} caption={"CrossRace原典物理25頁の図3"} />
 
 <span id="crossrace-p26-body" data-translation-unit="crossrace-p26-body"></span>
 
 ### 3.6 フライトモードを設定する
 
+通常は6つのフライトモードを選択します。不足する場合はCH7とCH8を補助に使い、最大8モードにできます。
+
+**フライトモードの設定手順（AT9S Proの例）**
+
+1. 受信機をCrossRaceのRC端子に接続し、SBUS出力であることを確認します。
+2. 送信機と受信機が正しくバインドされていることを確認します。
+3. CrossRaceがMission Plannerに接続されていることを確認し、INITIAL SETUP → Mandatory Hardware → Flight modesでフライトモードを設定します。
+
+Flight modes画面に各モード、設定した6つのモードのPWM値の範囲、Simple Mode／Super Simple Modeの選択状態が表示されます。原典では、多くのRCユーザーはFlight Mode 1にStabilize、残り5枠に操縦の好みに応じたモードを指定するとしています。
+
+先に送信機側でフライトモードを設定します。
+
+1. 送信機の電源を入れます。
+2. Modeを2回押してADVANCE MENUを開き、Pushを押してATTITUDEを開きます。CH5が既定の姿勢制御チャンネルです。3ポジションと2ポジションのスイッチを使います。CH7／CH8の設定はMission Plannerの原典表記「configuration/debugging → extended parameters → Channel 7 opt／Channel 8 opt」を開き、送信機で両チャンネルに2つの制御スイッチを割り当てます。
+3. Mission Plannerと送信機の両方でFlight Mode 1をStabilizeにします。3ポジションまたは2ポジションスイッチを操作して-swt-がONであることを確認します。既定の範囲に合わせ、ダイヤルでPWM値を変更し、所定値でPushを押します。
+4. Mode 4には2ポジションスイッチが必要です。対応するモードへ切り替え、手順3と同様に設定します。
+
 <span id="crossrace-p26-f1-unit" data-translation-unit="crossrace-p26-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p26-f1.jpeg" width={3977} height={1685} figureId="crossrace-p26-f1" alt={"CrossRace原典物理26頁の図1"} caption={"CrossRace原典物理26頁の図1"} />
+
 <span id="crossrace-p27-body" data-translation-unit="crossrace-p27-body"></span>
+
+5. Simple ModeとSuper Simple Modeの説明を確認し、モードで有効にするか選択します。
 
 ### 3.7 フライトモードの説明
 
 #### 3.7.1 スタビライズ（Stabilize）
 
+機体は手動で操縦しますが、ロールとピッチを自動で水平にします。原典では、操縦の練習中は一度に扱う操作を減らすため、Stabilizeの代わりにAlt HoldやLoiterを試すと墜落を減らせるとしています。
+
+- ロールとピッチ入力は機体の傾斜角を制御します。スティックを離すと機体は水平に戻ります。
+- 風で機体が流されるため、位置を維持するにはロールとピッチを継続的に操作します。
+- ヨー入力は方位の変化速度を制御します。スティックを離すと現在の方位を維持します。
+- スロットルはモーターの平均回転を制御し、高度維持には継続的な調整が必要です。**スロットルを最下位置にするとモーターは最低回転（MOT_SPIN_ARMED）となり、飛行中は姿勢制御を失って転倒します。**
+- 機体が大きく傾くとモーター出力を増やすなど、傾斜角に応じてスロットルを自動調整し、姿勢変化に対し操縦者が行う補償を軽減します。
+
+**注意**：オートパイロットが機体を制御できない場合は、原典の指示では必ずStabilizeなどの手動モードに切り替えます。機体の制御を維持するのは操縦者の責任です。
+
 #### 3.7.2 アクロ（Acro、FPV）
+
+Acro（レートモード）は、スティックでマルチコプターの角速度を制御します。スティックから手を離すと現在の姿勢を保ち、自動で水平には戻りません。フリップやロールなどの曲技、または滑らかで速い操作を求めるFPVに使います。
+
+ACRO_TRAINERを0にすると無効となり、オートパイロットによる自動水平化も傾斜角制限もない完全なレート制御になります（次頁に続く）。
 
 <span id="crossrace-p27-f1-unit" data-translation-unit="crossrace-p27-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p27-f1.jpeg" width={1596} height={608} figureId="crossrace-p27-f1" alt={"CrossRace原典物理27頁の図1"} caption={"CrossRace原典物理27頁の図1"} />
+
 <span id="crossrace-p28-body" data-translation-unit="crossrace-p28-body"></span>
+
+- **ACRO_TRAINER 1**：自動水平復帰。スティックを離すと機体が水平に戻ります。復帰の強さはACRO_BAL_ROLLとACRO_BAL_PITCHで調整できます。既定値1.0では最大30°/秒で戻り、値を上げると速く戻ります。
+- **ACRO_TRAINER 2**：原典の既定値。1の自動水平復帰に加え、傾斜角を45°以内に制限します。角度はANGLE_MAXで設定できます。
+
+CH7／CH8のスイッチでトレーナーを切り替えます。3位置スイッチでは、オフ（PWM 1200未満）で無効、中間で1、上（PWM 1800超）で2になります。2位置スイッチでは0と2のみ選択できます。
+
+**パラメーター設定**
+- **ACRO_RP_RATE**：ロールとピッチの回転速度を制御します。既定値360は360°/秒です。値を上げると速くなり、下げると遅くなります。
+- **ACRO_Y_RATE**：ヨーの回転速度を制御します。既定値202.5は202.5°/秒です。
+- **ACRO_RP_EXPO**：ロール／ピッチのExpo。スティック端でより速く回転させます。
+- **ACRO_Y_EXPO**：ヨーのExpo。スティック端でより速く回転させます。
+- **ACRO_EXPO**：Acroでのみスティック入力に適用されるExpoです。Acroは既定で他のモードより中央付近の反応も鋭いため、Stabilize、AltHold、PosHoldなどの操作感に合わせて微調整できます。原典では、既定値0でロール／ピッチの入力に30%のExpoが適用されるとあります。
+- **ACRO_OPTION**：AIR MODEを切り替えます。0はオフ、1はオンです。
+- **ATC_THR_G_BOOST**：スロットルを急に入れたときの機首上がりを抑えます。範囲は0〜1で、値に応じて抑制が弱い状態から強い状態に変わります（続きは次頁）。
 
 <span id="crossrace-p28-f1-unit" data-translation-unit="crossrace-p28-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p28-f1.jpeg" width={1587} height={802} figureId="crossrace-p28-f1" alt={"CrossRace原典物理28頁の図1"} caption={"CrossRace原典物理28頁の図1"} />
+
 <span id="crossrace-p29-body" data-translation-unit="crossrace-p29-body"></span>
 
+値が大きすぎると急加速時に機体が振動します。使用する機体に合わせて調整してください。
+
+- **ACRO_THR_MID**：Acroのスロットル中立を変更します。0は無効、1は有効です。
+- **警告**：ACRO_THR_MIDを1に設定すると、Acroのスロットルは直線特性になります。AltHoldやPosHoldなどの自動スロットルモードからAcroへ切り替えるときは、スロットルスティックが低い位置にあることを確認するよう原典は指示しています。中央にあると機体が急上昇し、制御喪失、墜落、死傷事故につながるおそれがあります。
+- **ATC_THR_MIX_MAN**：スロットルと姿勢の優先度を調整します。値が大きいほど姿勢が優先されます。原典では手動飛行では通常、最大値4に設定すると記載されています。
+
 #### 3.7.3 高度保持（Altitude Hold）
+ロール、ピッチ、ヨーを通常どおり操作しながら高度を一定に保ちます。LoiterやSportなど、高度保持を利用するほかのモードにも当てはまります。
+
+フライトコントローラーは主に気圧計で気圧高度を求めます。極端な天候で気圧が変化すると、機体は実高度ではなく気圧の変化に従います。下向きのLiDARやSONARなどを取り付けて有効にすると、測距センサーの範囲内で高度をより正確に維持できます。
+
+スロットルスティックで上昇・降下率を制御します。中央の40〜60%では現在の高度を維持します。不感帯の外ではスティックの傾きに応じて降下または上昇します。原典では最下位置で2.5 m/s降下、最上位置で2.5 m/s上昇します。最大上昇率と最大降下率はPILOT_SPEED_UP、PILOT_SPEED_DNで設定します。
 
 <span id="crossrace-p29-f1-unit" data-translation-unit="crossrace-p29-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p29-f1.jpeg" width={800} height={600} figureId="crossrace-p29-f1" alt={"CrossRace原典物理29頁の図1"} caption={"CrossRace原典物理29頁の図1"} />
+
 <span id="crossrace-p30-body" data-translation-unit="crossrace-p30-body"></span>
 
+不感帯の幅はTHR_DZで調整できます（AC3.2以降のみ）。範囲は0〜400で、0では不感帯がなくなります。100ではスロットル中央から上下10%、すなわちスティック位置40〜60%が不感帯になります。AC3.1以降では高度保持モードでもアームとディスアームが可能です。ディスアーム前に着陸判定機能が着陸を検知するまで、数秒間、着陸姿勢を保つ必要がある場合があります。
+
 #### 3.7.4 Autoモード
+オートパイロットに保存したミッションに従って飛行します。ミッションにはウェイポイントなどの航法コマンドと、カメラのシャッターなど機体位置に影響しない「do」コマンドが含まれます。CrossRaceのマルチローター用ファームウェアでは、ウェイポイント、コマンド、イベントを一度に最大2617件保存すると記載されています。
+
+AutoはAltHoldの高度制御とLoiterの位置制御を組み合わせています。両方で安定して飛行できるようになるまでは試さないでください。振動やコンパスへの干渉が許容範囲で、GPSが正常に働きHDOPが2.0未満であるなど、同じ条件が必要です。Autoをフライトモードスイッチに割り当てます。
+
+最初にGPS測位を確認します。原典ではCrossRaceのLEDが緑で、GPS・コンパスモジュールのLEDが点滅します。地上ではスロットルを下げてAutoに切り替え、その後スロットルを上げます。ゼロを上回るとミッションが開始します。空中ではAutoへの切り替えと同時に最初のコマンドから開始します。最初のコマンドが離陸の場合の扱いは次頁です。
 
 <span id="crossrace-p30-f1-unit" data-translation-unit="crossrace-p30-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p30-f1.jpeg" width={800} height={600} figureId="crossrace-p30-f1" alt={"CrossRace原典物理30頁の図1"} caption={"CrossRace原典物理30頁の図1"} />
+
 <span id="crossrace-p31-body" data-translation-unit="crossrace-p31-body"></span>
 
+機体が指定離陸高度をすでに超えていれば、最初の離陸コマンドを完了とみなして次のウェイポイントに進みます。
+
+操縦者はいつでも、フライトモードをStabilize、Loiterなどに戻して制御を引き継げます。その後Autoへ戻すとミッションは最初のコマンドから再開します。
+
+ミッション中はロール、ピッチ、スロットル入力が反映されませんが、ヨースティックで機首方向を変更できます。例えば機首に固定したカメラの向きを合わせられます。次のウェイポイントを通過すると、オートパイロットはヨー制御を再開しようとします。
+
+**ミッションの終了**：通常はミッション完了後に機体が帰還するよう、最後のコマンドにRTLを指定します。代わりに、別の場所で着陸するLANDを指定できます。最後にRTLまたはLANDがなければ機体は最終ウェイポイントで停止し、操縦者が送信機で制御を引き継ぐ必要があります。RTLでは、機体をアームした位置がホームになります。ミッション終了時に接地したらスロットルをゼロにし、オートパイロットも着陸したと判定すればモーターがディスアームします。
+
 #### 3.7.5 PosHoldモード
+PosHold（以前の名称は「Hybrid」）はAC3.2で追加されたモードです。Loiterと同様に位置、方位、高度を一定に保ちますが、スティックで機体の傾斜角を直接制御できるため、より自然な操作感を得られると原典は説明しています。切り替えると現在位置、方位、高度を保とうとします。良好なGPS測位、少ないコンパスへの磁気干渉、少ない振動が重要です。
+
+- ロールとピッチで水平位置を調整します。最大傾斜角の既定値は45°です（ANGLE_MAXで調整可能）。スティックを離すと機体が後傾して停止します。
+- 高度はAltHoldと同じくスロットル、方位はヨーで設定します。
+- GPSが3D測位しHDOPが2.0以下の場合にのみアームできます。Mission Plannerの「Quick」画面でダブルクリックし、一覧の「gpshdop」を選ぶとHDOPを見やすく表示できます。
+- PHLD_BRAKE_ANGLEで制動時の最大後傾角を設定します（3000の例は30°）。PHLD_BRAKE_RATEで最大角に戻る速さを設定します（8の例は8°/秒）。
 
 <span id="crossrace-p32-body" data-translation-unit="crossrace-p32-body"></span>
 
 #### 3.7.6 RTLモード
+原典前段では、Loiter制御を使いできるだけ速く機体を停止させ、作動後は操縦者の入力を受け付けず、GPSを必要とすると記載されています。続いてRTL（Return to Launch、離陸地点への帰還）を、現在位置からホーム上空に移動しホバリングするモードとして説明しています。挙動はパラメーターで調整できます。
+
+原典の帰還説明では、まずRTL_ALTまで上昇します。すでに高い場合は現在の高度を維持します。RTL_ALTの既定値は15 mです。GPS測位が必要です。アーム前にAPMの青色LEDが点灯していることを確認します。コンパスのないGPSでは測位時に青色が点灯し、GPS＋コンパスモジュールでは青色が点滅します。
+
+ホームはアームした位置です。GPS測位後にアームするとその位置に帰還します。ホームは障害物がなく人から離れた実際の離陸地点にします。RTLでは気圧計が計測する気圧を主に使って高度を求めるため、気圧が変化すると実高度ではなく気圧変化に従います。ただし地上20 ft以内でSONARを取り付けて有効にしている場合を除きます。
+
+1. **RTL_ALT**：帰還前の最低高度。0にすると現在高度で帰還します。帰還高度の範囲は1〜8000 cm、既定値は1500 cm（15 m）です。
+2. **RTL_ALT_FINAL**：RTL最終段階またはミッション完了後に移動する高度です。0にすると自動着陸します。
 
 <span id="crossrace-p32-f1-unit" data-translation-unit="crossrace-p32-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p32-f1.jpeg" width={800} height={600} figureId="crossrace-p32-f1" alt={"CrossRace原典物理32頁の図1"} caption={"CrossRace原典物理32頁の図1"} />
+
 <span id="crossrace-p33-body" data-translation-unit="crossrace-p33-body"></span>
 
+RTL_ALT_FINALの調整範囲は0〜1000 cmです。
+3. **RTL_LOIT_TIME**：最終降下までホーム上空で待機する時間（0〜60,000 ms）。
+4. **WP_YAW_BEHAVIOR**：ミッションまたはRTL中のヨー制御。0は方位を変えません。1は次のウェイポイント（RTLではホーム）を向きます。2はRTL以外では次のウェイポイントを向き、RTLでは最後の方位を保ちます。
+5. **LAND_SPEED**：最終着陸段階の降下速度（20〜200 cm/s）。
+6. **RTL_CLIMB_MIN**：RTL開始時に最低限上昇する高さ（m）。既定値0。Copter 3.3以降。
+7. **RTL_SPEED**：ホームへ戻る水平速度（cm/s）。既定値0の場合はWPNAV_SPEEDを使用します。Copter 3.4以降。
+8. **RTL_CONE_SLOPE**：ホーム上空の逆円錐の傾きです。ホームに近い位置からRTLを実行する際の上昇量を制限します。値を下げると円錐が広がり上昇量が少なく、上げると上昇量が多くなります。Copter 3.4以降。
+
+**注意事項**
+1. WPNAV_ACCEL、WPNAV_SPEED_DN、WPNAV_SPEED_UPなどの航法設定もRTLに影響します。
+2. ホームまたは離陸地点を確立するためには、アームと離陸前にGPS測位が必要です。この箇所では青色GPS LEDと青色APM LEDが点滅せず点灯すると記載されています。
+3. 着陸後にアームし直すとホームが更新されます。
+4. 飛行中に初めて測位した場合は、測位した位置がホームになります。
+5. RTL_ALTを0以外にすると、その高度に移動して維持しながら帰還します。
+6. 原典ではRTLの移動速度の決定にWPNAV_SPEEDを使います。
+7. ホームに着いたらRTL_LOIT_TIME ms待機し、タイムアウト（AUTO_LAND）後に着陸します。
+
 #### 3.7.7 SimpleとSuper Simple
+AcroとDriftを除くほぼすべてのモードで組み合わせられます（AcroとDriftでは設定が無視されます）。機首方向にかかわらず操縦者から見た方向で機体を動かすため、方向に合わせたロールやピッチが難しい初心者や、遠くで機首方向が見えづらい場合に役立ちます。Simpleは離陸時の機首方向を基準とし、良好なコンパス方位が必要です。Super Simpleはホーム（アームした位置）からの方向を基準とし、良好なGPS測位が必要です。どちらもフライトモードスイッチの位置に割り当てるか、CH7／CH8で切り替えられます。
 
 <span id="crossrace-p34-body" data-translation-unit="crossrace-p34-body"></span>
 
+**通常モード**
+
+Simple／Super Simpleを有効にしない場合、送信機のスティック入力は機体自身の向きに対して適用されます。原典図で示すように右ロール入力（赤）で機体は自身の右にロールします。機体が操縦者と同方向を向くと動きを把握しやすい一方、正面を向くと不慣れな操縦者には逆に感じられます。右ロール入力で機体が操縦者から見て左へ動くためです。
+
+**Simpleモード**
+
+他システムの「care free」に似た動作です。現在の機体の向きにかかわらず、アーム時の方向を向いているものとして操縦できます。ピッチを前に倒すと操縦者から遠ざかり、引くとホームに向かいます。ヨーで任意方向へ回しても、スティック操作に対する位置移動は離陸時と同じです。
+
 <span id="crossrace-p34-f1-unit" data-translation-unit="crossrace-p34-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p34-f1.jpeg" width={1074} height={722} figureId="crossrace-p34-f1" alt={"CrossRace原典物理34頁の図1"} caption={"CrossRace原典物理34頁の図1"} />
 
 <span id="crossrace-p34-f2-unit" data-translation-unit="crossrace-p34-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p34-f2.jpeg" width={1281} height={959} figureId="crossrace-p34-f2" alt={"CrossRace原典物理34頁の図2"} caption={"CrossRace原典物理34頁の図2"} />
+
 <span id="crossrace-p35-body" data-translation-unit="crossrace-p35-body"></span>
+
+アーム時は通常、機体の後方に立ち、機首を操縦者とは反対へ向けます。機体は出発位置より前方で飛行してください。後方では操作がすべて逆に感じられます。機体が遠くて向きを見極めにくい緊急時にもSimpleが役立ちます。
+
+**Super Simpleモード**
+
+Simpleと似ていますが、アーム時の機首方向ではなく、ホームに対する機体位置を基準にします。機体がどこにあり、どちらを向いていても、ピッチを引くとホームに向かいます。操縦者／ホームの後ろを飛行しても操縦者の視点で操作でき、最大の右ロール入力を維持すると操縦者の周りを時計回りに旋回します（遅れで周回のたび半径が少し大きくなることがあります）。GPS測位が必要なので、離陸前に確保します。ホームの10 m以内では向きが更新されないため、その近くを横切らないようにします。離陸時に操作方向が正しくなるよう、Simpleと同じく機体後方で、操縦者と機体が同じ方向を向いた状態でアームします。
 
 #### 3.7.8 その他のフライトモード
 
+- Guided：テレメトリー無線モジュールとMission Plannerにより無線で目標地点へ動的に誘導します。原典はこのモードの使用説明に言及しています。
+- Loiter：現在の位置、方位、高度を自動維持します。手動モードに近い操縦ができ、スティックを離すと減速・停止して位置を保持します。
+
 <span id="crossrace-p35-f1-unit" data-translation-unit="crossrace-p35-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p35-f1.jpeg" width={1281} height={959} figureId="crossrace-p35-f1" alt={"CrossRace原典物理35頁の図1"} caption={"CrossRace原典物理35頁の図1"} />
 
 <span id="crossrace-p36-body" data-translation-unit="crossrace-p36-body"></span>
 
-## 4. F/S（フェイルセーフ）設定
+- **Circle**：機首を中心に向けつつ、機体の前方CIRCLE_RADIUS cmの点を周回します。
+- **Drift**：原典は飛行と機体の調整に関するヒントを案内しています。
+- **Sport**：レート制御のStabilizeに高度保持を加えたモードです。
+- **Flip**：スティック位置に応じ、ロール軸またはピッチ軸で反転します。機体は1秒上昇してから急速に反転します。スイッチをLowからHighに戻すまでは再び反転しません。原典は初回に10 m以上の高度を確保するよう注意しています。
+- **AutoTune**：大きなオーバーシュートを抑え応答を最大化するよう、Stabilize P、Rate PとD、最大角加速度を自動調整します。ロール・ピッチ方向に機体を小刻みに動かすため、事前にAltHoldで基本的な飛行ができる必要があります。
+- **Land**：真下へ降下しようとします。
+- **Break**（原典表記）：Loiter制御で機体をできるだけ速く停止します。作動後は操縦入力を受け付けず、GPSが必要です。
+- **Throw**：機体を空中へ投げるか落とすことでモーターを始動する、危険を伴うモードです。飛行中は操縦入力を受け付けず、GPSが必要です。
+- **Avoid_ADSB**：ADS-Bによる有人機の回避用です。操縦者が選択するモードとして設定しないでください。
+- **Guided_NoGPS**：開発者専用です。
 
+詳細は原典から案内される http://ardupilot.org/copter/docs/flight-modes.html を参照してください。
+
+## 4. F/S（フェイルセーフ）設定
 ### 4.1 無線フェイルセーフの設定
+CrossRaceは、操縦者のRC送信機とフライトコントローラーの受信機との通信を失った場合の離陸地点帰還に対応します。ここではその設定とテストを説明します。一部の受信機はスロットルチャンネルで通信喪失を通知するため、無線フェイルセーフは以前「スロットルフェイルセーフ」と呼ばれていました。
 
 <span id="crossrace-p36-f1-unit" data-translation-unit="crossrace-p36-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p36-f1.jpeg" width={1370} height={1542} figureId="crossrace-p36-f1" alt={"CrossRace原典物理36頁の図1"} caption={"CrossRace原典物理36頁の図1"} />
+
 <span id="crossrace-p37-body" data-translation-unit="crossrace-p37-body"></span>
+
+送信機と受信機が接続され、受信機がSBUSを出力していることを確認します。
+
+**送信機でのF/S設定**：原典では、スロットルトリムを−120にし、Modeを1秒押して「BASIC MENU」から「F/S」を開きます。スロットルを最下位置にして「3: THRO 3%」を設定し、設定後にトリムを0へ戻します。
+
+**受信機とCrossRaceの設定**：新品の受信機では、送信機との通信を失うと各チャンネルが直前の位置を保持する設定になっている場合があります。その場合、フライトコントローラーは操縦不能を検知できません。受信機で通信喪失を通知するよう設定してください。原典は方法が2通りあるとし、この箇所では「Low-Throttle」を説明します。スロットルチャンネル（通常CH3）を通常範囲の下限より低い値（通常975未満）へ下げる方式です。
+
+**LiPoバッテリーを外した状態**で、Mission Plannerに接続し、「Initial Setup」→「Mandatory Hardware」→「Failsafe」を開きます。「Failsafe Options」から次のいずれかを選びます。
+1. 「Enabled always RTL」：AUTOでミッション中でも常にRTL。
+2. 「Enabled Continue with Mission in AUTO」：AUTOミッション中は受信範囲の外でも継続（原典では非推奨）、それ以外はRTL。
+3. 「Enable always LAND」：無線通信を失った時点で着陸。
+
+「FS PWM」は、スロットル最下位置・送信機オフ時のCH3 PWMより少なくとも10高く、スロットル最下位置・送信機オン時のCH3 PWMより少なくとも10低い値です（続きは次頁）。
 
 <span id="crossrace-p37-f1-unit" data-translation-unit="crossrace-p37-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p37-f1.jpeg" width={1129} height={939} figureId="crossrace-p37-f1" alt={"CrossRace原典物理37頁の図1"} caption={"CrossRace原典物理37頁の図1"} />
+
 <span id="crossrace-p38-body" data-translation-unit="crossrace-p38-body"></span>
+
+さらに、FS PWMは910より大きい値とします。「OK」をクリックしてフェイルセーフ設定を開きます。原典では、送信機を切ってCH3のPWMが975未満になるか確認します。
+
+無線フェイルセーフを有効にし、正しく設定している場合、送信機の電源を切った、無線範囲を外れた、受信機の電源が失われた、または受信機とフライトコントローラー間の配線が切れた場合に作動します。原典では後二者の可能性は低いとしています。
+
+1. **バッテリーフェイルセーフ**：機体の消費電力、バッテリー電圧、飛行距離に応じて設定します。原典は、しきい値に達しても帰還に足りる電圧を残すよう、長距離の例を1セル3.8 V（3Sなら3.8 × 3＝11.4 V）、近距離の例を1セル3.6 Vとし、動作をRTLに設定しています。
+2. **無線（スロットル）フェイルセーフ**：動作をRTLにし、フェイルセーフPWMを設定します（通常は変更不要と原典に記載）。送信機のフェイルセーフ設定を続けます（次頁）。
 
 <span id="crossrace-p38-f1-unit" data-translation-unit="crossrace-p38-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p38-f1.jpeg" width={1593} height={542} figureId="crossrace-p38-f1" alt={"CrossRace原典物理38頁の図1"} caption={"CrossRace原典物理38頁の図1"} />
+
 <span id="crossrace-p38-f2-unit" data-translation-unit="crossrace-p38-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p38-f2.jpeg" width={1597} height={556} figureId="crossrace-p38-f2" alt={"CrossRace原典物理38頁の図2"} caption={"CrossRace原典物理38頁の図2"} />
 
 <span id="crossrace-p39-body" data-translation-unit="crossrace-p39-body"></span>
 
+原典ではスロットルが975未満でフェイルセーフが始まるため、送信機のスロットルフェイルセーフ値を設定します。トリムボタンを操作し、フェイルセーフ時のCH3入力値を確認します。この箇所には「10未満または975超」と記載されています。AT9S Proを例にすると、Modeで基本メニューに入り「FAIL SAFE」を選び、Pushで「Channel 3: Throttle」を選びます。ダイヤルで「F/S」を選んでPushを押し、値が表示されたら設定完了です。トリムは元へ戻します。
+
+無線フェイルセーフが作動したときの動作は原典で次のとおりです。
+- ディスアーム済みなら何も起きません。
+- 着陸済み、またはStabilize／Acroでスロットルがゼロの場合、直ちにディスアームします。
+- GPS測位済みでホームから2 mを超えて離れていればRTL。
+- GPSが未測位、ホームから2 m以内、またはFS_THR_ENABLEが「Enabled Always Land」ならLAND。
+- 自動モードでフェイルセーフが「Enabled_continue_in_auto_mode」ならタスクを継続します。
+- 解除（スロットルが975超）後も設定されたフェイルセーフのフライトモードに留まり、直前の通常モードへ自動復帰しません。例えばStabilizeからRTLへ変わった場合、通信が戻ってもRTLを継続します。再度Stabilizeで操縦するにはスイッチを別位置にしてからStabilizeへ戻します。
+
+3. **送信機の姿勢モードフェイルセーフ**：フライトモードの設定にフェイルセーフ用モードが必要です。原典のAT9S Proの例では、送信機の電源を入れ、スイッチをRTLまたは希望のモードにします。Modeで基本メニューに入りフェイルセーフを選び、Pushで「5: Attitude」、切り替えて「F/S」を選びます。Pushを長押しすると下の数値が変わります。Mission Plannerを開いて送信機を切り、RTL表示を確認します。
+
 ### 4.2 EKFフェイルセーフ
+**FS_EKF_ACTION**（上級者向け）：EKFフェイルセーフが作動した際の動作を設定します。原典では既定値1で信号を失った際に着陸し、2へ変えるとAltHoldになると説明しています。
 
 <span id="crossrace-p39-f1-unit" data-translation-unit="crossrace-p39-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p39-f1.jpeg" width={259} height={178} figureId="crossrace-p39-f1" alt={"CrossRace原典物理39頁の図1"} caption={"CrossRace原典物理39頁の図1"} />
+
 <span id="crossrace-p40-body-setup" data-translation-unit="crossrace-p40-body-setup"></span>
 
+**FS_EKF_THRESH**（上級者向け）：コンパスと速度の許容分散上限を指定します。
+
 ## 5. ハードウェアの取り付けと設定
+機体を組み立ててからCrossRaceを取り付けます。例はX型フレームのクアッドコプターです。
+1. 機体中央にCrossRaceを水平に取り付けます。
+2. ファームウェアを入手した後にMission Plannerへ接続し、前述の手順でキャリブレーションとパラメーター設定を行います。
+3. アームし、できた場合はプロペラを取り付けて飛行し、原典で再び「できた場合」と記載された条件では設定・キャリブレーションの問題を見つけて解決します。
+
+
 
 <span id="crossrace-p40-body-warning" data-translation-unit="crossrace-p40-body-warning"></span>
 
@@ -405,186 +834,501 @@ import { withBase } from '../../../../lib/urls';
 <span id="crossrace-p40-body-operation" data-translation-unit="crossrace-p40-body-operation"></span>
 
 ### 5.1 機体へのCrossRaceの取り付け
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+CrossRaceはフライトスタックに取り付けます。取り付け穴に防振ゴムを入れ、フライトスタックの取り付け位置に挿入します。本体の矢印を前方へ向けます。GPSを使う場合はCrossRaceと同じ方向にしてください。既定の方向で取り付けられない場合は、取り付け方向に合ったパラメーター設定が必要です。
 
 <span id="crossrace-p40-f1-unit" data-translation-unit="crossrace-p40-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p40-f1.jpeg" width={702} height={680} figureId="crossrace-p40-f1" alt={"CrossRace原典物理40頁の図1"} caption={"CrossRace原典物理40頁の図1"} />
+
 <span id="crossrace-p40-f2-unit" data-translation-unit="crossrace-p40-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p40-f2.jpeg" width={232} height={70} figureId="crossrace-p40-f2" alt={"CrossRace原典物理40頁の図2"} caption={"CrossRace原典物理40頁の図2"} />
 
 <span id="crossrace-p41-body" data-translation-unit="crossrace-p41-body"></span>
 
-### 5.2 CrossRaceと機体の接続
+フライトコントローラーと機体の向きの違いに応じて回転の方向、角度、該当する値を設定して保存します。再起動し、Mission Plannerのホーム画面でフライトコントローラーの動きが正しいか確認します。
 
+### 5.2 CrossRaceと機体の接続
 #### 5.2.1 モーターの番号順と回転方向の選択
+モーター配置図の凡例：緑は時計回り（CW）、青は反時計回り（CCW）。
+
+**クアッドコプター**
 
 <span id="crossrace-p41-f1-unit" data-translation-unit="crossrace-p41-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p41-f1.jpeg" width={649} height={97} figureId="crossrace-p41-f1" alt={"CrossRace原典物理41頁の図1"} caption={"CrossRace原典物理41頁の図1"} />
+
 <span id="crossrace-p41-f2-unit" data-translation-unit="crossrace-p41-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p41-f2.jpeg" width={527} height={601} figureId="crossrace-p41-f2" alt={"CrossRace原典物理41頁の図2"} caption={"CrossRace原典物理41頁の図2"} />
 
 <span id="crossrace-p41-f3-unit" data-translation-unit="crossrace-p41-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p41-f3.jpeg" width={470} height={512} figureId="crossrace-p41-f3" alt={"CrossRace原典物理41頁の図3"} caption={"CrossRace原典物理41頁の図3"} />
+
 <span id="crossrace-p41-f4-unit" data-translation-unit="crossrace-p41-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p41-f4.jpeg" width={487} height={575} figureId="crossrace-p41-f4" alt={"CrossRace原典物理41頁の図4"} caption={"CrossRace原典物理41頁の図4"} />
 
 <span id="crossrace-p41-f5-unit" data-translation-unit="crossrace-p41-f5-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p41-f5.jpeg" width={666} height={220} figureId="crossrace-p41-f5" alt={"CrossRace原典物理41頁の図5"} caption={"CrossRace原典物理41頁の図5"} />
+
 <span id="crossrace-p42-body" data-translation-unit="crossrace-p42-body"></span>
+
+**注意**：フレームタイプがBetaFLightX／BetaFlightXReversedの場合のモーター順を図に示します。
+
+**ヘキサコプター**
+
+**オクトコプター**
 
 <span id="crossrace-p42-f1-unit" data-translation-unit="crossrace-p42-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p42-f1.jpeg" width={1161} height={1082} figureId="crossrace-p42-f1" alt={"CrossRace原典物理42頁の図1"} caption={"CrossRace原典物理42頁の図1"} />
+
 <span id="crossrace-p42-f2-unit" data-translation-unit="crossrace-p42-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p42-f2.jpeg" width={504} height={582} figureId="crossrace-p42-f2" alt={"CrossRace原典物理42頁の図2"} caption={"CrossRace原典物理42頁の図2"} />
 
 <span id="crossrace-p42-f3-unit" data-translation-unit="crossrace-p42-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p42-f3.jpeg" width={526} height={562} figureId="crossrace-p42-f3" alt={"CrossRace原典物理42頁の図3"} caption={"CrossRace原典物理42頁の図3"} />
+
 <span id="crossrace-p42-f4-unit" data-translation-unit="crossrace-p42-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p42-f4.jpeg" width={533} height={600} figureId="crossrace-p42-f4" alt={"CrossRace原典物理42頁の図4"} caption={"CrossRace原典物理42頁の図4"} />
 
 <span id="crossrace-p42-f5-unit" data-translation-unit="crossrace-p42-f5-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p42-f5.jpeg" width={515} height={591} figureId="crossrace-p42-f5" alt={"CrossRace原典物理42頁の図5"} caption={"CrossRace原典物理42頁の図5"} />
+
 <span id="crossrace-p43-body" data-translation-unit="crossrace-p43-body"></span>
+
+**Y6**
+
+**X8**
+
+**トライコプター**
+
+**注意**：原典では、フライトコントローラーからサーボ用の電圧が出力されないため、トライコプターではサーボの給電用に外付けBECが必要です。
 
 <span id="crossrace-p43-f1-unit" data-translation-unit="crossrace-p43-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p43-f1.jpeg" width={703} height={564} figureId="crossrace-p43-f1" alt={"CrossRace原典物理43頁の図1"} caption={"CrossRace原典物理43頁の図1"} />
+
 <span id="crossrace-p43-f2-unit" data-translation-unit="crossrace-p43-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p43-f2.jpeg" width={708} height={567} figureId="crossrace-p43-f2" alt={"CrossRace原典物理43頁の図2"} caption={"CrossRace原典物理43頁の図2"} />
 
 <span id="crossrace-p43-f3-unit" data-translation-unit="crossrace-p43-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p43-f3.jpeg" width={489} height={300} figureId="crossrace-p43-f3" alt={"CrossRace原典物理43頁の図3"} caption={"CrossRace原典物理43頁の図3"} />
+
 <span id="crossrace-p43-f4-unit" data-translation-unit="crossrace-p43-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p43-f4.jpeg" width={359} height={409} figureId="crossrace-p43-f4" alt={"CrossRace原典物理43頁の図4"} caption={"CrossRace原典物理43頁の図4"} />
+
 <span id="crossrace-p43-f5-unit" data-translation-unit="crossrace-p43-f5-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p43-f5.jpeg" width={364} height={477} figureId="crossrace-p43-f5" alt={"CrossRace原典物理43頁の図5"} caption={"CrossRace原典物理43頁の図5"} />
 
 <span id="crossrace-p44-body" data-translation-unit="crossrace-p44-body"></span>
 
 #### 5.2.2 時計回りと反時計回りのプロペラの見分け方
+プロペラには時計回り用と反時計回り用があります。プロペラの高い側が回転方向を向きます。時計回り用はCW、反時計回り用はCCWです。
 
 #### 5.2.3 付属品の接続
+**受信機の取り付け**：CrossRaceはSBUS／PPMの受信機とシリアル受信機に対応します。
+
+SBUS／PPM受信機は次のいずれかで接続します。
+1. 付属の3ピンケーブルをコントローラーのRCIN端子と受信機に接続します。
+2. 受信機のSBUS／PPM信号線をコントローラーのRCINパッドにはんだ付けします。
+
+「ERLS」（原典表記）、Black Sheep 915受信機などのシリアル受信機も2通りの接続方法があります（次頁）。
 
 <span id="crossrace-p44-f1-unit" data-translation-unit="crossrace-p44-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p44-f1.jpeg" width={1000} height={350} figureId="crossrace-p44-f1" alt={"CrossRace原典物理44頁の図1"} caption={"CrossRace原典物理44頁の図1"} />
+
 <span id="crossrace-p44-f2-unit" data-translation-unit="crossrace-p44-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p44-f2.jpeg" width={1000} height={350} figureId="crossrace-p44-f2" alt={"CrossRace原典物理44頁の図2"} caption={"CrossRace原典物理44頁の図2"} />
 
 <span id="crossrace-p45-body" data-translation-unit="crossrace-p45-body"></span>
 
+1. 付属の4ピンケーブルをコントローラーのTELEM1またはTELEM2と受信機につなぎます。コントローラー側RXを受信機のTX、コントローラー側TXを受信機のRXにつなぎます。原典ではRX→TXの記述が繰り返されています。
+2. 受信機を直接はんだ付けする場合は、TELEM1、TELEM2の裏側にある対応パッドを使います。
+
+接続後、Mission Plannerの「Full Parameter List」でSERIALx_PROTOCOLを検索します。xは使用するポート番号です（ポート1ならSERIAL1_PROTOCOL）。値を23（RCIN）に変更し、保存して再起動します。
+
+**ブザー**：負側をBZ-パッド、正側を5Vパッドにはんだ付けします。
+
+**アナログ映像伝送**：カメラの映像出力をコントローラーのVINへ、VOUTを映像伝送装置へ接続します。パラメーター設定は不要です。
+
+**デジタル映像伝送**：原典はDJI O3 Air Unit、DJI VISTA Air Unit、Walksnail AVATAR Air Unitなどに対応すると記載しています。
+- **VISTA**：デジタル映像端子へ接続し、「Full Parameter List」でSERIAL4_PROTOCOLを33（DJI FPV）、OSD_TYPEを3（MSP）にします。保存して再起動します。DJI G2ゴーグルに対応するようVISTAをV01.01.0000以降へ更新した場合は、原典ではO3の設定を使用します。
+- **O3**：デジタル映像端子へ接続し、SERIAL4_PROTOCOLを42（DISPLAYPORT）、OSD_TYPEを5（原典表記：MPS_DISPLAYPORT）にします（続きは次頁）。
+
 <span id="crossrace-p45-f1-unit" data-translation-unit="crossrace-p45-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p45-f1.jpeg" width={1593} height={462} figureId="crossrace-p45-f1" alt={"CrossRace原典物理45頁の図1"} caption={"CrossRace原典物理45頁の図1"} />
 
 <span id="crossrace-p46-body" data-translation-unit="crossrace-p46-body"></span>
 
+3. 設定を保存し、フライトコントローラーを再起動します。
+
+**Walksnail AVATAR**：デジタル映像用シリアル端子の最後の4ピン（12 V、G、TX、RX）に接続します。Mission Plannerの「Full Parameter List」でSERIAL4_PROTOCOLを42（DISPLAYPORT）、OSD_TYPEを5（原典表記：MPS_DISPLAYPORT）にし、保存して再起動します。
+
+**バッテリーモニターの設定**
+Mission Plannerの「INITIAL SETUP」→「Optional Hardware」→「Battery Monitor」で行います。モジュールの測定項目、モジュールの種類、コントローラーの種類およびバッテリー容量を入力します。
+- Monitor：「Voltage and Current」または「Battery Volts」。
+- Sensor：対応する電源モジュール、または「Other」。
+- APM ver：フライトコントローラー（例：Pixhawk）。
+
 <span id="crossrace-p46-f1-unit" data-translation-unit="crossrace-p46-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p46-f1.jpeg" width={1229} height={401} figureId="crossrace-p46-f1" alt={"CrossRace原典物理46頁の図1"} caption={"CrossRace原典物理46頁の図1"} />
 
 <span id="crossrace-p46-f2-unit" data-translation-unit="crossrace-p46-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p46-f2.jpeg" width={1092} height={140} figureId="crossrace-p46-f2" alt={"CrossRace原典物理46頁の図2"} caption={"CrossRace原典物理46頁の図2"} />
+
 <span id="crossrace-p46-f3-unit" data-translation-unit="crossrace-p46-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p46-f3.jpeg" width={1596} height={574} figureId="crossrace-p46-f3" alt={"CrossRace原典物理46頁の図3"} caption={"CrossRace原典物理46頁の図3"} />
 
 <span id="crossrace-p47-body" data-translation-unit="crossrace-p47-body"></span>
 
-### 5.3 LED表示、アーム、トラブルシューティング
+- Battery Capacity：バッテリー容量（mAh）。
 
+設定後はコントローラーを切断して電源を入れ直し、同じ画面で実測電圧を入力します。原典の「2 battery voltage (calculated)」欄が実測値と一致し、値が変動しなくなれば設定は正常です。
+
+**注意**：値が不正確だとアームできなかったり、アーム後にブザーが短い間隔で鳴ったりします。原典は電源設定をやり直すよう案内しています。フェイルセーフが継続する場合は、低電圧フェイルセーフが有効で監視値が不正確な可能性があります。
+
+### 5.3 LED表示、アーム、トラブルシューティング
 #### 5.3.1 LED表示
+| 表示 | 原典上の意味 |
+| --- | --- |
+| 青・赤点滅 | 初期化中 |
+| 黄が2回点滅 | エラー、アーム拒否 |
+| 青点滅 | Stabilize。アーム可。RTLまたはPosHoldに切替不可 |
+| 緑点滅 | GPS測位済み。アーム、離陸、RTL可能 |
+| 緑点灯＋長いD音 | アーム済み、離陸準備完了 |
+| 黄点滅 | 送信機フェイルセーフ作動 |
+| 黄点滅＋繰り返し音 | バッテリーフェイルセーフ作動 |
+| 黄点滅＋高・高・低の音 | GPSデータ異常またはGPSフェイルセーフ作動 |
 
 #### 5.3.2 アームとディスアーム
+原典では青または緑のLEDでアームでき、黄ではアーム操作により異常原因を確認できます。Mode 2では図のように左スティックでアーム操作を行い、5秒間保持します。ブザーが長く鳴り、表示灯が点灯するとアームに成功しています。
 
 <span id="crossrace-p47-f1-unit" data-translation-unit="crossrace-p47-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p47-f1.jpeg" width={92} height={102} figureId="crossrace-p47-f1" alt={"CrossRace原典物理47頁の図1"} caption={"CrossRace原典物理47頁の図1"} />
+
 <span id="crossrace-p48-body" data-translation-unit="crossrace-p48-body"></span>
+
+**注意**
+1. Mode 2以外では、アーム操作でCH3を最下位置、CH4を最上位置にします。Mission Plannerで入力を確認できます。原典の図もこの入力状態を示します。
+2. アーム操作時にブザーが鳴る場合はアーム失敗です。Mission Plannerに接続してディスアームの原因メッセージを確認し、5.3.4節を参照します。
+3. コンパス未接続で「compass not healthy」のPreArmエラーが出た場合、原典はコンパス設定の「Use compass」が有効と説明しています。「SETUP」→「Mandatory Hardware」→「Compss」（原典表記）で「Use compass1 2 3」のチェックを外すよう案内しています。
 
 <span id="crossrace-p48-f1-unit" data-translation-unit="crossrace-p48-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p48-f1.jpeg" width={1598} height={583} figureId="crossrace-p48-f1" alt={"CrossRace原典物理48頁の図1"} caption={"CrossRace原典物理48頁の図1"} />
+
 <span id="crossrace-p48-f2-unit" data-translation-unit="crossrace-p48-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p48-f2.jpeg" width={524} height={393} figureId="crossrace-p48-f2" alt={"CrossRace原典物理48頁の図2"} caption={"CrossRace原典物理48頁の図2"} />
 
 <span id="crossrace-p49-body" data-translation-unit="crossrace-p49-body"></span>
 
+**ディスアーム操作**：原典はMode 2の図に示す左スティック操作を「arm action」と表記し、5秒保持するよう記載しています。LEDが点滅しプロペラが停止するとディスアーム成功です。
+
+**注意**
+1. Mode 2以外ではCH3、CH4をともに最下位置とします。
+2. 原典はAlt-Hold、PosHold、LoiterをGPS支援モードとして挙げ、ディスアーム操作の前にプロペラが止まるのを待つよう指示しています。待たないと機体が転倒するおそれがあります。
+
 #### 5.3.3 アーム時のモーター回転の停止
+バッテリー接続後にアームすると、スロットルがゼロでもモーターが回転します。CrossRaceが作動中であることを示すため、安全に注意してください。原典では重要な安全機能としたうえで、無効化する場合は図の「Spin when Armed」を0.100から0.000へ変更すると記載しています。
 
 <span id="crossrace-p49-f1-unit" data-translation-unit="crossrace-p49-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p49-f1.jpeg" width={91} height={115} figureId="crossrace-p49-f1" alt={"CrossRace原典物理49頁の図1"} caption={"CrossRace原典物理49頁の図1"} />
+
 <span id="crossrace-p49-f2-unit" data-translation-unit="crossrace-p49-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p49-f2.jpeg" width={1256} height={606} figureId="crossrace-p49-f2" alt={"CrossRace原典物理49頁の図2"} caption={"CrossRace原典物理49頁の図2"} />
 
 <span id="crossrace-p50-body" data-translation-unit="crossrace-p50-body"></span>
 
 #### 5.3.4 アーム失敗時の対処
+**アーム前の安全確認**
+1. 送受信機のキャリブレーション
+2. 加速度センサーのキャリブレーション
+3. コンパスの状態
+4. コンパスのオフセット
+5. コンパスのキャリブレーション
+6. 磁界の強さ
+7. 気圧センサーの状態
+8. ジオフェンスとGPS測位
+9. 基板電圧
+
+詳しくは原典が案内する https://ardupilot.org/copter/docs/common-prearm-safety-checks.html を参照してください。アームできない場合、フライトコントローラーのLEDが黄色に点滅し、原典ではアーム操作時にブザーが鳴ります。Mission Plannerに接続して異常メッセージを確認します。接続後の画面は次の図です。
 
 <span id="crossrace-p50-f1-unit" data-translation-unit="crossrace-p50-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p50-f1.jpeg" width={1581} height={818} figureId="crossrace-p50-f1" alt={"CrossRace原典物理50頁の図1"} caption={"CrossRace原典物理50頁の図1"} />
+
 <span id="crossrace-p50-f2-unit" data-translation-unit="crossrace-p50-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p50-f2.jpeg" width={1593} height={509} figureId="crossrace-p50-f2" alt={"CrossRace原典物理50頁の図2"} caption={"CrossRace原典物理50頁の図2"} />
 
 <span id="crossrace-p51-body" data-translation-unit="crossrace-p51-body"></span>
 
+赤字の「PreArm」で始まるメッセージは、その時点でアームできない原因を示します。以下の対訳を参照して原因を確認します。赤字の表示がない場合、原典ではアーム操作を行って表示を確認するか、メッセージ欄の最上行を確認するよう記載しています。原因を解消したら電源を入れ直します。正常に起動すると状態表示灯が青色に点滅し、アーム可能であることを示すと説明しています。
+
+**異常メッセージの例**
+- **safe switch**：セーフティスイッチが閉じていません。原典では全パラメーター一覧のBRD_SAFETYENABLEが1の場合、0に変えるよう記載しています。
+- **RC not calibrated**：送受信機のキャリブレーションが未実施です。RC3_MINとRC3_MAXは初期値1100と1900から変える必要があります。CH1〜CH4のMINは1300以下、MAXは1700以上です。
+
+**気圧センサー関連**
+- **Baro not healthy**：気圧センサーの異常で、通常はハードウェア故障の兆候です。
+- **Alt disparity**：気圧計の高度と慣性航法（気圧計と加速度センサー）の推定高度に2 m超の差があります。通常は一時的で、電源投入直後や落下などの強い衝撃時に表示されます。消えなければ加速度センサーの再校正または気圧センサーの異常を確認します。
+
+**コンパス関連**
+- **Compass not healthy**：コンパスの異常で、ハードウェア故障の兆候です。
+- **Compass not calibrated**：校正が未実施です。COMPASS_OFS_X、Y、Zがゼロか、前回の校正後に接続コンパスの個数や種類が変わっています。
+- **Compass offsets too high**：主コンパスのオフセット（√(x²+y²+z²)）が500を超えています。近くの金属が原因の場合があります。原典は、内蔵コンパスだけを使う場合（非推奨）、基板内の金属による値で問題がないことがあり、コンパス確認を無効にする選択肢に言及しています。
+- **Check mag field**：磁界が想定値より35%高いか低い状態です。原典の想定値は530で、しきい値は874超または185未満と記載されています。磁界の強さは地域で異なりますが、大きく外れる場合は適切にオフセットが算出されていない可能性が高く、再校正します。
+- **Compasses inconsistent**：内蔵と外付けの方位差が45°を超えています。通常は外付けの向き（COMPASS_ORIENT）の設定誤りです。
+
+**GPS関連**
+- **GPS Glitch**：GPSが一時的に異常で、Loiter、PosHoldなどGPSを必要とするモードまたは円形ジオフェンスが有効です。
+- **Need 3D Fix**：GPSが3D測位していません。GPSを必要とするモードまたは円形ジオフェンスが有効です。
+
 <span id="crossrace-p52-body" data-translation-unit="crossrace-p52-body"></span>
+
+- **Bad Velocity**：慣性航法の機体速度が50 cm/sを超えています。実際の移動や落下、加速度センサーの校正異常、GPS更新が想定の5 Hzを下回ることなどが原因です。
+- **High GPS HDOP**：GPSの位置精度を示すHDOPが2.0を超えており、GPSが必要なモードまたは円形ジオフェンスが有効です。数分待つ、空がよく見える場所へ移動する、FPV機器などの干渉源をGPSから遠ざける方法があります。原典はGPS_HDOP_GOODを2.2または2.5へ上げて判定を緩和する方法や、ジオフェンスを無効にしてStabilize／AltHoldで離陸し、アーム後にLoiterへ切り替える方法も記載していますが、後者は推奨していません。HDOPはMission Plannerの「Quick」タブで確認できます。
+
+**INS（加速度センサー・ジャイロ）**
+- **INS not calibrated**：一部またはすべての加速度センサーのオフセットがゼロです。校正が必要です。
+- **Accels not healthy**：加速度センサーが異常を報告しています。ハードウェア不良またはファームウェア更新後・基板再起動前の状態が考えられます。
+- **Accels inconsistent**：加速度の測定値が1 m/s²以上異なります。再校正が必要かハードウェアに異常があります。
+- **Gyros not healthy**：ジャイロの異常で、ハードウェア不良の可能性があります。更新後・基板再起動前にも発生します。
+- **Gyro cal failed**：オフセットを取得できませんでした。多くは赤・青点滅中の校正時に機体を動かしたことが原因です。機体を揺らさずバッテリーをつなぎ直すと解消する場合があります。センサーの異常も原因となります。
+- **Gyros inconsistent**：二つのジャイロの機体回転速度が20°/秒を超えて異なります。ハードウェア故障または校正不良が考えられます。
+
+**基板電圧**
+- **Check Board Voltage**：基板内部が4.3 V未満、または5.8 V超です。USB給電時はPCからの電流不足が考えられ、原典はUSBケーブルの交換を案内しています。バッテリー給電中の異常は重大です。飛行前に電源モジュール、バッテリーなどの電源系を点検してください。
+
+**パラメーター**
+- **Ch7&amp;Ch8 Opt cannot be same**：補助機能スイッチが同じ機能を指定しています。混乱を招くので使用できません。
+- **Check FS_THR_VALUE**：無線フェイルセーフのPWMがスロットルCH3の最小値に近すぎます。
+- **Check ANGLE_MAX**：最大傾斜角が10°（1000）未満または80°（8000）超です。
+- **ACRO_BAL_ROLL/PITCH**：ACRO_BAL_ROLLがStabilize Roll P、またはACRO_BAL_PITCHがStabilize Pitch Pを上回ります。Acro Trainerの安定化が操縦入力を上回り、傾斜角を制御できないおそれがあります。
+
+ほかのメッセージは https://ardupilot.org/copter/docs/common-prearm-safety-checks.html を参照してください。
 
 <span id="crossrace-p53-body" data-translation-unit="crossrace-p53-body"></span>
 
 ### 5.4 ESCのキャリブレーション
+CrossRaceはDShot、OneShot、PWMなどのESCプロトコルに対応します。原典ではMission Plannerの「Mandatory Hardware」→「ESC Calibration」→「ESC Type」で選択します。
+
+機体の接続、キャリブレーションとアームが正常であることを確認してから、機体のプロペラを取り外すと記載されています。
+1. スロットルを最上位置にします。機体の電源を入れ、LEDが複数の色で点滅したら電源を切ります。
+2. 再度電源を入れます。ビープ音まで送信機を操作しません。
+3. スロットルを最下位置にします。ビープ音の後で少し上げ、モーターが回転すれば完了です。回転しなければやり直します。
+
+**注意**：DShotのデジタルESCはキャリブレーション不要と記載されています。
 
 ### 5.5 水平キャリブレーション
+図のように機体を水平に置いてもMission Plannerで水平に表示されない場合は、「Initial Setup」→「Mandatory Hardware」で左側の「Accel Calibration」を選び、「Calibrate Level」をクリックします。
 
 <span id="crossrace-p53-f1-unit" data-translation-unit="crossrace-p53-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p53-f1.jpeg" width={1596} height={521} figureId="crossrace-p53-f1" alt={"CrossRace原典物理53頁の図1"} caption={"CrossRace原典物理53頁の図1"} />
+
 <span id="crossrace-p53-f2-unit" data-translation-unit="crossrace-p53-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p53-f2.jpeg" width={1594} height={643} figureId="crossrace-p53-f2" alt={"CrossRace原典物理53頁の図2"} caption={"CrossRace原典物理53頁の図2"} />
 
 <span id="crossrace-p54-body" data-translation-unit="crossrace-p54-body"></span>
 
 ### 5.6 GeoFence
+機体が設定範囲の外へ飛ぶことを防ぐ保護機能です。有効化時にGPSが測位済みか確認し、測位できていない場合は有効化できません。
+
+1. 「Full Parameter List」を開きます。
+2. FENCE_ENABLEを検索して1にし、保存します。
+
+次のパラメーターも「Full Parameter List」で検索して設定します。
+
+**FENCE_TYPE（ジオフェンスの種類）**
+- **Altitude**：高度制限。設定高度を超えると保護動作を行います。
+- **Circle**：円形の保護。離陸地点を中心とし、設定半径を超えると保護します。
+- **Altitude and Circle**：円柱状の保護。離陸地点を中心として半径と高さを設定し、範囲を超えると保護します。
+- **Polygon**：多角形の保護。地図に最大84点で描いた範囲を超えると保護します。
+- **Altitude and Polygon**：多角形の保護に高度制限を加えます。
 
 <span id="crossrace-p54-f1-unit" data-translation-unit="crossrace-p54-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p54-f1.jpeg" width={1596} height={519} figureId="crossrace-p54-f1" alt={"CrossRace原典物理54頁の図1"} caption={"CrossRace原典物理54頁の図1"} />
+
 <span id="crossrace-p54-f2-unit" data-translation-unit="crossrace-p54-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p54-f2.jpeg" width={1592} height={578} figureId="crossrace-p54-f2" alt={"CrossRace原典物理54頁の図2"} caption={"CrossRace原典物理54頁の図2"} />
 
 <span id="crossrace-p55-body" data-translation-unit="crossrace-p55-body"></span>
 
+- **Circle and Polygon**：多角形の保護に円形の保護を加えます。図の緑色の範囲を超えると保護します。
+
+**FENCE_ACTION**：「All」は原典で上記3種類の保護が関係すると記載されています。「Report Only」はMission Plannerにメッセージを出すだけで、「RTL or Land」は帰還または着陸します。
+- **FENCE_ALT_MAX**：最高高度の制限（10〜1000 m）。
+- **FENCE_RADIUS**：最大半径の制限（30〜10000 m）。
+- **FENCE_ALT_MIN**：最低高度の制限（−100〜100 m）。
+
 ### 5.7 内蔵OSD
+OSDはOn Screen Displayの略で、表示端末に文字、図形、画像を表示する技術です。機体の状態を返送映像に表示でき、各モジュールのデータをOSDにまとめられます。
 
 <span id="crossrace-p55-f1-unit" data-translation-unit="crossrace-p55-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p55-f1.jpeg" width={1200} height={699} figureId="crossrace-p55-f1" alt={"CrossRace原典物理55頁の図1"} caption={"CrossRace原典物理55頁の図1"} />
+
 <span id="crossrace-p55-f2-unit" data-translation-unit="crossrace-p55-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p55-f2.jpeg" width={441} height={295} figureId="crossrace-p55-f2" alt={"CrossRace原典物理55頁の図2"} caption={"CrossRace原典物理55頁の図2"} />
 
 <span id="crossrace-p56-body" data-translation-unit="crossrace-p56-body"></span>
 
+OSDは監視データをFPVゴーグルや画面に返し、受信映像に重ねます。CrossRaceにはOSDチップが内蔵されているため、外部OSDは不要です。原典では映像伝送装置とカメラの対応する信号線をCrossRaceのOSD端子に接続します。
+
 #### 5.7.1 設定の概要
+- **OSD_W_RESTVOLT**：RESTVOLTが点滅する警告値。0〜100。
+- **OSD_CELL_COUNT**：平均セル電圧表示に使うセル数。−1で機能無効、0で接続時に十分に充電されたLiPo／Li-ionのセル数を自動検出、その他の値はセル数を手動設定します。
+- **OSD_CHAN**：画面切替用の送信機チャンネル。0または5〜16。
+- **OSD_SW_METHOD**：0はチャンネル値が変わると次の画面へ、1は画面ごとに設定したPWM範囲で選択、2はLowからHighに移ったときとHighを保つ間の毎秒に次の画面へ切り替えます。
+- **OSD_OPTIONS**：Decimal pack、Inverted Wind、Inverted AH Rollなどの表示設定。
+- **OSD_FONT**：使用フォントを0から利用可能なフォント数までの整数で指定します。
+- **OSD_V_OFFSET／OSD_H_OFFSET**：画像内のOSDの垂直／水平オフセット。
+- **OSD_W_RSSI**：RSSI表示が点滅する警告値。0〜99。
+- **OSD_W_NSAT**：NSAT表示が点滅する警告値。0〜30。
+- **OSD_W_BATVOLT**：BAT_VOLT表示が点滅する警告値。0〜100 V。
+- **OSD_UNITS**：0はメートル法（m、km、m/s、km/h）、1はヤード・ポンド法（ft、mile、ft/s、mph）、2はSI（m、km、m/s）、3は航空用（ft、海里、ft/min、kt）。
+- **OSD_MSG_TIME**：メッセージの表示秒数。
+- **OSD_ARM_SCR／OSD_DSARM_SCR／OSD_FS_SCR**：アーム／ディスアーム／フェイルセーフ時の表示画面。各0で無効。
+- **OSD_BTN_DELAY**：スティックでパラメーターを操作する入力のチャタリング抑制時間（ms）。
+- **OSD_W_AVGCELLV**：AVGCELLV表示が点滅する警告値。
+- **OSD_TYPE**：1はOSDチップがMAX7456であることを示します。
 
 <span id="crossrace-p57-body" data-translation-unit="crossrace-p57-body"></span>
 
 #### 5.7.2 表示画面の概要
+「Screen」では、実際に表示される画面の配置や項目を設定できます。
+1. 配置の領域です。各項目をドラッグして配置を変更できます。
+2. 画面に出す項目の領域です。必要な項目にチェックを付けます。
+3. 現在の画面配置をコピーしたり、別画面の配置を貼り付けたりできます。
+4. 現在の設定をすべて書き込みます。
 
 ### 5.8 CrossRaceの高度な機能
-
 #### 5.8.1 ESCテレメトリー
+**注意**：ESCがテレメトリーに対応している必要があります。ESCのTELEMがフライトコントローラーのESC端子のTELEMに接続されていることを確認します。
 
 <span id="crossrace-p57-f1-unit" data-translation-unit="crossrace-p57-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p57-f1.jpeg" width={1588} height={836} figureId="crossrace-p57-f1" alt={"CrossRace原典物理57頁の図1"} caption={"CrossRace原典物理57頁の図1"} />
+
 <span id="crossrace-p57-f2-unit" data-translation-unit="crossrace-p57-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p57-f2.jpeg" width={1599} height={582} figureId="crossrace-p57-f2" alt={"CrossRace原典物理57頁の図2"} caption={"CrossRace原典物理57頁の図2"} />
 
 <span id="crossrace-p58-body" data-translation-unit="crossrace-p58-body"></span>
 
+**フライトコントローラー側**
+1. 「Full Parameter List」でSERVO_BLH_AUTOを1にします。
+2. SERVO_BLH_MASKでESCに対応するチャンネルを選びます。例えばCH1〜CH4に接続したなら、CH1〜CH4を選びます。
+3. SERVO_DSHOT_ESCを1にします。
+4. MOT_PWM_TYPEを対応するESCプロトコルに合わせます。
+5. フライトコントローラーを再起動します。
+
+**ESC側**
+フライトコントローラーを設定した後にBLHeliSuite32.exeを開きます。入手方法はESCの説明書を参照してください。
+1. 「Select BLHeil_32 Interface」（原典表記）で「BLHeli32 Bootloader (Betaflight/Cleanflight)」を選びます。
+2. 対応するフライトコントローラーのポートを選んで接続します。
+3. 「Read Setup」でESCの情報を読み込みます。
+4. 各ESCの「Auto Telemetry」を有効にします。
+5. 電源を切り、再起動します。Mission Plannerのステータス欄でESCのテレメトリーを確認できます。
+
+**注意**：原典は、ESCを設定する場合には別のバッテリーでESCへ電源を供給するよう指定しています。
+
 <span id="crossrace-p58-f1-unit" data-translation-unit="crossrace-p58-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p58-f1.jpeg" width={1596} height={607} figureId="crossrace-p58-f1" alt={"CrossRace原典物理58頁の図1"} caption={"CrossRace原典物理58頁の図1"} />
 
 <span id="crossrace-p58-f2-unit" data-translation-unit="crossrace-p58-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p58-f2.jpeg" width={1343} height={46} figureId="crossrace-p58-f2" alt={"CrossRace原典物理58頁の図2"} caption={"CrossRace原典物理58頁の図2"} />
+
 <span id="crossrace-p58-f3-unit" data-translation-unit="crossrace-p58-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p58-f3.jpeg" width={1303} height={174} figureId="crossrace-p58-f3" alt={"CrossRace原典物理58頁の図3"} caption={"CrossRace原典物理58頁の図3"} />
 
 <span id="crossrace-p59-body" data-translation-unit="crossrace-p59-body"></span>
 
 #### 5.8.2 アンチタートルモード
+この機能はDShot使用時のみ動作します。「Config」→「Entended tuning」（原典表記）で対象チャンネルの「Channel opt」を「Turtle Mode」にし、書き込んで再起動します。チャンネル値がHighのとき有効です。
 
 ## 6. AutoTune
+AutoTuneは大きなオーバーシュートを抑えて応答を最大化するよう、Stabilize P、Rate PとD、最大角加速度を自動調整します。ロール・ピッチ方向に機体を小刻みに動かすため、実行前にAltHoldで基本的な飛行ができる必要があります。Copter 3.5以降ではAutoTune中の位置保持を使用できます。
 
 <span id="crossrace-p59-f1-unit" data-translation-unit="crossrace-p59-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p59-f1.jpeg" width={776} height={702} figureId="crossrace-p59-f1" alt={"CrossRace原典物理59頁の図1"} caption={"CrossRace原典物理59頁の図1"} />
+
 <span id="crossrace-p59-f2-unit" data-translation-unit="crossrace-p59-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p59-f2.jpeg" width={1595} height={713} figureId="crossrace-p59-f2" alt={"CrossRace原典物理59頁の図2"} caption={"CrossRace原典物理59頁の図2"} />
 
 <span id="crossrace-p60-body" data-translation-unit="crossrace-p60-body"></span>
 
 ### 飛行前の設定
 
+1. フライトモードスイッチの一つの位置にAltHoldを割り当てます。
+2. 補助機能スイッチにAutoTuneを割り当て、スイッチで自動調整をオン／オフできるようにします。
+3. カメラジンバルなど、飛行中にぐらつく可能性のある部品を取り外します。
+4. AUTOTUNE_AXESで、調整対象の軸（ロール、ピッチ、ヨー）の組み合わせを選びます。
+5. AUTOTUNE_AGGRで調整の強さを設定します（0.1＝強、0.075＝中、0.050＝弱）。通常は初期値の0.1から始めます。
+6. プロペラ直径が13インチまたは33 cm以上の大型機では、ロールとピッチのレートフィルターを10 Hzにします。Copter 3.3のパラメーター名はRATE_RLL_FILT_HZとRATE_PIT_FILT_HZ、Copter 3.4はATC_RAT_RLL_FILTとATC_RAT_PIT_FILTです。
+7. バッテリー電圧によるPIDゲインのスケーリングを有効にすることを推奨します。
+
 ### AutoTuneの開始
+1. 風の穏やかな日に、広い開けた場所で行います。
+2. CH7またはCH8のスイッチがLOWであることを確認します。
+3. 離陸し、適切な高度でAltHoldモードにします。
+4. 機体が風向に対して90°の方向に小刻みに動くよう機首を向けます。例えば先にロールを調整する場合は、機首を風上に向けます。
+5. CH7／CH8のスイッチをHIGHにして自動調整を開始します。
+
+（1）機体が数分間左右に約20°ずつ小刻みに動いた後、前後にも同様の動きを繰り返します。
+（2）流された場合は、ロールとピッチのスティックで任意の時点に機体の位置を調整できます。位置調整中と試行の間は元のPIDゲインを使います。スティックを離すと、自動調整を中断した位置から再開します。
+（3）CH7／CH8のスイッチをいつでもLOWにでき、自動調整を中止して元のPIDに戻せます。
+（4）送信機にトリムが設定されていないことを確認します。設定されていると、スティックが中央にあることを自動調整側が検出できない場合があります。
+
+6. 調整後、機体は元のPIDゲインに戻ります。
 
 <span id="crossrace-p60-f1-unit" data-translation-unit="crossrace-p60-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p60-f1.jpeg" width={1596} height={728} figureId="crossrace-p60-f1" alt={"CrossRace原典物理60頁の図1"} caption={"CrossRace原典物理60頁の図1"} />
+
 <span id="crossrace-p61-body-setup" data-translation-unit="crossrace-p61-body-setup"></span>
 
-## 7. パラメーター設定
+7. CH7／CH8のスイッチをLOWにしてからHIGHに戻し、調整後のPIDゲインを試します。
+8. 元のPIDゲインで飛行するにはLOWにします。
+9. 調整後のゲインで問題なければHIGHのまま着陸し、ディスアームして保存します。
 
+新しいゲインを使わないならLOWにして元へ戻します。この場合、ディスアームしても調整後のゲインは保存されません。Stabilize、AltHold、PosHoldで反応が強すぎ、Loiter、RTL、Autoなどでは問題がない場合、RC_FEELを0.25に下げると入力を滑らかにできます。またはAUTOTUNE_AGGRを下げて再試行します（0.05〜0.10の範囲）。反応が鈍い場合はAUTOTUNE_AGGRを最大0.10まで増やして再試行します。
+
+## 7. パラメーター設定
 ### 7.1 パラメーター画面の概要
+CrossRaceの全パラメーターはMission Plannerで設定できます。
 
 <span id="crossrace-p61-body-warning" data-translation-unit="crossrace-p61-body-warning"></span>
 
@@ -596,23 +1340,57 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="crossrace-p61-body-options" data-translation-unit="crossrace-p61-body-options"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+**左側の項目**
+- GeoFence：5.6節を参照。
+- Basic Tuning：ロール／ピッチの感度。
+- Extended Tuning：PIDとCH7・CH8の設定。
+- Standard Params：ログと追加機能、チャンネル機能などの基本設定。
+- Advanced Params：PIDなどの詳細設定。
+- Onboard OSD：5.7節を参照。
+- MAVFtp：ファームウェア4.1以降の統合FTPで、SDカード（装着時）や内部フラッシュへアクセスできます。ログ取得には非推奨です。第8章の方法がより速いと原典は記載しています。
+- User Params：送信機の補助チャンネル機能をすばやく設定します。
 
 <span id="crossrace-p61-f1-unit" data-translation-unit="crossrace-p61-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p61-f1.jpeg" width={1599} height={587} figureId="crossrace-p61-f1" alt={"CrossRace原典物理61頁の図1"} caption={"CrossRace原典物理61頁の図1"} />
+
 <span id="crossrace-p62-body" data-translation-unit="crossrace-p62-body"></span>
 
+- All parameter trees：関連するパラメーターをまとめて表示します。展開すると、その機能に関連するパラメーターが表示されます。
+- Planner：Mission Plannerの設定。
+
+**右側の項目**
+- Load from file：設定済みのパラメーターファイルを読み込みます。
+- Save to file：パラメーターファイルをPCに保存します。
+- Write Params：変更をCrossRaceへ書き込みます。
+- Refresh Params：変更後の最新値をMission Plannerに表示します。
+- Compare Params：現在の値と前の値を比較します。
+- Load Presaved：Radiolinkの210〜250フレームのレーシングドローン向けファイルをCrossRaceに読み込みます。
+- Reset to default：全パラメーターを既定値へ戻します。リセット後は再キャリブレーションと再設定を行います。
+- Search：設定したいパラメーター名を検索します。キーボードショートカットのように使用できます。
+
 ### 7.2 パラメーターの調整
+「Full Parameter List」で変更するパラメーターを検索して調整します。調整後に右側の「Write Params」をクリックしてください。
 
 ### 7.3 パラメーターの手動調整
+既定値が機体に適さない場合は手動調整が必要です。原典は「PID Paramater Adjustment Setup Tutorial」を参照して微調整できると案内しています。安全な飛行をお楽しみください。
 
 ### 7.4 Acroモードの操作感の最適化
+Acroはマルチローターの主要なモードで、CrossRaceはAcro向けに最適化されています。この章は適切なPIDを前提とします。以下の作業の前に機体のPIDを調整してください。
 
 <span id="crossrace-p62-f1-unit" data-translation-unit="crossrace-p62-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p62-f1.jpeg" width={1598} height={531} figureId="crossrace-p62-f1" alt={"CrossRace原典物理62頁の図1"} caption={"CrossRace原典物理62頁の図1"} />
+
 <span id="crossrace-p63-body-acro-settings" data-translation-unit="crossrace-p63-body-acro-settings"></span>
+
+「Full Parameter List」でACRO_OPTIONを検索し、1にするとAIR MODEが有効になります。原典ではCrossRaceで既定で有効です。無効時はスロットル0でモーターがアイドル回転または完全停止し、姿勢制御が失われます。有効時はスロットル0でもPID制御を維持し、急降下や曲技でも姿勢制御を維持します。原典では有効化を推奨しています。
+
+ATC_THR_G_BOOSTはBetaflightのアンチグラビティに似ています。急にスロットルを上げたときの機首上がりを抑えます。範囲は0〜1で、高すぎると機体が振動します。機体に合わせて調整してください。
+
+ACRO_THR_MIDはAcroのスロットルを直線特性に変更します。CrossRaceでは全モードのスロットルが既定で非直線となり、おおよそ中央付近で離陸する特性です。Acroの特性に慣れずスロットル操作に支障が出る場合、原典では条件に応じて1とすることでAcroだけを直線特性へ変更できると説明しています。ほかのモードのカーブには影響しません。**この設定変更は安全上の問題を生じるおそれがあります。変更を検討する場合は3.7.2節の説明と警告を確認してください。**
+
+
 
 <span id="crossrace-p63-body-log-concepts" data-translation-unit="crossrace-p63-body-log-concepts"></span>
 
@@ -625,9 +1403,7 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="crossrace-p63-f1-unit" data-translation-unit="crossrace-p63-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p63-f1.jpeg" width={1597} height={693} figureId="crossrace-p63-f1" alt={"CrossRace原典物理63頁の図1"} caption={"CrossRace原典物理63頁の図1"} />
 
 <span id="crossrace-p64-body" data-translation-unit="crossrace-p64-body"></span>
 
@@ -639,8 +1415,8 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="crossrace-p64-f1-unit" data-translation-unit="crossrace-p64-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p64-f1.jpeg" width={1590} height={610} figureId="crossrace-p64-f1" alt={"CrossRace原典物理64頁の図1"} caption={"CrossRace原典物理64頁の図1"} />
 
 <span id="crossrace-p64-f2-unit" data-translation-unit="crossrace-p64-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossrace/web-ja-v1/crossrace-p64-f2.jpeg" width={783} height={441} figureId="crossrace-p64-f2" alt={"CrossRace原典物理64頁の図2"} caption={"CrossRace原典物理64頁の図2"} />

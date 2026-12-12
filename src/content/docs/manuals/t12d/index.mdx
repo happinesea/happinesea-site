@@ -41,7 +41,7 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="t12d-p1-f3-unit" data-translation-unit="t12d-p1-f3-unit"></span>
 
-<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p1-f3.png" width={230} height={180} figureId="t12d-p1-f3" alt={"T12D原典物理1頁の図3"} caption={"T12D原典物理1頁の図3"} />
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p1-f3.jpeg" width={230} height={180} figureId="t12d-p1-f3" alt={"T12D原典物理1頁の図3"} caption={"T12D原典物理1頁の図3"} />
 
 <span id="t12d-p1-f4-unit" data-translation-unit="t12d-p1-f4-unit"></span>
 
@@ -57,7 +57,7 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="t12d-p1-f7-unit" data-translation-unit="t12d-p1-f7-unit"></span>
 
-<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p1-f7.png" width={600} height={180} figureId="t12d-p1-f7" alt={"T12D原典物理1頁の図7"} caption={"T12D原典物理1頁の図7"} />
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p1-f7.jpeg" width={600} height={180} figureId="t12d-p1-f7" alt={"T12D原典物理1頁の図7"} caption={"T12D原典物理1頁の図7"} />
 
 <span id="t12d-p1-f8-unit" data-translation-unit="t12d-p1-f8-unit"></span>
 
@@ -138,9 +138,7 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="t12d-p4-prefix" data-translation-unit="t12d-p4-prefix"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+原典の欄外ページ番号：3。
 
 <span id="t12d-p4-warning" data-translation-unit="t12d-p4-warning"></span>
 
@@ -166,11 +164,36 @@ import { withBase } from '../../../../lib/urls';
 
 #### 1.2.1 仕様
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+| T12D送信機 | 原典記載 |
+|---|---|
+| 寸法 | 174.3 × 206.9 × 106.9 mm（6.86 × 8.15 × 4.21インチ） |
+| 電池室寸法 | 114.4 × 35.4 × 32 mm（4.5 × 1.39 × 1.26インチ） |
+| アンテナ長 | 90 mm（3.54インチ） |
+| 重量 | 536 g（18.9 oz） |
+| チャンネル | 12チャンネル、全チャンネルフルプロポーショナルで設定可能 |
+| 周波数 | 2.4 GHz ISM帯（2,400～2,483.5 MHz） |
+| スペクトラム拡散 | FHSS、67チャンネルの疑似ランダム周波数ホッピング |
+| 出力信号 | PWM／SBUS／PPM／CRSF |
+| OSとGUI | freeRTOS＋LVGL GUI |
+| 長距離モジュール | ELRS、TBS Crossfireなどに対応 |
+| 応答遅延 | 3 ms、4 ms、14 msを選択可能 |
 
 <span id="t12d-p5-prefix" data-translation-unit="t12d-p5-prefix"></span>
+
+| T12D送信機の仕様（続き） | 原典記載 |
+|---|---|
+| チャンネル分解能 | 4,096段階、通常のジッターは0.25 µs |
+| 変調方式 | GFSK |
+| チャンネル帯域幅 | 400 kHz |
+| チャンネル間隔 | 1,200 kHz |
+| 送信出力 | 100 mW未満（20 dBM、原典表記） |
+| 隣接チャンネル除去 | 36 dBM超（原典表記） |
+| 通信速度 | 38 kbps |
+| 受信感度 | −104 dBM（原典表記） |
+| PWM出力範囲 | 875～2125（原典の行には単位なし） |
+| 周期 | 1フレームあたり15 ms |
+| 動作電圧 | 7.4～18.0 V。単3形電池8本、2S～4S LiPo、または18650リチウム電池 |
+
 
 <span id="t12d-p5-warning" data-translation-unit="t12d-p5-warning"></span>
 
@@ -180,37 +203,104 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="t12d-p5-suffix" data-translation-unit="t12d-p5-suffix"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+| Type-C入力 | 5 V、500 mA。パソコンやモバイルバッテリーからType-C経由で給電可能 |
+| Type-C出力 | 4.6～5.0 V、最大1 A |
+| 動作電流 | DC 8.4 V時100 mA（±10 mA） |
+| 操縦距離 | 内蔵RFは空中4,000 m（遮蔽物や干渉のない環境で測定）。外部RFは長距離モジュールの送受信機に依存 |
+| 対応模型 | 回転翼、固定翼、グライダー、マルチコプター、車、ボート、ロボット |
+| 警報 | 送信機・受信機・機体バッテリーの低電圧と、RSSIの低下に対する警報を設定可能 |
+| モデルメモリー | 50 |
+| サブIDの数 | 16 |
+| 270°サーボ | 対応。「Receiver Setting」→「RF SETTING」→「PROTOCOL」で有効化 |
+| シミュレーター | Phoenixなどの従来の方式に加え、内蔵シミュレーター機能を搭載（V1.7.1へのファームウェア更新が必要）。説明は次頁に続きます。 |
+
+
 
 <span id="t12d-p6-body" data-translation-unit="t12d-p6-body"></span>
 
+前頁のシミュレーター仕様の続き：外部ドングルは不要です。Type-Cケーブルでパソコンへ接続します。原典はTRYP FPV、AeroFly、Uncrashed、Liftoff、FPV LOGIC、Velocidroneなどを挙げ、macOSとWindowsに対応すると記載しています。
+
+| T12D送信機の仕様（続き） | 原典記載 |
+|---|---|
+| トレーナー機能 | 対応 |
+| テレメトリー | R16F受信機、フライトコントローラー、GPSとの組み合わせで緯度、経度、距離、衛星数などを表示 |
+| 画面 | 2.8インチ、320 × 240ピクセル。色の仕様は原典表記「16 colorful screens」 |
+| 対応受信機 | R12F（標準）、R16F、R16SM、R8EF、R8FM、R8SM、R8XM、R8FGH、R8FG、R7FG、R6FG、R6F、R4FGM |
+| 動作温度 | −30～85 °C |
+| 対応制御ボード | 原典ではArdupilot、pix4、beta、Arduino、Raspberry Piを挙げ、SBUSで接続可能と説明 |
+
+| R12F受信機 | 原典記載 |
+|---|---|
+| 寸法 | 35.6 × 25 × 13.6 mm |
+| 重量 | 11.8 g（0.42 oz） |
+| チャンネル | 12 |
+| 動作電圧 | 3～12 V |
+| 動作電流 | 5 V時37 ± 3 mA |
+| アンテナ長 | 205 mm（8.07インチ） |
+| 出力信号 | SBUS／CRSF／PWM |
+| 周波数 | 2.4 GHz ISM帯（2,400～2,483.5 MHz） |
+| スペクトラム拡散 | FHSS、67チャンネルの疑似ランダム周波数ホッピング |
+| 対応模型 | 回転翼、固定翼、グライダー、マルチコプター、車、ボート、ロボット |
+| 操縦距離 | 空中4,000 m。遮蔽物や干渉のない環境で測定 |
+| オンライン更新 | パソコンとデータ転送対応Type-Cケーブルで接続し、追加機器なしで機能を更新 |
+
 <span id="t12d-p7-body" data-translation-unit="t12d-p7-body"></span>
+
+| R12F受信機の仕様（続き） | 原典記載 |
+|---|---|
+| 応答遅延 | 3 ms、4 ms、14 msを選択可能 |
+| シミュレーター | PC Game Joystick通信プログラムを内蔵（V1.7へのファームウェア更新が必要）。受信機をType-Cでパソコンへ直接接続します。原典例はTRYP FPV、AeroFly、Uncrashed、Liftoff、FPV LOGIC、Velocidrone（Black Sheep Simulator）。受信機の外部電源は不要で、AppleとWindowsのパソコンに対応します。 |
+| 動作温度 | −30～85 °C |
+| 対応送信機 | T16D、T12D、T8FB、T8S、RC8X、RC8P、RC6GS V3、RC4GS V3、RC6GS V2、RC4GS V2、RC6GS、RC4GS |
 
 #### 1.2.2 同梱品
 
+T12D送信機、R12F受信機、Type-Cケーブル、フックとばね、取扱説明書、梱包箱が各1点です。
+
 <span id="t12d-p7-f1-unit" data-translation-unit="t12d-p7-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p7-f1.jpeg" width={1000} height={1000} figureId="t12d-p7-f1" alt={"T12D原典物理7頁の図1"} caption={"T12D原典物理7頁の図1"} />
 
 <span id="t12d-p7-f2-unit" data-translation-unit="t12d-p7-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p7-f2.jpeg" width={156} height={156} figureId="t12d-p7-f2" alt={"T12D原典物理7頁の図2"} caption={"T12D原典物理7頁の図2"} />
+
 <span id="t12d-p7-f3-unit" data-translation-unit="t12d-p7-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p7-f3.jpeg" width={1000} height={1000} figureId="t12d-p7-f3" alt={"T12D原典物理7頁の図3"} caption={"T12D原典物理7頁の図3"} />
 
 <span id="t12d-p7-f4-unit" data-translation-unit="t12d-p7-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p7-f4.jpeg" width={1076} height={777} figureId="t12d-p7-f4" alt={"T12D原典物理7頁の図4"} caption={"T12D原典物理7頁の図4"} />
+
 <span id="t12d-p7-f5-unit" data-translation-unit="t12d-p7-f5-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p7-f5.jpeg" width={600} height={600} figureId="t12d-p7-f5" alt={"T12D原典物理7頁の図5"} caption={"T12D原典物理7頁の図5"} />
+
 <span id="t12d-p7-f6-unit" data-translation-unit="t12d-p7-f6-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p7-f6.jpeg" width={795} height={826} figureId="t12d-p7-f6" alt={"T12D原典物理7頁の図6"} caption={"T12D原典物理7頁の図6"} />
 
 <span id="t12d-p8-body" data-translation-unit="t12d-p8-body"></span>
 
 #### 1.2.3 T12Dの各部の名称
 
+原典図はMode 2の例です。
+
 <span id="t12d-p8-f1-unit" data-translation-unit="t12d-p8-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p8-f1.jpeg" width={1118} height={618} figureId="t12d-p8-f1" alt={"T12D原典物理8頁の図1"} caption={"T12D原典物理8頁の図1"} />
 
 <span id="t12d-p8-f2-unit" data-translation-unit="t12d-p8-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p8-f2.jpeg" width={1072} height={716} figureId="t12d-p8-f2" alt={"T12D原典物理8頁の図2"} caption={"T12D原典物理8頁の図2"} />
+
 <span id="t12d-p9-prefix" data-translation-unit="t12d-p9-prefix"></span>
+
+**注意**
+
+1. 「Receiver settings」→「RF SETTINGS」で外部モジュールを選択すると、緑色のRF LEDが消灯します。
+2. T12DのType-C端子は、ファームウェア更新、モデルデータのコピー、一時給電に使用できます。バッテリーが切れた場合は、モバイルバッテリーやパソコンなどをType-C端子に接続して5 Vで給電し、原典記載のホームボタンを長押しして電源を入れます。
 
 <span id="t12d-p9-warning" data-translation-unit="t12d-p9-warning"></span>
 
@@ -220,59 +310,134 @@ Type-C端子の最大入力電圧は5 Vです。
 
 <span id="t12d-p9-suffix" data-translation-unit="t12d-p9-suffix"></span>
 
-#### 1.2.4 送信機の基本操作
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+3. Type-C端子で一時給電する場合は、先に電池室からバッテリーを取り外してください。
+
+#### 1.2.4 送信機の基本操作
 
 <span id="t12d-p9-f1-unit" data-translation-unit="t12d-p9-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p9-f1.jpeg" width={991} height={384} figureId="t12d-p9-f1" alt={"T12D原典物理9頁の図1"} caption={"T12D原典物理9頁の図1"} />
+
 <span id="t12d-p9-f2-unit" data-translation-unit="t12d-p9-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p9-f2.jpeg" width={1909} height={1078} figureId="t12d-p9-f2" alt={"T12D原典物理9頁の図2"} caption={"T12D原典物理9頁の図2"} />
 
 <span id="t12d-p10-body" data-translation-unit="t12d-p10-body"></span>
 
 #### 1.2.5 電源の入れ方
 
+T12Dの電源ボタンを長押しすると電源が入り、原図の画面を表示します。
+
+1. **モデル名**。「Transmitter Settings」→「MODEL」で選択します。最大50モデルを保存できます。操作前に画面のモデルと使用する実機が一致することを必ず確認してください。誤ったモデルを選ぶと、サーボの動作量、方向、中立位置が実機と合わず、機体を損傷するおそれがあります。
+2. **モジュール選択**。「Receiver settings」→「RF SETTINGS」で設定します。内蔵モジュールは「IN」、外部モジュールは「EX」と表示します。
+3. **アンテナマーク**。バインド後に表示し、送受信機間の信号強度を示します。
+4. 送信機のバッテリー電圧。
+5. 現在の電源表示。
+6. 現在の飛行モード。
+7. **タイマー1・2**。カーソルを合わせ、「Push」を短押しして開始・停止、長押ししてリセットします。
+8. **RSSI（受信信号強度）**。「NULL」は信号がないか、バインドが完了していないことを示します。0に近いほど信号が強く、負の値が小さくなるほど弱くなります。
+9. 受信機の電源電圧。
+10. **機体の動力用バッテリー電圧**。対応受信機を使用し、テレメトリーケーブルを正しく接続すると外部電圧を表示します。
+11. **画面ロック**。カーソルをロックに合わせて「Push」を長押しするとロック／解除を切り替えます。ロック中はマークが赤くなり、「Push」と「Mode」は機能しません。「End」の短押しでモニター画面を表示できます。「Push」を長押しして解除するとマークが白くなり、全ボタンが使用可能になります。
+12. **トリム目盛り（Mode 2の例）**。画面下部と左右に4組の目盛りがあり、固定翼機ではエルロン、エレベーター、スロットル、ラダーのトリムを表示します。送信機の4つのトリムレバーに対応します（1.2.3参照）。初飛行前の機体調整にこのトリムを使用しないでください。原典では、初飛行時に水平飛行中の機体姿勢を微調整するために使用します。
+13. 現在のモデルタイプ。
+
 <span id="t12d-p10-f1-unit" data-translation-unit="t12d-p10-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p10-f1.jpeg" width={640} height={480} figureId="t12d-p10-f1" alt={"T12D原典物理10頁の図1"} caption={"T12D原典物理10頁の図1"} />
 
 <span id="t12d-p10-f2-unit" data-translation-unit="t12d-p10-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p10-f2.jpeg" width={52} height={32} figureId="t12d-p10-f2" alt={"T12D原典物理10頁の図2"} caption={"T12D原典物理10頁の図2"} />
+
 <span id="t12d-p10-f3-unit" data-translation-unit="t12d-p10-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p10-f3.jpeg" width={53} height={33} figureId="t12d-p10-f3" alt={"T12D原典物理10頁の図3"} caption={"T12D原典物理10頁の図3"} />
+
 <span id="t12d-p10-f4-unit" data-translation-unit="t12d-p10-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p10-f4.jpeg" width={36} height={29} figureId="t12d-p10-f4" alt={"T12D原典物理10頁の図4"} caption={"T12D原典物理10頁の図4"} />
 
 <span id="t12d-p11-body" data-translation-unit="t12d-p11-body"></span>
 
 #### 1.2.6 言語選択
 
+メニューは中国語、英語、ドイツ語、フランス語、ロシア語、日本語、スペイン語、韓国語、タイ語、ポーランド語に対応します。既定は英語です。T12Dの電源を入れ、「Mode」を短押しして「MAIN MENU」→「Transmitter Settings」→「SYSTEM SETTING」→「LANGUAGE」を開き、言語を選択します。
+
 #### 1.2.7 送信機の低電圧警報
+
+送信機の低電圧警報の既定値は6.6 Vです。これを下回ると警報音が鳴ります。使用するバッテリーに合わせて変更できます。電源を入れ、「Mode」を短押しして「MAIN MENU」→「Transmitter Settings」→「SYSTEM SETTINGS」→「BATTERY ALARM」を開き、警報電圧を設定します。原典の推奨値は2S LiPoで7.4 V以上、3S LiPoで11.1 V以上です。
 
 #### 1.2.8 フライトコントローラーのテレメトリー
 
+電源投入後、ホーム画面で「End」を1回押すと「MONITOR」、2回押すとフライトコントローラーのテレメトリーを表示します。原図を参照してください。
+
+受信する前に、構成に合う情報源を選びます。
+
+1. **CC2500**。R16FのMavlink端子でフライトコントローラーと通信する場合に選択します。R16F専用で、R12Fには対応しません。
+2. **External**。T12Dに外部モジュールを接続した場合に選択します。
+
 <span id="t12d-p11-f1-unit" data-translation-unit="t12d-p11-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p11-f1.jpeg" width={639} height={479} figureId="t12d-p11-f1" alt={"T12D原典物理11頁の図1"} caption={"T12D原典物理11頁の図1"} />
 
 <span id="t12d-p11-f2-unit" data-translation-unit="t12d-p11-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p11-f2.jpeg" width={639} height={478} figureId="t12d-p11-f2" alt={"T12D原典物理11頁の図2"} caption={"T12D原典物理11頁の図2"} />
+
 <span id="t12d-p11-f3-unit" data-translation-unit="t12d-p11-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p11-f3.jpeg" width={637} height={479} figureId="t12d-p11-f3" alt={"T12D原典物理11頁の図3"} caption={"T12D原典物理11頁の図3"} />
 
 <span id="t12d-p11-f4-unit" data-translation-unit="t12d-p11-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p11-f4.jpeg" width={639} height={479} figureId="t12d-p11-f4" alt={"T12D原典物理11頁の図4"} caption={"T12D原典物理11頁の図4"} />
+
 <span id="t12d-p11-f5-unit" data-translation-unit="t12d-p11-f5-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p11-f5.jpeg" width={638} height={480} figureId="t12d-p11-f5" alt={"T12D原典物理11頁の図5"} caption={"T12D原典物理11頁の図5"} />
 
 <span id="t12d-p11-f6-unit" data-translation-unit="t12d-p11-f6-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p11-f6.jpeg" width={637} height={477} figureId="t12d-p11-f6" alt={"T12D原典物理11頁の図6"} caption={"T12D原典物理11頁の図6"} />
+
 <span id="t12d-p12-body" data-translation-unit="t12d-p12-body"></span>
+
+3. **RX CRSF**。T12DでFHSS V2.1を選択し、R16FまたはR12FをCRSF動作モード（緑色表示灯）にして、フライトコントローラーのTELEM端子へ接続する場合に選択します。
+
+注意：R16FにはMavlink端子があります。この端子をフライトコントローラーのTELEM端子へ接続すると、フライトコントローラーのアーム前エラーをT12Dに表示でき、餌まきボート機能のコマンド送信にも使用できます。これらの機能が必要なら、原典ではR12FからR16Fに交換します。
+
+解説動画：https://www.youtube.com/watch?v=WRdfBEp7-RE
+
+**情報源別の接続と設定**
+
+1. **CC2500（R16F専用）**。T12DをフライトコントローラーおよびGPSと使用する場合、R16FのMavlink端子をフライトコントローラーのTELEM端子に接続します。原図は付属ケーブルとTELEM1の例です。Mission Plannerで「SERIAL1_BAUD」を57、「SERIAL1_OPTIONS」を0、「SERIAL1_PROTOCOL」を2に設定します。屋外でGPSを捕捉するとT12Dの画面に情報を表示します。
+2. **External**。外部モジュールを装着した場合は、Mission Plannerの設定なしでフライトコントローラーの情報をT12Dに表示できると原典は説明しています。外部モジュールの詳細は5.1「RF SETTING」を参照してください。
+3. **RX CRSF**。R16FまたはR12FをCRSF動作モードに切り替え、CrossFlightへ接続します。原典記載の例はTELEM1です。受信機の動作モードは1.3.4を参照してください。
 
 <span id="t12d-p12-f1-unit" data-translation-unit="t12d-p12-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p12-f1.jpeg" width={2199} height={998} figureId="t12d-p12-f1" alt={"T12D原典物理12頁の図1"} caption={"T12D原典物理12頁の図1"} />
+
 <span id="t12d-p12-f2-unit" data-translation-unit="t12d-p12-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p12-f2.jpeg" width={2680} height={1486} figureId="t12d-p12-f2" alt={"T12D原典物理12頁の図2"} caption={"T12D原典物理12頁の図2"} />
+
 <span id="t12d-p13-prefix" data-translation-unit="t12d-p13-prefix"></span>
+
+続いて、Mission Plannerで次の3項目を設定します。「SERIAL2_BAUD」を115、「SERIAL2_OPTIONS」を0、「SERIAL2_PROTOCOL」を23にします。屋外でGPSを捕捉すると、T12Dにテレメトリー情報を表示します。
 
 ### 1.3 R12Fの概要
 
 #### 1.3.1 R12Fの特長
+
+T12Dには12チャンネル受信機R12Fが付属します。2.4 GHz FHSSのスペクトラム拡散と67チャンネルの疑似ランダム周波数ホッピングにより、干渉への耐性を高めています。R12FはPWM、SBUS、CRSFの3種類の出力に対応します。
+
+**安全上の注意**　運用前に次の点を確認してください。
+
+1. RSSI（受信信号強度）を確認します。方法は1.3.7「RSSIの確認」を参照してください。
+
 
 <span id="t12d-p13-warning" data-translation-unit="t12d-p13-warning"></span>
 
@@ -282,17 +447,34 @@ Type-C端子の最大入力電圧は5 Vです。
 
 <span id="t12d-p13-f1-unit" data-translation-unit="t12d-p13-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p13-f1.jpeg" width={641} height={570} figureId="t12d-p13-f1" alt={"T12D原典物理13頁の図1"} caption={"T12D原典物理13頁の図1"} />
 
 <span id="t12d-p13-f2-unit" data-translation-unit="t12d-p13-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p13-f2.jpeg" width={1126} height={270} figureId="t12d-p13-f2" alt={"T12D原典物理13頁の図2"} caption={"T12D原典物理13頁の図2"} />
 
 <span id="t12d-p14-prefix" data-translation-unit="t12d-p14-prefix"></span>
 
 #### 1.3.2 バインディング
 
+T12DとR12Fは出荷時にバインディング済みです。両方の電源を入れると、図のように画面上部に電波塔のアイコンが表示され、バインディング済みであることを示します。
+
+R12Fを新たに購入した場合はT12Dとバインドしてください。受信機には個別のIDコードがあり、使用前にバインディングが必要です。完了するとIDが送信機に保存され、通常は繰り返す必要がありません。
+
+1. 送信機と受信機を約30 cmまで近づけます。
+2. 両方の電源を入れると、R12FのLEDがゆっくり点滅します。
+3. 受信機側面の黒いバインドボタン（ID SET）を1秒より長く押して離します。LEDの速い点滅はバインディング中です。
+4. LEDが点灯したままになり、送信機の液晶画面上部に電波塔のアイコンが表示されると完了です。LEDがゆっくり点滅し続ける場合は手順を繰り返します。
+
+解説動画：https://www.youtube.com/watch?v=n5nCGDuu0L8
+
+**別の方法**：R12Fの電源を連続して3回オン・オフします。毎回1〜5秒オンにします。1秒未満は回数に含まれません。3回の切り替え後、LEDが速く点滅するとバインディングが始まり、点灯したままになると完了です。
+
 #### 1.3.3 受信機の接続
+
+図1は白・赤・黒、図2は黄・赤・茶色の接続ケーブルを示します。いずれも明るい色の線は信号、暗い色の線はグラウンド、中央の赤い線は5 V電源です。端子の対応は原図を参照してください。
+
+**注意**：原典ではRadioLink受信機は逆接保護付きとされています。別電池の極性を逆に接続しても受信機は損傷しないと原典に記載されています。
 
 <span id="t12d-p14-warning" data-translation-unit="t12d-p14-warning"></span>
 
@@ -302,113 +484,250 @@ Type-C端子の最大入力電圧は5 Vです。
 
 <span id="t12d-p14-f1-unit" data-translation-unit="t12d-p14-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p14-f1.jpeg" width={277} height={119} figureId="t12d-p14-f1" alt={"原典物理14頁のR12F受信機関連図1"} caption={"原典物理14頁のR12F受信機関連図1"} />
 
 <span id="t12d-p14-f2-unit" data-translation-unit="t12d-p14-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p14-f2.jpeg" width={268} height={115} figureId="t12d-p14-f2" alt={"原典物理14頁のR12F受信機関連図2"} caption={"原典物理14頁のR12F受信機関連図2"} />
+
 <span id="t12d-p14-f3-unit" data-translation-unit="t12d-p14-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p14-f3.jpeg" width={320} height={129} figureId="t12d-p14-f3" alt={"原典物理14頁のR12F受信機関連図3"} caption={"原典物理14頁のR12F受信機関連図3"} />
+
 <span id="t12d-p14-f4-unit" data-translation-unit="t12d-p14-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p14-f4.jpeg" width={118} height={29} figureId="t12d-p14-f4" alt={"原典物理14頁のR12F受信機関連図4"} caption={"原典物理14頁のR12F受信機関連図4"} />
 
 <span id="t12d-p15-body" data-translation-unit="t12d-p15-body"></span>
 
 #### 1.3.4 動作モード
 
+R12FはPWM、SBUS、CRSFの3種類の信号に対応し、動作モードは4種類です。
+
+1. バインドボタンを1回短押しするとSBUSのオン／オフが切り替わります。青色LEDが点灯しているとSBUSがオンで、CH12から出力されます。
+2. 2秒以内に2回短押しするとCRSFのオン／オフが切り替わります。緑色LEDが点灯しているとCRSFがオンで、CH10はRX、CH11はTXです。
+
+**1. PWM**：赤色LEDの連続点灯はPWM出力を示します。全12チャンネルです。
+
 <span id="t12d-p15-f1-unit" data-translation-unit="t12d-p15-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p15-f1.jpeg" width={600} height={544} figureId="t12d-p15-f1" alt={"原典物理15頁のR12F受信機関連図1"} caption={"原典物理15頁のR12F受信機関連図1"} />
 
 <span id="t12d-p15-f2-unit" data-translation-unit="t12d-p15-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p15-f2.jpeg" width={1700} height={1100} figureId="t12d-p15-f2" alt={"原典物理15頁のR12F受信機関連図2"} caption={"原典物理15頁のR12F受信機関連図2"} />
+
 <span id="t12d-p16-body" data-translation-unit="t12d-p16-body"></span>
+
+**2. PWM＋SBUS**：赤と青のLEDが連続点灯します。CH1〜CH11はPWM、CH12はSBUSを出力します。
+
+**3. PWM＋CRSF＋SBUS**：赤、緑、青のLEDが連続点灯します。CH1〜CH9はPWMを出力し、CH10はRX、CH11はTX、CH12はSBUS出力です。
 
 <span id="t12d-p16-f1-unit" data-translation-unit="t12d-p16-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p16-f1.jpeg" width={600} height={545} figureId="t12d-p16-f1" alt={"原典物理16頁のR12F受信機関連図1"} caption={"原典物理16頁のR12F受信機関連図1"} />
+
 <span id="t12d-p16-f2-unit" data-translation-unit="t12d-p16-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p16-f2.jpeg" width={2546} height={1512} figureId="t12d-p16-f2" alt={"原典物理16頁のR12F受信機関連図2"} caption={"原典物理16頁のR12F受信機関連図2"} />
 
 <span id="t12d-p16-f3-unit" data-translation-unit="t12d-p16-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p16-f3.jpeg" width={600} height={545} figureId="t12d-p16-f3" alt={"原典物理16頁のR12F受信機関連図3"} caption={"原典物理16頁のR12F受信機関連図3"} />
+
 <span id="t12d-p17-body" data-translation-unit="t12d-p17-body"></span>
+
+**4. PWM＋CRSF**：赤と緑のLEDが連続点灯します。CH1〜CH9とCH12はPWMを出力し、CH10はRX、CH11はTXです。
 
 <span id="t12d-p17-f1-unit" data-translation-unit="t12d-p17-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p17-f1.jpeg" width={2680} height={1486} figureId="t12d-p17-f1" alt={"原典物理17頁のR12F受信機関連図1"} caption={"原典物理17頁のR12F受信機関連図1"} />
+
 <span id="t12d-p17-f2-unit" data-translation-unit="t12d-p17-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p17-f2.jpeg" width={600} height={545} figureId="t12d-p17-f2" alt={"原典物理17頁のR12F受信機関連図2"} caption={"原典物理17頁のR12F受信機関連図2"} />
+
 <span id="t12d-p17-f3-unit" data-translation-unit="t12d-p17-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p17-f3.jpeg" width={2680} height={1486} figureId="t12d-p17-f3" alt={"原典物理17頁のR12F受信機関連図3"} caption={"原典物理17頁のR12F受信機関連図3"} />
 
 <span id="t12d-p18-body" data-translation-unit="t12d-p18-body"></span>
 
 #### 1.3.5 受信機のファームウェア更新
 
+1. R12FのType-C端子にケーブルを接続します。
+2. R12Fのバインドボタンを押したままにします。
+3. ケーブルのもう一端をパソコンに接続し、ボタンを離します。
+4. 受信機のLEDが点灯し、パソコンにUSBドライブが表示されます。
+5. R12F用の新しいファームウェアをUSBドライブにコピーすると更新されます。
+
 #### 1.3.6 受信機アンテナの取り付け
+
+アンテナの取り付けを誤ると信号品質が低下します。原典の注意を以下に示します。
+
+1. 金属部品の近くに置かないでください。導体で反射し、信号品質が大きく低下します。
+2. アンテナを地面と平行にせず、垂直に配置してください。
+3. 大型の機体では金属部品が電波に影響する場合があります。アンテナを機体の両側に配置します。
+4. 金属導体やカーボンファイバーから半インチ以上離し、過度に曲げないでください。
+5. モーター、ESCなどの干渉源から離してください。
+6. 受信機取り付け時はスポンジやフォーム材による防振を推奨します。
+7. 精密部品を含むため、強い振動と高温を避けてください。
+8. RC用の防振フォームやゴム布で保護します。湿気やほこりで制御不能になることを防ぐため、原典は密閉したプラスチック袋に収めるよう案内しています。
+
+R12Fアンテナ取り付けガイド：https://www.radiolink.com/receiver_antenna_installation
 
 #### 1.3.7 RSSIテスト
 
+操縦距離が短い場合のRSSI測定・異常時の対応です。送信機と受信機を同時に起動します。接続できない場合は再度バインドします。画面に電波塔のアイコンが表示されるとバインド済みです。RSSI値の表示については次頁に続きます。
+
 <span id="t12d-p18-f1-unit" data-translation-unit="t12d-p18-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p18-f1.jpeg" width={1076} height={777} figureId="t12d-p18-f1" alt={"原典物理18頁のR12F受信機関連図1"} caption={"原典物理18頁のR12F受信機関連図1"} />
 
 <span id="t12d-p19-body" data-translation-unit="t12d-p19-body"></span>
 
+RSSIはホーム画面に表示され、送信機と受信機の距離に応じて変化します。
+
+2. 受信機と送信機のアンテナをまっすぐに伸ばして平行に置き、両機器を約30 cm離します。原典ではこの条件で0〜−30 dBmを正常範囲としています。0に近いほど信号が強くなります。
+
+解説動画：https://www.youtube.com/watch?v=gwKzE4DdTII
+
+**信号強度が異常な場合**：送受信機のアンテナに損傷がないか確認します。原典では信号劣化の主な原因はアンテナの損傷とされています。損傷があればアンテナを交換します。損傷がなければ受信機を交換して異常箇所を調べます。解決しない場合は after_service@radiolink.com.cn へお問い合わせください。
+
 ## 第2章 基本設定
+
+「Main Menu」の「Basic Setting」の全機能を説明します。
 
 <span id="t12d-p19-f1-unit" data-translation-unit="t12d-p19-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p19-f1.jpeg" width={640} height={479} figureId="t12d-p19-f1" alt={"原典物理19頁の設定・表示図1"} caption={"原典物理19頁の設定・表示図1"} />
+
 <span id="t12d-p19-f2-unit" data-translation-unit="t12d-p19-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p19-f2.jpeg" width={641} height={479} figureId="t12d-p19-f2" alt={"原典物理19頁の設定・表示図2"} caption={"原典物理19頁の設定・表示図2"} />
 
 <span id="t12d-p19-f3-unit" data-translation-unit="t12d-p19-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p19-f3.jpeg" width={1076} height={760} figureId="t12d-p19-f3" alt={"原典物理19頁の設定・表示図3"} caption={"原典物理19頁の設定・表示図3"} />
+
 <span id="t12d-p19-f4-unit" data-translation-unit="t12d-p19-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p19-f4.jpeg" width={319} height={241} figureId="t12d-p19-f4" alt={"原典物理19頁の設定・表示図4"} caption={"原典物理19頁の設定・表示図4"} />
 
 <span id="t12d-p20-body" data-translation-unit="t12d-p20-body"></span>
 
 ### 2.1 MONITOR
 
+各チャンネルの出力状態をリアルタイム表示します。T12Dのメイン画面でEndを短押しすると、チャンネルモニターをすぐに開けます。
+
 ### 2.2 REVERSE
+
+1つ以上のチャンネルの出力方向を反転します。機体によって設計が異なり、例えば右へ操作したとき左に動く場合に、送信機側の出力方向を調整します。変更するチャンネルにカーソルを合わせ、Pushを短押しして方向を切り替えます。
 
 ### 2.3 END POINTS
 
+サーボの出力ストロークを調整します。各チャンネルのHIGH、LOWとSUBTRIMを個別に設定できます。機体構造・仕様や操縦者の操作量に合わせてストロークを調整します。例えば、ステアリングの両端の値を小さくすると旋回量を抑え、スピンしにくくなります。
+
+設定するエンドポイントにカーソルを合わせ、Pushを回して調整します。設定範囲は0〜120です。操作解説：https://www.youtube.com/watch?v=SYsrEZqgJM8
+
 <span id="t12d-p20-f1-unit" data-translation-unit="t12d-p20-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p20-f1.jpeg" width={319} height={238} figureId="t12d-p20-f1" alt={"原典物理20頁の設定・表示図1"} caption={"原典物理20頁の設定・表示図1"} />
 
 <span id="t12d-p20-f2-unit" data-translation-unit="t12d-p20-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p20-f2.jpeg" width={319} height={239} figureId="t12d-p20-f2" alt={"原典物理20頁の設定・表示図2"} caption={"原典物理20頁の設定・表示図2"} />
+
 <span id="t12d-p20-f3-unit" data-translation-unit="t12d-p20-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p20-f3.jpeg" width={319} height={241} figureId="t12d-p20-f3" alt={"原典物理20頁の設定・表示図3"} caption={"原典物理20頁の設定・表示図3"} />
+
 <span id="t12d-p20-f4-unit" data-translation-unit="t12d-p20-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p20-f4.jpeg" width={319} height={243} figureId="t12d-p20-f4" alt={"原典物理20頁の設定・表示図4"} caption={"原典物理20頁の設定・表示図4"} />
 
 <span id="t12d-p21-body" data-translation-unit="t12d-p21-body"></span>
 
 ### 2.4 CH SPEED
 
+対象機体に合わせてチャンネル出力の変化速度を調整します。例えば、対応チャンネルの速度を落とし、格納式の脚をゆっくり出せます。
+
+- SWITCH：SWA、SWB、SWC、SWDを割り当てます。NULLは割り当てなしです。
+- STATE：INHは無効、ON／OFFはオン／オフです。
+- 既定は0秒（遅延なし）で、最大12秒まで設定できます。
+
 ### 2.5 AUX CH
+
+CH5〜CH12を操作するスイッチを割り当てます。SWA、SWB、SWC、SWD、VRA、VRB、VRC、VRDを選択できます。NULLは割り当てなしです。
 
 ### 2.6 TRIMS
 
+機械的なずれを補正し、チャンネルのニュートラル位置を調整します。各トリムの既定は0、選択範囲は−100〜100です。
+
 ### 2.7 PROG.MIX
+
+最大8組のミキシングを設定し、1つのスイッチで2つのチャンネルを同時に操作できます。解説動画：https://www.youtube.com/watch?v=6Mb0TP4BiNk
 
 <span id="t12d-p21-f1-unit" data-translation-unit="t12d-p21-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p21-f1.jpeg" width={320} height={241} figureId="t12d-p21-f1" alt={"原典物理21頁の設定・表示図1"} caption={"原典物理21頁の設定・表示図1"} />
+
 <span id="t12d-p21-f2-unit" data-translation-unit="t12d-p21-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p21-f2.jpeg" width={319} height={240} figureId="t12d-p21-f2" alt={"原典物理21頁の設定・表示図2"} caption={"原典物理21頁の設定・表示図2"} />
 
 <span id="t12d-p21-f3-unit" data-translation-unit="t12d-p21-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p21-f3.jpeg" width={319} height={240} figureId="t12d-p21-f3" alt={"原典物理21頁の設定・表示図3"} caption={"原典物理21頁の設定・表示図3"} />
+
 <span id="t12d-p21-f4-unit" data-translation-unit="t12d-p21-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p21-f4.jpeg" width={319} height={237} figureId="t12d-p21-f4" alt={"原典物理21頁の設定・表示図4"} caption={"原典物理21頁の設定・表示図4"} />
 
 <span id="t12d-p22-body" data-translation-unit="t12d-p22-body"></span>
 
 #### PROG.MIX 1/2
 
+- SWITCH：SWA、SWB、SWC、SWDを選びます。NULLは既定でミキシングが有効です。
+- STATE：INHは無効、ON／OFFはオン／オフです。
+- TYPE：EXP、VTR、CRVから選びます。
+- NOR：スレーブチャンネル右側のエンドポイント比率です。50ならマスター操作時、スレーブ右側のエンドポイントはマスターの50%です。範囲は−100〜100。正なら同方向、負なら逆方向に動きます。
+- REV：スレーブチャンネル左側のエンドポイント比率です。原典の例は「NORを50」と記載し、スレーブ左側のエンドポイントがマスターの50%になると説明しています。範囲は−100〜100。正なら同方向、負なら逆方向です。
+- RATE：スレーブのEXP、VTR、CRVの比率を−100〜＋100で設定します。
+- OFFSET：スレーブの中心点を設定します。
+
 #### PROG.MIX 2/2
+
+- MASTER：スレーブを制御するチャンネル。
+- SLAVE：マスターに制御されるチャンネル。
+- LINK：オンにするとマスター操作時に、マスターの設定機能が両方に作用します。
+- TRIM：オンにするとマスターのトリムが両方に作用します。
+
+解説動画：https://youtu.be/6Mb0TP4BiNk
 
 ## 第3章 詳細設定
 
+TYPE SELECT、FLIGHT MODE、CONDITIONS、RATE/CURVE、THROTTLE CURVE、THROTTLE HOLD、V-TAILなどを説明します。選択するモデルタイプによって表示機能が異なります。例えばヘリコプターではPITCH CURVEとHELICOPTER SETTINGSが表示されます。
+
 <span id="t12d-p22-f1-unit" data-translation-unit="t12d-p22-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p22-f1.jpeg" width={319} height={240} figureId="t12d-p22-f1" alt={"原典物理22頁の設定・表示図1"} caption={"原典物理22頁の設定・表示図1"} />
+
 <span id="t12d-p22-f2-unit" data-translation-unit="t12d-p22-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p22-f2.jpeg" width={320} height={240} figureId="t12d-p22-f2" alt={"原典物理22頁の設定・表示図2"} caption={"原典物理22頁の設定・表示図2"} />
 
 <span id="t12d-p23-prefix" data-translation-unit="t12d-p23-prefix"></span>
 
 ### 3.1 TYPE SELECT
 
+現在のモデルタイプを選択します。固定翼、デルタ翼、マルチローター、ヘリコプター、車、船、戦車、ロボットの8種類に対応します。モデルに応じた機能が詳細設定メニューに表示されます。
+
 ### 3.2 FLIGHT MODE
+
+NORMAL、ATTI、GPS、HOVER、F/S、AUX、ARCO、AUTO、CIRCLE、DRIFT、GUIDED、P.HOLD、RTL、SIMPLE、SPORT、STABL.、LANDなどを設定・切り替えできます。名称は原典の表記です。
+
+フライトコントローラーと組み合わせて使います。
 
 <span id="t12d-p23-warning" data-translation-unit="t12d-p23-warning"></span>
 
@@ -418,47 +737,103 @@ Type-C端子の最大入力電圧は5 Vです。
 
 <span id="t12d-p23-suffix" data-translation-unit="t12d-p23-suffix"></span>
 
+
+
 #### Flight Mode 1/2
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+SW1、SW2にSWA、SWB、SWC、SWDを指定できます。送信機設定の「Switches Settings」で各スイッチを2位置または3位置に設定できます。原典では、1個のスイッチで2モード、2個で最大9モードと説明しています。
+
+モード名にカーソルを移動し、Pushを押してから回して選びます。設定後にスイッチを切り替えると、名称の後ろの赤い小三角形が現在のモードを示します。
 
 <span id="t12d-p23-f1-unit" data-translation-unit="t12d-p23-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p23-f1.jpeg" width={638} height={480} figureId="t12d-p23-f1" alt={"原典物理23頁の設定・表示図1"} caption={"原典物理23頁の設定・表示図1"} />
+
 <span id="t12d-p23-f2-unit" data-translation-unit="t12d-p23-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p23-f2.jpeg" width={638} height={479} figureId="t12d-p23-f2" alt={"原典物理23頁の設定・表示図2"} caption={"原典物理23頁の設定・表示図2"} />
 
 <span id="t12d-p23-f3-unit" data-translation-unit="t12d-p23-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p23-f3.jpeg" width={319} height={239} figureId="t12d-p23-f3" alt={"原典物理23頁の設定・表示図3"} caption={"原典物理23頁の設定・表示図3"} />
+
 <span id="t12d-p23-f4-unit" data-translation-unit="t12d-p23-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p23-f4.jpeg" width={320} height={240} figureId="t12d-p23-f4" alt={"原典物理23頁の設定・表示図4"} caption={"原典物理23頁の設定・表示図4"} />
 
 <span id="t12d-p24-body" data-translation-unit="t12d-p24-body"></span>
 
 #### Flight Mode 2/2
 
+- CHANNEL：飛行モード用チャンネルをCH5〜CH12から選びます。設定後はスイッチを切り替え、現在の出力値を画面で確認できます。
+- RATE：モード切り替え時の選択チャンネルの出力値を決めます。範囲は−100〜＋100です。
+
+比率の値へカーソルを合わせ、Pushを短押しして回します。フライトコントローラーが正しく切り替えを識別できるよう、異なるモード間で比率を近づけすぎないようにします。スイッチを切り替えると赤い小三角形が現在のモードの比率を示します。
+
 ### 3.3 CONDITION
+
+**CONDITION 1/2**：1モデルに最大3つのコンディションを設定し、最大3つのスイッチで切り替えます。SWA、SWB、SWC、SWDを指定できます。優先順位は3＞2＞1です。
+
+**CONDITION 2/2**：コンディションで切り替えられる機能はEND POINTS、CHANNEL SPEED、RATE/CURVE、THROTTLE CURVE、GYRO SENSE、V-TAIL、DELTA-WING MIX、PITCH CURVE、TRACK MIX、RF SETTINGSです。使用する機能をこの画面でオンにしないとコンディションは反映されません。
+
+1つのスイッチで3種類のスロットルカーブを切り替える例：
+
+1. CONDITION 1／2／3をそれぞれSWC_UP／SWC_MID／SWC_DOWNに設定します。
+2. CONDITION 2/2でTHROTTLE CURVEをオンにします。
+3. 詳細設定のスロットルカーブ画面を開きます。SWCを上にしてコンディション1のカーブ、中央にしてコンディション2のカーブを設定します。続きは次頁です。
 
 <span id="t12d-p24-f1-unit" data-translation-unit="t12d-p24-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p24-f1.jpeg" width={319} height={240} figureId="t12d-p24-f1" alt={"原典物理24頁の設定・表示図1"} caption={"原典物理24頁の設定・表示図1"} />
+
 <span id="t12d-p24-f2-unit" data-translation-unit="t12d-p24-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p24-f2.jpeg" width={319} height={240} figureId="t12d-p24-f2" alt={"原典物理24頁の設定・表示図2"} caption={"原典物理24頁の設定・表示図2"} />
 
 <span id="t12d-p24-f3-unit" data-translation-unit="t12d-p24-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p24-f3.jpeg" width={318} height={239} figureId="t12d-p24-f3" alt={"原典物理24頁の設定・表示図3"} caption={"原典物理24頁の設定・表示図3"} />
+
 <span id="t12d-p24-f4-unit" data-translation-unit="t12d-p24-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p24-f4.jpeg" width={638} height={478} figureId="t12d-p24-f4" alt={"原典物理24頁の設定・表示図4"} caption={"原典物理24頁の設定・表示図4"} />
 
 <span id="t12d-p25-body" data-translation-unit="t12d-p25-body"></span>
 
+SWCを下にしてコンディション3のカーブを設定します。SWCでカーブを切り替えると、上部バーに対応する番号が表示されます。解説：https://www.youtube.com/watch?v=I9FWLX-rsRo
+
 ### 3.4 RATE/CURVE
+
+左右のサーボ感度を直線または非直線に調整します。対象はCH1、CH2、CH4で、TYPEはEXP、VTR、CRVです。
+
+**EXP**：RATEはスティック入力に対する出力割合です。50なら左右端で50%を出力します。範囲は−100〜＋100で、符号はサーボ方向を表します。EXPは中立付近の感度を調整します。負の値が大きいほど中立付近は低感度、両端は高感度です。正の値が大きいほど逆になります。範囲は−100〜＋100です。
+
+**VTR**：RATEはEXPと同じ出力比で、50なら左右端で50%を出力します。範囲は−100〜＋100で符号は方向を表します。VTRではストローク前半の出力範囲を設定値、後半を「100／−100から設定値を引いた値」とします。範囲は−100〜＋100で、符号は方向を表します。POINTは折れ点で0〜100です。例えばVTR=30、POINT=70では、最初の70%の入力が元の出力の30%に相当します。
 
 <span id="t12d-p25-f1-unit" data-translation-unit="t12d-p25-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p25-f1.jpeg" width={319} height={239} figureId="t12d-p25-f1" alt={"原典物理25頁の設定・表示図1"} caption={"原典物理25頁の設定・表示図1"} />
+
 <span id="t12d-p25-f2-unit" data-translation-unit="t12d-p25-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p25-f2.jpeg" width={321} height={240} figureId="t12d-p25-f2" alt={"原典物理25頁の設定・表示図2"} caption={"原典物理25頁の設定・表示図2"} />
 
 <span id="t12d-p26-prefix" data-translation-unit="t12d-p26-prefix"></span>
 
+**CRV**：チャンネルの最小から最大まで9点のカーブを設定します。点1が−100ならストローク−100、点2が−75なら−75です。原典では各点の開始位置は前の点のマーク位置です。
+
 ### 3.5 THROTTLE CURVE
 
+加速時やブレーキ時のスロットルを敏感にしたり穏やかにしたりし、出力を直線的または非直線的に変化させます。TYPEはEXPとCRVです。
+
+- EXP：中央から高位置までの感度を調整します。負の値が大きいほど50%付近は低感度、低位置・高位置は高感度です。正の値が大きいほどその逆です。範囲は−100〜＋100です。
+- CRV：最低から最高まで9点を設定します。点1が−100、点2が−75の場合は、それぞれのストロークがその値になります。各点の開始位置は前の点のマーク位置です。
+
 ### 3.6 THROTTLE HOLD
+
+スロットルホールド（クルーズコントロール）はスロットル出力を固定します。有効にするとスティックの現在位置にかかわらず出力が設定値に切り替わります。クローラーではトリガーを操作せずに一定速度を維持できます。
+
+SWITCHにはSWA、SWB、SWC、SWDを割り当てます。操作したスイッチを直接割り当てることもできます。
 
 <span id="t12d-p26-warning" data-translation-unit="t12d-p26-warning"></span>
 
@@ -468,113 +843,256 @@ Type-C端子の最大入力電圧は5 Vです。
 
 <span id="t12d-p26-f1-unit" data-translation-unit="t12d-p26-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p26-f1.jpeg" width={318} height={241} figureId="t12d-p26-f1" alt={"原典物理26頁の設定・表示図1"} caption={"原典物理26頁の設定・表示図1"} />
 
 <span id="t12d-p26-f2-unit" data-translation-unit="t12d-p26-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p26-f2.jpeg" width={319} height={239} figureId="t12d-p26-f2" alt={"原典物理26頁の設定・表示図2"} caption={"原典物理26頁の設定・表示図2"} />
+
 <span id="t12d-p26-f3-unit" data-translation-unit="t12d-p26-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p26-f3.jpeg" width={319} height={240} figureId="t12d-p26-f3" alt={"原典物理26頁の設定・表示図3"} caption={"原典物理26頁の設定・表示図3"} />
 
 <span id="t12d-p26-f4-unit" data-translation-unit="t12d-p26-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p26-f4.jpeg" width={641} height={478} figureId="t12d-p26-f4" alt={"原典物理26頁の設定・表示図4"} caption={"原典物理26頁の設定・表示図4"} />
+
 <span id="t12d-p27-body" data-translation-unit="t12d-p27-body"></span>
+
+- THRO：固定するスロットル出力値です。範囲は−120〜＋120で、下のバーに表示されます。
+- CH3：既定のスロットルチャンネルです。CH1〜CH12のいずれかを設定できます。
+- STATE：白い点が左ならオフ、右ならオンです。
+
+解説：https://www.youtube.com/watch?v=RGXMy3x_Q5g
 
 ### 3.7 V_TAIL（固定翼）
 
+V尾翼の固定翼機などで2チャンネルを同方向または逆方向にミキシングします。STATEでオン／オフし、CH2／CH4の値で、エレベーターまたはラダーの入力に応じたサーボの範囲・方向を調整します。
+
 ### 3.8 THROTTLE OFF（固定翼）
+
+スロットルをアイドルに維持します。STATEでオン／オフ、SWITCHで操作スイッチを設定します。有効時はスロットルを最下位置にするとアイドルを維持します。Idle valueはアイドル値です。
 
 ### 3.9 TRIMS GROUP（固定翼）
 
+CH1〜CH4に互いに影響しない3組のトリム値を設定できます。Trim Groupでグループを設定し、SWITCHで切り替えます。Recoverで現在のトリム値を0に戻します。
+
 <span id="t12d-p27-f1-unit" data-translation-unit="t12d-p27-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p27-f1.jpeg" width={320} height={239} figureId="t12d-p27-f1" alt={"原典物理27頁の設定・表示図1"} caption={"原典物理27頁の設定・表示図1"} />
 
 <span id="t12d-p27-f2-unit" data-translation-unit="t12d-p27-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p27-f2.jpeg" width={636} height={477} figureId="t12d-p27-f2" alt={"原典物理27頁の設定・表示図2"} caption={"原典物理27頁の設定・表示図2"} />
+
 <span id="t12d-p27-f3-unit" data-translation-unit="t12d-p27-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p27-f3.jpeg" width={637} height={478} figureId="t12d-p27-f3" alt={"原典物理27頁の設定・表示図3"} caption={"原典物理27頁の設定・表示図3"} />
 
 <span id="t12d-p28-body" data-translation-unit="t12d-p28-body"></span>
 
 ### 3.10 DELTA-WING MIX（デルタ翼）
 
+デルタ翼用のエレボンミキシングです。左右の舵面を2つのサーボで個別に制御し、エルロンとエレベーターを兼ねます。STATEでオン／オフし、CH1／CH2で各入力に対する舵面の動く範囲と方向を調整します。
+
 ### 3.11 GYROSCOPE
+
+ジャイロ感度を調整するには、ジャイロを内蔵した受信機で機能をオンにします。STATEでVRAまたはVRBを割り当てます。NULLの場合は手動で設定します。GYRO SENSEは1〜100%（100%が最も強い）、オフで無効です。
+
+原典では対象をFHSS V2のR8FGH、R8FG V2.1以降、R4FGM V2.1以降、および2023年4月26日以降製造のR8FG・R4FGMとしています。FHSS V1のR7FGやR6FGでは、CH8のエンドポイントを両側120に設定してからノブをCH8へ割り当てて調整します。
 
 ### 3.12 PITCH CURVE（ヘリコプター）
 
+スロットル出力に合わせてピッチの動作を調整します。OUTPUT CHANNELはCH5〜CH12、NULLで無効です。POINTは9点で各−100〜＋100です。
+
 ### 3.13 HELICOPTER SETTINGS（ヘリコプター）
+
+現在のモードにおけるエルロン、エレベーター、ピッチサーボのミキシングを設定します。
 
 <span id="t12d-p28-f1-unit" data-translation-unit="t12d-p28-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p28-f1.jpeg" width={318} height={238} figureId="t12d-p28-f1" alt={"原典物理28頁の設定・表示図1"} caption={"原典物理28頁の設定・表示図1"} />
+
 <span id="t12d-p28-f2-unit" data-translation-unit="t12d-p28-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p28-f2.jpeg" width={319} height={240} figureId="t12d-p28-f2" alt={"原典物理28頁の設定・表示図2"} caption={"原典物理28頁の設定・表示図2"} />
+
 <span id="t12d-p28-f3-unit" data-translation-unit="t12d-p28-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p28-f3.jpeg" width={639} height={479} figureId="t12d-p28-f3" alt={"原典物理28頁の設定・表示図3"} caption={"原典物理28頁の設定・表示図3"} />
 
 <span id="t12d-p29-body" data-translation-unit="t12d-p29-body"></span>
 
 ### 3.14 Bait Boat（船）
 
+原典ではR12Fはベイトボート機能に対応せず、R16Fが必要とされています。車／船モデルで設定でき、T12DにR16F受信機、フライトコントローラー、GPSを組み合わせると自動航行が可能です。R16F付属のMAVLinkケーブルをRadioLink CrossFlightのTELEM1へ接続すると、船の情報を受信し、T12Dで動作モードを切り替えられます。先にMission Plannerでモードを設定します。接続・設定は1.2.8を参照してください。
+
+**Telemetry 1/2**：Ship distanceは設定済みの出発地点からの距離、Satellite numberはGPSが捕捉した衛星数、Ship voltageは船の電池電圧、Longitude／Latitudeは現在の経緯度です。原典では衛星数が多いほど測位が正確としています。地図は船首方位を示します。
+
+**Driving and setting 2/2**：キーボードで釣り地点名を変更できます。Flight Ctrl Modeの原典表記はMANUAL、ACRO、GUIDEDです。MANUALではスティックで船（車）のスロットルと方向を直接操作します。
+
 <span id="t12d-p29-f1-unit" data-translation-unit="t12d-p29-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p29-f1.jpeg" width={319} height={240} figureId="t12d-p29-f1" alt={"原典物理29頁の設定・表示図1"} caption={"原典物理29頁の設定・表示図1"} />
 
 <span id="t12d-p29-f2-unit" data-translation-unit="t12d-p29-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p29-f2.jpeg" width={318} height={242} figureId="t12d-p29-f2" alt={"原典物理29頁の設定・表示図2"} caption={"原典物理29頁の設定・表示図2"} />
+
 <span id="t12d-p29-f3-unit" data-translation-unit="t12d-p29-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p29-f3.jpeg" width={639} height={481} figureId="t12d-p29-f3" alt={"原典物理29頁の設定・表示図3"} caption={"原典物理29頁の設定・表示図3"} />
 
 <span id="t12d-p29-f4-unit" data-translation-unit="t12d-p29-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p29-f4.jpeg" width={637} height={481} figureId="t12d-p29-f4" alt={"原典物理29頁の設定・表示図4"} caption={"原典物理29頁の設定・表示図4"} />
+
 <span id="t12d-p29-f5-unit" data-translation-unit="t12d-p29-f5-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p29-f5.jpeg" width={638} height={479} figureId="t12d-p29-f5" alt={"原典物理29頁の設定・表示図5"} caption={"原典物理29頁の設定・表示図5"} />
 
 <span id="t12d-p30-body" data-translation-unit="t12d-p30-body"></span>
 
+CRUISEではスロットル100%で一定速度を保ち、外力の影響を受けず直進すると原典は記載しています。スティックで方向を変えられます。GUIDEDでは選択した釣り地点に自動航行します。3モードの切り替えは1.2.8を参照してください。
+
+- Home：出発前に出発地点を保存し、その経緯度を表示します。
+- Save Fishing Point：指定場所へ移動し、地点番号を選び、PUSHを短押しして現在の経緯度を保存します。
+- Fishing Point Select：地点を選びます。各地点は改名でき、最大100地点を保存できます。
+- Fishing point information／Home information：釣り地点／出発地点の経緯度です。
+
+バインディング失敗、コントローラー未装着、GPS接続失敗の場合、送信機はテレメトリーを取得できず通知が出ることがあります。Endを短押しして閉じます。
+
+1. 送信機の電源を入れます。
+2. 船の電源を入れ、接続を待ちます。成功すると受信機LEDが点灯したままになります。
+3. スティックとスイッチが対応する機能を確認します。
+4. ベイトボート設定画面で衛星数を確認します。原典では20基で比較的正確、30基超でセンチメートル級と記載し、水流や障害物などの影響があるとしています。
+5. 20基を超えたら2ページ目を開きます。
+6. 出発地点へ移動し、ダイヤルで「Home」を選択し、PUSHを短押しして帰還地点を保存します。
+7. MANUAL、CRUISE、GUIDEDを選択します。釣り地点を設定していないとGUIDEDは選べません。
+8. 釣り地点へ移動し、「Fishing Point」で位置を保存します。
+
 <span id="t12d-p30-f1-unit" data-translation-unit="t12d-p30-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p30-f1.jpeg" width={640} height={482} figureId="t12d-p30-f1" alt={"原典物理30頁の設定・表示図1"} caption={"原典物理30頁の設定・表示図1"} />
 
 <span id="t12d-p30-f2-unit" data-translation-unit="t12d-p30-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p30-f2.jpeg" width={320} height={240} figureId="t12d-p30-f2" alt={"原典物理30頁の設定・表示図2"} caption={"原典物理30頁の設定・表示図2"} />
+
 <span id="t12d-p31-body" data-translation-unit="t12d-p31-body"></span>
+
+9. 複数地点を保存する場合は「Fishing Spot Selection」でPUSHを短押しし、2番目の地点へ移動して「Save Fishing Spots」を選びます。3番目以降も同様です。
+10. 釣り地点の保存後は、出発前に出発地点を設定し、GUIDEDで指定の地点へ移動します。到着後に次の地点へ切り替えると自動で移動します。原典では、途中で信号が途絶えると自動帰還し、SWDでも帰還を有効にできます。
+11. 「SET FAILED」はモード切り替えの指令を受信機へ送れなかったことを示します。再送できます。
 
 ### 3.15 TRACK MIX
 
+戦車やショベルカーなどの、2本の履帯を同方向／逆方向に駆動します。STATEでオン／オフでき、モーターを接続した受信機端子に応じてCH1〜CH12を選びます。既定はCH5とCH6です。FORWARD RATIO、BACKWARD RATIO、LEFT RATIO、RIGHT RATIOはそれぞれ前進、後退、左旋回、右旋回時の出力比を設定します。
+
 ## 第4章 送信機設定
+
+MODEL、SYSTEM SETTINGS、STICK MODE、TRAINER、TIMERS、SWITCHES SETTINGS、BOOT SETTING、THEME SETTING、ALARM SETTING、ABOUTを説明します。原典の章説明には「Advanced Settings」とあります。
 
 <span id="t12d-p31-f1-unit" data-translation-unit="t12d-p31-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p31-f1.jpeg" width={639} height={479} figureId="t12d-p31-f1" alt={"原典物理31頁の設定・表示図1"} caption={"原典物理31頁の設定・表示図1"} />
+
 <span id="t12d-p31-f2-unit" data-translation-unit="t12d-p31-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p31-f2.jpeg" width={637} height={480} figureId="t12d-p31-f2" alt={"原典物理31頁の設定・表示図2"} caption={"原典物理31頁の設定・表示図2"} />
+
 <span id="t12d-p31-f3-unit" data-translation-unit="t12d-p31-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p31-f3.jpeg" width={319} height={238} figureId="t12d-p31-f3" alt={"原典物理31頁の設定・表示図3"} caption={"原典物理31頁の設定・表示図3"} />
 
 <span id="t12d-p32-body" data-translation-unit="t12d-p32-body"></span>
 
 ### 4.1 MODEL
 
+モデルを管理します。モデルの選択、種類、コピー／貼り付け、名称変更、リセットができます。
+
 #### 4.1.1 Model Select
+
+最大50セットのモデルデータを保存して選択できます。モデル41〜46はRadioLinkの400 Ball、200 Ball、A560、D460、SU27、F108です。原典では各機体の既定値が入力済みで、そのモデルを直接操作できるとしています。
 
 #### 4.1.2 Model Type
 
+固定翼、デルタ翼、マルチローター、ヘリコプター、車、船、戦車、ロボットの8種類です。詳細設定メニューでも選択できます。
+
 #### 4.1.3 Model Copy/Paste
+
+既存モデルと同一・類似の機体を設定するときにデータをコピーできます。例えばモデル1を選んでCopyを実行し、モデル2を選んでPasteを実行します。元のモデル名もコピーされるため、混同を防ぐよう新しいモデルの名前を変更してください。
 
 <span id="t12d-p32-f1-unit" data-translation-unit="t12d-p32-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p32-f1.jpeg" width={318} height={240} figureId="t12d-p32-f1" alt={"原典物理32頁の設定・表示図1"} caption={"原典物理32頁の設定・表示図1"} />
+
 <span id="t12d-p32-f2-unit" data-translation-unit="t12d-p32-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p32-f2.jpeg" width={318} height={239} figureId="t12d-p32-f2" alt={"原典物理32頁の設定・表示図2"} caption={"原典物理32頁の設定・表示図2"} />
 
 <span id="t12d-p32-f3-unit" data-translation-unit="t12d-p32-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p32-f3.jpeg" width={320} height={241} figureId="t12d-p32-f3" alt={"原典物理32頁の設定・表示図3"} caption={"原典物理32頁の設定・表示図3"} />
+
 <span id="t12d-p32-f4-unit" data-translation-unit="t12d-p32-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p32-f4.jpeg" width={319} height={239} figureId="t12d-p32-f4" alt={"原典物理32頁の設定・表示図4"} caption={"原典物理32頁の設定・表示図4"} />
+
 <span id="t12d-p32-f5-unit" data-translation-unit="t12d-p32-f5-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p32-f5.jpeg" width={638} height={480} figureId="t12d-p32-f5" alt={"原典物理32頁の設定・表示図5"} caption={"原典物理32頁の設定・表示図5"} />
 
 <span id="t12d-p33-body" data-translation-unit="t12d-p33-body"></span>
 
 #### 4.1.4 Model Rename
 
+選択したモデルの名称を入力・変更します。
+
 #### 4.1.5 Model Reset
+
+現在のモデルの設定をすべて消去して既定値に戻します。
 
 ### 4.2 SYSTEM SETTING
 
+言語、音、音量、無操作警報、振動と強さ、バッテリー種類・警報、電圧表示補正、輝度、バックライト時間、自動電源断を設定します。
+
+**SYSTEM SETTING 1/3**
+
+- LANGUAGE：中国語、英語、ドイツ語、フランス語、ロシア語、日本語、スペイン語、韓国語、タイ語、ポーランド語。既定は英語です。
+- SOUND：警報のみ、キー操作音のみ、またはキー操作音と警報。
+- VOLUME：0、25、50、75、100%。100%が最大です。
+
+**SYSTEM SETTING 2/3**
+
+- BATTERY TYPE：画面右上の電池アイコンを正しく表示するため、バッテリー種類を設定します。
+- BATTERY ALARM：電圧が設定値を下回ると警報が鳴ります。既定値は6.6 Vです。
+- PWR OFF Voltage：電圧が設定値に達すると送信機が自動で電源を切ります。
+
 <span id="t12d-p33-f1-unit" data-translation-unit="t12d-p33-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p33-f1.jpeg" width={321} height={242} figureId="t12d-p33-f1" alt={"原典物理33頁の設定・表示図1"} caption={"原典物理33頁の設定・表示図1"} />
 
 <span id="t12d-p33-f2-unit" data-translation-unit="t12d-p33-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p33-f2.jpeg" width={638} height={479} figureId="t12d-p33-f2" alt={"原典物理33頁の設定・表示図2"} caption={"原典物理33頁の設定・表示図2"} />
+
 <span id="t12d-p34-prefix" data-translation-unit="t12d-p34-prefix"></span>
 
+- CALIBRATION VOLTAGE：表示値と実測値の差を補正します。範囲は−5〜＋5 Vです。
+- BRIGHTNESS：画面輝度。
+- BACKLIGHT TIME：操作しないときの点灯時間。NULLは消灯なし、最大1時間です。
+
+**SYSTEM SETTING 3/3**
+
+- IDLE ALARM：長時間操作しないときの警報で、待機による過放電を防ぐために使用します。0〜360分。
+- AUTO SHUTDOWN：操作しないときに自動で電源を切るまでの時間。NULLは自動電源断なし、最大1時間です。
+
 ### 4.3 STICK MODE
+
+Mode 1〜4とCustomを選択できます。既定はMode 2です。Mode 2／4とMode 1／3を変更する場合はスロットルスティックの調整が必要です。
+
+CustomではCH1〜CH4をSWAやVRAなど、スティック以外へ割り当てられます。
 
 <span id="t12d-p34-warning" data-translation-unit="t12d-p34-warning"></span>
 
@@ -584,65 +1102,145 @@ Type-C端子の最大入力電圧は5 Vです。
 
 <span id="t12d-p34-suffix" data-translation-unit="t12d-p34-suffix"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+
+
+- Custom解説：https://www.youtube.com/watch?v=zaKR1PPKBFw
+- モード変更：https://www.youtube.com/watch?v=diCzEsvhSdk
+- スティック校正：https://www.youtube.com/watch?v=8txnY0JfuB8
+
+サーボ表示に異常がある、またはサーボ値が0に戻らない場合は、スティックの校正が必要なことがあります。
 
 <span id="t12d-p34-f1-unit" data-translation-unit="t12d-p34-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p34-f1.jpeg" width={320} height={242} figureId="t12d-p34-f1" alt={"原典物理34頁の設定・表示図1"} caption={"原典物理34頁の設定・表示図1"} />
+
 <span id="t12d-p34-f2-unit" data-translation-unit="t12d-p34-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p34-f2.jpeg" width={319} height={240} figureId="t12d-p34-f2" alt={"原典物理34頁の設定・表示図2"} caption={"原典物理34頁の設定・表示図2"} />
 
 <span id="t12d-p35-body" data-translation-unit="t12d-p35-body"></span>
 
+1. CALIBRATIONにカーソルを合わせ、Pushで確定します。
+2. 2本のスティックとノブを中央にし、Pushで確定します。
+3. スティックとノブを最大・最小ストロークへ動かす案内が表示されます。2本のスティックを左下、右下、右上、左上の順に動かします。原図参照。
+
 <span id="t12d-p35-f1-unit" data-translation-unit="t12d-p35-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p35-f1.jpeg" width={318} height={240} figureId="t12d-p35-f1" alt={"原典物理35頁の設定・表示図1"} caption={"原典物理35頁の設定・表示図1"} />
 
 <span id="t12d-p35-f2-unit" data-translation-unit="t12d-p35-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p35-f2.jpeg" width={320} height={240} figureId="t12d-p35-f2" alt={"原典物理35頁の設定・表示図2"} caption={"原典物理35頁の設定・表示図2"} />
+
 <span id="t12d-p35-f3-unit" data-translation-unit="t12d-p35-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p35-f3.jpeg" width={1000} height={457} figureId="t12d-p35-f3" alt={"原典物理35頁の設定・表示図3"} caption={"原典物理35頁の設定・表示図3"} />
 
 <span id="t12d-p35-f4-unit" data-translation-unit="t12d-p35-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p35-f4.jpeg" width={641} height={479} figureId="t12d-p35-f4" alt={"原典物理35頁の設定・表示図4"} caption={"原典物理35頁の設定・表示図4"} />
+
 <span id="t12d-p36-body" data-translation-unit="t12d-p36-body"></span>
+
+VRA・VRBのノブを時計回りに最大、反時計回りに最小まで回します（原図参照）。
+
+4. Pushで確定すると校正完了です。
 
 ### 4.4 TRAINER
 
+- SWITCH：PPM信号入出力のオン／オフにSWA、SWB、SWC、SWDを割り当てます。NULLは割り当てなし。
+- STATE：INHは無効、ON／OFFはオン／オフ。
+- MODE：MIX INは主にヘッドトラッキング入力。教官機として使い生徒機と交互に機体を操縦する場合はTrainer Mode、生徒機として使う場合はStudent Mode。
+- PWR：教官機T12DにRadioLinkワイヤレストレーナーケーブルを使用するときに設定できます。ONではType-C端子から生徒機とバインドした受信機に給電し、OFFでは給電しません。原典では教官機のハードウェアV1.0.2以降が対応です。「Main Menu」→「Transmitter Settings」→「ABOUT」で確認します。
+- CH1 IN：教官機でトレーナーを有効にすると、生徒機CH1のPPMが表示されます。生徒機CH1のスティックに応じて変わります。この値に合わせてPPM MIN／MID／MAXを調整し、ヘッドトラッキング機器やトレーナー機器との互換性を確保します。
+
 <span id="t12d-p36-f1-unit" data-translation-unit="t12d-p36-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p36-f1.jpeg" width={795} height={205} figureId="t12d-p36-f1" alt={"原典物理36頁の設定・表示図1"} caption={"原典物理36頁の設定・表示図1"} />
 
 <span id="t12d-p36-f2-unit" data-translation-unit="t12d-p36-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p36-f2.jpeg" width={1013} height={511} figureId="t12d-p36-f2" alt={"原典物理36頁の設定・表示図2"} caption={"原典物理36頁の設定・表示図2"} />
+
 <span id="t12d-p36-f3-unit" data-translation-unit="t12d-p36-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p36-f3.jpeg" width={639} height={480} figureId="t12d-p36-f3" alt={"原典物理36頁の設定・表示図3"} caption={"原典物理36頁の設定・表示図3"} />
 
 <span id="t12d-p37-body" data-translation-unit="t12d-p37-body"></span>
 
+PPM MIN／PPM MID／PPM MAXで入出力のパルス幅を調整します。機器の互換性により中立・最大・最小が合わない場合に変更します。トレーナーケーブルまたはRadioLinkワイヤレストレーナーケーブルで接続できます。接続・設定方法：https://www.radiolink.com/newsinfo/955662.html
+
 ### 4.5 TIMER
+
+2つのタイマーを個別に設定します。設定方法は共通です。解説：https://www.youtube.com/watch?v=2f0sw2P0bXQ
+
+- TYPE：UPは0から計時、DOWNは設定時間からカウントダウン。
+- ALARM（時間）：この時間で警報が鳴ります。既定5分。
+- ON／OFF：SWA、SWB、SWC、SWD、THR（スロットルスティック）で開始・停止。
+- RESET：計時中に操作すると再計時し、停止中ならリセットします。終了後、次の計時前に一度リセットします。
+- ALARM（状態）：INHは終了時に鳴らず、ONは終了時に鳴ります。
+
+TIMER 2/2はタイマー1を参照してください。
 
 ### 4.6 SWITCHES SETTINGS
 
+**SWITCH SETTING 1/2**：SWA、SWB、SWC、SWDの種類を2位置または3位置に設定します。物理スイッチ交換後も対応する種類を設定できます。
+
 <span id="t12d-p37-f1-unit" data-translation-unit="t12d-p37-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p37-f1.jpeg" width={637} height={480} figureId="t12d-p37-f1" alt={"原典物理37頁の設定・表示図1"} caption={"原典物理37頁の設定・表示図1"} />
 
 <span id="t12d-p37-f2-unit" data-translation-unit="t12d-p37-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p37-f2.jpeg" width={636} height={479} figureId="t12d-p37-f2" alt={"原典物理37頁の設定・表示図2"} caption={"原典物理37頁の設定・表示図2"} />
+
 <span id="t12d-p38-body" data-translation-unit="t12d-p38-body"></span>
+
+例：2位置のSWDを3位置に設定した場合、中央に保持するとSWD_MIDになります。3位置のSWCを2位置に設定した場合、SWC_MIDは無効です。解説：https://www.youtube.com/watch?v=rloVHAI-XiI
+
+**SWITCH SETTING 2/2**：SELF CHECKでスイッチの自己チェックをオン／オフします。白い点が左ならオフ、右ならオンです。SWA、SWB、SWC、SWDにUP、MIDDLE、DOWNを設定できます。電源投入時に特定位置を求める場合に有効にします。既定はオフです。例えばSWAをDOWNに設定し、次の電源投入時にSWAが最下位置でなければ「SWA is not at the set position. Press ↓」と表示され、最下位置にすると警告が解除されます。
 
 ### 4.7 BOOT SETTINGS
 
+起動アニメーションをオン／オフします。
+
 ### 4.8 THEME SETTING
+
+テーマ色、背景色、文字色、枠色を個別設定します。
 
 <span id="t12d-p38-f1-unit" data-translation-unit="t12d-p38-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p38-f1.jpeg" width={340} height={251} figureId="t12d-p38-f1" alt={"原典物理38頁の設定・表示図1"} caption={"原典物理38頁の設定・表示図1"} />
+
 <span id="t12d-p38-f2-unit" data-translation-unit="t12d-p38-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p38-f2.jpeg" width={321} height={242} figureId="t12d-p38-f2" alt={"原典物理38頁の設定・表示図2"} caption={"原典物理38頁の設定・表示図2"} />
 
 <span id="t12d-p38-f3-unit" data-translation-unit="t12d-p38-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p38-f3.jpeg" width={320} height={242} figureId="t12d-p38-f3" alt={"原典物理38頁の設定・表示図3"} caption={"原典物理38頁の設定・表示図3"} />
+
 <span id="t12d-p38-f4-unit" data-translation-unit="t12d-p38-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p38-f4.jpeg" width={320} height={127} figureId="t12d-p38-f4" alt={"原典物理38頁の設定・表示図4"} caption={"原典物理38頁の設定・表示図4"} />
+
 <span id="t12d-p38-f5-unit" data-translation-unit="t12d-p38-f5-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p38-f5.jpeg" width={639} height={480} figureId="t12d-p38-f5" alt={"原典物理38頁の設定・表示図5"} caption={"原典物理38頁の設定・表示図5"} />
 
 <span id="t12d-p39-prefix" data-translation-unit="t12d-p39-prefix"></span>
 
 ### 4.9 ALARM SETTING
 
+機能ごとの警報音を17種類から選べます。
+
 ### 4.10 ABOUT
+
+RadioLinkのWebサイト、ハードウェアとソフトウェアのバージョン、機器名を表示します。
+
+**Reset System Settings**：「Language」を除くSystem Settings内の全設定をリセットします。選択すると「Do you want to reset system settings?」と表示され、「Yes」で実行します。
+
+**Factory Reset**：システム設定と全モデルデータを含む、送信機の全設定をリセットします。現在のモデルだけを初期化したい場合は、Transmitter SettingsのMODELメニューを使用します。
 
 <span id="t12d-p39-warning" data-translation-unit="t12d-p39-warning"></span>
 
@@ -652,87 +1250,218 @@ Type-C端子の最大入力電圧は5 Vです。
 
 <span id="t12d-p39-suffix" data-translation-unit="t12d-p39-suffix"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+「Factory Reset」を選択し、確認画面で「Yes」を選ぶと約1分で初期化されます。
 
 <span id="t12d-p39-f1-unit" data-translation-unit="t12d-p39-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p39-f1.jpeg" width={318} height={242} figureId="t12d-p39-f1" alt={"原典物理39頁の設定・表示図1"} caption={"原典物理39頁の設定・表示図1"} />
+
 <span id="t12d-p39-f2-unit" data-translation-unit="t12d-p39-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p39-f2.jpeg" width={637} height={480} figureId="t12d-p39-f2" alt={"原典物理39頁の設定・表示図2"} caption={"原典物理39頁の設定・表示図2"} />
 
 <span id="t12d-p39-f3-unit" data-translation-unit="t12d-p39-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p39-f3.jpeg" width={639} height={480} figureId="t12d-p39-f3" alt={"原典物理39頁の設定・表示図3"} caption={"原典物理39頁の設定・表示図3"} />
+
 <span id="t12d-p39-f4-unit" data-translation-unit="t12d-p39-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p39-f4.jpeg" width={639} height={481} figureId="t12d-p39-f4" alt={"原典物理39頁の設定・表示図4"} caption={"原典物理39頁の設定・表示図4"} />
 
 <span id="t12d-p40-body" data-translation-unit="t12d-p40-body"></span>
 
 ## 第5章 受信機設定
 
+Receiver SettingsのRF SETTINGS、SUBSIDIARY ID、SENSOR、FAILSAFEを説明します。
+
 ### 5.1 RF SETTINGS
+
+**MODULE SELECTION**：Internal（内部）またはExternal（外部）を選択します。外部モジュールがない場合はInternalを選択します。上部バーの電波塔アイコンの横にINが表示されます。
+
+- PROTOCOL：受信機の方式をFHSS V1、FHSS V2、FHSS V2.1から選びます。
+- 270°：FHSS V2.1を選択し、270°サーボを使用する場合に有効化できます。
+- SERVO SPEED：14 ms、4 ms、3 msを選択できます。14 msはアナログサーボ、4 msと3 msはデジタルサーボ用と原典に記載されています。デジタルサーボで4 msまたは3 msを選ぶ場合は、使用する受信機がデジタルサーボに対応していることを確認してください。
+
+方式とサーボ速度の違いは次頁の表を参照してください。
 
 <span id="t12d-p40-f1-unit" data-translation-unit="t12d-p40-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p40-f1.jpeg" width={319} height={240} figureId="t12d-p40-f1" alt={"原典物理40頁の設定・表示図1"} caption={"原典物理40頁の設定・表示図1"} />
+
 <span id="t12d-p40-f2-unit" data-translation-unit="t12d-p40-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p40-f2.jpeg" width={638} height={479} figureId="t12d-p40-f2" alt={"原典物理40頁の設定・表示図2"} caption={"原典物理40頁の設定・表示図2"} />
 
 <span id="t12d-p40-f3-unit" data-translation-unit="t12d-p40-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p40-f3.jpeg" width={640} height={479} figureId="t12d-p40-f3" alt={"原典物理40頁の設定・表示図3"} caption={"原典物理40頁の設定・表示図3"} />
+
 <span id="t12d-p41-body" data-translation-unit="t12d-p41-body"></span>
+
+| 方式 | PWM出力分解能 | サーボ出力周期 | チャンネル数 | 対応受信機（原典） |
+|---|---:|---|---:|---|
+| FHSS V1 | 2048 | 14 ms | 8 | T12D対応受信機すべて |
+| FHSS V2 | 4096 | 3／4／14 ms | 8 | R16F、R16SM、R12F、R8FGH、R8FG V2.1以降、R4FGM V2.1以降、2023年4月26日以降製造のR8FG・R4FGM |
+| FHSS V2.1 | 4096 | 3／4／14 ms | 16 | R16F、R16SM、R12F |
+
+FHSS V2とV2.1ではPWM出力分解能が4096です。V1とV2でR16F、R16SM、R12Fを使う場合は受信機で使用できるのは8チャンネルです。方式を変えた後は送信機と受信機を再度バインドします。
+
+外部モジュールを接続している場合はExternalを選びます。電波塔アイコンの横にEXが表示され、PROTOCOL、BAUD、RATEなどの設定が現れます。外部モジュール選択中はRadioLink受信機をT12Dにバインドできないと原典に記載されています。
+
+- PROTOCOL：モジュールに応じてELRS、CRSF V2、BeastXを選択します。
+- BAUD RATE：400K、921K、1.87M。原典の例は50〜250 Hzで400K、500 Hzで921K、1,000 Hzで1.87Mです。
+
+**ELRS受信機と外部モジュールのバインディング**
+
+1. 外部モジュールをT12Dに装着し、送信機と受信機の電源を入れます。受信機はフライトコントローラーのTELEM端子に接続し、コントローラーに給電する方法が記載されています。
+2. 「Receiver Settings」→「RF SETTINGS」を開きます。
 
 <span id="t12d-p41-f1-unit" data-translation-unit="t12d-p41-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p41-f1.jpeg" width={638} height={481} figureId="t12d-p41-f1" alt={"原典物理41頁の設定・表示図1"} caption={"原典物理41頁の設定・表示図1"} />
+
 <span id="t12d-p41-f2-unit" data-translation-unit="t12d-p41-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p41-f2.jpeg" width={322} height={242} figureId="t12d-p41-f2" alt={"原典物理41頁の設定・表示図2"} caption={"原典物理41頁の設定・表示図2"} />
 
 <span id="t12d-p42-body" data-translation-unit="t12d-p42-body"></span>
 
+「MODULE SELECTION」をExternalにします。
+
+3. モジュールの取扱説明書に従って「PROTOCOL」と「BAUD RATE」を設定し、「Parameter」を開きます。
+4. モジュールのパラメーターが読み込まれるまで待ちます。未接続や接続失敗の場合は画面が切り替わりません。Endを長押しして終了します。読み込みが成功しても受信機が未バインドの場合は右上に電波塔アイコンが表示されません。
+5. 受信機の電源を連続で3回オン・オフし、バインドモードへ入ります。LEDが2回ずつ点滅します。
+6. 送信機の画面で「Bind」→「BEGIN」を選びます。
+7. 成功すると右上に電波塔アイコンが表示され、受信機のLEDは連続点灯します。
+
 <span id="t12d-p42-f1-unit" data-translation-unit="t12d-p42-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p42-f1.jpeg" width={320} height={239} figureId="t12d-p42-f1" alt={"原典物理42頁の設定・表示図1"} caption={"原典物理42頁の設定・表示図1"} />
 
 <span id="t12d-p42-f2-unit" data-translation-unit="t12d-p42-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p42-f2.jpeg" width={322} height={242} figureId="t12d-p42-f2" alt={"原典物理42頁の設定・表示図2"} caption={"原典物理42頁の設定・表示図2"} />
+
 <span id="t12d-p42-f3-unit" data-translation-unit="t12d-p42-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p42-f3.jpeg" width={322} height={242} figureId="t12d-p42-f3" alt={"原典物理42頁の設定・表示図3"} caption={"原典物理42頁の設定・表示図3"} />
 
 <span id="t12d-p43-body" data-translation-unit="t12d-p43-body"></span>
 
+8. 失敗した場合は手順5と6を繰り返します。
+
 ### 5.2 SUBSIDIARY ID
+
+T12Dは複数の受信機にバインドできます。バインド済みの全機器とT12Dを同時に起動する場合、SUBSIDIARY IDがオフなら複数機器を同時操作し、オンなら選択したIDの機器のみを操作します。16個のIDがあり、各IDは1台の受信機に対応します。他の機器は待機します。
+
+原典の例では車とトラックをバインドし、まず車を荷台へ移動してから、トラックの受信機IDへ切り替えて目的地へ運びます。
+
+1. 機能をオンにしてモデルに応じたIDを設定し、受信機ごとにバインディングとパラメーター設定を完了します。
+2. 機能がオンの場合、対応IDがT12Dのメイン画面に表示されます。
+
+2位置・3位置スイッチでIDを切り替えるには3.3 CONDITIONを参照してください。解説：https://www.youtube.com/watch?v=_I68EFqkm7Q
 
 ### 5.3 SENSOR
 
+RSSI、受信機電圧、外部バッテリー電圧の警報と、受信機・外部バッテリーの電圧補正を設定します。
+
+**SENSOR 1/2**：警報間隔は各測定値が設定値に達したときの通知間隔で、2秒、5秒、10秒を選べます。
+
 <span id="t12d-p43-f1-unit" data-translation-unit="t12d-p43-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p43-f1.jpeg" width={636} height={477} figureId="t12d-p43-f1" alt={"原典物理43頁の設定・表示図1"} caption={"原典物理43頁の設定・表示図1"} />
 
 <span id="t12d-p43-f2-unit" data-translation-unit="t12d-p43-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p43-f2.jpeg" width={319} height={239} figureId="t12d-p43-f2" alt={"原典物理43頁の設定・表示図2"} caption={"原典物理43頁の設定・表示図2"} />
+
 <span id="t12d-p43-f3-unit" data-translation-unit="t12d-p43-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p43-f3.jpeg" width={640} height={480} figureId="t12d-p43-f3" alt={"原典物理43頁の設定・表示図3"} caption={"原典物理43頁の設定・表示図3"} />
 
 <span id="t12d-p44-body" data-translation-unit="t12d-p44-body"></span>
 
+- RSSI ALARM：左の白点はオフ、右はオンです。RSSI ALARM VALUEは−5〜−125 dBm、既定−80 dBmです。原典は必要な操縦範囲に応じて設定するとしています。
+- RX VOLTAGE ALARM：左の白点はオフ、右はオンです。RX VOLTAGE VALUEが設定値に達すると警報が鳴ります。範囲は3〜12 V、既定4.2 Vです。
+- EXT VOLTAGE ALARM：左の白点はオフ、右はオンです。EXT BATTERY VOLTAGE ALARM VALUEは3〜60 V、既定6.6 Vです。対応受信機で外部電圧のテレメトリーを受信できる場合に機能します。
+
+警報を使用する場合はシステム設定で警報音をオンにします。
+
+**SENSOR 2/2**
+
+- RX_V：受信機電圧。NULLは未受信です。
+- EXT_V：外部バッテリー電圧。NULLは未受信です。
+- RX_V Calibration：受信機電圧の表示値と実測値の差を補正します。−5〜＋5 Vです。
+- EXT_V Calibration：外部バッテリー電圧の表示値と実測値の差を補正します。−10〜＋10 Vです。
+
 ### 5.4 FAILSAFE
+
+信号を失ったときの各チャンネルの出力値を設定します。機体の紛失・損傷を抑え、人の安全を確保するための重要な設定です。原典では全チャンネルの既定は0%で、機器に合わせて変更できます。
 
 <span id="t12d-p44-f1-unit" data-translation-unit="t12d-p44-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p44-f1.jpeg" width={321} height={240} figureId="t12d-p44-f1" alt={"原典物理44頁の設定・表示図1"} caption={"原典物理44頁の設定・表示図1"} />
+
 <span id="t12d-p44-f2-unit" data-translation-unit="t12d-p44-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p44-f2.jpeg" width={637} height={479} figureId="t12d-p44-f2" alt={"原典物理44頁の設定・表示図2"} caption={"原典物理44頁の設定・表示図2"} />
 
 <span id="t12d-p45-body" data-translation-unit="t12d-p45-body"></span>
 
 ## 第6章 ファームウェア更新
 
+新機能の追加や既存機能の改善のため、T12Dのファームウェアは更新されます。最新版は www.radiolink.com.cn を参照してください。解説：https://www.youtube.com/watch?v=KtBAAfF5FMo
+
+1. **入手**：https://www.radiolink.com.cn/t12d_firmwares から入手します。原典のファイル形式はmacファイルです。
+2. **準備**：T12Dにバッテリーを接続し、送信機の電源を切ります。原図の2つのトリムボタンを中央へ押しながら、電子音が鳴るまで電源ボタンを長押しします。
+3. **USBモード**：「BOOT MODE」で「USB MODE」を選び、Pushで確定します。「USB MODE」画面が表示され、パソコンにUSBドライブが認識されます。
+4. **コピー**：T12Dのリムーバブルドライブを開きます。firmwareフォルダーがなければ、原典の案内に従い作成します。
+
 <span id="t12d-p45-f1-unit" data-translation-unit="t12d-p45-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p45-f1.jpeg" width={600} height={362} figureId="t12d-p45-f1" alt={"原典物理45頁の設定・表示図1"} caption={"原典物理45頁の設定・表示図1"} />
 
 <span id="t12d-p45-f2-unit" data-translation-unit="t12d-p45-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p45-f2.jpeg" width={600} height={362} figureId="t12d-p45-f2" alt={"原典物理45頁の設定・表示図2"} caption={"原典物理45頁の設定・表示図2"} />
+
 <span id="t12d-p45-f3-unit" data-translation-unit="t12d-p45-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p45-f3.jpeg" width={1062} height={770} figureId="t12d-p45-f3" alt={"原典物理45頁の設定・表示図3"} caption={"原典物理45頁の設定・表示図3"} />
 
 <span id="t12d-p46-body" data-translation-unit="t12d-p46-body"></span>
 
+入手したファームウェアをfirmwareフォルダーへコピーします。
+
+5. **更新モード**：コピー完了後、Endを短押ししてUSBモードを終了します。「BOOT MODE」に戻ったら「Upgrade」を選び、Pushで確定します。
+6. **更新**：「Upgrade MODE」が表示されたら「YES」を選び、Pushで確定します。画面に更新の進捗がパーセントで表示されます。
+7. **完了**：「Firmware upgrade successful」と表示されると更新完了です。
+
 <span id="t12d-p46-f1-unit" data-translation-unit="t12d-p46-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p46-f1.jpeg" width={600} height={362} figureId="t12d-p46-f1" alt={"原典物理46頁の設定・表示図1"} caption={"原典物理46頁の設定・表示図1"} />
 
 <span id="t12d-p46-f2-unit" data-translation-unit="t12d-p46-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p46-f2.jpeg" width={600} height={362} figureId="t12d-p46-f2" alt={"原典物理46頁の設定・表示図2"} caption={"原典物理46頁の設定・表示図2"} />
+
 <span id="t12d-p46-f3-unit" data-translation-unit="t12d-p46-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p46-f3.jpeg" width={600} height={362} figureId="t12d-p46-f3" alt={"原典物理46頁の設定・表示図3"} caption={"原典物理46頁の設定・表示図3"} />
 
 <span id="t12d-p46-f4-unit" data-translation-unit="t12d-p46-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p46-f4.jpeg" width={600} height={362} figureId="t12d-p46-f4" alt={"原典物理46頁の設定・表示図4"} caption={"原典物理46頁の設定・表示図4"} />
+
 <span id="t12d-p46-f5-unit" data-translation-unit="t12d-p46-f5-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p46-f5.jpeg" width={263} height={146} figureId="t12d-p46-f5" alt={"原典物理46頁の設定・表示図5"} caption={"原典物理46頁の設定・表示図5"} />
+
 <span id="t12d-p47-prefix" data-translation-unit="t12d-p47-prefix"></span>
+
+8. **終了**：Endを短押しして更新モードを終了します。電源ボタンを長押しして通常起動し、「Transmitter Settings」→「ABOUT」で現在のバージョンを確認します。
+
+
 
 <span id="t12d-p47-support" data-translation-unit="t12d-p47-support"></span>
 
@@ -744,14 +1473,20 @@ RadioLink製品をお選びいただき、ありがとうございます。
 
 <span id="t12d-p47-f1-unit" data-translation-unit="t12d-p47-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p47-f1.jpeg" width={600} height={362} figureId="t12d-p47-f1" alt={"原典物理47頁の設定・表示図1"} caption={"原典物理47頁の設定・表示図1"} />
 
 <span id="t12d-p47-f2-unit" data-translation-unit="t12d-p47-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p47-f2.jpeg" width={920} height={911} figureId="t12d-p47-f2" alt={"原典物理47頁の設定・表示図2"} caption={"原典物理47頁の設定・表示図2"} />
+
 <span id="t12d-p47-f3-unit" data-translation-unit="t12d-p47-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p47-f3.jpeg" width={300} height={300} figureId="t12d-p47-f3" alt={"原典物理47頁の設定・表示図3"} caption={"原典物理47頁の設定・表示図3"} />
 
 <span id="t12d-p47-f4-unit" data-translation-unit="t12d-p47-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p47-f4.jpeg" width={300} height={300} figureId="t12d-p47-f4" alt={"原典物理47頁の設定・表示図4"} caption={"原典物理47頁の設定・表示図4"} />
+
 <span id="t12d-p47-f5-unit" data-translation-unit="t12d-p47-f5-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t12d/web-ja-v1/t12d-p47-f5.jpeg" width={300} height={300} figureId="t12d-p47-f5" alt={"原典物理47頁の設定・表示図5"} caption={"原典物理47頁の設定・表示図5"} />

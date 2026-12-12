@@ -1,0 +1,149 @@
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
+import test from 'node:test';
+import batch from '../../docs/critical-source-restoration-dec12.json' with { type: 'json' };
+import pilot from '../../src/data/manuals/receiver-web-pilot.json' with { type: 'json' };
+import remaining from '../../src/data/manuals/remaining-web.json' with { type: 'json' };
+import restorations from '../../src/data/manuals/fidelity-restorations.json' with { type: 'json' };
+import released from '../../src/data/manuals/initial-release.json' with { type: 'json' };
+
+const sha = (bytes) => createHash('sha256').update(bytes).digest('hex');
+const normalized = (text) => text.replace(/\s+/g, ' ').trim();
+const metadata = [...pilot.manuals, ...remaining.manuals];
+
+for (const receipt of batch.products) {
+  test(`${receipt.site_product_id}: critical source issue isolation preserves the remaining full source`, () => {
+    const bytes = readFileSync(receipt.site_page);
+    const text = bytes.toString('utf8');
+    const matches = metadata.filter(
+      (entry) =>
+        entry.product_id === receipt.site_product_id &&
+        entry.route === receipt.route,
+    );
+    assert.equal(matches.length, 1);
+    const manual = matches[0];
+    assert.equal(sha(bytes), receipt.candidate_mdx_sha256);
+    assert.equal(manual.mdx_sha256, receipt.candidate_mdx_sha256);
+    assert.equal(manual.canonical_sha256, receipt.canonical_sha256);
+    assert.equal(manual.source.sha256, receipt.source.sha256);
+    assert.equal(
+      sha(normalized(text)),
+      receipt.source_minus_isolations_normalized_sha256,
+    );
+    for (const [field, value] of Object.entries(
+      receipt.preserved_publication_fields,
+    ))
+      assert.deepEqual(manual[field], value, `${receipt.route}: ${field}`);
+    const unitIds = [...text.matchAll(/data-translation-unit="([^"]+)"/g)].map(
+      (match) => match[1],
+    );
+    assert.deepEqual(unitIds, receipt.unit_ids);
+    assert.deepEqual(unitIds, manual.unit_ids);
+    assert.equal(new Set(unitIds).size, unitIds.length);
+    for (const id of receipt.old_explicit_anchor_ids)
+      assert(text.includes(`id="${id}"`));
+    assert.equal(
+      (text.match(/<ManualFigure\s/g) ?? []).length,
+      receipt.counts.source_figure_count,
+    );
+    assert.equal(manual.figures.length, receipt.counts.source_figure_count);
+    assert.deepEqual(manual.withheld_figure_ids, []);
+    for (const asset of receipt.assets) {
+      assert(text.includes(`figureId="${asset.figure_id}"`));
+      assert.equal(
+        sha(readFileSync('public' + asset.public_url)),
+        asset.display_sha256,
+      );
+      const figure = manual.figures.find(
+        (entry) => entry.figure_id === asset.figure_id,
+      );
+      assert(figure);
+      assert.equal(figure.sha256, asset.display_sha256);
+    }
+    for (const warning of receipt.manufacturer_warning_texts)
+      assert(normalized(text).includes(normalized(warning)));
+    assert(receipt.manufacturer_warning_texts.length > 0);
+    for (const cut of receipt.isolations)
+      assert(!text.includes(cut.exact_removed_text));
+    assert.deepEqual(manual.withheld_unit_ids, [
+      ...new Set(receipt.isolations.map((entry) => entry.unit_id)),
+    ]);
+    const partial = restorations.manuals.filter(
+      (entry) =>
+        entry.product_id === receipt.site_product_id &&
+        entry.route === receipt.route &&
+        entry.partial_unit,
+    );
+    assert.deepEqual(
+      partial.map((entry) => entry.partial_unit),
+      receipt.partial_unit_ids,
+    );
+    for (const entry of partial) {
+      assert.equal(entry.notice_removed, false);
+      assert.equal(entry.mdx_sha256, receipt.candidate_mdx_sha256);
+      assert.equal(entry.canonical_sha256, receipt.canonical_sha256);
+    }
+    assert.equal(manual.withheld_notice_count, 0);
+    const memberships = released.filter(
+      (entry) => entry.route === receipt.route,
+    );
+    assert.equal(memberships.length, 1);
+    assert.equal(memberships[0].mdx_sha256, receipt.candidate_mdx_sha256);
+    assert.equal(memberships[0].canonical_sha256, receipt.canonical_sha256);
+    assert.equal(manual.publication_status, 'UNPUBLISHED');
+    assert.match(text, /^status: draft$/m);
+    assert.match(text, /noindex, nofollow/);
+    assert.doesNotMatch(
+      text,
+      /この説明書に手順が掲載されていない操作|:::caution\[原典確認待ち\]/,
+    );
+  });
+}
+
+test('critical restoration updates no unrelated metadata records or release memberships', () => {
+  for (const snapshot of batch.metadata_preservation) {
+    const parsed = JSON.parse(readFileSync(snapshot.path, 'utf8'));
+    const records = Array.isArray(parsed) ? parsed : parsed.manuals;
+    // Later source-bound PRM03 isolation changes only this existing release binding.
+    // Reconstruct that historical field for the immutable unrelated-record audit.
+    if (snapshot.path === 'src/data/manuals/initial-release.json') {
+      const proof = JSON.parse(
+        readFileSync('docs/prm03-port-dependency-isolation-dec12.json', 'utf8'),
+      );
+      const entry = records.find((item) => item.route === proof.route);
+      assert.equal(entry.canonical_sha256, proof.canonical_sha256);
+      assert.equal(entry.mdx_sha256, proof.after_mdx_sha256);
+      entry.mdx_sha256 = proof.before_mdx_sha256;
+    }
+    const unaffected = records.filter(
+      (entry) => !snapshot.excluded_routes.includes(entry.route),
+    );
+    assert.equal(unaffected.length, snapshot.unrelated_records_count);
+    assert.equal(
+      sha(JSON.stringify(unaffected)),
+      snapshot.unrelated_records_sha256,
+    );
+  }
+});
+
+test('critical source distinctions are not changed into technical guarantees', () => {
+  const r6dsm = readFileSync(
+    'src/content/docs/manuals/r6dsm/index.mdx',
+    'utf8',
+  );
+  const cm210 = readFileSync(
+    'src/content/docs/manuals/cm210/index.mdx',
+    'utf8',
+  );
+  const r12ds = readFileSync(
+    'src/content/docs/manuals/r12ds/index.mdx',
+    'utf8',
+  );
+  assert.match(r6dsm, /黒いバインドボタンを1秒以内に押し/);
+  assert.match(cm210, /電源電圧が3.7Vへ低下/);
+  assert.match(r12ds, /4\.6-10V\/DC/);
+  assert.match(r12ds, /動作電圧：4\.8～10 V/);
+  assert.match(r12ds, /寸法：50 × 31\.5 × 14\.5 mm/);
+  assert.match(r12ds, /PWM信号出力モード：赤色LED、11チャンネル/);
+});

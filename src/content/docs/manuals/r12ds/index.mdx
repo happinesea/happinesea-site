@@ -53,11 +53,28 @@ S-BUS信号とPWM信号は同時に動作できます。
 
 <span id="r12ds-w007" data-translation-unit="r12ds-w007"></span>
 
+<ManualFigure src="/assets/radiolink/r12ds/web-ja-v1/r12ds-p1-f2.jpeg" width={738} height={475} figureId="r12ds-p1-f2" alt={"PWMモードの接続図。テレメトリーモジュール接続ポート：PRM-01およびPRM-02対応。antenna＝アンテナ、binding button＝バインドボタン。"} caption={"原典1頁の図"} />
+
+PWMモードの接続図。テレメトリーモジュール接続ポート：PRM-01およびPRM-02対応。antenna＝アンテナ、binding button＝バインドボタン。
+|端子|図中の用途|
+|---|---|
+|CH1 (AILE)|エルロン|
+|CH2 (ELEV)|エレベーター|
+|CH3 (THRO)|スロットル|
+|CH4 (RUDD)|ラダー|
+|CH5～CH11 (AUX)|補助|
+
+PWM信号出力モード：赤色LED、11チャンネルのPWM信号を出力。筐体表示にはRadioLink、R12DS、DSSS/FHSS、Status、2.4GHz、V1.0、GND、SDA、SCL、VCC、4.6-10V/DC、S.BUS、CE、FC、RoHSがあり、赤い1～11の列番号と青い3～12のチャンネル番号があります。これらは原図の表示です。
+
 <span id="r12ds-w008" data-translation-unit="r12ds-w008"></span>
 
 #### 2. S-BUS信号出力モード
 
 <span id="r12ds-w009" data-translation-unit="r12ds-w009"></span>
+
+青／紫色LEDはS-BUS信号出力を示します。合計12チャンネルです。
+S-BUS信号とPWM信号は同時に動作します。S-BUS信号端子（11列目の3ピン）は12チャンネルのS-BUS信号を出力し、PWM信号端子（1～10列目の3ピン）はCH3～CH12のPWM信号を出力します。合計12チャンネルです。
+
 
 <span id="r12ds-w010" data-translation-unit="r12ds-w010"></span>
 
@@ -139,6 +156,7 @@ S-BUSモードの接続図。テレメトリーモジュール接続ポート：
 1. チャンネル数（前ページからの続き）：
    - 11チャンネル：PWM信号のみを出力する場合は、11チャンネルの信号を出力します。
    - 12チャンネル：12チャンネルの信号を出力し、S-BUS信号とPWM信号の同時出力に対応します。
+2. 動作電圧：4.8～10 V
 3. 動作電流：38～45 mA（入力電圧：5 V）
 4. 寸法：50 × 31.5 × 14.5 mm
 5. 重量：14 g

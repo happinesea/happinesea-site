@@ -95,7 +95,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "bb4e20ede310e31de3a0e60786465475eb85761bcd23706f22d6814bc80ebc7b",
-      "mdx_sha256": "788793309ccc89c6dbdcf7c06985070c01adec4582f70515ec821af9942ba26c",
+      "mdx_sha256": "90e2d5c8b07353e1564dde0e3940560007c5d86147364f2fc0e9397ceb149990",
       "translation_qa_sha256": "d23b2e9d6fb27fee7cef24e0ecad419b5ffb1ca53d8de294f43eb3e167cad844",
       "unit_ids": [
         "r6ds-w001",
@@ -142,9 +142,7 @@
         "r6ds-w042",
         "r6ds-w043"
       ],
-      "withheld_unit_ids": [
-        "r6ds-w027"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 4,
       "withheld_figure_ids": [],
       "figures": [
@@ -220,7 +218,10 @@
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
       "web_qa_status": "QA_REQUIRED",
-      "withheld_notice_count": 0
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "90e2d5c8b07353e1564dde0e3940560007c5d86147364f2fc0e9397ceb149990"
     },
     {
       "product_id": "r9ds",
@@ -237,7 +238,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "0ace9eeafc601108593d6fa9e1f6c847c001aa1959c174a89f45c427a13a2de3",
-      "mdx_sha256": "5d78c1547622040cc8442b4b08b57a4402731598c450e5abce361a8c82ca39cf",
+      "mdx_sha256": "97269c166abd29fbe608c04ceb912ccfd8b224dccd5f4fac98e51c17c96441ec",
       "translation_qa_sha256": "93ed9ac139521cdf88573b813121c197c396e53bef8bd19290b33dfe25809413",
       "unit_ids": [
         "r9ds-w001",
@@ -277,16 +278,9 @@
         "r9ds-w035",
         "r9ds-w036"
       ],
-      "withheld_unit_ids": [
-        "r9ds-w012",
-        "r9ds-w013",
-        "r9ds-w019",
-        "r9ds-w020"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 5,
-      "withheld_figure_ids": [
-        "r9ds-p3-f1"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "r9ds-p1-f1",
@@ -347,6 +341,21 @@
           "height": 491,
           "path": "assets/r9ds-p2-f2.jpeg",
           "sha256": "51d9eb2109eb0df5312f491762bc263d92ea7ce9289995239f653498bb7b4bc2"
+        },
+        {
+          "figure_id": "r9ds-p3-f1",
+          "source_page": 3,
+          "source_bbox": [
+            98.76000213623047,
+            165.11997985839844,
+            513.8399658203125,
+            414.3599853515625
+          ],
+          "source_xref": 27,
+          "width": 1056,
+          "height": 634,
+          "path": "assets/r9ds-p3-f1.jpeg",
+          "sha256": "0eec3376585fe2b5b49ccbc1ae461119e1a4f339db032a26a7d5de70ae0d95e7"
         }
       ],
       "publication_readiness": "WEB_HOLD",
@@ -360,7 +369,10 @@
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
       "web_qa_status": "QA_REQUIRED",
-      "withheld_notice_count": 0
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "97269c166abd29fbe608c04ceb912ccfd8b224dccd5f4fac98e51c17c96441ec"
     },
     {
       "product_id": "r12dse",
@@ -377,7 +389,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "d9b8cb30f1fbc1f67de0f7ab36ee8360bb5f1aaaa0717529e0e75babe1fbf4e2",
-      "mdx_sha256": "dd86d57beca1bc48f511643dd7b9677b3b14d9bef40ee18af292110991633d85",
+      "mdx_sha256": "791a855e1d01e3805ece84cae937b47ad9f3c7eb98eaba06c6faf675fbe36fd2",
       "translation_qa_sha256": "931ca92593928eb49c8047ba15661cb87013f794fca5ea46569c36ad7453a742",
       "unit_ids": [
         "r12dse-w001",
@@ -455,20 +467,9 @@
         "r12dse-w075",
         "r12dse-w076"
       ],
-      "withheld_unit_ids": [
-        "r12dse-w004",
-        "r12dse-w029",
-        "r12dse-w043",
-        "r12dse-w044",
-        "r12dse-w045",
-        "r12dse-w046",
-        "r12dse-w047"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 8,
-      "withheld_figure_ids": [
-        "r12dse-p1-f2",
-        "r12dse-p4-f1"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "r12dse-p1-f1",
@@ -486,6 +487,21 @@
           "sha256": "5eeeed030e829735db25e1d4625e215941f8205eeba148b99758c7c19558500f"
         },
         {
+          "figure_id": "r12dse-p1-f2",
+          "source_page": 1,
+          "source_bbox": [
+            57.36000061035156,
+            305.4000244140625,
+            539.1599731445312,
+            511.20001220703125
+          ],
+          "source_xref": 11,
+          "width": 953,
+          "height": 407,
+          "path": "assets/r12dse-p1-f2.jpeg",
+          "sha256": "ead485aa4b3a06de781b77b0c472773fd8fb1cf393c69bf33a1aa9126babf7f4"
+        },
+        {
           "figure_id": "r12dse-p1-f3",
           "source_page": 1,
           "source_bbox": [
@@ -499,6 +515,21 @@
           "height": 380,
           "path": "assets/r12dse-p1-f3.jpeg",
           "sha256": "5e07bf4db1072e92d1652172a274b20c71c492be60d5b833e249ee6b3383f67d"
+        },
+        {
+          "figure_id": "r12dse-p4-f1",
+          "source_page": 4,
+          "source_bbox": [
+            111.95999908447266,
+            206.04000854492188,
+            462.0,
+            365.6400146484375
+          ],
+          "source_xref": 61,
+          "width": 1011,
+          "height": 461,
+          "path": "assets/r12dse-p4-f1.jpeg",
+          "sha256": "582b44d580ffcbb3c4929aa171c0cda650507142c375fa1bb762bd3f59b6ef91"
         },
         {
           "figure_id": "r12dse-p4-f2",
@@ -572,7 +603,11 @@
       "english_figure_count": 7,
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "791a855e1d01e3805ece84cae937b47ad9f3c7eb98eaba06c6faf675fbe36fd2"
     },
     {
       "product_id": "r8xm",
@@ -589,7 +624,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "2d381a6ae03df78b319e3e62d81e4285a736160b0172f27569851dc90de5efd6",
-      "mdx_sha256": "418b7a0de258e891afa406dfce8f5da2f4a431eae685bc50e10ac508509b8f88",
+      "mdx_sha256": "880ddf3ce8647cb1c9c7ee79f9ddb25fcddeb56d8cac3cefe9894e41588ceb1a",
       "translation_qa_sha256": "45e658d907396d43afde976d990221068acda13b3dd7768bc0c8c25ec904b1b6",
       "unit_ids": [
         "r8xm-w001",
@@ -675,18 +710,9 @@
         "r8xm-w082",
         "r8xm-w083"
       ],
-      "withheld_unit_ids": [
-        "r8xm-w005",
-        "r8xm-w032",
-        "r8xm-w036",
-        "r8xm-w046",
-        "r8xm-w050"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 11,
-      "withheld_figure_ids": [
-        "r8xm-p1-f2",
-        "r8xm-p4-f2"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "r8xm-p1-f1",
@@ -702,6 +728,21 @@
           "height": 58,
           "path": "assets/r8xm-p1-f1.jpeg",
           "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "r8xm-p1-f2",
+          "source_page": 1,
+          "source_bbox": [
+            78.4800033569336,
+            219.48001098632812,
+            525.0,
+            666.0
+          ],
+          "source_xref": 20,
+          "width": 1000,
+          "height": 1000,
+          "path": "assets/r8xm-p1-f2.jpeg",
+          "sha256": "20ff778f49e8ca85ff5039f59485dc8003926f7f4dbee753f620b22a8c7889cf"
         },
         {
           "figure_id": "r8xm-p2-f1",
@@ -747,6 +788,21 @@
           "height": 58,
           "path": "assets/r8xm-p4-f1.jpeg",
           "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "r8xm-p4-f2",
+          "source_page": 4,
+          "source_bbox": [
+            69.0,
+            159.48001098632812,
+            531.0,
+            390.4800109863281
+          ],
+          "source_xref": 81,
+          "width": 1000,
+          "height": 500,
+          "path": "assets/r8xm-p4-f2.jpeg",
+          "sha256": "4d3a914999402f9dc59c0931bf4eba6f1a662c4641d91860c97e845462a7c779"
         },
         {
           "figure_id": "r8xm-p5-f1",
@@ -836,7 +892,10 @@
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
       "web_qa_status": "QA_REQUIRED",
-      "withheld_notice_count": 0
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "880ddf3ce8647cb1c9c7ee79f9ddb25fcddeb56d8cac3cefe9894e41588ceb1a"
     }
   ]
 }

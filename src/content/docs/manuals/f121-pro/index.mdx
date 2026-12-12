@@ -79,13 +79,17 @@ RadioLinkのミニレーシングドローンF121 Proをお買い上げいただ
 
 <span id="f121-pro-p2-warning-wet" data-translation-unit="f121-pro-p2-warning-wet"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::caution[注意]
+水や湿気が電子機器のすき間から機体や送信機に入り、飛行が不安定になったり、制御不能になったりするおそれがあります。競技などで雨天時の飛行が避けられない場合、原典では送信機をビニール袋や防水布で覆うよう案内しています。
 :::
 
 <span id="f121-pro-p2-fcc" data-translation-unit="f121-pro-p2-fcc"></span>
 
+本装置は米国FCC規則Part 15に適合していると原典に記載されています。原典では、操作に際して有害な干渉を引き起こさないこと、および意図しない動作を引き起こし得る干渉を含む外部無線干渉を防ぐこと、という2条件を示しています。適合性の責任者が明示的に承認していない変更・改造を行うと、機器を使用する権限を失う場合があります。
+
 <span id="f121-pro-p2-f1-unit" data-translation-unit="f121-pro-p2-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p2-f1.jpeg" width={724} height={160} figureId="f121-pro-p2-f1" alt={"RadioLinkのヘッダーロゴ。"} caption={"RadioLinkのヘッダーロゴ。"} />
 
 <span id="f121-pro-p3" data-translation-unit="f121-pro-p3"></span>
 
@@ -136,15 +140,22 @@ RadioLinkのミニレーシングドローンF121 Proをお買い上げいただ
 
 ## 第1章 F121 Proの特長
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+F121 Proは高度保持モードで高速飛行できる小型レーシングドローンです。初めてドローンを操作する方でも扱いやすく、カルマンフィルター、ジャイロ、加速度センサー、気圧計を組み合わせた慣性航法により、狭い空間を正確に飛行し、地表から10 cm未満の低い位置や高速飛行時でも高度を維持できます。
+
+飛行モードは高度保持モード、安定モード、マニュアルモードの3つです。高度保持モードでは、初心者でも初回から安定した飛行を行えます。
+
+RadioLinkの小型レーシングドローン用フライトコントローラーF121が機体を制御します。使用前のPID設定が必要なコントローラーと異なり、自動で調整します。ソフトウェアによるノイズ低減は飛行時の快適性を高め、従来の8520ブラシレスモーターより応答性と効率を高めます。原典では、高速時でも任意の角度で投げて飛行を開始でき、離陸時、減速時、長時間飛行後の急な気流の変化でも安定するとしています。コンパスによるロックを行わず、飛行中に自動で角度を補正します。
 
 <span id="f121-pro-p4-charge" data-translation-unit="f121-pro-p4-charge"></span>
 
 ## 第2章 飛行前の準備
-
 ### 2.1 電源
+
+T8S送信機は満充電にしてください。
+
+機体の電源：F121 Proに付属する1S LiPoバッテリーは初期状態で満充電ではありません。飛行前にCM120充電器で充電する必要があります。CM120は1S LiPo専用で、CB86PLUSの開発技術と高精度を引き継ぎ、より安全な充電とバッテリー寿命の確保を図っています。
+
+充電電流は充電器の側面スイッチで1 Aまたは2 Aを選択できます。赤色LEDが点灯し続けると充電中、緑色LEDが点灯し続けると満充電、赤色と緑色のLEDが交互に点滅すると異常です。一般的なUSB端子を使用するCM120には、パソコンや携帯電話用モバイルバッテリーも使用できます。
 
 <span id="f121-pro-p4-charge-input-limit" data-translation-unit="f121-pro-p4-charge-input-limit"></span>
 
@@ -156,127 +167,271 @@ CM120に接続する電源の出力電圧は5 Vを超えてはいけません。
 
 ### 2.2 送信機
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+T8Sの2本のスティックは基本4チャンネルに対応します。RadioLink T8SのMode 2（左スティックがスロットル）の例です。原典の概要では、左スティック（スロットル）を上下に動かすと上昇・下降、左スティック（ヨー）を左右に動かすと時計回り・反時計回りに旋回すると記載されています。右スティック（ピッチ）を上下に動かすと前進・後退、右スティック（ロール）を左右に動かすと左・右に移動します。
 
 <span id="f121-pro-p4-f1-unit" data-translation-unit="f121-pro-p4-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p4-f1.jpeg" width={724} height={160} figureId="f121-pro-p4-f1" alt={"RadioLinkのヘッダーロゴ。"} caption={"RadioLinkのヘッダーロゴ。"} />
+
 <span id="f121-pro-p4-f2-unit" data-translation-unit="f121-pro-p4-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p4-f2.jpeg" width={998} height={342} figureId="f121-pro-p4-f2" alt={"CM120充電器の写真。"} caption={"CM120充電器の写真。"} />
+
 <span id="f121-pro-p5-mode" data-translation-unit="f121-pro-p5-mode"></span>
+
+Mode 2
+
+注意：他社製送信機をF121 Proに使用する場合、受信機がSBUS信号を出力できることを確認してください。受信機を機体に取り付けた後、スロットルの位相をリバースにし、他の3チャンネルをノーマルにします。CH5には飛行モード切替用3ポジションスイッチを、CH7にはアーム／ディスアーム用スイッチを設定します。この箇所の原典ではCH7は2ポジションでも3ポジションでもよいと記載しています。他社製送信機のサーボ位相は実際の状況に合わせて設定してください。
 
 <span id="f121-pro-p5-assembly" data-translation-unit="f121-pro-p5-assembly"></span>
 
 ### 2.3 F121 Pro
 
+ブロックを組み立てるような構成で、RCを学ぶ生徒が工作力を身に付け、携帯ゲームに長時間費やすことから離れるきっかけとなります。組立て、パラメーター設定、飛行を通して科学技術を学べます。
+
+図中の用語：65 mmプロペラ（CW／CCW）、8520モーター（CCW／CW）、プロペラガード、モーターガード、カメラ、カメラガード、F121フライトコントローラー、ファイバーフレーム、受信機とフライトコントローラーをつなぐケーブル、バッテリーフレーム、R8SM受信機、PA1.7×8ねじ、F121カバー。CWは時計回り、CCWは反時計回りです。衝突時にもガードをフレームに固定できるようねじが付属します。必要に応じて使用します。
+
 ### 2.4 スティックと機体の動き
+A. スロットル：上昇／下降／ホバリング
 
 <span id="f121-pro-p5-f1-unit" data-translation-unit="f121-pro-p5-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p5-f1.jpeg" width={724} height={160} figureId="f121-pro-p5-f1" alt={"RadioLinkのヘッダーロゴ。"} caption={"RadioLinkのヘッダーロゴ。"} />
+
 <span id="f121-pro-p5-f2-unit" data-translation-unit="f121-pro-p5-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p5-f2.jpeg" width={700} height={220} figureId="f121-pro-p5-f2" alt={"送信機のMode 2のスティック割当図。"} caption={"送信機のMode 2のスティック割当図。"} />
 
 <span id="f121-pro-p5-f3-unit" data-translation-unit="f121-pro-p5-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p5-f3.jpeg" width={1854} height={1311} figureId="f121-pro-p5-f3" alt={"F121 Proの部品配置図。CW／CCW、各ガード、F121フライトコントローラー、R8SM受信機などのラベル付き。"} caption={"F121 Proの部品配置図。CW／CCW、各ガード、F121フライトコントローラー、R8SM受信機などのラベル付き。"} />
+
 <span id="f121-pro-p6" data-translation-unit="f121-pro-p6"></span>
+
+左側のスロットルスティックを上に動かすとF121 Proが上昇し、下へ動かすと下降します。
+
+高度保持モードでは、スロットルスティックを上に動かして希望の高度まで上昇させたあと、スティックを中央に戻して手を離すと、その高度を維持します。
+
+図中の高さ表示は1 mと2 mです。図のラベルは「上昇」「下降」「ホバリング」です。
 
 <span id="f121-pro-p6-f1-unit" data-translation-unit="f121-pro-p6-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p6-f1.jpeg" width={724} height={160} figureId="f121-pro-p6-f1" alt={"RadioLinkのヘッダーロゴ。"} caption={"RadioLinkのヘッダーロゴ。"} />
+
 <span id="f121-pro-p6-f2-unit" data-translation-unit="f121-pro-p6-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p6-f2.jpeg" width={1620} height={1000} figureId="f121-pro-p6-f2" alt={"F121 Pro用フライトコントローラー。映像伝送・カメラ端子、進行方向（正面を向ける）、夜間飛行用LED、時計回りモーター（青・赤線）、反時計回りモーター（黒・白線）、SBUS受信機接続、予備電圧出力端子、寸法27 mm／33 mmを表示。極性・信号の図示は原図に保持。"} caption={"F121 Pro用フライトコントローラー。映像伝送・カメラ端子、進行方向（正面を向ける）、夜間飛行用LED、時計回りモーター（青・赤線）、反時計回りモーター（黒・白線）、SBUS受信機接続、予備電圧出力端子、寸法27 mm／33 mmを表示。極性・信号の図示は原図に保持。"} />
 
 <span id="f121-pro-p6-f3-unit" data-translation-unit="f121-pro-p6-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p6-f3.jpeg" width={441} height={22} figureId="f121-pro-p6-f3" alt={"フライトコントローラー、またはスロットル操作図の構成画像。"} caption={"フライトコントローラー、またはスロットル操作図の構成画像。"} />
+
 <span id="f121-pro-p6-f4-unit" data-translation-unit="f121-pro-p6-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p6-f4.jpeg" width={1280} height={960} figureId="f121-pro-p6-f4" alt={"フライトコントローラー、またはスロットル操作図の構成画像。"} caption={"フライトコントローラー、またはスロットル操作図の構成画像。"} />
 
 <span id="f121-pro-p6-f5-unit" data-translation-unit="f121-pro-p6-f5-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p6-f5.jpeg" width={221} height={76} figureId="f121-pro-p6-f5" alt={"フライトコントローラー、またはスロットル操作図の構成画像。"} caption={"フライトコントローラー、またはスロットル操作図の構成画像。"} />
+
 <span id="f121-pro-p6-f6-unit" data-translation-unit="f121-pro-p6-f6-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p6-f6.jpeg" width={1280} height={960} figureId="f121-pro-p6-f6" alt={"フライトコントローラー、またはスロットル操作図の構成画像。"} caption={"フライトコントローラー、またはスロットル操作図の構成画像。"} />
 
 <span id="f121-pro-p6-f7-unit" data-translation-unit="f121-pro-p6-f7-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p6-f7.jpeg" width={221} height={76} figureId="f121-pro-p6-f7" alt={"フライトコントローラー、またはスロットル操作図の構成画像。"} caption={"フライトコントローラー、またはスロットル操作図の構成画像。"} />
+
 <span id="f121-pro-p6-f8-unit" data-translation-unit="f121-pro-p6-f8-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p6-f8.jpeg" width={1280} height={960} figureId="f121-pro-p6-f8" alt={"フライトコントローラー、またはスロットル操作図の構成画像。"} caption={"フライトコントローラー、またはスロットル操作図の構成画像。"} />
 
 <span id="f121-pro-p6-f9-unit" data-translation-unit="f121-pro-p6-f9-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p6-f9.jpeg" width={221} height={76} figureId="f121-pro-p6-f9" alt={"フライトコントローラー、またはスロットル操作図の構成画像。"} caption={"フライトコントローラー、またはスロットル操作図の構成画像。"} />
+
 <span id="f121-pro-p6-f10-unit" data-translation-unit="f121-pro-p6-f10-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p6-f10.jpeg" width={611} height={352} figureId="f121-pro-p6-f10" alt={"フライトコントローラー、またはスロットル操作図の構成画像。"} caption={"フライトコントローラー、またはスロットル操作図の構成画像。"} />
 
 <span id="f121-pro-p6-f11-unit" data-translation-unit="f121-pro-p6-f11-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p6-f11.jpeg" width={588} height={339} figureId="f121-pro-p6-f11" alt={"フライトコントローラー、またはスロットル操作図の構成画像。"} caption={"フライトコントローラー、またはスロットル操作図の構成画像。"} />
+
 <span id="f121-pro-p6-f12-unit" data-translation-unit="f121-pro-p6-f12-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p6-f12.jpeg" width={1849} height={1068} figureId="f121-pro-p6-f12" alt={"フライトコントローラー、またはスロットル操作図の構成画像。"} caption={"フライトコントローラー、またはスロットル操作図の構成画像。"} />
 
 <span id="f121-pro-p7" data-translation-unit="f121-pro-p7"></span>
 
+B. ヨー：時計回り／反時計回り
+
+左側のヨースティックを左へ動かすとF121 Proは反時計回りに、右へ動かすと時計回りに旋回します。図の説明も、左で反時計回り、右で時計回りとしています。
+
+C. ピッチ：前進／後退
+
+右側のピッチスティックを上に動かすとF121 Proが前進し、下に動かすと後退します。図の説明も、上で前進、下で後退としています。
+
+D. ロール：右／左
+
+右側のロールスティックを左へ動かすとF121 Proが左へ、右へ動かすと右へ移動します。
+
 <span id="f121-pro-p7-f1-unit" data-translation-unit="f121-pro-p7-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p7-f1.jpeg" width={724} height={160} figureId="f121-pro-p7-f1" alt={"RadioLinkのヘッダーロゴ。"} caption={"RadioLinkのヘッダーロゴ。"} />
 
 <span id="f121-pro-p7-f2-unit" data-translation-unit="f121-pro-p7-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p7-f2.jpeg" width={1280} height={960} figureId="f121-pro-p7-f2" alt={"ヨー／ピッチ操作図の構成画像。"} caption={"ヨー／ピッチ操作図の構成画像。"} />
+
 <span id="f121-pro-p7-f3-unit" data-translation-unit="f121-pro-p7-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p7-f3.jpeg" width={221} height={76} figureId="f121-pro-p7-f3" alt={"ヨー／ピッチ操作図の構成画像。"} caption={"ヨー／ピッチ操作図の構成画像。"} />
 
 <span id="f121-pro-p7-f4-unit" data-translation-unit="f121-pro-p7-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p7-f4.jpeg" width={663} height={359} figureId="f121-pro-p7-f4" alt={"ヨー／ピッチ操作図の構成画像。"} caption={"ヨー／ピッチ操作図の構成画像。"} />
+
 <span id="f121-pro-p7-f5-unit" data-translation-unit="f121-pro-p7-f5-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p7-f5.jpeg" width={1280} height={960} figureId="f121-pro-p7-f5" alt={"ヨー／ピッチ操作図の構成画像。"} caption={"ヨー／ピッチ操作図の構成画像。"} />
 
 <span id="f121-pro-p7-f6-unit" data-translation-unit="f121-pro-p7-f6-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p7-f6.jpeg" width={221} height={76} figureId="f121-pro-p7-f6" alt={"ヨー／ピッチ操作図の構成画像。"} caption={"ヨー／ピッチ操作図の構成画像。"} />
+
 <span id="f121-pro-p7-f7-unit" data-translation-unit="f121-pro-p7-f7-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p7-f7.jpeg" width={1849} height={1068} figureId="f121-pro-p7-f7" alt={"ヨー／ピッチ操作図の構成画像。"} caption={"ヨー／ピッチ操作図の構成画像。"} />
 
 <span id="f121-pro-p7-f8-unit" data-translation-unit="f121-pro-p7-f8-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p7-f8.jpeg" width={658} height={367} figureId="f121-pro-p7-f8" alt={"ヨー／ピッチ操作図の構成画像。"} caption={"ヨー／ピッチ操作図の構成画像。"} />
+
 <span id="f121-pro-p7-f9-unit" data-translation-unit="f121-pro-p7-f9-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p7-f9.jpeg" width={535} height={410} figureId="f121-pro-p7-f9" alt={"ヨー／ピッチ操作図の構成画像。"} caption={"ヨー／ピッチ操作図の構成画像。"} />
 
 <span id="f121-pro-p7-f10-unit" data-translation-unit="f121-pro-p7-f10-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p7-f10.jpeg" width={535} height={410} figureId="f121-pro-p7-f10" alt={"ヨー／ピッチ操作図の構成画像。"} caption={"ヨー／ピッチ操作図の構成画像。"} />
+
 <span id="f121-pro-p7-f11-unit" data-translation-unit="f121-pro-p7-f11-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p7-f11.jpeg" width={688} height={360} figureId="f121-pro-p7-f11" alt={"ヨー／ピッチ操作図の構成画像。"} caption={"ヨー／ピッチ操作図の構成画像。"} />
 
 <span id="f121-pro-p8" data-translation-unit="f121-pro-p8"></span>
 
 ## 第3章 飛行準備
-
 ### 3.1 モーターの取付け
+
+飛行のため、モーターは通常プロペラとともに時計回り（CW）または反時計回り（CCW）に回転します。F121 Proのモーターは配線の色で回転方向を区別できます。赤線と青線のモーターは時計回り、黒線と白線のモーターは反時計回りです。取付け時に下図の回転方向を確認することが重要です。誤ると離陸できません。
+
+※F121 Proは工場で組立て済みなので、通常は取付け作業を省略できます。摩耗したモーターを交換するときは、正しい回転方向を確認してください。
+
+前節の図説明：ロールスティックを左へ動かすとF121 Proが左に、右へ動かすと右に移動します。
 
 <span id="f121-pro-p8-f1-unit" data-translation-unit="f121-pro-p8-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p8-f1.jpeg" width={724} height={160} figureId="f121-pro-p8-f1" alt={"RadioLinkのヘッダーロゴ。"} caption={"RadioLinkのヘッダーロゴ。"} />
+
 <span id="f121-pro-p8-f2-unit" data-translation-unit="f121-pro-p8-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p8-f2.jpeg" width={1280} height={960} figureId="f121-pro-p8-f2" alt={"ロール操作図またはモーター配置図の構成画像。"} caption={"ロール操作図またはモーター配置図の構成画像。"} />
 
 <span id="f121-pro-p8-f3-unit" data-translation-unit="f121-pro-p8-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p8-f3.jpeg" width={221} height={76} figureId="f121-pro-p8-f3" alt={"ロール操作図またはモーター配置図の構成画像。"} caption={"ロール操作図またはモーター配置図の構成画像。"} />
+
 <span id="f121-pro-p8-f4-unit" data-translation-unit="f121-pro-p8-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p8-f4.jpeg" width={656} height={354} figureId="f121-pro-p8-f4" alt={"ロール操作図またはモーター配置図の構成画像。"} caption={"ロール操作図またはモーター配置図の構成画像。"} />
 
 <span id="f121-pro-p8-f5-unit" data-translation-unit="f121-pro-p8-f5-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p8-f5.jpeg" width={554} height={362} figureId="f121-pro-p8-f5" alt={"機首とモーター配置。原図は1・2を反時計回り（黒・白線）、3・4を時計回り（青・赤線）と示します。"} caption={"機首とモーター配置。原図は1・2を反時計回り（黒・白線）、3・4を時計回り（青・赤線）と示します。"} />
+
 <span id="f121-pro-p8-f6-unit" data-translation-unit="f121-pro-p8-f6-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p8-f6.jpeg" width={1280} height={960} figureId="f121-pro-p8-f6" alt={"ロール操作図またはモーター配置図の構成画像。"} caption={"ロール操作図またはモーター配置図の構成画像。"} />
 
 <span id="f121-pro-p8-f7-unit" data-translation-unit="f121-pro-p8-f7-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p8-f7.jpeg" width={221} height={76} figureId="f121-pro-p8-f7" alt={"ロール操作図またはモーター配置図の構成画像。"} caption={"ロール操作図またはモーター配置図の構成画像。"} />
+
 <span id="f121-pro-p8-f8-unit" data-translation-unit="f121-pro-p8-f8-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p8-f8.jpeg" width={646} height={340} figureId="f121-pro-p8-f8" alt={"ロール操作図またはモーター配置図の構成画像。"} caption={"ロール操作図またはモーター配置図の構成画像。"} />
+
 <span id="f121-pro-p8-f9-unit" data-translation-unit="f121-pro-p8-f9-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p8-f9.jpeg" width={610} height={472} figureId="f121-pro-p8-f9" alt={"モーター配線色を示す写真。"} caption={"モーター配線色を示す写真。"} />
 
 <span id="f121-pro-p9" data-translation-unit="f121-pro-p9"></span>
 
 ### 3.2 プロペラとプロペラガードの取付け
 
+工場出荷時にプロペラガードは取り付け済みです。交換するときは以下の手順に従ってください。安全な飛行のため、ガードが確実に取り付けられていることを確認してください。
+
+1. 右図を参照してモーターガードとプロペラガードの切欠きをそれぞれ確認します。
+2. プロペラガードを下側から取り付け、対応する切欠きの位置を合わせます。
+3. 左手でフレームを固定し、右手で片側の切欠きをはめます。次に左手で反対側をはめます。正しく取り付けると「DA」という音がします。
+4. 予備のねじが4本付属しています。必要に応じてプロペラガードに使用できます。
+
+注意：4個のガードを取り付けた後、傾きがないか再確認し、機体を軽く揺すって脱落しないか確認してください。傾いたり落ちたりする場合は、上の手順を繰り返して取り付け直してください。
+
+プロペラは工場で組立て済みです。飛行によって摩耗したプロペラを交換する場合は、回転方向を正しく見分ける必要があります。取付けを誤るとスロットルを最大にしても離陸できません。
+
+回転方向を見分けるには、プロペラ中央の小さな円筒の両側にある曲面を見ます。原典では、右側のプロペラの高い部分（風上側）が前にあり、モーターがプロペラを反時計回り（CCW）に回転させると説明しています。逆は時計回り（CW）です。F121 Pro用の65 mm GEMFANプロペラ2個に「R」の表示があり、原典では時計回りモーターに取り付けるとしています。
+
+取付け後、4個のモーターがフレームに対して垂直になっていることを確認し、必要なら調整してください。垂直でなければ正常に飛行できない場合があります。図：ねじの取付け。
+
 <span id="f121-pro-p9-f1-unit" data-translation-unit="f121-pro-p9-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p9-f1.jpeg" width={724} height={160} figureId="f121-pro-p9-f1" alt={"RadioLinkのヘッダーロゴ。"} caption={"RadioLinkのヘッダーロゴ。"} />
 
 <span id="f121-pro-p9-f2-unit" data-translation-unit="f121-pro-p9-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p9-f2.jpeg" width={730} height={490} figureId="f121-pro-p9-f2" alt={"プロペラまたはプロペラガードの取付図の構成画像。"} caption={"プロペラまたはプロペラガードの取付図の構成画像。"} />
+
 <span id="f121-pro-p9-f3-unit" data-translation-unit="f121-pro-p9-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p9-f3.jpeg" width={600} height={339} figureId="f121-pro-p9-f3" alt={"プロペラまたはプロペラガードの取付図の構成画像。"} caption={"プロペラまたはプロペラガードの取付図の構成画像。"} />
 
 <span id="f121-pro-p9-f4-unit" data-translation-unit="f121-pro-p9-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p9-f4.jpeg" width={732} height={312} figureId="f121-pro-p9-f4" alt={"プロペラまたはプロペラガードの取付図の構成画像。"} caption={"プロペラまたはプロペラガードの取付図の構成画像。"} />
+
 <span id="f121-pro-p9-f5-unit" data-translation-unit="f121-pro-p9-f5-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p9-f5.jpeg" width={581} height={403} figureId="f121-pro-p9-f5" alt={"プロペラまたはプロペラガードの取付図の構成画像。"} caption={"プロペラまたはプロペラガードの取付図の構成画像。"} />
 
 <span id="f121-pro-p9-f6-unit" data-translation-unit="f121-pro-p9-f6-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p9-f6.jpeg" width={485} height={293} figureId="f121-pro-p9-f6" alt={"プロペラまたはプロペラガードの取付図の構成画像。"} caption={"プロペラまたはプロペラガードの取付図の構成画像。"} />
+
 <span id="f121-pro-p9-f7-unit" data-translation-unit="f121-pro-p9-f7-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p9-f7.jpeg" width={454} height={312} figureId="f121-pro-p9-f7" alt={"プロペラまたはプロペラガードの取付図の構成画像。"} caption={"プロペラまたはプロペラガードの取付図の構成画像。"} />
+
 <span id="f121-pro-p9-f8-unit" data-translation-unit="f121-pro-p9-f8-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p9-f8.jpeg" width={351} height={311} figureId="f121-pro-p9-f8" alt={"プロペラまたはプロペラガードの取付図の構成画像。"} caption={"プロペラまたはプロペラガードの取付図の構成画像。"} />
 
 <span id="f121-pro-p10" data-translation-unit="f121-pro-p10"></span>
 
 ### 3.3 F121 Proの電源を入れる
 
+T8Sを満充電にして、F121 Proに通電する前にスロットルスティックを最下位置にし、T8Sの電源ボタンを長押しします。それからF121 Proに通電します。まず1S LiPoを満充電し、バッテリーのPH2.0端子を機体に接続してから、機体底面のバッテリーフレームに収めます。
+
+1. 工場出荷時はオレンジ色のプロペラが機首側です。通電・飛行準備時は、安全のため、オレンジ色のプロペラが操縦者と同じ方向を向くようにしてください。
+2. 通電するとF121 Proの緑色LEDが点滅し、消灯するとキャリブレーションが完了します。
+
+注意：機首方向は固定されています。既定と異なる向きでキャリブレーションした場合、飛行を開始すると自動で既定の向きへ戻ります。原典ではこれを「Head Front Forward Point Without Compass」と呼んでいます。
+
 ### 3.4 飛行時の注意
+
+初めての飛行には高度保持モードを強く推奨します。このモードでは、スロットルを上げて一定の高度まで上昇させて手を離すと、その高度を維持します。他方のスティックで前後または左右に動かせるため操作が簡単です。安定モード、特にマニュアルモードでは、急な動きにならないよう、スティックを小さく動かして飛行を修正してください。
 
 <span id="f121-pro-p10-crash-stop" data-translation-unit="f121-pro-p10-crash-stop"></span>
 
@@ -286,11 +441,13 @@ CM120に接続する電源の出力電圧は5 Vを超えてはいけません。
 
 <span id="f121-pro-p10-receiver" data-translation-unit="f121-pro-p10-receiver"></span>
 
+正常動作のために、受信機がSBUSを出力していることを確認してください。F121 Proに取り付けたRadioLink R8SM／R6DSM受信機では、SBUSで動作しているときにLEDが青色／紫色になります。
+
 ### 3.5 対応送信機の設定
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+RTF版F121 Proには、工場出荷時にT8S送信機とR8SM受信機が同梱されています。R8SMはRadioLink T8FBにも対応します。F121 ProをAT10、AT10II、AT9、AT9S、AT9S Proで操作する場合、対応受信機はR6DSMです。
+
+他社製送受信機を使用する際の注意：
 
 <span id="f121-pro-p10-receiver-voltage-warning" data-translation-unit="f121-pro-p10-receiver-voltage-warning"></span>
 
@@ -300,39 +457,83 @@ CM120に接続する電源の出力電圧は5 Vを超えてはいけません。
 
 <span id="f121-pro-p10-receiver-rated-voltage" data-translation-unit="f121-pro-p10-receiver-rated-voltage"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+原典ではRadioLink R8SM、R8FM、R6DSM小型受信機およびF121フライトコントローラーは2.3 Vでも動作するとしています。
+2. 使用する受信機がSBUS信号に対応していることを確認してください。
+
+T8FB／T8S：RadioLinkの8チャンネル送信機には工場で飛行モードが設定されており、F121 Proの操作にはバインドのみが必要と記載されています。高度保持、安定、マニュアルの3モードは、右側の3ポジションスイッチ（T8FBのSWB、またはT8SのCH5）で切り替えます。
 
 <span id="f121-pro-p10-f1-unit" data-translation-unit="f121-pro-p10-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p10-f1.jpeg" width={724} height={160} figureId="f121-pro-p10-f1" alt={"RadioLinkのヘッダーロゴ。"} caption={"RadioLinkのヘッダーロゴ。"} />
+
 <span id="f121-pro-p11" data-translation-unit="f121-pro-p11"></span>
+
+AT9S Pro／AT9S／AT9／AT10／AT10II
+
+1. ［BASIC MENU］の［MODEL TYPE］を開き、［MULTIROTOR］を選びます。
+2. ［BASIC MENU］に戻り、［REVERSE］でCH3 Throttleを［REV］に設定します。
+3. ［BASIC MENU］に戻り、［AUX-CH］でCH7の操作スイッチを［SwA］に設定します。
+4. ［ADVANCE MENU］の［ATTITUDE］で［CHANNEL］をCH5、［SW3］をSWCに設定します。上位置は高度保持モード、中央は安定モード、下位置はマニュアルモードです。
+
+※各送信機の詳しい設定方法はRadioLink公式サイト（www.radiolink.com）の対応マニュアルを参照してください。
 
 ### 3.6 バインド
 
+RTF版（T8S、原典表記F121、バッグのセット）ではR8SMが装着され出荷時にバインドされているため、バインドは不要です。送信機を変更する場合は送信機と受信機を先にバインドします。RadioLink製送受信機でF121 Proを使用する場合は以下の手順です。
+
+1. 送信機とF121 Proの受信機を50 cm以内に近づけます。
+
 <span id="f121-pro-p11-f1-unit" data-translation-unit="f121-pro-p11-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p11-f1.jpeg" width={724} height={160} figureId="f121-pro-p11-f1" alt={"RadioLinkのヘッダーロゴ。"} caption={"RadioLinkのヘッダーロゴ。"} />
 
 <span id="f121-pro-p11-f2-unit" data-translation-unit="f121-pro-p11-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p11-f2.jpeg" width={710} height={475} figureId="f121-pro-p11-f2" alt={"対応送信機または設定メニューの図。"} caption={"対応送信機または設定メニューの図。"} />
+
 <span id="f121-pro-p11-f3-unit" data-translation-unit="f121-pro-p11-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p11-f3.jpeg" width={1000} height={830} figureId="f121-pro-p11-f3" alt={"対応送信機または設定メニューの図。"} caption={"対応送信機または設定メニューの図。"} />
 
 <span id="f121-pro-p11-f4-unit" data-translation-unit="f121-pro-p11-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p11-f4.jpeg" width={1527} height={516} figureId="f121-pro-p11-f4" alt={"対応送信機または設定メニューの図。"} caption={"対応送信機または設定メニューの図。"} />
+
 <span id="f121-pro-p11-f5-unit" data-translation-unit="f121-pro-p11-f5-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p11-f5.jpeg" width={712} height={482} figureId="f121-pro-p11-f5" alt={"対応送信機または設定メニューの図。"} caption={"対応送信機または設定メニューの図。"} />
 
 <span id="f121-pro-p11-f6-unit" data-translation-unit="f121-pro-p11-f6-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p11-f6.jpeg" width={700} height={451} figureId="f121-pro-p11-f6" alt={"対応送信機または設定メニューの図。"} caption={"対応送信機または設定メニューの図。"} />
+
 <span id="f121-pro-p12" data-translation-unit="f121-pro-p12"></span>
+
+2. 送信機と受信機の電源を入れます。
+3. 受信機の側面にある黒いバインドボタン［ID SET］を1秒を超えて押します。LEDが点滅すればバインド開始です。
+4. LEDが点灯し続けるとバインド完了です。
+5. F121 Proがアームされていることを確認します（次節参照）。送信機のスロットルを軽く動かしてモーターの作動を確認します。作動しない場合は再度バインドします。
+
+注意：
+- F121 ProはSBUS信号出力のみ対応します。R8SM／R6DSMのLEDが青色／紫色でSBUS出力を示していることを確認してください。赤色ならバインドボタンを1秒以内に2回押して離し、紫色／青色に切り替えます。
+- AT9S Pro、AT9S、AT10、AT10IIを使う場合は、R6DSMに対応させるため先にチャンネル数を設定します。［MODE］を長押しして［BASICE MENU］（原典表記）に入り、［SYSTEM］を選び、［CH-SELECT］を［10CH］に変更します。変更しないとF121 Proをアームできません。
 
 ## 第4章 各飛行モードでの飛行
 
-### 4.1 F121 Proのアームとディスアーム
+初心者は高度保持モードから始め、その後で安定モードに進むことを強く推奨します。飛行方向を判断しやすくするため、機首を操縦者と同じ向きに保つとよいでしょう。そうでないと機体が操縦者へ向かって飛び、けがをするおそれがあります。機首が予期せず操縦者と異なる方向を向いた場合、原典ではスロットルスティックを最下位置にし、F121 Proを着陸させるよう案内しています。熟練者はマニュアルモードでフリースタイルやレースを楽しめます。
 
+### 4.1 F121 Proのアームとディスアーム
 #### 4.1.1 アーム方法
+
+スロットルが最下位置のとき、T8S左側の3ポジションスイッチCH7をT8Sの後方に操作します。F121 Proの緑色LEDが点灯するとアーム完了です。T8FBの場合はスロットルを最下位置にしたあと、左側の2ポジションスイッチCH7を上位置にしてアームします。他の送信機の場合はCH7を2ポジションスイッチに割り当てます。スロットルを最下位置、スイッチを上位置にし、F121 Proの緑色LEDが点灯したらアーム完了です。安全のため、5秒間スロットル操作がないと自動的にディスアームされます。飛行準備ができたところで再度アームします。
 
 <span id="f121-pro-p12-f1-unit" data-translation-unit="f121-pro-p12-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p12-f1.jpeg" width={724} height={160} figureId="f121-pro-p12-f1" alt={"RadioLinkのヘッダーロゴ。"} caption={"RadioLinkのヘッダーロゴ。"} />
+
 <span id="f121-pro-p12-f2-unit" data-translation-unit="f121-pro-p12-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p12-f2.jpeg" width={700} height={318} figureId="f121-pro-p12-f2" alt={"バインド・飛行準備の節の受信機／機体図。"} caption={"バインド・飛行準備の節の受信機／機体図。"} />
 
 <span id="f121-pro-p13-disarm-heading" data-translation-unit="f121-pro-p13-disarm-heading"></span>
 
@@ -346,29 +547,42 @@ CM120に接続する電源の出力電圧は5 Vを超えてはいけません。
 
 <span id="f121-pro-p13" data-translation-unit="f121-pro-p13"></span>
 
-### 4.2 高度保持モード
+T8S左側の3ポジションスイッチCH7をT8Sの前方に操作します。F121 Proの緑色LEDが消灯するとディスアーム完了です。T8FBの場合は左側の2ポジションスイッチCH7を下位置にします。他の送信機の場合はCH7を2ポジションスイッチに設定し、下位置にしたときに緑色LEDが消灯すればディスアーム完了です。
 
+### 4.2 高度保持モード
 #### 4.2.1 上昇／下降
+
+F121 Proに通電する際はオレンジ色のプロペラが前になるよう確認します。アームしてスロットルスティックを中央より上へ動かすと上昇し、下に動かすと下降します。
 
 #### 4.2.2 ホバリング
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+F121 Proが希望の高さまで上昇するようスロットルスティックを上げ、中央位置に戻して手を離すと、その高度でホバリングします。
 
 <span id="f121-pro-p13-f1-unit" data-translation-unit="f121-pro-p13-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p13-f1.jpeg" width={724} height={160} figureId="f121-pro-p13-f1" alt={"RadioLinkのヘッダーロゴ。"} caption={"RadioLinkのヘッダーロゴ。"} />
+
 <span id="f121-pro-p13-f2-unit" data-translation-unit="f121-pro-p13-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p13-f2.jpeg" width={1000} height={913} figureId="f121-pro-p13-f2" alt={"アーム／ディスアーム説明の機体またはT8Sの図。"} caption={"アーム／ディスアーム説明の機体またはT8Sの図。"} />
 
 <span id="f121-pro-p13-f3-unit" data-translation-unit="f121-pro-p13-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p13-f3.jpeg" width={1000} height={917} figureId="f121-pro-p13-f3" alt={"アーム／ディスアーム説明の機体またはT8Sの図。"} caption={"アーム／ディスアーム説明の機体またはT8Sの図。"} />
+
 <span id="f121-pro-p13-f4-unit" data-translation-unit="f121-pro-p13-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p13-f4.jpeg" width={1000} height={830} figureId="f121-pro-p13-f4" alt={"アーム／ディスアーム説明の機体またはT8Sの図。"} caption={"アーム／ディスアーム説明の機体またはT8Sの図。"} />
+
 <span id="f121-pro-p13-f5-unit" data-translation-unit="f121-pro-p13-f5-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p13-f5.jpeg" width={1000} height={830} figureId="f121-pro-p13-f5" alt={"アーム／ディスアーム説明の機体またはT8Sの図。"} caption={"アーム／ディスアーム説明の機体またはT8Sの図。"} />
 
 <span id="f121-pro-p14" data-translation-unit="f121-pro-p14"></span>
 
 #### 4.2.3 前進／後退／右移動／左移動
+
+高度保持モードで一定の高さに達したら、右スティックを操作して前進、後退、右移動または左移動ができます。
 
 <span id="f121-pro-p14-beginners-gentle" data-translation-unit="f121-pro-p14-beginners-gentle"></span>
 
@@ -378,15 +592,19 @@ F121 Proはレーシングドローンで応答性が高いため、初心者は
 
 <span id="f121-pro-p14-mode-behavior" data-translation-unit="f121-pro-p14-mode-behavior"></span>
 
+一方向に操作したらすぐに手を離すと機体が自動で水平に戻ります。操作し続けるとその方向へ加速し続けます。
+
 #### 4.2.4 時計回り／反時計回りの旋回
+
+上記の操作に慣れたら、時計回り／反時計回りの旋回を練習してください。ヨー操作では機体の向きを判断しにくくなります。向きを把握できれば早く操作に習熟できます。機体に乗っているつもりで考えると練習しやすくなる場合があります。ラダースティックを左へ動かすと反時計回り、右へ動かすと時計回りに旋回します。
 
 ### 4.3 安定モード
 
+T8SのCH5を中央位置にすると安定モードです。上昇、下降、前進、後退などの基本操作は高度保持モードと同じです。原典では、高度保持モードより高速で飛び、フライトコントローラーは高度を維持しないため、より難しく十分な練習が必要としています。飛行角度には制限があります。連続ロールやフリースタイルにはマニュアルモードが適しています。
+
 ### 4.4 マニュアルモード
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+従来のFPV飛行の制御モードです。原典では上昇、下降、前進、後退などの基本操作は高度保持モードと同じと記載しています。フライトコントローラーの動作が停止すると原典では説明しており、高度保持または安定モードより速く、角度制限なしで連続ロールやフリースタイルができます。
 
 <span id="f121-pro-p14-manual-safety" data-translation-unit="f121-pro-p14-manual-safety"></span>
 
@@ -396,19 +614,30 @@ F121 Proはレーシングドローンで応答性が高いため、初心者は
 
 <span id="f121-pro-p14-before-flight" data-translation-unit="f121-pro-p14-before-flight"></span>
 
+飛行前にバッテリーを満充電にしてください。
+
 ### 4.5 スイッチによる360°フリップ
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+F121 Proには、高度保持、安定、マニュアルの各モードに加え、スイッチによる360°フリップ機能があります。設定手順は次のとおりです。
 
 <span id="f121-pro-p14-f1-unit" data-translation-unit="f121-pro-p14-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p14-f1.jpeg" width={724} height={160} figureId="f121-pro-p14-f1" alt={"RadioLinkのヘッダーロゴ。"} caption={"RadioLinkのヘッダーロゴ。"} />
+
 <span id="f121-pro-p15-flips" data-translation-unit="f121-pro-p15-flips"></span>
+
+T8Sの場合、原典ではCH6を続けて2回押してからエルロンまたはエレベータースティックを操作します。エルロンを左／右へ動かすと左／右へ360°回転し、エレベーターを上／下へ動かすと前方／後方に360°回転します。後方に360°回転させる前は、安全のため機体を操縦者から十分離してください。
+
+T8FBでは360°フリップの操作はVrBに割り当てられ、手順はT8Sと同じです。
+
+1. 360°フリップのスイッチ操作から5秒以内にエルロンまたはエレベーターを操作します。5秒を過ぎたときはスイッチを再操作します。
+2. この機能は高度保持モードと安定モードのみで使用できます。マニュアルモードでの360°回転は操縦者がスティック操作で行います。
 
 <span id="f121-pro-p15-low" data-translation-unit="f121-pro-p15-low"></span>
 
 ### 4.6 低バッテリー警報
+
+飛行中にF121 Proの緑色LEDがゆっくり点滅すると電圧が3.7 V未満、速く点滅すると3.8 V未満を示すと原典に記載されています。1Sバッテリーの既定値とされています。
 
 <span id="f121-pro-p15-low-abort" data-translation-unit="f121-pro-p15-low-abort"></span>
 
@@ -418,31 +647,77 @@ F121 Proはレーシングドローンで応答性が高いため、初心者は
 
 <span id="f121-pro-p15-low-osd" data-translation-unit="f121-pro-p15-low-osd"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+※FPV RTF版はOSDに対応し、ゴーグルやFPV画面で電圧をリアルタイムで確認できます。
 
 <span id="f121-pro-p15-cal" data-translation-unit="f121-pro-p15-cal"></span>
 
 ### 4.7 キャリブレーション
 
+出荷時に水平キャリブレーションが済んでいますが、必要に応じて再実施できます。機体をディスアームした状態で実施します。
+
+1. 4個のモーターがフレームに対して垂直になっていることを確認し、必要なら調整してください。垂直でなければ飛行時のバランスが崩れる場合があります。
+2. 機体を水平な面に置き、機体と送信機の両方の電源を入れます。
+3. 左スティックを左下、右スティックを右下に置き、約3秒間保持します。機体の緑色LEDが1回点滅すれば完了です。
+
 <span id="f121-pro-p15-f1-unit" data-translation-unit="f121-pro-p15-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p15-f1.jpeg" width={724} height={160} figureId="f121-pro-p15-f1" alt={"RadioLinkのヘッダーロゴ。"} caption={"RadioLinkのヘッダーロゴ。"} />
 
 <span id="f121-pro-p15-f2-unit" data-translation-unit="f121-pro-p15-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p15-f2.jpeg" width={640} height={480} figureId="f121-pro-p15-f2" alt={"フリップまたはキャリブレーション説明の送信機／機体の図。"} caption={"フリップまたはキャリブレーション説明の送信機／機体の図。"} />
+
 <span id="f121-pro-p15-f3-unit" data-translation-unit="f121-pro-p15-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p15-f3.jpeg" width={700} height={448} figureId="f121-pro-p15-f3" alt={"フリップまたはキャリブレーション説明の送信機／機体の図。"} caption={"フリップまたはキャリブレーション説明の送信機／機体の図。"} />
+
 <span id="f121-pro-p15-f4-unit" data-translation-unit="f121-pro-p15-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p15-f4.jpeg" width={540} height={772} figureId="f121-pro-p15-f4" alt={"フリップまたはキャリブレーション説明の送信機／機体の図。"} caption={"フリップまたはキャリブレーション説明の送信機／機体の図。"} />
 
 <span id="f121-pro-p16" data-translation-unit="f121-pro-p16"></span>
 
 ## 第5章 F121 Proの映像伝送
 
+F121 Proの映像伝送装置は、5.8G・25 mWの全チャンネル対応カメラ一体型です。映像伝送版ではF121（原典表記）とFPV画面のリンクは出荷時に設定済みです。飛行前に両方の電源を入れます。既定出力は25 mWです。カメラのボタンを押して25 mW、100 mW、200 mWを切り替えられます。詳しい設定は公式サイトの対応マニュアルを参照してください。送受信アンテナの利得により伝送距離が変化します。
+
+**映像伝送のLED表示**
+
+1. 赤・青の両LEDが点灯し続けると通常動作です。
+2. 赤色LEDが点灯し続け、青色LEDが消灯しているとPitModeです。原典は「伝送停止」と「伝送距離1～2 m」の双方を記載しています。同じ場所で多数の人が同時にチャンネルを切り替えるとき、干渉を避けるためこのモードを推奨しています。
+
+**出力とチャンネル周波数の設定**
+
+通電後10秒待つと初期化され、両LEDが点灯して通常動作になります。チャンネル／出力切替ボタンを長押しすると、周波数、バンド、送信出力の設定が順に切り替わります。
+
+| バンド／周波数（原典表記） | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A | 5865M | 5845M | 5825M | 5805M | 5785M | 5765M | 5745M | 5725M |
+| B | 5733M | 5752M | 5771M | 5790M | 5809M | 5828M | 5847M | 5866M |
+| C | 5705M | 5685M | 5665M | 5645M | 5885M | 5905M | 5925M | 5945M |
+| D | 5740M | 5760M | 5780M | 5800M | 5820M | 5840M | 5860M | 5880M |
+| E | 5658M | 5695M | 5732M | 5769M | 5806M | 5843M | 5880M | 5917M |
+| F | 5362M | 5399M | 5436M | 5473M | 5510M | 5547M | 5584M | 5621M |
+
+周波数選択：チャンネル／出力切替ボタンを5秒間長押しし、赤色LEDが1回点滅したら周波数選択モードです。ボタンを短く押すたびに周波数が切り替わります。青色LEDの点滅回数が1回なら周波数1、2回なら周波数2、以下3～8も同様です。
+
 <span id="f121-pro-p16-f1-unit" data-translation-unit="f121-pro-p16-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p16-f1.jpeg" width={724} height={160} figureId="f121-pro-p16-f1" alt={"RadioLinkのヘッダーロゴ。"} caption={"RadioLinkのヘッダーロゴ。"} />
 
 <span id="f121-pro-p16-f2-unit" data-translation-unit="f121-pro-p16-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p16-f2.jpeg" width={700} height={337} figureId="f121-pro-p16-f2" alt={"チャンネル／出力切替ボタンの位置。原図は、ボタンを押す際にはF121 Proのカバーを取り外す必要があると記載。"} caption={"チャンネル／出力切替ボタンの位置。原図は、ボタンを押す際にはF121 Proのカバーを取り外す必要があると記載。"} />
+
 <span id="f121-pro-p17-rf" data-translation-unit="f121-pro-p17-rf"></span>
+
+バンド選択：チャンネル／出力切替ボタンを5秒間長押しし、赤色LEDが2回点滅したらバンド選択モードです。短く押すたびにバンドが切り替わり、青色LEDが1回点滅するとバンドA、2回はバンドB、以下C／D／E／Fも同様です。
+
+出力選択：同ボタンを5秒間長押しし、赤色LEDが3回点滅したら出力選択モードです。短く押すたびに出力が変わります。青色LEDの点滅回数が1回なら25 mA（原典表記）、2回は100 mW、3回は200 mWです。
+
+伝送のオン／オフ：通常動作（赤色・青色LED点灯）でボタンをすばやく2回押すと動作モードが切り替わります。赤色LEDが点灯し青色LEDが消灯していればPitMode（低出力モード）、両方が点灯していれば通常伝送モードです。
+
+すべての設定後、両LEDが点灯し続けるまでチャンネル／出力切替ボタンを長押しすると設定が保存され、通常動作に戻ります。長押ししないと設定モードのままになり、設定は保存されません。
 
 <span id="f121-pro-p17-warning" data-translation-unit="f121-pro-p17-warning"></span>
 
@@ -455,9 +730,9 @@ F121 Proはレーシングドローンで応答性が高いため、初心者は
 
 <span id="f121-pro-p17-other" data-translation-unit="f121-pro-p17-other"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+3. 送信アンテナが破損したりはんだ付けに不備があったりすると、伝送距離に影響します。できるだけ早くアンテナを交換してください。
+4. FPV画面とゴーグルの設定は対応する説明書を参照してください。
+5. 使用中に干渉がある場合は、先にカメラのチャンネルを切り替え、その後でFPV画面またはゴーグルで新しいチャンネルを検索します。
 
 <span id="f121-pro-p17-goggles" data-translation-unit="f121-pro-p17-goggles"></span>
 
@@ -466,38 +741,119 @@ F121 Proはレーシングドローンで応答性が高いため、初心者は
 
 <span id="f121-pro-p17-f1-unit" data-translation-unit="f121-pro-p17-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p17-f1.jpeg" width={724} height={160} figureId="f121-pro-p17-f1" alt={"RadioLinkのヘッダーロゴ。"} caption={"RadioLinkのヘッダーロゴ。"} />
+
 <span id="f121-pro-p17-f2-unit" data-translation-unit="f121-pro-p17-f2-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p17-f2.jpeg" width={700} height={576} figureId="f121-pro-p17-f2" alt={"DMKRゴーグルの操作部・端子図。原図の番号は①～⑧ですが、次頁の端子説明には⑦～⑨の表記があります。"} caption={"DMKRゴーグルの操作部・端子図。原図の番号は①～⑧ですが、次頁の端子説明には⑦～⑨の表記があります。"} />
 
 <span id="f121-pro-p18-controls" data-translation-unit="f121-pro-p18-controls"></span>
 
+1. ［Power/Menu］：3秒間押すとゴーグルの電源が入る、または切れます。原典では、設定メニューに入るときも同ボタンを「3秒間、短く押す」と記載しています。
+2. ［Search］：電源が入っているときに短く押すと、自動で信号を検索します。
+3. ［CH+］：CH1からCH8を選びます。
+4. ［BAND+］：A、B、E、R、Fを選びます。
+5. ［REC］：押して録画を開始し、再度押すと録画が停止して保存されます。録画にはTFカードが必要です。
+7. ［AV］：AV出力。
+8. TFカード：最大32 GB。
+9. UBSケーブル端子（原典表記）：動作電圧範囲はDC 5～23 Vです。USBケーブルまたは2S～6S LiPoバッテリーで給電できます。
+
 ### 6.2 FPVゴーグルのバッテリー
+
+3.7 V、1200 mAhのLiPoバッテリーを内蔵しています。
 
 ### 6.3 DVRモード
 
+電源ボタンを短く押して設定メニューを開き、［DVR］を選択し、［CH+］ボタンでDVRモードを選びます。
+
+注意：DVRモードにはTFカードが必要です。F121 Proに付属するゴーグルには標準でTFカードは付属しません。DVRを使用する前に別途TFカードを挿入してください。最大容量は32 GBです。
+
 ### 6.4 ゴーグルの組立てと分解
+
+F121 Pro付属のゴーグルはDMKR製で、分解してFPVディスプレイとして使用できます。
 
 <span id="f121-pro-p18-spec" data-translation-unit="f121-pro-p18-spec"></span>
 
 ## 第7章 仕様
-
 ### 7.1 機体
+
+- 名称：Eneopterinae
+- 型番：F121 Pro
+- 離陸重量：74.5 g（2.63 oz）
+- 寸法：121×55 mm
+- 対象年齢：14歳を超える方（原典の仕様欄）
+- 材質：カーボンファイバー、プラスチック
+- コアレスモーター：8520
+- フライトコントローラー：RadioLink F121
+- プロペラ径：GEMFAN 65 mm（2.56インチ）
+- バッテリー：FULLYMAX 1S 3.7 V 660 mA（原典表記）25C LiPo
+- 充電器：USB、充電電流1 A／2 A
+- 飛行環境：屋外／屋内
+- 飛行時間：約8分
+- 動作温度：実際のバッテリー使用環境によります。
 
 <span id="f121-pro-p18-f1-unit" data-translation-unit="f121-pro-p18-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p18-f1.jpeg" width={724} height={160} figureId="f121-pro-p18-f1" alt={"RadioLinkのヘッダーロゴ。"} caption={"RadioLinkのヘッダーロゴ。"} />
+
 <span id="f121-pro-p19-alarm" data-translation-unit="f121-pro-p19-alarm"></span>
+
+低バッテリー警報：フライトコントローラーの緑色LEDが点滅します。
 
 <span id="f121-pro-p19-spec" data-translation-unit="f121-pro-p19-spec"></span>
 
 ### 7.2 送信機
 
+- 無線周波数：2.400～2.4835 GHz
+- 送信機：RadioLink T8S（8チャンネル）
+- 受信機：RadioLink R8SM小型受信機（8チャンネル）
+- 操縦距離：2,000 m（R8SM使用時、1.24マイル）
+
 ### 7.3 充電器
+
+- 入力：5 V
+- 出力：5 V
+- 電流：1 A／2 A
 
 ### 7.4 カメラと映像伝送
 
+- 動作周波数：5.8G（48チャンネル、6バンドで各8チャンネル）
+- 出力：25 mW／100 mW／200 mW
+- 電圧：DC 3～5.2 V（1S）
+- 電流（4.2 V時）：320 mA（25 mW）／400 mA（100 mW）／460 mA（200 mW）
+- 重量：4.4 g
+- 寸法：18.03×16.83×16.55 mm
+- 解像度：800 TVL
+- 視野角：150°
+- 焦点距離：1.2 mm
+
 ### 7.5 FPVゴーグル
 
+- 画面サイズ：4.3インチ
+- 外形寸法：155×152×96 mm（アンテナを除く）
+- 重量：350 g
+- ディスプレイ：高輝度IPS、視野角360°（原典表記）
+- 解像度：800×480ピクセル
+- 光束：500ルーメン
+- 受信感度：−90 dbM（原典表記）
+- 40チャンネル（5バンドで各8チャンネル）
+- DVR：自動選択
+- DVRモード：VGA／D1／HD
+- 再生対応
+- 記録媒体：TFカード、C10、最大32G
+- 音声：ステレオ
+- バッテリー：1200 mAh、1S LiPo
+- 動作時間：2時間超
+- 充電端子：micro-USB
+- 電源：入力電圧5～23 V（2S～6S LiPoバッテリー）
+- 言語：中国語、英語
+- 動作温度：−10～+65度
+- 5.8 GHz受信機内蔵
+- AV入出力端子内蔵
+- OSD表示対応
+
+RadioLink製品をお選びいただき、重ねてお礼申し上げます。
+
 <span id="f121-pro-p19-f1-unit" data-translation-unit="f121-pro-p19-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/f121-pro/web-ja-v1/f121-pro-p19-f1.jpeg" width={724} height={160} figureId="f121-pro-p19-f1" alt={"RadioLinkのヘッダーロゴ。"} caption={"RadioLinkのヘッダーロゴ。"} />

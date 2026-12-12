@@ -44,6 +44,8 @@ export function productDetailPath(product) {
 export function generatedManualLabel(entry) {
   if (entry.source.document_scope === 'QUICK_START_GUIDE_NOT_FULL_MANUAL')
     return '日本語クイックガイド';
+  if (entry.source.document_scope === 'PLANE_QUADPLANE_FULL_MANUAL')
+    return '日本語取扱説明書（固定翼・QuadPlane版）';
   if (entry.source.document_scope === 'MULTIROTOR_FULL_MANUAL')
     return '日本語取扱説明書（マルチローター版）';
   if (entry.product_id === 'twc') return '日本語ガイド（公式Web資料の範囲）';

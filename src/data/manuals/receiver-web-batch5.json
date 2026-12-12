@@ -18,7 +18,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "c6bba43d81d972c7008a086e3bfb09d82107b979eea2ab8dad3d52aeee23e2dc",
-      "mdx_sha256": "e6462d1d0f57328f1621b4658faf6cca9655a5ccccdf6715a1ac91c5a1d86410",
+      "mdx_sha256": "8bed622d97c59030624a875a075518af60af4c2d7e0ad21ea0b041fdbf22d86d",
       "translation_qa_sha256": "251d9e5917e8d0a0d12457e44d41d972613d0c1e7be185ffeef5eeb0c1bcaf7b",
       "unit_ids": [
         "r6fg-w001",
@@ -83,40 +83,9 @@
         "r6fg-w061",
         "r6fg-w062"
       ],
-      "withheld_unit_ids": [
-        "r6fg-w007",
-        "r6fg-w009",
-        "r6fg-w010",
-        "r6fg-w011",
-        "r6fg-w012",
-        "r6fg-w016",
-        "r6fg-w017",
-        "r6fg-w018",
-        "r6fg-w019",
-        "r6fg-w020",
-        "r6fg-w021",
-        "r6fg-w022",
-        "r6fg-w023",
-        "r6fg-w024",
-        "r6fg-w025",
-        "r6fg-w026",
-        "r6fg-w027",
-        "r6fg-w028",
-        "r6fg-w029",
-        "r6fg-w030",
-        "r6fg-w031",
-        "r6fg-w032",
-        "r6fg-w033",
-        "r6fg-w034",
-        "r6fg-w035",
-        "r6fg-w036",
-        "r6fg-w037",
-        "r6fg-w059"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 5,
-      "withheld_figure_ids": [
-        "r6fg-p1-f3"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "r6fg-p1-f1",
@@ -147,6 +116,21 @@
           "height": 286,
           "path": "assets/r6fg-p1-f2.jpeg",
           "sha256": "43b1b404e3cf7731b7e7b76047d3596313d38572fe82b2d1dbbb21b759b81696"
+        },
+        {
+          "figure_id": "r6fg-p1-f3",
+          "source_page": 1,
+          "source_bbox": [
+            90.0,
+            419.3999938964844,
+            505.32000732421875,
+            696.239990234375
+          ],
+          "source_xref": 21,
+          "width": 672,
+          "height": 448,
+          "path": "assets/r6fg-p1-f3.jpeg",
+          "sha256": "01fe3deee7a16f9182ba028cd148f85af02b436c1af3a8c5028a5b90c17ae7ab"
         },
         {
           "figure_id": "r6fg-p2-f1",
@@ -191,7 +175,11 @@
       "english_figure_count": 5,
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "8bed622d97c59030624a875a075518af60af4c2d7e0ad21ea0b041fdbf22d86d"
     },
     {
       "product_id": "prm-01",
@@ -208,7 +196,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "88bae6c08dbd8f84a06e62eb2419971592908f8f183d9ff8ed6c1fbbad4b1893",
-      "mdx_sha256": "649a8fc907387151fb9561a4029ef94280df89ee0c31307fa0583fb38be126bb",
+      "mdx_sha256": "f4825da6be89c66ead5e4b5ecc39048a6af6a883ae8ae2594e33c76ecf3d1e23",
       "translation_qa_sha256": "06f3805f7202dd4d9e09731bc00e489213138b2301e1fd047a62bb84f6a15935",
       "unit_ids": [
         "prm01-w001",
@@ -260,18 +248,9 @@
         "prm01-w047",
         "prm01-w048"
       ],
-      "withheld_unit_ids": [
-        "prm01-w005",
-        "prm01-w015",
-        "prm01-w034",
-        "prm01-w038",
-        "prm01-w048"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 8,
-      "withheld_figure_ids": [
-        "prm01-p1-f2",
-        "prm01-p4-f2"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "prm01-p1-f1",
@@ -287,6 +266,21 @@
           "height": 58,
           "path": "assets/prm01-p1-f1.png",
           "sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618"
+        },
+        {
+          "figure_id": "prm01-p1-f2",
+          "source_page": 1,
+          "source_bbox": [
+            54.0,
+            149.75,
+            543.0499877929688,
+            480.79998779296875
+          ],
+          "source_xref": 19,
+          "width": 1358,
+          "height": 919,
+          "path": "assets/prm01-p1-f2.jpeg",
+          "sha256": "e3382cf3b1dc88852504259bc9e33a269f4152db3ee5d7a07b4bbec90874c527"
         },
         {
           "figure_id": "prm01-p2-f1",
@@ -334,6 +328,21 @@
           "sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618"
         },
         {
+          "figure_id": "prm01-p4-f2",
+          "source_page": 4,
+          "source_bbox": [
+            54.54999923706055,
+            94.8499755859375,
+            544.5,
+            485.54998779296875
+          ],
+          "source_xref": 43,
+          "width": 1360,
+          "height": 1085,
+          "path": "assets/prm01-p4-f2.jpeg",
+          "sha256": "0930a5134fb8a1489c50f9197df72095dda30f93e58178fd93f012be8be50e48"
+        },
+        {
           "figure_id": "prm01-p4-f3",
           "source_page": 4,
           "source_bbox": [
@@ -377,7 +386,10 @@
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
       "web_qa_status": "QA_REQUIRED",
-      "withheld_notice_count": 0
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "f4825da6be89c66ead5e4b5ecc39048a6af6a883ae8ae2594e33c76ecf3d1e23"
     },
     {
       "product_id": "prm-03",
@@ -394,7 +406,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "716d14485237dfbad2c96d82ffa6179667759e8706fe027f6ba7b8c73eae7036",
-      "mdx_sha256": "a873e21756c08bab97fcb375d9b697465b54c9c99c1f163a41cb3f2a4a07841b",
+      "mdx_sha256": "b26548e64d613d7d5b7fe4f643229d0990dcf88ddad12bda85d3227ae04dac94",
       "translation_qa_sha256": "04fa9eff0a48bc7210ef7d5232af8792a1119620fbf33e2910138d2cfdb766d6",
       "unit_ids": [
         "prm03-w001",
@@ -461,32 +473,12 @@
         "prm03-w062"
       ],
       "withheld_unit_ids": [
-        "prm03-w005",
-        "prm03-w016",
-        "prm03-w017",
-        "prm03-w024",
         "prm03-w026",
-        "prm03-w036",
-        "prm03-w038",
-        "prm03-w041",
-        "prm03-w042",
-        "prm03-w046",
-        "prm03-w050",
-        "prm03-w051",
-        "prm03-w052",
-        "prm03-w056",
-        "prm03-w057",
-        "prm03-w061",
-        "prm03-w062"
+        "prm03-w051"
       ],
       "source_figures_total": 14,
       "withheld_figure_ids": [
-        "prm03-p1-f2",
-        "prm03-p3-f2",
-        "prm03-p5-f2",
-        "prm03-p6-f2",
-        "prm03-p7-f2",
-        "prm03-p8-f2"
+        "prm03-p3-f2"
       ],
       "figures": [
         {
@@ -503,6 +495,21 @@
           "height": 58,
           "path": "assets/prm03-p1-f1.png",
           "sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618"
+        },
+        {
+          "figure_id": "prm03-p1-f2",
+          "source_page": 1,
+          "source_bbox": [
+            86.6500015258789,
+            176.69998168945312,
+            504.3999938964844,
+            356.4499816894531
+          ],
+          "source_xref": 14,
+          "width": 960,
+          "height": 413,
+          "path": "assets/prm03-p1-f2.jpeg",
+          "sha256": "439fd359332adb113ff6d09d856b80159000cc0d8f237774247307666e42ee64"
         },
         {
           "figure_id": "prm03-p2-f1",
@@ -565,6 +572,21 @@
           "sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618"
         },
         {
+          "figure_id": "prm03-p5-f2",
+          "source_page": 5,
+          "source_bbox": [
+            90.0,
+            75.0999755859375,
+            505.20001220703125,
+            490.29998779296875
+          ],
+          "source_xref": 44,
+          "width": 709,
+          "height": 709,
+          "path": "assets/prm03-p5-f2.jpeg",
+          "sha256": "e43066b554f7074b515647ffc0eff7946e352424ddac227f98661a1ca695fbfa"
+        },
+        {
           "figure_id": "prm03-p6-f1",
           "source_page": 6,
           "source_bbox": [
@@ -578,6 +600,21 @@
           "height": 58,
           "path": "assets/prm03-p6-f1.png",
           "sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618"
+        },
+        {
+          "figure_id": "prm03-p6-f2",
+          "source_page": 6,
+          "source_bbox": [
+            90.0,
+            74.64999389648438,
+            505.20001220703125,
+            490.54998779296875
+          ],
+          "source_xref": 46,
+          "width": 700,
+          "height": 701,
+          "path": "assets/prm03-p6-f2.jpeg",
+          "sha256": "0f8a62fcda38c879049f3c00e4580b4c3f756198585754d557d84eedfaeccc49"
         },
         {
           "figure_id": "prm03-p7-f1",
@@ -595,6 +632,21 @@
           "sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618"
         },
         {
+          "figure_id": "prm03-p7-f2",
+          "source_page": 7,
+          "source_bbox": [
+            90.0,
+            79.45001220703125,
+            505.20001220703125,
+            610.7999877929688
+          ],
+          "source_xref": 50,
+          "width": 700,
+          "height": 896,
+          "path": "assets/prm03-p7-f2.jpeg",
+          "sha256": "3902cc82e93c430a34b1f7f37578ed9b0b1ca35bc56c56b3f3ad0d008a316646"
+        },
+        {
           "figure_id": "prm03-p8-f1",
           "source_page": 8,
           "source_bbox": [
@@ -608,6 +660,21 @@
           "height": 58,
           "path": "assets/prm03-p8-f1.png",
           "sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618"
+        },
+        {
+          "figure_id": "prm03-p8-f2",
+          "source_page": 8,
+          "source_bbox": [
+            90.0,
+            116.39996337890625,
+            504.95001220703125,
+            353.9999694824219
+          ],
+          "source_xref": 52,
+          "width": 580,
+          "height": 332,
+          "path": "assets/prm03-p8-f2.png",
+          "sha256": "8172084ab9eb765547d486d63a48025d27c523aa4c3dc04925ed0fd8fd5286f7"
         }
       ],
       "publication_readiness": "WEB_HOLD",
@@ -619,10 +686,14 @@
       "batch_id": "receiver-web-batch5",
       "translation_qa_status": "PASS",
       "figure_localization": "DEFERRED",
-      "english_figure_count": 14,
+      "english_figure_count": 13,
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_WITH_TARGETED_SOURCE_SAFETY_ISOLATION",
+      "upstream_mdx_sha256": "472441a03a92967d3895cd8190ba7aed33b047bccaf67264d8bff753a6c038e5"
     },
     {
       "product_id": "su04",
@@ -639,7 +710,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "fdcb2c2d4def0dea9f7aaa38f945f94f44bc1c80161793d5bb5caccd3bf6cc32",
-      "mdx_sha256": "a6abacea31cc7251bce3b8401c5e4cd0605be4e85f65e46b0027ebb2f2667bb2",
+      "mdx_sha256": "69ca3a99ff2d928fcd84383104d63ffca3523de36cde438088fa9c9e4ee775ed",
       "translation_qa_sha256": "3989c88ac5123204483ba36f5a1d7ad93fd63082f6aa98ddd91e3bb98a4a02d7",
       "unit_ids": [
         "su04-w001",
@@ -765,119 +836,9 @@
         "su04-w121",
         "su04-w122"
       ],
-      "withheld_unit_ids": [
-        "su04-w009",
-        "su04-w010",
-        "su04-w011",
-        "su04-w012",
-        "su04-w013",
-        "su04-w014",
-        "su04-w015",
-        "su04-w016",
-        "su04-w017",
-        "su04-w024",
-        "su04-w025",
-        "su04-w027",
-        "su04-w028",
-        "su04-w029",
-        "su04-w030",
-        "su04-w031",
-        "su04-w032",
-        "su04-w034",
-        "su04-w035",
-        "su04-w036",
-        "su04-w037",
-        "su04-w038",
-        "su04-w039",
-        "su04-w040",
-        "su04-w041",
-        "su04-w043",
-        "su04-w044",
-        "su04-w045",
-        "su04-w046",
-        "su04-w047",
-        "su04-w048",
-        "su04-w049",
-        "su04-w050",
-        "su04-w051",
-        "su04-w052",
-        "su04-w054",
-        "su04-w055",
-        "su04-w056",
-        "su04-w057",
-        "su04-w058",
-        "su04-w060",
-        "su04-w061",
-        "su04-w062",
-        "su04-w063",
-        "su04-w064",
-        "su04-w065",
-        "su04-w067",
-        "su04-w068",
-        "su04-w069",
-        "su04-w070",
-        "su04-w071",
-        "su04-w072",
-        "su04-w073",
-        "su04-w074",
-        "su04-w075",
-        "su04-w079",
-        "su04-w080",
-        "su04-w081",
-        "su04-w082",
-        "su04-w083",
-        "su04-w084",
-        "su04-w086",
-        "su04-w087",
-        "su04-w088",
-        "su04-w089",
-        "su04-w090",
-        "su04-w091",
-        "su04-w092",
-        "su04-w093",
-        "su04-w095",
-        "su04-w096",
-        "su04-w097",
-        "su04-w098",
-        "su04-w099",
-        "su04-w100",
-        "su04-w101",
-        "su04-w102",
-        "su04-w103",
-        "su04-w105",
-        "su04-w106",
-        "su04-w107",
-        "su04-w108",
-        "su04-w109",
-        "su04-w110",
-        "su04-w112",
-        "su04-w113",
-        "su04-w114",
-        "su04-w115",
-        "su04-w116",
-        "su04-w118",
-        "su04-w119",
-        "su04-w120",
-        "su04-w121"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 17,
-      "withheld_figure_ids": [
-        "su04-p10-f1",
-        "su04-p11-f1",
-        "su04-p11-f2",
-        "su04-p12-f1",
-        "su04-p12-f2",
-        "su04-p13-f1",
-        "su04-p14-f1",
-        "su04-p3-f1",
-        "su04-p4-f1",
-        "su04-p4-f2",
-        "su04-p5-f1",
-        "su04-p6-f1",
-        "su04-p7-f1",
-        "su04-p8-f1",
-        "su04-p9-f1"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "su04-p1-f1",
@@ -908,6 +869,231 @@
           "height": 455,
           "path": "assets/su04-p2-f1.jpeg",
           "sha256": "640815e72293ed564be2e6fdeb46964d34b3da43610d517f02c4b952fc619998"
+        },
+        {
+          "figure_id": "su04-p3-f1",
+          "source_page": 3,
+          "source_bbox": [
+            168.69992065429688,
+            38.14990234375,
+            429.7999267578125,
+            319.2498779296875
+          ],
+          "source_xref": 6,
+          "width": 348,
+          "height": 375,
+          "path": "assets/su04-p3-f1.jpeg",
+          "sha256": "498a87c8f158b283b437ec75074d7ce439a4cf189faef6fcabfe735c8d8ff1a4"
+        },
+        {
+          "figure_id": "su04-p4-f1",
+          "source_page": 4,
+          "source_bbox": [
+            60.0,
+            38.149932861328125,
+            538.6962280273438,
+            272.23260498046875
+          ],
+          "source_xref": 12,
+          "width": 1024,
+          "height": 501,
+          "path": "assets/su04-p4-f1.jpeg",
+          "sha256": "165f1a0ad249259040f4f074de39a982209dee7f9f1b0cda62efe00d8a57a91e"
+        },
+        {
+          "figure_id": "su04-p4-f2",
+          "source_page": 4,
+          "source_bbox": [
+            62.113075256347656,
+            390.3627014160156,
+            536.70361328125,
+            646.2979736328125
+          ],
+          "source_xref": 13,
+          "width": 1020,
+          "height": 550,
+          "path": "assets/su04-p4-f2.jpeg",
+          "sha256": "6486981c324d67206bebdfc178ad1951a70ae910da3c5284108b1134e2135422"
+        },
+        {
+          "figure_id": "su04-p5-f1",
+          "source_page": 5,
+          "source_bbox": [
+            55.5,
+            564.7568359375,
+            547.349853515625,
+            795.2009887695312
+          ],
+          "source_xref": 17,
+          "width": 1021,
+          "height": 478,
+          "path": "assets/su04-p5-f1.jpeg",
+          "sha256": "b81678b9bef79d50742e81a375413b9eaadcf9963cbd7434791fe6d640822fbf"
+        },
+        {
+          "figure_id": "su04-p6-f1",
+          "source_page": 6,
+          "source_bbox": [
+            60.0,
+            276.5809631347656,
+            538.4627685546875,
+            685.9869384765625
+          ],
+          "source_xref": 20,
+          "width": 827,
+          "height": 708,
+          "path": "assets/su04-p6-f1.jpeg",
+          "sha256": "a790e27ddbfc050afcb6277d2bcaff992a38e5f7bf7a37b9ed52e65b64039ab2"
+        },
+        {
+          "figure_id": "su04-p7-f1",
+          "source_page": 7,
+          "source_bbox": [
+            73.5,
+            38.14984130859375,
+            525.17919921875,
+            375.89141845703125
+          ],
+          "source_xref": 23,
+          "width": 947,
+          "height": 708,
+          "path": "assets/su04-p7-f1.jpeg",
+          "sha256": "9230dbcb9e664f2dfeb4f709108611293df3c059177d613d9368fb18d1f47fe3"
+        },
+        {
+          "figure_id": "su04-p8-f1",
+          "source_page": 8,
+          "source_bbox": [
+            56.999996185302734,
+            38.14990234375,
+            540.949951171875,
+            351.19989013671875
+          ],
+          "source_xref": 26,
+          "width": 645,
+          "height": 417,
+          "path": "assets/su04-p8-f1.jpeg",
+          "sha256": "853e872de2218ac47f4a604bdff51a903951f232edf4b1ded70a2026a1810e96"
+        },
+        {
+          "figure_id": "su04-p9-f1",
+          "source_page": 9,
+          "source_bbox": [
+            59.149925231933594,
+            418.095947265625,
+            539.349853515625,
+            701.6959228515625
+          ],
+          "source_xref": 29,
+          "width": 640,
+          "height": 378,
+          "path": "assets/su04-p9-f1.jpeg",
+          "sha256": "c123717d28f23720e01a57646d99c79b0ed82b07ec1001d732c8c4c030c097af"
+        },
+        {
+          "figure_id": "su04-p10-f1",
+          "source_page": 10,
+          "source_bbox": [
+            98.25,
+            38.14990234375,
+            499.5499572753906,
+            353.6999206542969
+          ],
+          "source_xref": 32,
+          "width": 535,
+          "height": 421,
+          "path": "assets/su04-p10-f1.png",
+          "sha256": "76b00b34def2f4035262ee129b625b031a824443a3e74e0590b4ebdec90ab577"
+        },
+        {
+          "figure_id": "su04-p11-f1",
+          "source_page": 11,
+          "source_bbox": [
+            118.93700408935547,
+            38.149993896484375,
+            479.7123718261719,
+            322.71697998046875
+          ],
+          "source_xref": 36,
+          "width": 743,
+          "height": 586,
+          "path": "assets/su04-p11-f1.png",
+          "sha256": "cd07b7aee8ab1e65577b317e4101d7ee2bb2039a65d6a69443b4382e4804601d"
+        },
+        {
+          "figure_id": "su04-p11-f2",
+          "source_page": 11,
+          "source_bbox": [
+            198.75001525878906,
+            617.636474609375,
+            399.1000061035156,
+            776.0364990234375
+          ],
+          "source_xref": 37,
+          "width": 267,
+          "height": 211,
+          "path": "assets/su04-p11-f2.jpeg",
+          "sha256": "f6030e31a5c74813e2c741d9f212bbf04adf303a7ead720747b4840ee53d743a"
+        },
+        {
+          "figure_id": "su04-p12-f1",
+          "source_page": 12,
+          "source_bbox": [
+            174.0,
+            156.5076904296875,
+            424.45001220703125,
+            421.3576965332031
+          ],
+          "source_xref": 40,
+          "width": 334,
+          "height": 353,
+          "path": "assets/su04-p12-f1.jpeg",
+          "sha256": "3689ef7421f073bdb3fd8994b9fc3c9d9d56a531bf26a6e525b68a5f4f72dd65"
+        },
+        {
+          "figure_id": "su04-p12-f2",
+          "source_page": 12,
+          "source_bbox": [
+            165.75001525878906,
+            511.412841796875,
+            432.45001220703125,
+            791.2628173828125
+          ],
+          "source_xref": 41,
+          "width": 356,
+          "height": 373,
+          "path": "assets/su04-p12-f2.jpeg",
+          "sha256": "d71af3b92ab9950fb6e9a20052fb5dae81d827fc9dbfe9bb866a573820d26472"
+        },
+        {
+          "figure_id": "su04-p13-f1",
+          "source_page": 13,
+          "source_bbox": [
+            67.2748794555664,
+            130.77783203125,
+            531.2249145507812,
+            665.477783203125
+          ],
+          "source_xref": 44,
+          "width": 619,
+          "height": 713,
+          "path": "assets/su04-p13-f1.jpeg",
+          "sha256": "68232ae12a61e8c48cf8fa8690231a825505918eaba25799eefdb08679ae91dd"
+        },
+        {
+          "figure_id": "su04-p14-f1",
+          "source_page": 14,
+          "source_bbox": [
+            58.21803283691406,
+            38.14990234375,
+            540.656494140625,
+            366.47430419921875
+          ],
+          "source_xref": 47,
+          "width": 1024,
+          "height": 697,
+          "path": "assets/su04-p14-f1.jpeg",
+          "sha256": "6a24334aff4586e1fd29672aedca3bd64e011b645223d087302e5bc0c4ba80c6"
         }
       ],
       "publication_readiness": "WEB_HOLD",
@@ -922,7 +1108,11 @@
       "english_figure_count": 17,
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "69ca3a99ff2d928fcd84383104d63ffca3523de36cde438088fa9c9e4ee775ed"
     },
     {
       "product_id": "sui04",
@@ -939,7 +1129,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "71e59cbc413cfff97c26871b6c686b85ab439c81291e9e3b0bbbcf65876135e9",
-      "mdx_sha256": "2af90a4e80d83ee7b634b641d9c713fa539ee779a520ff264dc9a27351048523",
+      "mdx_sha256": "bb5404a1b763b8683c045c267837f3b9a45b3d2380a4f276ec42d0fe7cc60c2b",
       "translation_qa_sha256": "f3b955d57333057e92bcd3bf3731dc2188aa15827f74d0b2c491df246e3f93fb",
       "unit_ids": [
         "sui04-p01-u01",
@@ -1361,372 +1551,9 @@
         "sui04-p35-u05",
         "sui04-p35-u03"
       ],
-      "withheld_unit_ids": [
-        "sui04-p01-f02",
-        "sui04-p04-f01",
-        "sui04-p04-u03",
-        "sui04-p04-u04",
-        "sui04-p04-u05",
-        "sui04-p04-u06",
-        "sui04-p04-u07",
-        "sui04-p04-u08",
-        "sui04-p04-u09",
-        "sui04-p04-f02",
-        "sui04-p04-f03",
-        "sui04-p04-u10",
-        "sui04-p05-f01",
-        "sui04-p05-u03",
-        "sui04-p05-u04",
-        "sui04-p05-f02",
-        "sui04-p05-u05",
-        "sui04-p05-u06",
-        "sui04-p05-f03",
-        "sui04-p06-f01",
-        "sui04-p06-u03",
-        "sui04-p06-u04",
-        "sui04-p06-u05",
-        "sui04-p06-u06",
-        "sui04-p06-u07",
-        "sui04-p06-u08",
-        "sui04-p06-u09",
-        "sui04-p06-u10",
-        "sui04-p06-f02",
-        "sui04-p06-u11",
-        "sui04-p07-f01",
-        "sui04-p07-u04",
-        "sui04-p07-u05",
-        "sui04-p07-u06",
-        "sui04-p07-u07",
-        "sui04-p07-u08",
-        "sui04-p07-u09",
-        "sui04-p07-u10",
-        "sui04-p07-u11",
-        "sui04-p07-u12",
-        "sui04-p07-u13",
-        "sui04-p07-u14",
-        "sui04-p07-f02",
-        "sui04-p07-u15",
-        "sui04-p07-u16",
-        "sui04-p07-u17",
-        "sui04-p07-u18",
-        "sui04-p08-f01",
-        "sui04-p08-u04",
-        "sui04-p08-u05",
-        "sui04-p08-u06",
-        "sui04-p08-u07",
-        "sui04-p08-u08",
-        "sui04-p08-u09",
-        "sui04-p08-f02",
-        "sui04-p08-u10",
-        "sui04-p08-u11",
-        "sui04-p08-u12",
-        "sui04-p08-f03",
-        "sui04-p08-u13",
-        "sui04-p08-u14",
-        "sui04-p09-f01",
-        "sui04-p09-u03",
-        "sui04-p09-u04",
-        "sui04-p09-f02",
-        "sui04-p09-u05",
-        "sui04-p09-u06",
-        "sui04-p09-u07",
-        "sui04-p09-u08",
-        "sui04-p09-u09",
-        "sui04-p10-f01",
-        "sui04-p10-f02",
-        "sui04-p10-f03",
-        "sui04-p10-u03",
-        "sui04-p10-u04",
-        "sui04-p10-u05",
-        "sui04-p10-f04",
-        "sui04-p10-u06",
-        "sui04-p10-u07",
-        "sui04-p10-u08",
-        "sui04-p10-u09",
-        "sui04-p10-u10",
-        "sui04-p10-u11",
-        "sui04-p10-u12",
-        "sui04-p10-u13",
-        "sui04-p11-f01",
-        "sui04-p11-u04",
-        "sui04-p11-u05",
-        "sui04-p11-u06",
-        "sui04-p11-u07",
-        "sui04-p11-u08",
-        "sui04-p11-u09",
-        "sui04-p11-u10",
-        "sui04-p11-u11",
-        "sui04-p11-u12",
-        "sui04-p11-u13",
-        "sui04-p11-u14",
-        "sui04-p11-u15",
-        "sui04-p11-u16",
-        "sui04-p11-f02",
-        "sui04-p12-f01",
-        "sui04-p12-u03",
-        "sui04-p12-f02",
-        "sui04-p12-u04",
-        "sui04-p12-u05",
-        "sui04-p12-u06",
-        "sui04-p12-u07",
-        "sui04-p12-u08",
-        "sui04-p12-u09",
-        "sui04-p12-f03",
-        "sui04-p13-f01",
-        "sui04-p13-u03",
-        "sui04-p13-f02",
-        "sui04-p13-u04",
-        "sui04-p13-f03",
-        "sui04-p13-u05",
-        "sui04-p13-f04",
-        "sui04-p14-f01",
-        "sui04-p14-u03",
-        "sui04-p14-u04",
-        "sui04-p14-u05",
-        "sui04-p14-u06",
-        "sui04-p14-u07",
-        "sui04-p14-u08",
-        "sui04-p14-u09",
-        "sui04-p14-u10",
-        "sui04-p14-f02",
-        "sui04-p14-u11",
-        "sui04-p14-f03",
-        "sui04-p14-u12",
-        "sui04-p14-u13",
-        "sui04-p15-f01",
-        "sui04-p15-f02",
-        "sui04-p15-u04",
-        "sui04-p15-f03",
-        "sui04-p15-u05",
-        "sui04-p15-u06",
-        "sui04-p15-u07",
-        "sui04-p15-u08",
-        "sui04-p15-u09",
-        "sui04-p15-u10",
-        "sui04-p15-u11",
-        "sui04-p16-f01",
-        "sui04-p16-f02",
-        "sui04-p16-u03",
-        "sui04-p16-u04",
-        "sui04-p16-u05",
-        "sui04-p16-u06",
-        "sui04-p16-u07",
-        "sui04-p16-u08",
-        "sui04-p16-u09",
-        "sui04-p16-u10",
-        "sui04-p16-u11",
-        "sui04-p16-f03",
-        "sui04-p17-f01",
-        "sui04-p17-u03",
-        "sui04-p17-u04",
-        "sui04-p17-u05",
-        "sui04-p17-u06",
-        "sui04-p17-u07",
-        "sui04-p17-u08",
-        "sui04-p17-u09",
-        "sui04-p17-u10",
-        "sui04-p17-u11",
-        "sui04-p17-u12",
-        "sui04-p17-f02",
-        "sui04-p17-f03",
-        "sui04-p17-u13",
-        "sui04-p17-u14",
-        "sui04-p17-u15",
-        "sui04-p17-u16",
-        "sui04-p17-u17",
-        "sui04-p18-u04",
-        "sui04-p20-f01",
-        "sui04-p20-u04",
-        "sui04-p20-u05",
-        "sui04-p20-u06",
-        "sui04-p20-u07",
-        "sui04-p20-f02",
-        "sui04-p20-u08",
-        "sui04-p20-u09",
-        "sui04-p21-f01",
-        "sui04-p21-f02",
-        "sui04-p21-u05",
-        "sui04-p21-u06",
-        "sui04-p21-u07",
-        "sui04-p21-u08",
-        "sui04-p22-f01",
-        "sui04-p22-u04",
-        "sui04-p22-u05",
-        "sui04-p22-u06",
-        "sui04-p22-u07",
-        "sui04-p22-u08",
-        "sui04-p22-u09",
-        "sui04-p22-f02",
-        "sui04-p22-u10",
-        "sui04-p22-u11",
-        "sui04-p22-u12",
-        "sui04-p23-f01",
-        "sui04-p23-u05",
-        "sui04-p23-u06",
-        "sui04-p23-u07",
-        "sui04-p23-f02",
-        "sui04-p23-f03",
-        "sui04-p24-f01",
-        "sui04-p24-u04",
-        "sui04-p24-u05",
-        "sui04-p24-f02",
-        "sui04-p24-f03",
-        "sui04-p25-f01",
-        "sui04-p25-u04",
-        "sui04-p25-u05",
-        "sui04-p25-u06",
-        "sui04-p25-u07",
-        "sui04-p25-u08",
-        "sui04-p25-f02",
-        "sui04-p26-f01",
-        "sui04-p26-f02",
-        "sui04-p26-u04",
-        "sui04-p26-f03",
-        "sui04-p26-u05",
-        "sui04-p26-f04",
-        "sui04-p27-f01",
-        "sui04-p27-u04",
-        "sui04-p27-f02",
-        "sui04-p27-u05",
-        "sui04-p27-f03",
-        "sui04-p27-u06",
-        "sui04-p27-u07",
-        "sui04-p27-u08",
-        "sui04-p27-u09",
-        "sui04-p27-u10",
-        "sui04-p28-f01",
-        "sui04-p28-u04",
-        "sui04-p28-f02",
-        "sui04-p28-u05",
-        "sui04-p28-u06",
-        "sui04-p28-f03",
-        "sui04-p28-u07",
-        "sui04-p28-u08",
-        "sui04-p28-u09",
-        "sui04-p28-u10",
-        "sui04-p28-u11",
-        "sui04-p29-f01",
-        "sui04-p29-u05",
-        "sui04-p29-f02",
-        "sui04-p29-u06",
-        "sui04-p29-u07",
-        "sui04-p30-f01",
-        "sui04-p30-f02",
-        "sui04-p30-u04",
-        "sui04-p31-f01",
-        "sui04-p31-f02",
-        "sui04-p31-u04",
-        "sui04-p31-u05",
-        "sui04-p31-u06",
-        "sui04-p31-u07",
-        "sui04-p31-u08",
-        "sui04-p32-f01",
-        "sui04-p32-f02",
-        "sui04-p32-f03",
-        "sui04-p32-u05",
-        "sui04-p32-f04",
-        "sui04-p33-f01",
-        "sui04-p33-u04",
-        "sui04-p33-u05",
-        "sui04-p33-u06",
-        "sui04-p33-u07",
-        "sui04-p33-f02",
-        "sui04-p33-u08",
-        "sui04-p34-f01",
-        "sui04-p34-f02",
-        "sui04-p34-u04",
-        "sui04-p34-u05",
-        "sui04-p35-f01",
-        "sui04-p35-f02",
-        "sui04-p35-u04",
-        "sui04-p35-f03",
-        "sui04-p35-u05"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 88,
-      "withheld_figure_ids": [
-        "sui04-p1-f2",
-        "sui04-p10-f1",
-        "sui04-p10-f2",
-        "sui04-p10-f3",
-        "sui04-p10-f4",
-        "sui04-p11-f1",
-        "sui04-p11-f2",
-        "sui04-p12-f1",
-        "sui04-p12-f2",
-        "sui04-p12-f3",
-        "sui04-p13-f1",
-        "sui04-p13-f2",
-        "sui04-p13-f3",
-        "sui04-p13-f4",
-        "sui04-p14-f1",
-        "sui04-p14-f2",
-        "sui04-p14-f3",
-        "sui04-p15-f1",
-        "sui04-p15-f2",
-        "sui04-p15-f3",
-        "sui04-p16-f1",
-        "sui04-p16-f2",
-        "sui04-p16-f3",
-        "sui04-p17-f1",
-        "sui04-p17-f2",
-        "sui04-p17-f3",
-        "sui04-p20-f1",
-        "sui04-p20-f2",
-        "sui04-p21-f1",
-        "sui04-p21-f2",
-        "sui04-p22-f1",
-        "sui04-p22-f2",
-        "sui04-p23-f1",
-        "sui04-p23-f2",
-        "sui04-p23-f3",
-        "sui04-p24-f1",
-        "sui04-p24-f2",
-        "sui04-p24-f3",
-        "sui04-p25-f1",
-        "sui04-p25-f2",
-        "sui04-p26-f1",
-        "sui04-p26-f2",
-        "sui04-p26-f3",
-        "sui04-p26-f4",
-        "sui04-p27-f1",
-        "sui04-p27-f2",
-        "sui04-p27-f3",
-        "sui04-p28-f1",
-        "sui04-p28-f2",
-        "sui04-p28-f3",
-        "sui04-p29-f1",
-        "sui04-p29-f2",
-        "sui04-p30-f1",
-        "sui04-p30-f2",
-        "sui04-p31-f1",
-        "sui04-p31-f2",
-        "sui04-p32-f1",
-        "sui04-p32-f2",
-        "sui04-p32-f3",
-        "sui04-p32-f4",
-        "sui04-p33-f1",
-        "sui04-p33-f2",
-        "sui04-p34-f1",
-        "sui04-p34-f2",
-        "sui04-p35-f1",
-        "sui04-p35-f2",
-        "sui04-p35-f3",
-        "sui04-p4-f1",
-        "sui04-p4-f2",
-        "sui04-p4-f3",
-        "sui04-p5-f1",
-        "sui04-p5-f2",
-        "sui04-p5-f3",
-        "sui04-p6-f1",
-        "sui04-p6-f2",
-        "sui04-p7-f1",
-        "sui04-p7-f2",
-        "sui04-p8-f1",
-        "sui04-p8-f2",
-        "sui04-p8-f3",
-        "sui04-p9-f1",
-        "sui04-p9-f2"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "sui04-p1-f1",
@@ -1742,6 +1569,21 @@
           "height": 58,
           "path": "assets/sui04-p1-f1.jpeg",
           "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p1-f2",
+          "source_page": 1,
+          "source_bbox": [
+            206.27999877929688,
+            355.1999816894531,
+            399.1199951171875,
+            548.0399780273438
+          ],
+          "source_xref": 30,
+          "width": 239,
+          "height": 239,
+          "path": "assets/sui04-p1-f2.jpeg",
+          "sha256": "e71a6191258c4286653b58f19ed5f2cb47f676f1555c7613136f3d4e4ec0559a"
         },
         {
           "figure_id": "sui04-p2-f1",
@@ -1789,6 +1631,606 @@
           "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
         },
         {
+          "figure_id": "sui04-p4-f1",
+          "source_page": 4,
+          "source_bbox": [
+            41.7599983215332,
+            29.880001068115234,
+            163.67999267578125,
+            54.36000061035156
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p4-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p4-f2",
+          "source_page": 4,
+          "source_bbox": [
+            63.47999954223633,
+            428.52001953125,
+            343.55999755859375,
+            630.9600219726562
+          ],
+          "source_xref": 66,
+          "width": 463,
+          "height": 379,
+          "path": "assets/sui04-p4-f2.jpeg",
+          "sha256": "6fd9676875dee3a3c121314b3cafe90e1607d826cbd1532083eb4319e3ff7ff9"
+        },
+        {
+          "figure_id": "sui04-p4-f3",
+          "source_page": 4,
+          "source_bbox": [
+            172.67999267578125,
+            613.9199829101562,
+            401.6400146484375,
+            841.7999877929688
+          ],
+          "source_xref": 67,
+          "width": 403,
+          "height": 426,
+          "path": "assets/sui04-p4-f3.jpeg",
+          "sha256": "00de044d18f044ed95b803d0e7bfdcb0bbff84be9cc042eaa167f8d1433c01cc"
+        },
+        {
+          "figure_id": "sui04-p5-f1",
+          "source_page": 5,
+          "source_bbox": [
+            41.7599983215332,
+            29.880001068115234,
+            163.67999267578125,
+            54.36000061035156
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p5-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p5-f2",
+          "source_page": 5,
+          "source_bbox": [
+            152.0399932861328,
+            361.91998291015625,
+            386.8800048828125,
+            574.5599975585938
+          ],
+          "source_xref": 80,
+          "width": 516,
+          "height": 486,
+          "path": "assets/sui04-p5-f2.jpeg",
+          "sha256": "7e0c855e81ec6527f63e91439d1e5c36cc124f456960f04727222fa678b1146d"
+        },
+        {
+          "figure_id": "sui04-p5-f3",
+          "source_page": 5,
+          "source_bbox": [
+            196.1999969482422,
+            622.9199829101562,
+            429.0,
+            841.5599975585938
+          ],
+          "source_xref": 81,
+          "width": 407,
+          "height": 450,
+          "path": "assets/sui04-p5-f3.jpeg",
+          "sha256": "26084dfaed8bae61754adbb6d6727f668b5357e2e4fc0db3b5d1b6368986cadb"
+        },
+        {
+          "figure_id": "sui04-p6-f1",
+          "source_page": 6,
+          "source_bbox": [
+            41.7599983215332,
+            29.880001068115234,
+            163.67999267578125,
+            54.36000061035156
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p6-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p6-f2",
+          "source_page": 6,
+          "source_bbox": [
+            41.040000915527344,
+            532.0800170898438,
+            516.8399658203125,
+            829.4400024414062
+          ],
+          "source_xref": 86,
+          "width": 1024,
+          "height": 501,
+          "path": "assets/sui04-p6-f2.jpeg",
+          "sha256": "0693b9d6e771f21ea6daa8896ca38a69604c3a582fa03353cb3a17d90e3cc12c"
+        },
+        {
+          "figure_id": "sui04-p7-f1",
+          "source_page": 7,
+          "source_bbox": [
+            41.7599983215332,
+            29.880001068115234,
+            163.67999267578125,
+            54.36000061035156
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p7-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p7-f2",
+          "source_page": 7,
+          "source_bbox": [
+            42.47999954223633,
+            397.8000183105469,
+            529.2000122070312,
+            670.0800170898438
+          ],
+          "source_xref": 97,
+          "width": 1013,
+          "height": 567,
+          "path": "assets/sui04-p7-f2.jpeg",
+          "sha256": "90b0395f83137c20fe6c1c390313e9923969a9ff6d96db6614244c96feb6b449"
+        },
+        {
+          "figure_id": "sui04-p8-f1",
+          "source_page": 8,
+          "source_bbox": [
+            41.7599983215332,
+            29.880001068115234,
+            163.67999267578125,
+            54.36000061035156
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p8-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p8-f2",
+          "source_page": 8,
+          "source_bbox": [
+            42.47999954223633,
+            270.2400207519531,
+            494.0400085449219,
+            560.52001953125
+          ],
+          "source_xref": 102,
+          "width": 1021,
+          "height": 478,
+          "path": "assets/sui04-p8-f2.jpeg",
+          "sha256": "7f23575b6ad8abe0ae0d4a42e37f9ae8febd0abe3c508b6829060758847dbdde"
+        },
+        {
+          "figure_id": "sui04-p8-f3",
+          "source_page": 8,
+          "source_bbox": [
+            201.47999572753906,
+            625.9199829101562,
+            390.3599853515625,
+            841.9199829101562
+          ],
+          "source_xref": 103,
+          "width": 432,
+          "height": 494,
+          "path": "assets/sui04-p8-f3.jpeg",
+          "sha256": "9f8576201bd28fe2f3766ca2bfe0c014d77eaf5bc209b52deeddfe7728e92314"
+        },
+        {
+          "figure_id": "sui04-p9-f1",
+          "source_page": 9,
+          "source_bbox": [
+            41.7599983215332,
+            29.880001068115234,
+            163.67999267578125,
+            54.36000061035156
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p9-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p9-f2",
+          "source_page": 9,
+          "source_bbox": [
+            138.47999572753906,
+            374.3999938964844,
+            416.03997802734375,
+            555.1199951171875
+          ],
+          "source_xref": 113,
+          "width": 390,
+          "height": 254,
+          "path": "assets/sui04-p9-f2.jpeg",
+          "sha256": "fbb22840dadfbb3f7457e67322b9cbd44112b239e25a1262624a8e9887b36009"
+        },
+        {
+          "figure_id": "sui04-p10-f1",
+          "source_page": 10,
+          "source_bbox": [
+            41.7599983215332,
+            29.880001068115234,
+            163.67999267578125,
+            54.36000061035156
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p10-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p10-f2",
+          "source_page": 10,
+          "source_bbox": [
+            230.0399932861328,
+            69.96000671386719,
+            404.03997802734375,
+            209.52000427246094
+          ],
+          "source_xref": 122,
+          "width": 535,
+          "height": 421,
+          "path": "assets/sui04-p10-f2.jpeg",
+          "sha256": "5034f5d25c6775cdde88de84933f2e05dab2bf88bf1e781431d21bcbc7b4e45b"
+        },
+        {
+          "figure_id": "sui04-p10-f3",
+          "source_page": 10,
+          "source_bbox": [
+            42.47999954223633,
+            75.96000671386719,
+            229.9199981689453,
+            209.52000427246094
+          ],
+          "source_xref": 121,
+          "width": 535,
+          "height": 421,
+          "path": "assets/sui04-p10-f3.jpeg",
+          "sha256": "150ce931708883a251604ca3e0d58969f6fe0dc6d3b66efde1f51ed0787003d7"
+        },
+        {
+          "figure_id": "sui04-p10-f4",
+          "source_page": 10,
+          "source_bbox": [
+            79.19999694824219,
+            299.6400146484375,
+            421.20001220703125,
+            550.3200073242188
+          ],
+          "source_xref": 123,
+          "width": 554,
+          "height": 406,
+          "path": "assets/sui04-p10-f4.jpeg",
+          "sha256": "ff0a2cad5733027fcdefe6b1544596471f0fad79045a4b2cc99b86d979723f9a"
+        },
+        {
+          "figure_id": "sui04-p11-f1",
+          "source_page": 11,
+          "source_bbox": [
+            41.7599983215332,
+            29.880001068115234,
+            163.67999267578125,
+            54.36000061035156
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p11-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p11-f2",
+          "source_page": 11,
+          "source_bbox": [
+            155.63999938964844,
+            578.6400146484375,
+            426.47998046875,
+            784.6799926757812
+          ],
+          "source_xref": 130,
+          "width": 363,
+          "height": 276,
+          "path": "assets/sui04-p11-f2.jpeg",
+          "sha256": "9a41090e8b8d51901fb6efbf9c9482ba2b9923e41e5079e4a59cbaac4cee78b2"
+        },
+        {
+          "figure_id": "sui04-p12-f1",
+          "source_page": 12,
+          "source_bbox": [
+            41.7599983215332,
+            29.880001068115234,
+            163.67999267578125,
+            54.36000061035156
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p12-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p12-f2",
+          "source_page": 12,
+          "source_bbox": [
+            154.44000244140625,
+            199.32000732421875,
+            441.7200012207031,
+            401.8800048828125
+          ],
+          "source_xref": 137,
+          "width": 595,
+          "height": 441,
+          "path": "assets/sui04-p12-f2.jpeg",
+          "sha256": "67ea08d5f8588d0caadcc563533a0abb5c6910140c1a50de66f736e09a653f2c"
+        },
+        {
+          "figure_id": "sui04-p12-f3",
+          "source_page": 12,
+          "source_bbox": [
+            109.91999816894531,
+            646.9200439453125,
+            470.03997802734375,
+            841.2000732421875
+          ],
+          "source_xref": 138,
+          "width": 1346,
+          "height": 726,
+          "path": "assets/sui04-p12-f3.jpeg",
+          "sha256": "90898181c188c5c804140dff276c97cdd8cb7c6aeb701654e91af2f618aa6de6"
+        },
+        {
+          "figure_id": "sui04-p13-f1",
+          "source_page": 13,
+          "source_bbox": [
+            41.7599983215332,
+            29.880001068115234,
+            163.67999267578125,
+            54.36000061035156
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p13-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p13-f2",
+          "source_page": 13,
+          "source_bbox": [
+            93.4800033569336,
+            170.16000366210938,
+            431.760009765625,
+            359.1600036621094
+          ],
+          "source_xref": 146,
+          "width": 791,
+          "height": 442,
+          "path": "assets/sui04-p13-f2.jpeg",
+          "sha256": "aaf0926a0f6d6086602f2beb514b853d7056c41a3edc073da0913dcf6a8d969b"
+        },
+        {
+          "figure_id": "sui04-p13-f3",
+          "source_page": 13,
+          "source_bbox": [
+            168.1199951171875,
+            418.55999755859375,
+            376.32000732421875,
+            591.1199951171875
+          ],
+          "source_xref": 147,
+          "width": 585,
+          "height": 626,
+          "path": "assets/sui04-p13-f3.jpeg",
+          "sha256": "6b4ac121c1234967e393a957238732270f8ce3c6129736678f8e99878a59ea5e"
+        },
+        {
+          "figure_id": "sui04-p13-f4",
+          "source_page": 13,
+          "source_bbox": [
+            126.4800033569336,
+            613.7999877929688,
+            461.4000244140625,
+            812.1599731445312
+          ],
+          "source_xref": 145,
+          "width": 1430,
+          "height": 847,
+          "path": "assets/sui04-p13-f4.jpeg",
+          "sha256": "01af7b767a4d31e228fab74f2e25dd788f59fa6fba070e86eef3172ee9843077"
+        },
+        {
+          "figure_id": "sui04-p14-f1",
+          "source_page": 14,
+          "source_bbox": [
+            41.7599983215332,
+            29.880001068115234,
+            163.67999267578125,
+            54.36000061035156
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p14-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p14-f2",
+          "source_page": 14,
+          "source_bbox": [
+            191.16000366210938,
+            293.1600036621094,
+            424.67999267578125,
+            461.8800048828125
+          ],
+          "source_xref": 66,
+          "width": 463,
+          "height": 379,
+          "path": "assets/sui04-p14-f2.jpeg",
+          "sha256": "6fd9676875dee3a3c121314b3cafe90e1607d826cbd1532083eb4319e3ff7ff9"
+        },
+        {
+          "figure_id": "sui04-p14-f3",
+          "source_page": 14,
+          "source_bbox": [
+            204.36000061035156,
+            531.9600219726562,
+            380.6400146484375,
+            707.4000244140625
+          ],
+          "source_xref": 67,
+          "width": 403,
+          "height": 426,
+          "path": "assets/sui04-p14-f3.jpeg",
+          "sha256": "00de044d18f044ed95b803d0e7bfdcb0bbff84be9cc042eaa167f8d1433c01cc"
+        },
+        {
+          "figure_id": "sui04-p15-f1",
+          "source_page": 15,
+          "source_bbox": [
+            41.7599983215332,
+            29.880001068115234,
+            163.67999267578125,
+            54.36000061035156
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p15-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p15-f2",
+          "source_page": 15,
+          "source_bbox": [
+            167.75999450683594,
+            98.39999389648438,
+            360.7200012207031,
+            273.239990234375
+          ],
+          "source_xref": 80,
+          "width": 516,
+          "height": 486,
+          "path": "assets/sui04-p15-f2.jpeg",
+          "sha256": "7e0c855e81ec6527f63e91439d1e5c36cc124f456960f04727222fa678b1146d"
+        },
+        {
+          "figure_id": "sui04-p15-f3",
+          "source_page": 15,
+          "source_bbox": [
+            213.60000610351562,
+            404.15997314453125,
+            381.0,
+            561.3599853515625
+          ],
+          "source_xref": 81,
+          "width": 407,
+          "height": 450,
+          "path": "assets/sui04-p15-f3.jpeg",
+          "sha256": "26084dfaed8bae61754adbb6d6727f668b5357e2e4fc0db3b5d1b6368986cadb"
+        },
+        {
+          "figure_id": "sui04-p16-f1",
+          "source_page": 16,
+          "source_bbox": [
+            41.7599983215332,
+            29.880001068115234,
+            163.67999267578125,
+            54.36000061035156
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p16-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p16-f2",
+          "source_page": 16,
+          "source_bbox": [
+            148.44000244140625,
+            89.51998901367188,
+            437.8800048828125,
+            337.0799865722656
+          ],
+          "source_xref": 163,
+          "width": 619,
+          "height": 713,
+          "path": "assets/sui04-p16-f2.jpeg",
+          "sha256": "7cb01000b0b95abd51ff372cb6a281efddac71a826df0a2f998f92b234a1594b"
+        },
+        {
+          "figure_id": "sui04-p16-f3",
+          "source_page": 16,
+          "source_bbox": [
+            134.52000427246094,
+            616.2000122070312,
+            465.0,
+            841.2000122070312
+          ],
+          "source_xref": 164,
+          "width": 1024,
+          "height": 697,
+          "path": "assets/sui04-p16-f3.jpeg",
+          "sha256": "e668c631b635a166a809bc3797dcd05704675bc91740d1c123f5b7a52b754cc5"
+        },
+        {
+          "figure_id": "sui04-p17-f1",
+          "source_page": 17,
+          "source_bbox": [
+            41.7599983215332,
+            29.880001068115234,
+            163.67999267578125,
+            54.36000061035156
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p17-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p17-f2",
+          "source_page": 17,
+          "source_bbox": [
+            93.4800033569336,
+            405.0,
+            504.4800109863281,
+            635.760009765625
+          ],
+          "source_xref": 169,
+          "width": 1012,
+          "height": 568,
+          "path": "assets/sui04-p17-f2.jpeg",
+          "sha256": "a644aa31b632d633b8432e99f10abeccd2815876aea819475d3a27d8bfe1b87f"
+        },
+        {
+          "figure_id": "sui04-p17-f3",
+          "source_page": 17,
+          "source_bbox": [
+            303.4800109863281,
+            580.9199829101562,
+            528.47998046875,
+            840.47998046875
+          ],
+          "source_xref": 170,
+          "width": 462,
+          "height": 533,
+          "path": "assets/sui04-p17-f3.jpeg",
+          "sha256": "3ca4090184e5f696913d9427051f90dc3444a375967414343c2f713224c8a56a"
+        },
+        {
           "figure_id": "sui04-p18-f1",
           "source_page": 18,
           "source_bbox": [
@@ -1817,6 +2259,621 @@
           "height": 58,
           "path": "assets/sui04-p19-f1.jpeg",
           "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p20-f1",
+          "source_page": 20,
+          "source_bbox": [
+            53.279998779296875,
+            44.03999710083008,
+            175.1999969482422,
+            68.5199966430664
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p20-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p20-f2",
+          "source_page": 20,
+          "source_bbox": [
+            140.0399932861328,
+            314.280029296875,
+            453.1199951171875,
+            626.6400146484375
+          ],
+          "source_xref": 257,
+          "width": 2610,
+          "height": 2603,
+          "path": "assets/sui04-p20-f2.jpeg",
+          "sha256": "57be923ac49b360854c27e4dd274edb483b6a33fb1fccb0de5cbca01d9d54732"
+        },
+        {
+          "figure_id": "sui04-p21-f1",
+          "source_page": 21,
+          "source_bbox": [
+            53.279998779296875,
+            44.03999710083008,
+            175.1999969482422,
+            68.5199966430664
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p21-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p21-f2",
+          "source_page": 21,
+          "source_bbox": [
+            152.63999938964844,
+            254.1600341796875,
+            467.03997802734375,
+            567.8400268554688
+          ],
+          "source_xref": 270,
+          "width": 2621,
+          "height": 2614,
+          "path": "assets/sui04-p21-f2.jpeg",
+          "sha256": "fd2fb027d894d0f8f992175978d7409cea307c276cfea5a8f8964b94babdb786"
+        },
+        {
+          "figure_id": "sui04-p22-f1",
+          "source_page": 22,
+          "source_bbox": [
+            53.279998779296875,
+            44.03999710083008,
+            175.1999969482422,
+            68.5199966430664
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p22-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p22-f2",
+          "source_page": 22,
+          "source_bbox": [
+            54.0,
+            423.239990234375,
+            462.9599914550781,
+            654.239990234375
+          ],
+          "source_xref": 277,
+          "width": 1078,
+          "height": 609,
+          "path": "assets/sui04-p22-f2.jpeg",
+          "sha256": "b04978240a3a95b5a0f472fa8937189cab164d56de657eb3d88d0dd6a1658f50"
+        },
+        {
+          "figure_id": "sui04-p23-f1",
+          "source_page": 23,
+          "source_bbox": [
+            53.279998779296875,
+            44.03999710083008,
+            175.1999969482422,
+            68.5199966430664
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p23-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p23-f2",
+          "source_page": 23,
+          "source_bbox": [
+            54.0,
+            304.44000244140625,
+            469.32000732421875,
+            522.0
+          ],
+          "source_xref": 283,
+          "width": 1582,
+          "height": 829,
+          "path": "assets/sui04-p23-f2.jpeg",
+          "sha256": "46b4b8f0078ac89c053ec8267c7fa9b158532f40303f456e67728cf272db04ec"
+        },
+        {
+          "figure_id": "sui04-p23-f3",
+          "source_page": 23,
+          "source_bbox": [
+            54.0,
+            537.719970703125,
+            468.6000061035156,
+            757.6799926757812
+          ],
+          "source_xref": 284,
+          "width": 1557,
+          "height": 826,
+          "path": "assets/sui04-p23-f3.jpeg",
+          "sha256": "0397d01f24ba21375e2215d37908219801c61ecf5492ef660fb20a474c8b65c2"
+        },
+        {
+          "figure_id": "sui04-p24-f1",
+          "source_page": 24,
+          "source_bbox": [
+            53.279998779296875,
+            44.03999710083008,
+            175.1999969482422,
+            68.5199966430664
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p24-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p24-f2",
+          "source_page": 24,
+          "source_bbox": [
+            54.0,
+            247.1999969482422,
+            468.3599853515625,
+            465.0
+          ],
+          "source_xref": 290,
+          "width": 1592,
+          "height": 837,
+          "path": "assets/sui04-p24-f2.jpeg",
+          "sha256": "3607c329187e5e0804226de935c8e1298bc0dca09cbf759209a05e2a5b20c683"
+        },
+        {
+          "figure_id": "sui04-p24-f3",
+          "source_page": 24,
+          "source_bbox": [
+            54.0,
+            478.8000183105469,
+            469.0799865722656,
+            733.2000122070312
+          ],
+          "source_xref": 291,
+          "width": 1387,
+          "height": 850,
+          "path": "assets/sui04-p24-f3.jpeg",
+          "sha256": "b0adc9c53d811f3a1f2b9dc5569c5e27fb71c7d13c2bff48556f065ae157f98f"
+        },
+        {
+          "figure_id": "sui04-p25-f1",
+          "source_page": 25,
+          "source_bbox": [
+            53.279998779296875,
+            44.03999710083008,
+            175.1999969482422,
+            68.5199966430664
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p25-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p25-f2",
+          "source_page": 25,
+          "source_bbox": [
+            54.0,
+            585.239990234375,
+            469.20001220703125,
+            609.5999755859375
+          ],
+          "source_xref": 296,
+          "width": 1075,
+          "height": 63,
+          "path": "assets/sui04-p25-f2.jpeg",
+          "sha256": "86ee8db330b6789757753a2000b50c852fdf52d666209822404c5d624a589faf"
+        },
+        {
+          "figure_id": "sui04-p26-f1",
+          "source_page": 26,
+          "source_bbox": [
+            53.279998779296875,
+            44.03999710083008,
+            175.1999969482422,
+            68.5199966430664
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p26-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p26-f2",
+          "source_page": 26,
+          "source_bbox": [
+            54.0,
+            84.0,
+            469.20001220703125,
+            332.1600036621094
+          ],
+          "source_xref": 304,
+          "width": 1247,
+          "height": 745,
+          "path": "assets/sui04-p26-f2.jpeg",
+          "sha256": "a65a143379e15be17eef5dbdd87224a26351f434d0994693aa41dfd1b4abdc7b"
+        },
+        {
+          "figure_id": "sui04-p26-f3",
+          "source_page": 26,
+          "source_bbox": [
+            54.0,
+            465.239990234375,
+            468.8399963378906,
+            543.5999755859375
+          ],
+          "source_xref": 305,
+          "width": 1349,
+          "height": 255,
+          "path": "assets/sui04-p26-f3.jpeg",
+          "sha256": "180b0b3331d313dc583c0d8cd2f65837fbef59c0857d6e584b674531c385696e"
+        },
+        {
+          "figure_id": "sui04-p26-f4",
+          "source_page": 26,
+          "source_bbox": [
+            54.0,
+            676.5599975585938,
+            469.20001220703125,
+            753.3599853515625
+          ],
+          "source_xref": 306,
+          "width": 1367,
+          "height": 253,
+          "path": "assets/sui04-p26-f4.jpeg",
+          "sha256": "5d21e2d2f3c129cb3e2cf81a900a4665337ae8cd26276c459f49360fb9efb46b"
+        },
+        {
+          "figure_id": "sui04-p27-f1",
+          "source_page": 27,
+          "source_bbox": [
+            53.279998779296875,
+            44.03999710083008,
+            175.1999969482422,
+            68.5199966430664
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p27-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p27-f2",
+          "source_page": 27,
+          "source_bbox": [
+            54.0,
+            208.5599822998047,
+            468.9599914550781,
+            285.3599853515625
+          ],
+          "source_xref": 311,
+          "width": 1366,
+          "height": 253,
+          "path": "assets/sui04-p27-f2.jpeg",
+          "sha256": "00697adbb3a7a4e98b0f3c34dbd8bd4eebd20914a1af7da50d9bad1f6064ab97"
+        },
+        {
+          "figure_id": "sui04-p27-f3",
+          "source_page": 27,
+          "source_bbox": [
+            54.0,
+            411.3600158691406,
+            468.6000061035156,
+            488.760009765625
+          ],
+          "source_xref": 312,
+          "width": 1365,
+          "height": 255,
+          "path": "assets/sui04-p27-f3.jpeg",
+          "sha256": "be0ed9686ea12141de238e21fd8df75eafdd45604be26af9639ff2be30dda595"
+        },
+        {
+          "figure_id": "sui04-p28-f1",
+          "source_page": 28,
+          "source_bbox": [
+            53.279998779296875,
+            44.03999710083008,
+            175.1999969482422,
+            68.5199966430664
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p28-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p28-f2",
+          "source_page": 28,
+          "source_bbox": [
+            54.0,
+            148.79998779296875,
+            469.20001220703125,
+            283.67999267578125
+          ],
+          "source_xref": 318,
+          "width": 1247,
+          "height": 405,
+          "path": "assets/sui04-p28-f2.jpeg",
+          "sha256": "e349ba1bfcc630e10aac6db964286c4b91e85a74c7ebf9da8d7cb319b8491896"
+        },
+        {
+          "figure_id": "sui04-p28-f3",
+          "source_page": 28,
+          "source_bbox": [
+            54.0,
+            386.8800048828125,
+            469.32000732421875,
+            529.0800170898438
+          ],
+          "source_xref": 319,
+          "width": 1236,
+          "height": 423,
+          "path": "assets/sui04-p28-f3.jpeg",
+          "sha256": "3fed9077acfc7bc29d20c3eee77132daa672e21fba3832d050ed9f17847bb0bb"
+        },
+        {
+          "figure_id": "sui04-p29-f1",
+          "source_page": 29,
+          "source_bbox": [
+            53.279998779296875,
+            44.03999710083008,
+            175.1999969482422,
+            68.5199966430664
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p29-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p29-f2",
+          "source_page": 29,
+          "source_bbox": [
+            54.0,
+            213.00001525878906,
+            474.239990234375,
+            437.760009765625
+          ],
+          "source_xref": 326,
+          "width": 1023,
+          "height": 547,
+          "path": "assets/sui04-p29-f2.jpeg",
+          "sha256": "f4566d397b249551130ab19de3cc1c03a982c8ac0818e648f58b532a9f8aee7e"
+        },
+        {
+          "figure_id": "sui04-p30-f1",
+          "source_page": 30,
+          "source_bbox": [
+            53.279998779296875,
+            44.03999710083008,
+            175.1999969482422,
+            68.5199966430664
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p30-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p30-f2",
+          "source_page": 30,
+          "source_bbox": [
+            54.0,
+            86.63998413085938,
+            468.6000061035156,
+            345.9599914550781
+          ],
+          "source_xref": 332,
+          "width": 1049,
+          "height": 656,
+          "path": "assets/sui04-p30-f2.jpeg",
+          "sha256": "a25b82bcb691e771ee00512046a60e0868a920b72225082c0f7d46be34193002"
+        },
+        {
+          "figure_id": "sui04-p31-f1",
+          "source_page": 31,
+          "source_bbox": [
+            53.279998779296875,
+            44.03999710083008,
+            175.1999969482422,
+            68.5199966430664
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p31-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p31-f2",
+          "source_page": 31,
+          "source_bbox": [
+            54.0,
+            91.44000244140625,
+            324.3599853515625,
+            355.55999755859375
+          ],
+          "source_xref": 337,
+          "width": 429,
+          "height": 419,
+          "path": "assets/sui04-p31-f2.jpeg",
+          "sha256": "98c5b58664aa47e282e96e5549d2eac1d3f58bb9780bb4c3599d6e549bef3eee"
+        },
+        {
+          "figure_id": "sui04-p32-f1",
+          "source_page": 32,
+          "source_bbox": [
+            53.279998779296875,
+            44.03999710083008,
+            175.1999969482422,
+            68.5199966430664
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p32-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p32-f2",
+          "source_page": 32,
+          "source_bbox": [
+            54.0,
+            180.24000549316406,
+            469.20001220703125,
+            204.60000610351562
+          ],
+          "source_xref": 296,
+          "width": 1075,
+          "height": 63,
+          "path": "assets/sui04-p32-f2.jpeg",
+          "sha256": "86ee8db330b6789757753a2000b50c852fdf52d666209822404c5d624a589faf"
+        },
+        {
+          "figure_id": "sui04-p32-f3",
+          "source_page": 32,
+          "source_bbox": [
+            54.0,
+            208.79998779296875,
+            469.20001220703125,
+            456.9599914550781
+          ],
+          "source_xref": 304,
+          "width": 1247,
+          "height": 745,
+          "path": "assets/sui04-p32-f3.jpeg",
+          "sha256": "a65a143379e15be17eef5dbdd87224a26351f434d0994693aa41dfd1b4abdc7b"
+        },
+        {
+          "figure_id": "sui04-p32-f4",
+          "source_page": 32,
+          "source_bbox": [
+            54.0,
+            585.3599853515625,
+            468.7200012207031,
+            704.52001953125
+          ],
+          "source_xref": 345,
+          "width": 1082,
+          "height": 311,
+          "path": "assets/sui04-p32-f4.jpeg",
+          "sha256": "c14378a48b40cbb53f310c175caaf23652412b2c90bac47ff88d7b8b09dfcccc"
+        },
+        {
+          "figure_id": "sui04-p33-f1",
+          "source_page": 33,
+          "source_bbox": [
+            53.279998779296875,
+            44.03999710083008,
+            175.1999969482422,
+            68.5199966430664
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p33-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p33-f2",
+          "source_page": 33,
+          "source_bbox": [
+            54.0,
+            319.20001220703125,
+            564.1199951171875,
+            560.4000244140625
+          ],
+          "source_xref": 350,
+          "width": 1590,
+          "height": 752,
+          "path": "assets/sui04-p33-f2.jpeg",
+          "sha256": "fe230d4ab23ec6a1bee1543a4c1d40182f03dda51297d8838b08a6ad3475bc21"
+        },
+        {
+          "figure_id": "sui04-p34-f1",
+          "source_page": 34,
+          "source_bbox": [
+            53.279998779296875,
+            44.03999710083008,
+            175.1999969482422,
+            68.5199966430664
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p34-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p34-f2",
+          "source_page": 34,
+          "source_bbox": [
+            54.0,
+            91.07998657226562,
+            509.760009765625,
+            340.67999267578125
+          ],
+          "source_xref": 357,
+          "width": 787,
+          "height": 431,
+          "path": "assets/sui04-p34-f2.jpeg",
+          "sha256": "b87df2a25564a8e33c06ec84fa73f712b440d708840f1a362b8e75303034d700"
+        },
+        {
+          "figure_id": "sui04-p35-f1",
+          "source_page": 35,
+          "source_bbox": [
+            53.279998779296875,
+            44.03999710083008,
+            175.1999969482422,
+            68.5199966430664
+          ],
+          "source_xref": 19,
+          "width": 289,
+          "height": 58,
+          "path": "assets/sui04-p35-f1.jpeg",
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+        },
+        {
+          "figure_id": "sui04-p35-f2",
+          "source_page": 35,
+          "source_bbox": [
+            54.0,
+            88.08001708984375,
+            468.8399963378906,
+            421.44000244140625
+          ],
+          "source_xref": 363,
+          "width": 804,
+          "height": 646,
+          "path": "assets/sui04-p35-f2.jpeg",
+          "sha256": "248d5656855c3e91117c473102173fbde3a023f1c83677570f05bd3bb93abbd5"
+        },
+        {
+          "figure_id": "sui04-p35-f3",
+          "source_page": 35,
+          "source_bbox": [
+            54.0,
+            459.96002197265625,
+            504.239990234375,
+            704.6400146484375
+          ],
+          "source_xref": 364,
+          "width": 1921,
+          "height": 1044,
+          "path": "assets/sui04-p35-f3.jpeg",
+          "sha256": "92b4edc6358f60d642317ae46325bd2f908c1305ac3adacb9bda94dbd1d7b490"
         }
       ],
       "publication_readiness": "WEB_HOLD",
@@ -1831,7 +2888,11 @@
       "english_figure_count": 88,
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "bb5404a1b763b8683c045c267837f3b9a45b3d2380a4f276ec42d0fe7cc60c2b"
     }
   ]
 }

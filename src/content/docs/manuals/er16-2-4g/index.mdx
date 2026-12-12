@@ -193,9 +193,19 @@ BetaflightのPorts画面。UART6の「Serial Rx」を有効にした例です。
 
 <span id="er16-w035" data-translation-unit="er16-w035"></span>
 
+（1）ER16をAPMフライトコントローラーのTELEM1ポートへ接続します。以下では、RadioLink CrossFlightフライトコントローラーのTELEM1ポートを例に説明します。
+
 <span id="er16-w036" data-translation-unit="er16-w036"></span>
 
+<ManualFigure src="/assets/radiolink/er16-2-4g/web-ja-v1/er16-p5-f1.jpeg" width={1678} height={585} figureId="er16-p5-f1" alt={"ER16とCrossFlight V1.1のTELEM1接続例。図中の電源端子ラベルは「5X」のように見え、TX、RX、GNDが表示されています。"} caption={"ER16とCrossFlight V1.1のTELEM1接続例。図中の電源端子ラベルは「5X」のように見え、TX、RX、GNDが表示されています。"} />
+
 <span id="er16-w037" data-translation-unit="er16-w037"></span>
+
+（2）CrossFlightフライトコントローラーをパソコンに接続し、Mission Plannerで次の3つのパラメーターを設定します。
+
+- SERIAL1_BAUD：115
+- SERIAL1_OPTIONS：0
+- SERIAL1_PROTOCOL：23
 
 <span id="er16-w038" data-translation-unit="er16-w038"></span>
 

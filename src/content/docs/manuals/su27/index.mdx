@@ -76,9 +76,23 @@ SU27にはRTF版とPNP版の2種類があります。RTF版は本書の印刷頁
 
 <span id="su27-p3-body" data-translation-unit="su27-p3-body"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+SU27（PNP）目次
+免責事項と警告 … 17
+同梱品一覧 … 17
+第1章 SU27の概要 … 17
+1.1 SU27の概要と各部品の使い方 … 17
+1.2 受信機の接続 … 17
+第2章 フライトモードの設定 … 18
+第3章 モーターの安全ロック … 18
+第4章 送信機の設定 … 19
+4.1 モデルタイプの設定 … 19
+4.1 送信機の動作方向の設定 … 20
+第5章 飛行時の注意 … 20
+第6章 電源投入とジャイロの自己診断 … 20
+第7章 姿勢キャリブレーション … 20
+第8章 サーボの動作方向 … 22
+第9章 3つのフライトモード … 22
+第10章 ジャイロ感度 … 22
 
 <span id="su27-p4-body" data-translation-unit="su27-p4-body"></span>
 
@@ -101,9 +115,11 @@ RadioLinkの固定翼機SU27をお買い上げいただき、ありがとうご�
 4. 飲酒時、疲労時、その他精神状態がすぐれないときは操作しないでください。取扱説明書の指示を厳守して操作してください。
 5. 高圧電線、高圧送電施設、携帯電話基地局、テレビ放送塔などの電磁干渉源の近くで飛行するときは注意してください。このような場所では、干渉によって送信機の無線伝送性能が影響を受ける場合があります。干渉が強いと、送信機と受信機の間の信号伝送が途絶え、墜落するおそれがあります。
 
+<span id="同梱品一覧"></span>
+
 <span id="su27-p5-body" data-translation-unit="su27-p5-body"></span>
 
-## 同梱品一覧
+同梱品一覧
 
 | 品目 | 詳細 | PNP | RTF |
 | --- | --- | ---: | ---: |
@@ -111,16 +127,20 @@ RadioLinkの固定翼機SU27をお買い上げいただき、ありがとうご�
 | 送信機 | RadioLink T8S（注1） | 0 | 1 |
 | 受信機 | RadioLink R8XM | 0 | 1 |
 | フライトコントローラー | RadioLink Byme-DB | 1 | 1 |
+| バッテリー | HPY 2S 7.4 V 600 mAh リチウムバッテリー | 1 | 1 |
 | モーター | SZ-SPEED 1306-4000KV ブラシレスモーター | 1 | 1 |
 | ESC | FLYCOLOR 15 A ブラシレスESC | 1 | 1 |
 | プロペラ | GEMFAN 3052、直径76.2 mm | 2 | 2 |
 | サーボ | 4.3 g サーボ | 2 | 2 |
+| 充電器 | RadioLink CM210 バランス充電器（2S LiPoバッテリー用） | 0 | 1 |
 | その他の付属品 | 2.0プラスドライバー | 1 | 1 |
 | その他の付属品 | T8Sの充電・アップデート用ケーブル | 0 | 1 |
 | その他の付属品 | 予備ラダーアングル | 1 | 1 |
 | その他の付属品 | 予備ファイバーテープ | 1 | 1 |
 | その他の付属品 | 取扱説明書 | 1 | 1 |
 | 包装（いずれか一方） | ショルダーバッグまたは化粧箱 | 1 | 1 |
+
+注1：本書ではT8Sを例にしています。SU27の操縦には、RadioLinkの他の送信機と受信機も選択できます。選択可能なRadioLink送信機にはT8S、T8FB、T16D、AT9S Pro、AT10IIがあります。
 
 注：実際の同梱品は販売ページをご確認ください。
 
@@ -141,6 +161,8 @@ RadioLinkの固定翼機SU27をお買い上げいただき、ありがとうご�
 <ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p5-f4.jpeg" width={124} height={90} figureId="su27-p5-f4" alt={"Byme-DBフライトコントローラー"} caption={"Byme-DBフライトコントローラー"} />
 
 <span id="su27-p5-f5-unit" data-translation-unit="su27-p5-f5-unit"></span>
+
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p5-f5.jpeg" width={232} height={70} figureId="su27-p5-f5" alt={"付属バッテリー"} caption={"付属バッテリー"} />
 
 <span id="su27-p5-f6-unit" data-translation-unit="su27-p5-f6-unit"></span>
 
@@ -163,6 +185,8 @@ RadioLinkの固定翼機SU27をお買い上げいただき、ありがとうご�
 <ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p5-f10.jpeg" width={103} height={77} figureId="su27-p5-f10" alt={"4.3 gサーボ"} caption={"4.3 gサーボ"} />
 
 <span id="su27-p5-f11-unit" data-translation-unit="su27-p5-f11-unit"></span>
+
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p5-f11.jpeg" width={194} height={77} figureId="su27-p5-f11" alt={"CM210と接続ケーブル"} caption={"CM210と接続ケーブル"} />
 
 <span id="su27-p5-f12-unit" data-translation-unit="su27-p5-f12-unit"></span>
 
@@ -212,11 +236,11 @@ SU27のRTF（Ready To Fly）版には、RadioLinkの8チャンネル送信機T8S
 
 <span id="su27-p6-f1-unit" data-translation-unit="su27-p6-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p6-f1.jpeg" width={1297} height={787} figureId="su27-p6-f1" alt={"機首、左右のエルロンとテールロン、プロペラ、モーターの位置 図中の表示は、左側のエルロン／テールロンがCH1、右側がCH2で、モーターはESCに接続する旨。"} caption={"機首、左右のエルロンとテールロン、プロペラ、モーターの位置 図中の表示は、左側のエルロン／テールロンがCH1、右側がCH2で、モーターはESCに接続する旨。"} />
 
 <span id="su27-p6-f2-unit" data-translation-unit="su27-p6-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p6-f2.jpeg" width={1419} height={686} figureId="su27-p6-f2" alt={"受信機、フライトコントローラー、左右サーボ、ESCとバッテリーストラップの位置 左右のエルロン／テールロンのロッド、左サーボCH1、右サーボCH2、ESC CH3、R8XM、Byme-DBが図示される。"} caption={"受信機、フライトコントローラー、左右サーボ、ESCとバッテリーストラップの位置 左右のエルロン／テールロンのロッド、左サーボCH1、右サーボCH2、ESC CH3、R8XM、Byme-DBが図示される。"} />
 
 <span id="su27-p7-body" data-translation-unit="su27-p7-body"></span>
 
@@ -246,19 +270,23 @@ SU27に標準で付属するR8XM受信機は、RSSI、受信機電圧、機体�
 
 機体電圧の警報値は既定で7.4 V（2Sバッテリー）です。SU27のバッテリー電圧が7.4 Vを下回ると、送信機がDDDと3回鳴って警告します。R8XM受信機の詳細はRadioLink公式サイトの取扱説明書を参照してください。https://www.radiolink.com/r8xm_manual
 
-:::caution[受信機の電圧測定範囲]
-6S（25.2 V）はR8XM受信機の電圧テレメトリーの測定上限です。この値を基準に機体の動力用バッテリーを選ばないでください。
-:::
-
 <span id="su27-p7-f1-unit" data-translation-unit="su27-p7-f1-unit"></span>
 
 <ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p7-f1.jpeg" width={988} height={372} figureId="su27-p7-f1" alt={"Mode 2のT8S。左上下はスロットル、右上下はエレベーターミキシング、右左右はエルロンミキシング"} caption={"Mode 2のT8S。左上下はスロットル、右上下はエレベーターミキシング、右左右はエルロンミキシング"} />
 
 <span id="su27-p8-body" data-translation-unit="su27-p8-body"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+1.2.3 フライトコントローラー Byme-DB
+
+SU27のRTF版にはフライトコントローラーByme-DBが標準で取り付けられています。取り付け、または交換する場合は、Byme-DBの矢印を機首に向けてください。3M製の接着材でByme-DBを機体に水平に固定してください。機体の重心近くに取り付けることを推奨します。固定が不十分な場合、スタビライズモードやジャイロモードで飛行中に機体が異常振動します。フライトコントローラー、サーボ、受信機、ESC、モーター、バッテリーの接続は下図を参照してください。
+
+1.2.4 モーター
+
+SU27にはSZ-SPEED 1306-4000KVブラシレスモーターが取り付けられています。原典では、KV値が高いほど回転速度が高くトルクが小さく、低いほど回転速度が低くトルクが大きいと説明しています。
+
+モーターの使い方
+
+1. モーターがしっかり固定され、滑らかに回転することを確認してください。回転しない場合はモーターの破損を防ぐため、直ちに送信機の操作を中止し、スロットルを最下位置に戻してください。
 
 <span id="su27-p8-safety-warning" data-translation-unit="su27-p8-safety-warning"></span>
 
@@ -271,13 +299,29 @@ SU27に標準で付属するR8XM受信機は、RSSI、受信機電圧、機体�
 
 <span id="su27-p8-body-tail" data-translation-unit="su27-p8-body-tail"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+1.2.5 ESC
+
+ESCは直流を交流に変換してモーターに電力を供給し、スロットル指令に従ってモーターの回転速度を変えます。また、SU27用バッテリーの動作電圧が7.4～8.4 Vであるため、受信機用に機体電圧を5 Vへ降圧します。ESCにはバッテリー、モーター、受信機用の配線がそれぞれあります。SU27に使用されているESCは15 AのブラシレスESCです。
+
+ESCの使い方
+
+機体の電源を入れたときにESCから音が鳴ることを確認してください。
 
 <span id="su27-p8-f1-unit" data-translation-unit="su27-p8-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p8-f1.jpeg" width={1063} height={1038} figureId="su27-p8-f1" alt={"SU27の機器接続図。原図の英語表記：Motor（モーター）、Receiver（受信機）、ESC、Flight controller（フライトコントローラー）、Battery（バッテリー）、Right servo（右サーボ）、Left servo（左サーボ）。チャンネル表：CH1＝エルロンミキシング・左サーボへ接続、CH2＝エレベーターミキシング・右サーボへ接続、CH3＝スロットル・ESCへ接続、SBUS/PPM＝SBUS/PPM信号・受信機へ接続。"} caption={"SU27の機器接続図。原図の英語表記：Motor（モーター）、Receiver（受信機）、ESC、Flight controller（フライトコントローラー）、Battery（バッテリー）、Right servo（右サーボ）、Left servo（左サーボ）。チャンネル表：CH1＝エルロンミキシング・左サーボへ接続、CH2＝エレベーターミキシング・右サーボへ接続、CH3＝スロットル・ESCへ接続、SBUS/PPM＝SBUS/PPM信号・受信機へ接続。"} />
+
 <span id="su27-p9-body" data-translation-unit="su27-p9-body"></span>
+
+1.2.6 サーボ
+
+SU27は4.3 gのサーボを使用し、機体の左右に計2個を取り付けています。
+
+1.2.7 プロペラ
+
+工場出荷時には正回転プロペラが2枚付属します。プロペラを交換するときは、表と裏を区別してください。表裏を間違えて取り付けると、スロットルを最大にしても離陸できません。文字のある面をSU27の機首側に向けてください。モーターとプロペラの回転方向をそろえてください。モーターが時計回りならプロペラも時計回りです。
+
+プロペラの使い方
 
 <span id="su27-p9-condition-warning" data-translation-unit="su27-p9-condition-warning"></span>
 
@@ -301,33 +345,117 @@ SU27に標準で付属するR8XM受信機は、RSSI、受信機電圧、機体�
 
 <span id="su27-p9-body-tail" data-translation-unit="su27-p9-body-tail"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+1.2.8 バッテリー
+
+SU27には2S 7.4 V 600 mAhのLiPoバッテリーが付属します。
+
+バッテリーの使い方
+
+1. 送信機と機体の電源接続部が濡れていないことを確認してください。
+2. 送信機と機体のバッテリーが満充電であることを確認してください。
+3. 送信機が低電圧警報音DDDを鳴らし、スロットルを上げたときに機体の出力が落ちる場合は、機体のバッテリー電圧が不足しています。電圧不足で機体が戻れなくなったり、バッテリーを過放電させたりしないよう、直ちに機体を帰還させてください。
+
+1.2.9 充電器
+
+SU27には、バッテリーを充電するRadioLink CM210バランス充電器（2S LiPoバッテリー専用）が付属します。
+
+| CM210の仕様 | 値 |
+| --- | --- |
+| 寸法 | 40.5 × 21 × 15 mm |
+| 重量 | 9 g |
+| 入力電圧 | 5 V |
+| 対応バッテリー | 2S LiPoバッテリー |
+| 充電精度 | 0.02 V |
+| 充電電圧 | 各セル最大4.2 V |
+| 充電電流 | 1.5 A |
+| バランス電流 | 0.8 A |
+| 最大出力 | 20 W |
+| 電源入力端子 | USB Type-C入力 |
+| 充電端子 | 3P XH2.54端子 |
+| 動作モード | 充電モード、バランスモード、リペアモード（自動判別、設定不要） |
+
+CM210、バッテリー、ケーブルの接続は下図のとおりです。
 
 <span id="su27-p9-f1-unit" data-translation-unit="su27-p9-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p9-f1.jpeg" width={761} height={408} figureId="su27-p9-f1" alt={"付属バッテリーのバランスポート（充電器接続用）とJST端子（ESC給電用）"} caption={"付属バッテリーのバランスポート（充電器接続用）とJST端子（ESC給電用）"} />
+
 <span id="su27-p10-body" data-translation-unit="su27-p10-body"></span>
+
+CM210充電器の使い方
+
+1. 付属のUSBケーブルの一端を、図のようにCM210のType-C入力ポートに差し込みます。もう一端をモバイルバッテリー、パソコン、携帯電話用アダプターなどの電源機器に接続します。正しく接続されると赤色LEDが点灯します。
+2. SU27の標準2Sリチウムバッテリーのバランス端子を、図のようにCM210の充電ポートに差し込みます。緑色LEDが点滅し、充電を開始します。
+   注意：充電中に緑色LEDが点滅するのは正常です。赤色LEDが点滅する場合は充電異常です。バッテリーとケーブルを接続し直して異常の有無を確認してください。
+3. すべての緑色LED（4個）が点灯すると満充電です。充電器は自動的に充電を停止します。
+4. バッテリーを取り外し、次に電源を切り離します。
+
+CM210のLED表示
+
+| LED色 | 状態 | 意味 |
+| --- | --- | --- |
+| 赤 | 点滅 | 充電器が異常を検出しています。 |
+| 赤 | 点灯 | バッテリーが接続されていません。 |
+| 緑 | 4個すべてが1回点滅 | 充電器の電源が入っています。 |
+| 緑 | 1番目が点滅し、残りは消灯 | バッテリー電圧は7.4 V未満です。 |
+| 緑 | 1番目が点灯、2番目が点滅し、残りは消灯 | バッテリー電圧は7.8 V未満です。 |
+| 緑 | 最初の2個が点灯、3番目が点滅し、残りは消灯 | バッテリー電圧は8.2 V未満です。 |
+| 緑 | 最初の3個が点灯し、4番目が点滅、残りは消灯（原典の記載） | バッテリー電圧は8.4 V未満です。 |
+| 緑 | 4個すべてが点灯 | バッテリーは満充電です。 |
 
 <span id="su27-p10-f1-unit" data-translation-unit="su27-p10-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p10-f1.jpeg" width={1386} height={684} figureId="su27-p10-f1" alt={"CM210の接続図。付属USBケーブルの電源側USB端子、Type-C入力、バッテリー充電ポート、バッテリー電圧・充電状態のLEDを表示。 原図に記されたUSB給電元の例は、モバイルバッテリー、PC、アダプター、車載充電器。"} caption={"CM210の接続図。付属USBケーブルの電源側USB端子、Type-C入力、バッテリー充電ポート、バッテリー電圧・充電状態のLEDを表示。 原図に記されたUSB給電元の例は、モバイルバッテリー、PC、アダプター、車載充電器。"} />
+
 <span id="su27-p11-body" data-translation-unit="su27-p11-body"></span>
+
+CM210充電器のトラブルシューティング
+
+1. 充電器の電源を入れ、バッテリーを差し込んだ直後または1分以内に赤色LEDが点滅する場合。
+   1. 電流検出抵抗が焼損し、MCUが過電流を検出していることが考えられます。
+   2. スイッチング素子が損傷して正常に切り替わらず、電流が出力されていないか、電源の出力電流が小さすぎることが考えられます。
+2. 充電器の電源を入れてバッテリーを差し込んだ後、しばらく正常に充電されてから赤色LEDが点滅する場合。
+   1. 電源の出力電流が小さすぎるか、バッテリーが損傷していることが考えられます。
+
+対処：電源またはバッテリーを交換して、再度充電してください。異常が続く場合、充電器が故障しています。
 
 ## 第2章 フライトモードの設定
 
+SU27のフライトモードは、送信機のCH5（3ポジションスイッチ）でスタビライズモード、ジャイロモード、マニュアルモードに切り替えられます。SU27の初期設定ではT8SのCH5を使用します。図を参照してください。
+
 <span id="su27-p11-f1-unit" data-translation-unit="su27-p11-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p11-f1.jpeg" width={1000} height={540} figureId="su27-p11-f1" alt={"T8SのCH5スイッチ。原図の表示はDOWN（スタビライズ）、CENTER（ジャイロ）、UP（マニュアル）。"} caption={"T8SのCH5スイッチ。原図の表示はDOWN（スタビライズ）、CENTER（ジャイロ）、UP（マニュアル）。"} />
+
 <span id="su27-p11-f2-unit" data-translation-unit="su27-p11-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p11-f2.jpeg" width={1586} height={753} figureId="su27-p11-f2" alt={"T8SのMode 2各部名称。原図の英語表記：Three-way switch CH7 (SWA)＝3位置スイッチCH7（SWA、モーターのセーフティロック）、Three-way switch CH5 (SWB)＝3位置スイッチCH5（SWB、フライトモード切替）、Knob-switch CH8 (VRA)＝ノブスイッチCH8（VRA、PTZ調整）、Push-button CH6 (VRB)＝押しボタンCH6（VRB、カメラシャッター）、Battery Indicator＝バッテリー残量表示、Throttle/Rudder Stick＝スロットル／ラダースティック、Aileron/Elevator Stick＝エルロン／エレベータースティック、Power Button＝電源ボタン、Trimmer Buttons＝トリムボタン、Mode 2＝モード2。"} caption={"T8SのMode 2各部名称。原図の英語表記：Three-way switch CH7 (SWA)＝3位置スイッチCH7（SWA、モーターのセーフティロック）、Three-way switch CH5 (SWB)＝3位置スイッチCH5（SWB、フライトモード切替）、Knob-switch CH8 (VRA)＝ノブスイッチCH8（VRA、PTZ調整）、Push-button CH6 (VRB)＝押しボタンCH6（VRB、カメラシャッター）、Battery Indicator＝バッテリー残量表示、Throttle/Rudder Stick＝スロットル／ラダースティック、Aileron/Elevator Stick＝エルロン／エレベータースティック、Power Button＝電源ボタン、Trimmer Buttons＝トリムボタン、Mode 2＝モード2。"} />
 
 <span id="su27-p12-body" data-translation-unit="su27-p12-body"></span>
 
 ## 第3章 モーターのセーフティロック
 
+送信機のCH7でモーターをロックまたはロック解除できます。
+
+モーターがロックされている間は、スロットルスティックを最上位置にしてもモーターは回転しません。スロットルを最下位置にし、CH7のスイッチを切り替えるとモーターのロックが解除されます。モーターが長いビープ音を2回発すると、ロック解除は成功です。モーターがロックされるとByme-DBのジャイロは自動で無効になり、ロックを解除すると自動で有効になります。
+
+注意：CH7スイッチをロック解除位置にしたとき、モーターのビープ音が1回しか鳴らなければ、ロックは解除されていません。スロットルが最下位置にあるか確認してください。最下位置でなければ、モーターが2回目の長いビープ音を発するまでスロットルを最下位置にしてください。2回目の長いビープ音が鳴るとロック解除は成功です。
+
+SU27の初期設定では、モーターのロックをT8SのCH7で操作します。図を参照してください。
+
 ## 第4章 送信機の設定
+
+T8S送信機のチャンネル方向は設定済みですが、離陸前に再確認してください。T8S Parameter Setupアプリの基本メニューでチャンネル方向を確認します。図のように、CH1・CH2・CH4をNORM、CH3をREVに設定してください。
+
+Android端末用アプリは https://www.radiolink.com/t8s_apps からダウンロードできます。Apple端末ではApp Storeで「T8S」を検索してください。T8Sの詳しい取扱説明書はRadioLink公式サイト https://www.radiolink.com/t8s_manual からダウンロードできます。
 
 <span id="su27-p12-f1-unit" data-translation-unit="su27-p12-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p12-f1.jpeg" width={1004} height={493} figureId="su27-p12-f1" alt={"T8SのCH7スイッチとスロットル位置。原図の表示はDOWN・CENTER（モーターのロック解除）、UP（モーターのロック）。"} caption={"T8SのCH7スイッチとスロットル位置。原図の表示はDOWN・CENTER（モーターのロック解除）、UP（モーターのロック）。"} />
+
 <span id="su27-p12-f2-unit" data-translation-unit="su27-p12-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p12-f2.jpeg" width={756} height={337} figureId="su27-p12-f2" alt={"T8S Parameter SetupのBASIC画面。反転欄を拡大し、CH1／CH2／CH4がNORM、CH3がREVと表示。"} caption={"T8S Parameter SetupのBASIC画面。反転欄を拡大し、CH1／CH2／CH4がNORM、CH3がREVと表示。"} />
 
 <span id="su27-p13-body-mixing" data-translation-unit="su27-p13-body-mixing"></span>
 
@@ -339,10 +467,6 @@ SU27に標準で付属するR8XM受信機は、RSSI、受信機電圧、機体�
 
 ## 第5章 飛行時の注意事項
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su27-p13-body-preflight" data-translation-unit="su27-p13-body-preflight"></span>
 
 :::caution[注意]
@@ -353,9 +477,9 @@ SU27に標準で付属するR8XM受信機は、RSSI、受信機電圧、機体�
 
 <span id="su27-p13-body-safety-remainder" data-translation-unit="su27-p13-body-safety-remainder"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+4. 送信機のチャンネル方向を設定したら、姿勢キャリブレーションを行ってからサーボの動作方向を確認します。スティックを操作して舵面の動きが正しいか確認し、正しくない場合はフライトコントローラーで該当チャンネルの方向を変更してください。
+
+6. 送信機が低電圧警告のビープ音（DDD）を発したら、過放電を避けるため別のバッテリーに交換することを推奨します。
 
 <span id="su27-p13-safety-warning" data-translation-unit="su27-p13-safety-warning"></span>
 
@@ -367,9 +491,7 @@ SU27に標準で付属するR8XM受信機は、RSSI、受信機電圧、機体�
 
 ## 第6章 電源投入とジャイロの自己診断
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+SU27の電源を入れるたびにフライトコントローラーがジャイロの自己診断を行います。自己診断は機体が静止している場合にのみ完了します。先にバッテリーを取り付けてから機体の電源を入れ、機体を静止させてください。機体の電源を入れるとCH3の緑色LEDが点灯します。自己診断に合格すると舵面が小さく動き、CH1またはCH2など他のチャンネルの緑色LEDも点灯します。
 
 <span id="su27-p13-body-tail-throttle" data-translation-unit="su27-p13-body-tail-throttle"></span>
 
@@ -381,89 +503,178 @@ SU27に標準で付属するR8XM受信機は、RSSI、受信機電圧、機体�
 
 ## 第7章 姿勢キャリブレーション
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+フライトコントローラーByme-DBでは、機体の水平基準を確保するために姿勢をキャリブレーションする必要があります。機体を地面に水平に置いてキャリブレーションできます。初心者がなめらかに飛行できるよう、機首を一定の角度（推奨20°）まで持ち上げる方法も原典で案内されています。キャリブレーションが正常に完了すると、結果はフライトコントローラーに記録されます。
 
 <span id="su27-p13-f1-unit" data-translation-unit="su27-p13-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p13-f1.jpeg" width={1179} height={414} figureId="su27-p13-f1" alt={"姿勢キャリブレーション時に機首を持ち上げる例。地面と機体の角度を図示。"} caption={"姿勢キャリブレーション時に機首を持ち上げる例。地面と機体の角度を図示。"} />
+
 <span id="su27-p14-body" data-translation-unit="su27-p14-body"></span>
+
+図のように左スティックを左下、右スティックを右下に倒し、その状態で3秒を超えて保持してください。緑色LEDが1回点滅したらキャリブレーション完了です。
 
 ## 第8章 サーボの動作方向
 
 ### 8.1 サーボの動作方向の確認
 
+第7章の姿勢キャリブレーションを先に完了してから、サーボの動作方向を確認してください。実施しない場合、舵面が異常に動くことがあります。
+
+CH5スイッチでマニュアルモードを選択します。エルロンとテールロンがスティックの操作と合った方向に動くか確認します。図の送信機はMode 2の例です。
+
 ### 8.2 サーボの動作方向の調整
+
+エルロンの動作方向がスティックの操作と一致しない場合は、Byme-DB正面のボタンを押してサーボの動作方向を調整してください。
 
 <span id="su27-p14-f1-unit" data-translation-unit="su27-p14-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p14-f1.jpeg" width={775} height={407} figureId="su27-p14-f1" alt={"姿勢キャリブレーションのスティック位置。左スティックは左下、右スティックは右下。"} caption={"姿勢キャリブレーションのスティック位置。左スティックは左下、右スティックは右下。"} />
+
 <span id="su27-p14-f2-unit" data-translation-unit="su27-p14-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p14-f2.jpeg" width={1519} height={965} figureId="su27-p14-f2" alt={"Mode 2でのサーボ動作確認。エルロンスティックを左に倒すと左エルロン・左テールロンが上がり、右エルロン・右テールロンが下がる。エレベータースティックを下に倒すと両エルロン・両テールロンが上がる。"} caption={"Mode 2でのサーボ動作確認。エルロンスティックを左に倒すと左エルロン・左テールロンが上がり、右エルロン・右テールロンが下がる。エレベータースティックを下に倒すと両エルロン・両テールロンが上がる。"} />
 
 <span id="su27-p15-body" data-translation-unit="su27-p15-body"></span>
 
+サーボの動作方向の調整方法
+
+| 動作方向の確認結果 | 原因 | 対処 | LED |
+| --- | --- | --- | --- |
+| エルロンスティックを左に倒すとエルロンとテールロンの動作方向が逆 | エルロンミキシングの方向が逆 | ボタンを1回短押し | CH1の緑色LEDが点灯または消灯 |
+| エレベータースティックを下に倒すとエルロンとテールロンの動作方向が逆 | エレベーターミキシングの方向が逆 | ボタンを2回短押し | CH2の緑色LEDが点灯または消灯 |
+| ラダースティックを操作するとラダーサーボの動作方向が逆 | CH4の方向が逆 | ボタンを4回短押し | CH4の緑色LEDが点灯または消灯 |
+
+注意
+1. CH3の緑色LEDは常時点灯します。
+2. 緑色LEDが点灯または消灯していても、方向が反転していることを示すものではありません。サーボの動作方向が反転しているかどうかは、スティックを操作して確認してください。フライトコントローラー側のサーボの動作方向が反転している場合は、フライトコントローラーのボタンを押して調整します。送信機側で調整する必要はありません。
+
 ## 第9章 3種類のフライトモード
+
+送信機のCH5でスタビライズモード、ジャイロモード、マニュアルモードの3種類を選択できます。ここではMode 2の送信機を例に各モードを説明します。
 
 ### 9.1 スタビライズモード
 
+フライトコントローラーの姿勢安定機能を使用します。初心者が水平飛行を練習するのに適しています。機体の姿勢（傾斜角）はスティックで操作します。スティックを中央に戻すと機体は水平に戻ります。最大傾斜角はロール方向70°、ピッチ方向45°です。
+
 <span id="su27-p15-f1-unit" data-translation-unit="su27-p15-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p15-f1.jpeg" width={1000} height={400} figureId="su27-p15-f1" alt={"Byme-DB正面のサーボ動作方向を変更するボタン。"} caption={"Byme-DB正面のサーボ動作方向を変更するボタン。"} />
 
 <span id="su27-p16-body" data-translation-unit="su27-p16-body"></span>
 
+スタビライズモードの操作と機体姿勢（前頁からの続き）
+
+- エルロンスティックを左に倒すと、機体が左に傾きます。右に倒すと、機体が右に傾きます。
+- エレベータースティックを下に倒すと、機首が上がります。上に倒すと、機首が下がります。
+- スティックを中央に戻すと、機体は水平になります。
+
 <span id="su27-p16-f1-unit" data-translation-unit="su27-p16-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p16-f1.jpeg" width={1138} height={952} figureId="su27-p16-f1" alt={"スタビライズモード：エルロンスティックを左／右に倒した場合の機体の傾き。"} caption={"スタビライズモード：エルロンスティックを左／右に倒した場合の機体の傾き。"} />
 
 <span id="su27-p16-f2-unit" data-translation-unit="su27-p16-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p16-f2.jpeg" width={1129} height={945} figureId="su27-p16-f2" alt={"スタビライズモード：エレベータースティックを下／上に倒した場合の機首の上げ下げ。"} caption={"スタビライズモード：エレベータースティックを下／上に倒した場合の機首の上げ下げ。"} />
+
 <span id="su27-p16-f3-unit" data-translation-unit="su27-p16-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p16-f3.jpeg" width={1133} height={367} figureId="su27-p16-f3" alt={"スタビライズモード：スティックを中央に戻した場合の水平姿勢。"} caption={"スタビライズモード：スティックを中央に戻した場合の水平姿勢。"} />
 
 <span id="su27-p17-body" data-translation-unit="su27-p17-body"></span>
 
 ### 9.2 ジャイロモード
+スティックで機体の回転（角速度）を操作します。内蔵の3軸ジャイロが安定性を補助します。
+ジャイロモードは上級者向けの飛行モードです。スティックを中央に戻しても機体は水平に戻りません。
 
 ### 9.3 マニュアルモード
+フライトコントローラーの制御やジャイロの補助はなく、飛行中の機体の動きはすべて手動で操作するため、最も高度な操縦技術が必要です。マニュアルモードでは、送信機を操作しないときに操舵面が動かないのは正常です。
 
 ## 第10章 ジャイロ感度
+Byme-DBのPID制御には一定の安定余裕があります。機体や模型の大きさが異なり、ジャイロ補正が不足する場合や補正が強すぎる場合には、原典は舵角を調整してジャイロ感度を調整する方法を試せると説明しています。
 
 <span id="su27-p17-f1-unit" data-translation-unit="su27-p17-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p17-f1.jpeg" width={1139} height={984} figureId="su27-p17-f1" alt={"ジャイロモードのエルロン・エレベーター操作と機体の回転 原図の動作表示は、エルロンスティック左で水平面内の回転、エレベータースティック下で垂直面内の回転。"} caption={"ジャイロモードのエルロン・エレベーター操作と機体の回転 原図の動作表示は、エルロンスティック左で水平面内の回転、エレベータースティック下で垂直面内の回転。"} />
+
 <span id="su27-p18-body" data-translation-unit="su27-p18-body"></span>
 
+# SU27（PNP）取扱説明書
+
 ## 免責事項と警告
+SU27 RTF版の「免責事項と警告」を参照してください。
 
 ## 梱包内容
+SU27 RTF版の「梱包内容」を参照してください。
 
 ## 第1章 SU27の概要
-
 ### 1.1 SU27の概要と各機器の使用方法
+SU27 RTF版の第1章を参照してください。SU27 PNP版には送信機、受信機、充電器が付属しません。各機器の使い方は、それぞれの取扱説明書を参照してください。
 
 ### 1.2 受信機の接続
+SU27 PNP版には、送信機と受信機を用意する必要があります。原典では、SBUS／PPM信号に対応する全受信機に対応すると説明しています。
+1. まず受信機を機体に取り付けます。受信機をSBUS／PPM信号モードに切り替えたことを確認し、Byme-DBフライトコントローラーに接続します。接続方法はRTF版の1.2.3「フライトコントローラー」を参照してください。
+
+注意：Byme-DBには受信機接続ケーブルが付属します。サーボとESCのケーブルをByme-DBに接続する前に、Byme-DBのソケットや端子に適合するか確認してください。適合しない場合、原典ではサーボとESCのケーブルを変更してから接続するよう記載しています。
+
+Byme-DBの端子仕様：CH1、CH2、CH4は3ピンのSH1.00ソケット、受信機接続用は3ピンのPH1.25ソケット、CH3は3ピン・2.54 mmのDupont端子です。
+
+2. 次に、SU27のESCのスロットル範囲を校正します。原典で示された始動と校正の手順は以下のとおりです。
+   1. 送信機の電源を入れます。CH7スイッチを切り替えてモーターのロックを解除し、スロットルスティックを最上位置にします。
+   2. バッテリーをESCに接続し、モーターが短い確認音を鳴らすまで待ちます。この音はフルスロットル位置が記憶されたことを示します。
+   3. フライトコントローラーの自己診断が完了したら、スロットルスティックを最下位置へ動かします。モーターの短い確認音はゼロスロットル位置が記憶されたことを示します。
+   4. ESCの校正が完了し、原典ではSU27が離陸できる状態になったと説明しています。
+
+ESCの詳しい使い方はRadiolink公式のマニュアル配布ページを参照してください。
+https://www.radiolink.com/manuals_download
 
 <span id="su27-p19-body" data-translation-unit="su27-p19-body"></span>
 
 ## 第2章 飛行モードの設定
+送信機のCH5に3位置スイッチを割り当て、スタビライズ、ジャイロ、マニュアルの3つのモードを切り替えます。他社製送信機を使う場合のCH5の値域は原典図を参照してください。図は上位置1000〜1300がスタビライズ、中位置1300〜1700がジャイロ、下位置1700〜2125がマニュアルと記載しています。Radiolink AT9S Proの例ではCH5に3位置スイッチSWCを用います。
 
 ## 第3章 モーターの安全ロック
+モーターのロックと解除には送信機のCH7を使うため、7チャンネル以上の送信機を使用してください。
+ロック中はスロットルスティックが最上位置でもモーターは回転しません。スロットルを最下位置にしてからCH7のスイッチを切り替えて解除します。長い確認音が2回鳴れば解除完了です。モーターのロック中はByme-DBのジャイロが自動的にオフになり、解除すると自動的にオンになります。
+
+注意：CH7スイッチを解除側に切り替えても確認音が1回のみの場合は、解除できていません。
+1. スロットルが最下位置にあるか確認してください。最下位置にない場合はそこまで動かし、2回目の長い確認音が鳴れば解除完了です。
+2. 送信機によりPWM値の幅が異なります。Radiolink T8FB／T8S以外の送信機でスロットルが最下位置でも解除できない場合、原典では送信機側のスロットルトラベルを増やすよう記載しています。CH7スイッチの解除位置への切り替えと調整の具体的な説明は次頁に続きます。
 
 <span id="su27-p19-f1-unit" data-translation-unit="su27-p19-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p19-f1.jpeg" width={841} height={420} figureId="su27-p19-f1" alt={"他社製送信機のCH5スイッチ位置・数値範囲・飛行モード"} caption={"他社製送信機のCH5スイッチ位置・数値範囲・飛行モード"} />
+
 <span id="su27-p19-f2-unit" data-translation-unit="su27-p19-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p19-f2.jpeg" width={877} height={561} figureId="su27-p19-f2" alt={"AT9S ProのSWC位置と飛行モード"} caption={"AT9S ProのSWC位置と飛行モード"} />
 
 <span id="su27-p20-body" data-translation-unit="su27-p20-body"></span>
 
 ### モーターの安全ロック（続き）
+CH7スイッチを解除側にして、2回目の長い確認音が鳴るまで、スロットルトラベルを100、101、102、103…と調整します。音が鳴れば解除完了です。調整中は、プロペラの回転によるけがを防ぐため、必ず機体を安定させてください。
+他社製送信機のCH7の値域は原典図に示されています。図は上位置1000〜1300がロック解除、下位置1700〜2125がロックと記載しています。Radiolink AT9S Proの例では、CH7に2位置スイッチSWDを用います。
 
 ## 第4章 送信機の設定
-
 ### 4.1 モデルタイプの設定
+SU27 PNP版のモデルタイプは固定翼に設定します。以下はAT9S Proの例です（AT10II／AT9S／AT10／AT9も同様）。
+電源を入れ、Modeを長押ししてBASIC MENUを開きます。DialでMODEL TYPEを選び、Pushを押して開き、Dialを回してACROBASICを選びます。Pushを1秒間長押しすると「ARE YOU SURE」が表示されます。再度Pushを押すと「Please wait...」が表示され、「DEE」という確認音が鳴って設定が完了します。
 
 <span id="su27-p20-f1-unit" data-translation-unit="su27-p20-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p20-f1.jpeg" width={930} height={344} figureId="su27-p20-f1" alt={"他社製送信機のCH7スイッチ位置とモーターのロック状態"} caption={"他社製送信機のCH7スイッチ位置とモーターのロック状態"} />
+
 <span id="su27-p20-f2-unit" data-translation-unit="su27-p20-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p20-f2.jpeg" width={939} height={526} figureId="su27-p20-f2" alt={"AT9S ProのSWD位置とモーターロック"} caption={"AT9S ProのSWD位置とモーターロック"} />
+
 <span id="su27-p20-f3-unit" data-translation-unit="su27-p20-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p20-f3.jpeg" width={498} height={370} figureId="su27-p20-f3" alt={"AT9S ProのMODEL TYPE画面"} caption={"AT9S ProのMODEL TYPE画面"} />
 
 <span id="su27-p21-body" data-translation-unit="su27-p21-body"></span>
 
 ### 4.1 送信機側の動作方向の設定
+他社製送信機を使用する場合、原典では送信機側の動作方向の設定は不要としています。CH3はReverse、CH1／CH2／CH4はNormalに設定します。以下はAT9S Proの例です（AT10II／AT9S／AT10／AT9も同様）。
+Modeを長押ししてBASIC MENUを開き、DialでREVERSEを選びます。Pushを押してメニューを開き、Dialで3:THROを選び、NORをREVへ切り替えます。Pushを1秒間長押しして確定します。
 
 <span id="su27-p21-body-mixing" data-translation-unit="su27-p21-body-mixing"></span>
 
@@ -474,12 +685,12 @@ SU27に標準で付属するR8XM受信機は、RSSI、受信機電圧、機体�
 <span id="su27-p21-body-safety-split-1" data-translation-unit="su27-p21-body-safety-split-1"></span>
 
 ## 第5章 飛行時の注意
+SU27 RTF版の第5章を参照してください。
 
 ## 第6章 電源投入とジャイロの自己診断
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+SU27は電源を入れるたびにフライトコントローラーのジャイロが自己診断を行います。自己診断は機体が静止している状態でのみ完了します。原典では先にバッテリーを機体に装着し、機体の電源を入れて静止させることを推奨しています。電源投入後はCH3の緑LEDが点灯し続けます。自己診断に合格すると操舵面がわずかに動き、CH1やCH2など他のチャンネルの緑LEDも点灯状態になります。
+注意：
+1. 機体、送信機などの差によっては、Byme-DBの自己診断完了後もCH1やCH2などの緑LEDが点灯しないことがあります。自己診断が完了したかどうかは、操舵面がわずかに動くかを確認してください。
 
 <span id="su27-p21-body-throttle" data-translation-unit="su27-p21-body-throttle"></span>
 
@@ -490,22 +701,32 @@ SU27に標準で付属するR8XM受信機は、RSSI、受信機電圧、機体�
 <span id="su27-p21-body-safety-remainder" data-translation-unit="su27-p21-body-safety-remainder"></span>
 
 ## 第7章 機体姿勢の校正
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+機体のバランスを確保するため、Byme-DBの姿勢・水平を校正する必要があります。校正時は機体を水平な地面に置くことができます。原典は初心者が滑らかに飛行できるよう、機首を一定角度持ち上げることを勧め、推奨角を20度としています。校正が正常に完了するとフライトコントローラーに記録されます。
 
 <span id="su27-p21-f1-unit" data-translation-unit="su27-p21-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p21-f1.jpeg" width={559} height={416} figureId="su27-p21-f1" alt={"AT9S ProのREVERSE画面"} caption={"AT9S ProのREVERSE画面"} />
 
 <span id="su27-p22-body" data-translation-unit="su27-p22-body"></span>
 
 ### 機体姿勢の校正（続き）
+原典図のとおり、左スティックを左下、右スティックを右下へ動かし、3秒を超えて保持します。緑LEDが1回点滅すると校正完了です。
+注意：他社製送信機でこの操作によって校正できない場合、原典では送信機側でチャンネルの方向を変更するよう記載しています。スティックを図の位置に動かしたときの値は、CH1・CH2が2000 µs、CH3・CH4が1000 µsです。
+オープンソース送信機の例では、校正時のサーボ表示は原典図のとおりです。
+- CH1 2000 µs（OpenTX +100）、CH2 2000 µs（OpenTX +100）
+- CH3 1000 µs（OpenTX -100）、CH4 1000 µs（OpenTX -100）
 
 <span id="su27-p22-f1-unit" data-translation-unit="su27-p22-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p22-f1.jpeg" width={1179} height={414} figureId="su27-p22-f1" alt={"姿勢校正時の機体の置き方"} caption={"姿勢校正時の機体の置き方"} />
+
 <span id="su27-p22-f2-unit" data-translation-unit="su27-p22-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p22-f2.jpeg" width={760} height={500} figureId="su27-p22-f2" alt={"姿勢校正時のスティック位置"} caption={"姿勢校正時のスティック位置"} />
+
 <span id="su27-p22-f3-unit" data-translation-unit="su27-p22-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p22-f3.jpeg" width={750} height={300} figureId="su27-p22-f3" alt={"OpenTXのチャンネルモニター"} caption={"OpenTXのチャンネルモニター"} />
 
 <span id="su27-p23-body" data-translation-unit="su27-p23-body"></span>
 
@@ -529,10 +750,12 @@ Radiolink製品をお選びいただき、ありがとうございます。
 
 <span id="su27-p23-f2-unit" data-translation-unit="su27-p23-f2-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p23-f2.jpeg" width={193} height={191} figureId="su27-p23-f2" alt={"Facebook Messengerのアイコン"} caption={"Facebook Messengerのアイコン"} />
 
 <span id="su27-p23-f1-unit" data-translation-unit="su27-p23-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p23-f1.jpeg" width={195} height={195} figureId="su27-p23-f1" alt={"SU27取扱説明書のQRコード"} caption={"SU27取扱説明書のQRコード"} />
+
 <span id="su27-p23-f3-unit" data-translation-unit="su27-p23-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/su27/web-ja-v1/su27-p23-f3.jpeg" width={191} height={191} figureId="su27-p23-f3" alt={"SU27チュートリアルのQRコード"} caption={"SU27チュートリアルのQRコード"} />

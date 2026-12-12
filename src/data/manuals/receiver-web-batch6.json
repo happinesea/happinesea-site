@@ -18,7 +18,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "38d65f1c4613de4b3050c64aa694fa88fb3e7a331a5cf4323840e28a6abaf637",
-      "mdx_sha256": "b68dda0f67c1902d3c5b407dda53537e2dc91b336087d081146e84a664b615b9",
+      "mdx_sha256": "c0a1faf49257318eb57936a6137b019a9c6ef08fc63cbebe65d73f71869351c9",
       "translation_qa_sha256": "70803332df823cfe2ad3a43b6c1b64e18b05c4d0a4982a399730b0eb1a825157",
       "unit_ids": [
         "trainercable-p1-u01",
@@ -65,26 +65,11 @@
         "trainercable-p5-u09"
       ],
       "withheld_unit_ids": [
-        "trainercable-p3-u05",
-        "trainercable-p3-u06",
-        "trainercable-p3-u07",
         "trainercable-p3-u08",
-        "trainercable-p3-u09",
-        "trainercable-p3-u10",
-        "trainercable-p3-u11",
-        "trainercable-p3-u12",
-        "trainercable-p4-u03",
-        "trainercable-p4-u04",
-        "trainercable-p4-u05",
-        "trainercable-p4-u06",
         "trainercable-p5-u04"
       ],
       "source_figures_total": 9,
-      "withheld_figure_ids": [
-        "trainercable-p3-f2",
-        "trainercable-p4-f2",
-        "trainercable-p4-f3"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "trainercable-p1-f1",
@@ -147,6 +132,21 @@
           "sha256": "491ee49b5dc65f2f0b6bc8d989167b97259072e68c47367eaab187ff9ce8404f"
         },
         {
+          "figure_id": "trainercable-p3-f2",
+          "source_page": 3,
+          "source_bbox": [
+            54.0,
+            504.1200256347656,
+            541.0799560546875,
+            701.52001953125
+          ],
+          "source_xref": 56,
+          "width": 1061,
+          "height": 430,
+          "path": "assets/trainercable-p3-f2.jpeg",
+          "sha256": "bb885f27483c588eceac54b458d54f58fa5183100904f772906860b84134e81b"
+        },
+        {
           "figure_id": "trainercable-p4-f1",
           "source_page": 4,
           "source_bbox": [
@@ -160,6 +160,36 @@
           "height": 89,
           "path": "assets/trainercable-p4-f1.jpeg",
           "sha256": "491ee49b5dc65f2f0b6bc8d989167b97259072e68c47367eaab187ff9ce8404f"
+        },
+        {
+          "figure_id": "trainercable-p4-f2",
+          "source_page": 4,
+          "source_bbox": [
+            54.0,
+            220.8000030517578,
+            541.5599975585938,
+            410.760009765625
+          ],
+          "source_xref": 65,
+          "width": 1188,
+          "height": 463,
+          "path": "assets/trainercable-p4-f2.jpeg",
+          "sha256": "1f666bae9fecdff0434c6d4eadc5e8e7defd71c9f38faff6c986241dfc42648f"
+        },
+        {
+          "figure_id": "trainercable-p4-f3",
+          "source_page": 4,
+          "source_bbox": [
+            54.0,
+            419.6399841308594,
+            524.280029296875,
+            758.0399780273438
+          ],
+          "source_xref": 66,
+          "width": 845,
+          "height": 608,
+          "path": "assets/trainercable-p4-f3.jpeg",
+          "sha256": "a60bc3b875ec8ed12bd8079beb1ee526d7d0e51c2b05053f840619ecb803762d"
         },
         {
           "figure_id": "trainercable-p5-f1",
@@ -186,7 +216,11 @@
       "inventory_product_id": "wireless_trainer_cable",
       "figure_localization": "DEFERRED",
       "untranslated_figure_string_count": null,
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_WITH_TARGETED_ISOLATION",
+      "draft_scope": "SOURCE_CONTROL_AUTHORITY_CONFLICT_ONLY",
+      "upstream_mdx_sha256": "c73490397432a8424af9cb910d81e3e525fcb47c16e1a984d7ecdf2b4795a257"
     },
     {
       "product_id": "cm120",
@@ -203,7 +237,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "b4b07035b8e1431131fa92e4b4eef9afcc2964cdba9b5a11c626d5b822d9f29d",
-      "mdx_sha256": "07e4c628c27ca645a1c045869b9e0dc741d8c69da6cb039de3c378793da6894e",
+      "mdx_sha256": "ff9a8c47a825beca43af6770bd289772b567de2bb795decf67d95fda02788087",
       "translation_qa_sha256": "ebd94db80a2b4a3fe27445b6579903a7c7818541e2295467d1e07ccba91c2eb5",
       "unit_ids": [
         "cm120-p1-u01",
@@ -246,26 +280,9 @@
         "cm120-p6-u07",
         "cm120-p6-u08"
       ],
-      "withheld_unit_ids": [
-        "cm120-p3-u09",
-        "cm120-p3-u07",
-        "cm120-p4-u01",
-        "cm120-p4-u04",
-        "cm120-p4-u06",
-        "cm120-p4-u07",
-        "cm120-p5-u01",
-        "cm120-p5-u02",
-        "cm120-p5-u03",
-        "cm120-p5-u04",
-        "cm120-p5-u06"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 9,
-      "withheld_figure_ids": [
-        "cm120-p4-f1",
-        "cm120-p4-f2",
-        "cm120-p5-f1",
-        "cm120-p5-f2"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "cm120-p1-f1",
@@ -313,6 +330,66 @@
           "sha256": "5e07bf4db1072e92d1652172a274b20c71c492be60d5b833e249ee6b3383f67d"
         },
         {
+          "figure_id": "cm120-p4-f1",
+          "source_page": 4,
+          "source_bbox": [
+            33.2400016784668,
+            488.760009765625,
+            287.2799987792969,
+            742.7999877929688
+          ],
+          "source_xref": 49,
+          "width": 1000,
+          "height": 1000,
+          "path": "assets/cm120-p4-f1.jpeg",
+          "sha256": "cf6c77e2903151245623441ff58d49994c1c45e4ae70a28e2d083e744a516184"
+        },
+        {
+          "figure_id": "cm120-p4-f2",
+          "source_page": 4,
+          "source_bbox": [
+            306.239990234375,
+            490.20001220703125,
+            560.2799682617188,
+            744.239990234375
+          ],
+          "source_xref": 50,
+          "width": 1000,
+          "height": 1000,
+          "path": "assets/cm120-p4-f2.jpeg",
+          "sha256": "c3044529a9f766b59ffbde262a1ba85c350f3d2413a72433264439ddcc10b273"
+        },
+        {
+          "figure_id": "cm120-p5-f1",
+          "source_page": 5,
+          "source_bbox": [
+            155.27999877929688,
+            44.87998962402344,
+            410.760009765625,
+            300.3599853515625
+          ],
+          "source_xref": 54,
+          "width": 1000,
+          "height": 1000,
+          "path": "assets/cm120-p5-f1.jpeg",
+          "sha256": "8d6ec51d73191fe76ca10f4418b941386064ead9627b5c1524dff8db03525f68"
+        },
+        {
+          "figure_id": "cm120-p5-f2",
+          "source_page": 5,
+          "source_bbox": [
+            135.0,
+            472.79998779296875,
+            449.2799987792969,
+            645.5999755859375
+          ],
+          "source_xref": 55,
+          "width": 1000,
+          "height": 550,
+          "path": "assets/cm120-p5-f2.jpeg",
+          "sha256": "0f1e676b87704a06d72e27dbf341358ce5a96682ce7360ba5e35e5a46bd7affd"
+        },
+        {
           "figure_id": "cm120-p6-f1",
           "source_page": 6,
           "source_bbox": [
@@ -352,7 +429,11 @@
       "inventory_product_id": "cm120",
       "figure_localization": "DEFERRED",
       "untranslated_figure_string_count": null,
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "ff9a8c47a825beca43af6770bd289772b567de2bb795decf67d95fda02788087"
     },
     {
       "product_id": "2-4g-nano-1w",
@@ -369,7 +450,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "0d8ba7fb6780170db59f0437300d85afd24e944878aab17f79e332f13da0764b",
-      "mdx_sha256": "d8c6cb68f87bbccc5c771bf1725d647807be66115506f8b8fca32f8700df2959",
+      "mdx_sha256": "ed983135ffdc8b07ea31e4faadf706b4ba861a783253e3f21e6956124eaba442",
       "translation_qa_sha256": "1cbfd9d4d89c97519a07dba7eca0ff31e16a3e7dfcf876191ddba3ca1f10f893",
       "unit_ids": [
         "elrs24-p1-u01",
@@ -420,39 +501,9 @@
         "elrs24-p6-u10",
         "elrs24-p6-u11"
       ],
-      "withheld_unit_ids": [
-        "elrs24-p3-u03",
-        "elrs24-p3-u07",
-        "elrs24-p3-u10",
-        "elrs24-p4-u01",
-        "elrs24-p4-u02",
-        "elrs24-p4-u04",
-        "elrs24-p4-u03",
-        "elrs24-p4-u05",
-        "elrs24-p4-u06",
-        "elrs24-p4-u09",
-        "elrs24-p4-u10",
-        "elrs24-p5-u01",
-        "elrs24-p5-u03",
-        "elrs24-p5-u02",
-        "elrs24-p5-u04",
-        "elrs24-p5-u06",
-        "elrs24-p5-u07",
-        "elrs24-p6-u01",
-        "elrs24-p6-u03"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 16,
-      "withheld_figure_ids": [
-        "elrs24-p3-f1",
-        "elrs24-p4-f1",
-        "elrs24-p4-f2",
-        "elrs24-p4-f3",
-        "elrs24-p4-f4",
-        "elrs24-p4-f5",
-        "elrs24-p5-f1",
-        "elrs24-p5-f2",
-        "elrs24-p5-f3"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "elrs24-p1-f1",
@@ -498,6 +549,141 @@
           "height": 380,
           "path": "assets/elrs24-p1-f3.jpeg",
           "sha256": "5e07bf4db1072e92d1652172a274b20c71c492be60d5b833e249ee6b3383f67d"
+        },
+        {
+          "figure_id": "elrs24-p3-f1",
+          "source_page": 3,
+          "source_bbox": [
+            67.19999694824219,
+            355.55999755859375,
+            283.55999755859375,
+            571.9199829101562
+          ],
+          "source_xref": 57,
+          "width": 1803,
+          "height": 1803,
+          "path": "assets/elrs24-p3-f1.jpeg",
+          "sha256": "2bdc04ba8a1ad93e54d9ab474e1813b8e6181b34ca1c72a96d1ec4b4115a2a14"
+        },
+        {
+          "figure_id": "elrs24-p4-f1",
+          "source_page": 4,
+          "source_bbox": [
+            58.08000183105469,
+            52.20000457763672,
+            355.20001220703125,
+            165.24000549316406
+          ],
+          "source_xref": 63,
+          "width": 531,
+          "height": 202,
+          "path": "assets/elrs24-p4-f1.jpeg",
+          "sha256": "81121c63df62953dc6f7cbbe8f93a28ff35323b875d9ca83547dad8fd388d3e4"
+        },
+        {
+          "figure_id": "elrs24-p4-f2",
+          "source_page": 4,
+          "source_bbox": [
+            218.39999389648438,
+            227.51998901367188,
+            384.0,
+            351.8399963378906
+          ],
+          "source_xref": 67,
+          "width": 638,
+          "height": 479,
+          "path": "assets/elrs24-p4-f2.jpeg",
+          "sha256": "c533b0ac0a9eb9d00712ce29b4808a5d1370a12f588476812591d7b83c5638a5"
+        },
+        {
+          "figure_id": "elrs24-p4-f3",
+          "source_page": 4,
+          "source_bbox": [
+            47.400001525878906,
+            228.00001525878906,
+            212.760009765625,
+            352.9200134277344
+          ],
+          "source_xref": 66,
+          "width": 638,
+          "height": 482,
+          "path": "assets/elrs24-p4-f3.jpeg",
+          "sha256": "ac4c71add5be8fcb962405be9832d8f4b6d62bc8fcd51f9fd361e5c3f6eaf9fe"
+        },
+        {
+          "figure_id": "elrs24-p4-f4",
+          "source_page": 4,
+          "source_bbox": [
+            387.7200012207031,
+            228.3599853515625,
+            551.8800048828125,
+            351.8399963378906
+          ],
+          "source_xref": 65,
+          "width": 637,
+          "height": 479,
+          "path": "assets/elrs24-p4-f4.jpeg",
+          "sha256": "17ea23fe58e58187f7195fe6afeb9885599270f5d59772317f3cea39647451b8"
+        },
+        {
+          "figure_id": "elrs24-p4-f5",
+          "source_page": 4,
+          "source_bbox": [
+            64.80000305175781,
+            657.239990234375,
+            306.1199951171875,
+            779.0399780273438
+          ],
+          "source_xref": 64,
+          "width": 503,
+          "height": 254,
+          "path": "assets/elrs24-p4-f5.jpeg",
+          "sha256": "a481b010451a8c57c3dbb95efb6522110a6e183418ed80fe3a378bb4be3c3812"
+        },
+        {
+          "figure_id": "elrs24-p5-f1",
+          "source_page": 5,
+          "source_bbox": [
+            316.67999267578125,
+            124.19999694824219,
+            481.0799865722656,
+            247.55999755859375
+          ],
+          "source_xref": 73,
+          "width": 640,
+          "height": 480,
+          "path": "assets/elrs24-p5-f1.jpeg",
+          "sha256": "fa6cc4a15bfd0c706938fd1823d11b48396856d6eb2ac868a1c579acd1c0172a"
+        },
+        {
+          "figure_id": "elrs24-p5-f2",
+          "source_page": 5,
+          "source_bbox": [
+            99.72000122070312,
+            124.20000457763672,
+            263.52001953125,
+            246.9600067138672
+          ],
+          "source_xref": 74,
+          "width": 639,
+          "height": 479,
+          "path": "assets/elrs24-p5-f2.jpeg",
+          "sha256": "3d0652d3710d23a4ae69ce9aeb181cf618af39502b047c75f92a2e265e8f8727"
+        },
+        {
+          "figure_id": "elrs24-p5-f3",
+          "source_page": 5,
+          "source_bbox": [
+            100.80000305175781,
+            654.1199951171875,
+            261.0,
+            774.239990234375
+          ],
+          "source_xref": 75,
+          "width": 639,
+          "height": 479,
+          "path": "assets/elrs24-p5-f3.jpeg",
+          "sha256": "23af5d66ed3f341e7e0d3ced5f93bdd1be16b92ff9539aab3268f17e05a1af21"
         },
         {
           "figure_id": "elrs24-p6-f1",
@@ -569,7 +755,11 @@
       "inventory_product_id": "elrs_1w",
       "figure_localization": "DEFERRED",
       "untranslated_figure_string_count": null,
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "ed983135ffdc8b07ea31e4faadf706b4ba861a783253e3f21e6956124eaba442"
     },
     {
       "product_id": "915mhz-1w",
@@ -586,7 +776,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "e94839cc693fc1232ad1b6dc1a99f68a0f0733c805d007eda33d53e8b8932d28",
-      "mdx_sha256": "a37539a29ac2867fc67cff5426e6f5e50662fe1c5b7419ea79b729bf72cc737b",
+      "mdx_sha256": "0eaaa00833f6c41009af769052de402a5cf2283621275d956373ec83e525eade",
       "translation_qa_sha256": "3d61f427ef3c409396ba44e9bdd8266dc8e1a729aebed948ddabbe7158d2ab6a",
       "unit_ids": [
         "elrs915-p1-u01",
@@ -635,38 +825,9 @@
         "elrs915-p6-u08",
         "elrs915-p6-u09"
       ],
-      "withheld_unit_ids": [
-        "elrs915-p3-u03",
-        "elrs915-p3-u07",
-        "elrs915-p3-u10",
-        "elrs915-p4-u01",
-        "elrs915-p4-u02",
-        "elrs915-p4-u04",
-        "elrs915-p4-u03",
-        "elrs915-p4-u05",
-        "elrs915-p4-u06",
-        "elrs915-p4-u09",
-        "elrs915-p4-u10",
-        "elrs915-p5-u01",
-        "elrs915-p5-u02",
-        "elrs915-p5-u03",
-        "elrs915-p5-u04",
-        "elrs915-p5-u06",
-        "elrs915-p5-u07",
-        "elrs915-p6-u01"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 16,
-      "withheld_figure_ids": [
-        "elrs915-p3-f1",
-        "elrs915-p4-f1",
-        "elrs915-p4-f2",
-        "elrs915-p4-f3",
-        "elrs915-p4-f4",
-        "elrs915-p4-f5",
-        "elrs915-p5-f1",
-        "elrs915-p5-f2",
-        "elrs915-p5-f3"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "elrs915-p1-f1",
@@ -712,6 +873,141 @@
           "height": 380,
           "path": "assets/elrs915-p1-f3.jpeg",
           "sha256": "5e07bf4db1072e92d1652172a274b20c71c492be60d5b833e249ee6b3383f67d"
+        },
+        {
+          "figure_id": "elrs915-p3-f1",
+          "source_page": 3,
+          "source_bbox": [
+            66.12000274658203,
+            360.7200012207031,
+            273.7200012207031,
+            568.3200073242188
+          ],
+          "source_xref": 53,
+          "width": 1966,
+          "height": 1966,
+          "path": "assets/elrs915-p3-f1.jpeg",
+          "sha256": "b11017d896a14876628d576bc5697b74dff2fecde80e96bd6e47eb14f719ba7d"
+        },
+        {
+          "figure_id": "elrs915-p4-f1",
+          "source_page": 4,
+          "source_bbox": [
+            58.08000183105469,
+            52.20000457763672,
+            355.20001220703125,
+            165.24000549316406
+          ],
+          "source_xref": 59,
+          "width": 531,
+          "height": 202,
+          "path": "assets/elrs915-p4-f1.jpeg",
+          "sha256": "81121c63df62953dc6f7cbbe8f93a28ff35323b875d9ca83547dad8fd388d3e4"
+        },
+        {
+          "figure_id": "elrs915-p4-f2",
+          "source_page": 4,
+          "source_bbox": [
+            218.39999389648438,
+            227.51998901367188,
+            384.0,
+            351.8399963378906
+          ],
+          "source_xref": 63,
+          "width": 638,
+          "height": 479,
+          "path": "assets/elrs915-p4-f2.jpeg",
+          "sha256": "c533b0ac0a9eb9d00712ce29b4808a5d1370a12f588476812591d7b83c5638a5"
+        },
+        {
+          "figure_id": "elrs915-p4-f3",
+          "source_page": 4,
+          "source_bbox": [
+            47.400001525878906,
+            228.00001525878906,
+            212.760009765625,
+            352.9200134277344
+          ],
+          "source_xref": 62,
+          "width": 638,
+          "height": 482,
+          "path": "assets/elrs915-p4-f3.jpeg",
+          "sha256": "ac4c71add5be8fcb962405be9832d8f4b6d62bc8fcd51f9fd361e5c3f6eaf9fe"
+        },
+        {
+          "figure_id": "elrs915-p4-f4",
+          "source_page": 4,
+          "source_bbox": [
+            387.7200012207031,
+            228.3599853515625,
+            551.8800048828125,
+            351.8399963378906
+          ],
+          "source_xref": 61,
+          "width": 637,
+          "height": 479,
+          "path": "assets/elrs915-p4-f4.jpeg",
+          "sha256": "17ea23fe58e58187f7195fe6afeb9885599270f5d59772317f3cea39647451b8"
+        },
+        {
+          "figure_id": "elrs915-p4-f5",
+          "source_page": 4,
+          "source_bbox": [
+            64.80000305175781,
+            657.239990234375,
+            306.1199951171875,
+            779.0399780273438
+          ],
+          "source_xref": 60,
+          "width": 503,
+          "height": 254,
+          "path": "assets/elrs915-p4-f5.jpeg",
+          "sha256": "a481b010451a8c57c3dbb95efb6522110a6e183418ed80fe3a378bb4be3c3812"
+        },
+        {
+          "figure_id": "elrs915-p5-f1",
+          "source_page": 5,
+          "source_bbox": [
+            96.36000061035156,
+            124.20000457763672,
+            259.20001220703125,
+            246.24000549316406
+          ],
+          "source_xref": 70,
+          "width": 639,
+          "height": 479,
+          "path": "assets/elrs915-p5-f1.jpeg",
+          "sha256": "3d0652d3710d23a4ae69ce9aeb181cf618af39502b047c75f92a2e265e8f8727"
+        },
+        {
+          "figure_id": "elrs915-p5-f2",
+          "source_page": 5,
+          "source_bbox": [
+            313.32000732421875,
+            124.20000457763672,
+            476.760009765625,
+            246.9600067138672
+          ],
+          "source_xref": 69,
+          "width": 640,
+          "height": 480,
+          "path": "assets/elrs915-p5-f2.jpeg",
+          "sha256": "fa6cc4a15bfd0c706938fd1823d11b48396856d6eb2ac868a1c579acd1c0172a"
+        },
+        {
+          "figure_id": "elrs915-p5-f3",
+          "source_page": 5,
+          "source_bbox": [
+            103.80000305175781,
+            655.9199829101562,
+            264.0,
+            776.0399780273438
+          ],
+          "source_xref": 71,
+          "width": 639,
+          "height": 479,
+          "path": "assets/elrs915-p5-f3.jpeg",
+          "sha256": "23af5d66ed3f341e7e0d3ced5f93bdd1be16b92ff9539aab3268f17e05a1af21"
         },
         {
           "figure_id": "elrs915-p6-f1",
@@ -783,7 +1079,11 @@
       "inventory_product_id": "elrs_915",
       "figure_localization": "DEFERRED",
       "untranslated_figure_string_count": null,
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "0eaaa00833f6c41009af769052de402a5cf2283621275d956373ec83e525eade"
     },
     {
       "product_id": "re15a-2s",
@@ -800,7 +1100,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "caacb02f51ee552231b09d8817a9e373d3839a55e6f2d617d7ec3a9b86f2786b",
-      "mdx_sha256": "466eed1c5d3a8a859f7c59c28b37546db786e9bfdcd9dac33095a2f70cf12341",
+      "mdx_sha256": "6edfe5962cd762b10e57f600eabaec1fc0d30a9b990d277b31d7fcff7f83df55",
       "translation_qa_sha256": "78fcf97b8fa86e6e4c3c8ec735ecdfece6bdaa642e86f9b96e34c623bcf06caa",
       "unit_ids": [
         "re15a-p1-u01",
@@ -844,26 +1144,9 @@
         "re15a-p7-u08",
         "re15a-p7-u09"
       ],
-      "withheld_unit_ids": [
-        "re15a-p3-u05",
-        "re15a-p4-u02",
-        "re15a-p4-u04",
-        "re15a-p4-u05",
-        "re15a-p4-u06",
-        "re15a-p4-u07",
-        "re15a-p4-u09",
-        "re15a-p5-u01",
-        "re15a-p5-u02",
-        "re15a-p5-u03",
-        "re15a-p6-u01"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 11,
-      "withheld_figure_ids": [
-        "re15a-p4-f1",
-        "re15a-p4-f2",
-        "re15a-p4-f3",
-        "re15a-p5-f1"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "re15a-p1-f1",
@@ -909,6 +1192,66 @@
           "height": 380,
           "path": "assets/re15a-p1-f3.jpeg",
           "sha256": "5e07bf4db1072e92d1652172a274b20c71c492be60d5b833e249ee6b3383f67d"
+        },
+        {
+          "figure_id": "re15a-p4-f1",
+          "source_page": 4,
+          "source_bbox": [
+            58.20000076293945,
+            74.8800048828125,
+            531.3599853515625,
+            289.44000244140625
+          ],
+          "source_xref": 69,
+          "width": 3943,
+          "height": 1788,
+          "path": "assets/re15a-p4-f1.jpeg",
+          "sha256": "cc17a684d21543e415df3bbf16c1d63613a8b61c8eae763a99faf8a1cfe41bcf"
+        },
+        {
+          "figure_id": "re15a-p4-f2",
+          "source_page": 4,
+          "source_bbox": [
+            411.0,
+            351.8399963378906,
+            448.55999755859375,
+            389.3999938964844
+          ],
+          "source_xref": 67,
+          "width": 600,
+          "height": 600,
+          "path": "assets/re15a-p4-f2.jpeg",
+          "sha256": "69a51088b47002332d62b7c27b117dd1b5f0adf32b294e771bab84d697528361"
+        },
+        {
+          "figure_id": "re15a-p4-f3",
+          "source_page": 4,
+          "source_bbox": [
+            390.4800109863281,
+            460.32000732421875,
+            426.2400207519531,
+            498.6000061035156
+          ],
+          "source_xref": 68,
+          "width": 562,
+          "height": 600,
+          "path": "assets/re15a-p4-f3.jpeg",
+          "sha256": "226a9443ee40338b1e4e6d1d2f36a29d63c9a5d38e617e26297095df11ca77f6"
+        },
+        {
+          "figure_id": "re15a-p5-f1",
+          "source_page": 5,
+          "source_bbox": [
+            120.83999633789062,
+            53.279998779296875,
+            476.8800048828125,
+            281.2799987792969
+          ],
+          "source_xref": 77,
+          "width": 642,
+          "height": 411,
+          "path": "assets/re15a-p5-f1.jpeg",
+          "sha256": "67c05c3d838d2b35bb488df983e950e716e1963a65a1a9b45036347c6da6084a"
         },
         {
           "figure_id": "re15a-p7-f1",
@@ -980,7 +1323,11 @@
       "inventory_product_id": "15a_esc",
       "figure_localization": "DEFERRED",
       "untranslated_figure_string_count": null,
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "6edfe5962cd762b10e57f600eabaec1fc0d30a9b990d277b31d7fcff7f83df55"
     }
   ]
 }

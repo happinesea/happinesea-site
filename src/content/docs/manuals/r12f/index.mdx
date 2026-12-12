@@ -123,11 +123,15 @@ RadioLink R12Fは、2.4 GHz FHSSスペクトラム拡散アルゴリズムと67�
 
 <span id="r12f-w022" data-translation-unit="r12f-w022"></span>
 
+<ManualFigure src="/assets/radiolink/r12f/web-ja-v1/r12f-p3-f3.jpeg" width={638} height={479} figureId="r12f-p3-f3" alt={"送信機のRF SETTING画面。MODULE SELECTION、PROTOCOL、SERVO SPEED、Sub IDの表示。"} caption={"送信機のRF SETTING画面。MODULE SELECTION、PROTOCOL、SERVO SPEED、Sub IDの表示。"} />
+
 <span id="r12f-w023" data-translation-unit="r12f-w023"></span>
 
 ### 2. 受信機プロトコルの選択
 
 <span id="r12f-w024" data-translation-unit="r12f-w024"></span>
+
+R12FをT16D/T12D/RC8X/RC8Pと組み合わせる場合は、送信機で受信機プロトコルを選択してください。送信機設定の「RF SETTING」を開き、プロトコルを選択します。R12FはFHSS V1、FHSS V2、FHSS V2.1プロトコルに対応します。FHSS V2.1の選択を推奨します。プロトコルの違いは次の表を参照してください。
 
 <span id="r12f-w025" data-translation-unit="r12f-w025"></span>
 
@@ -135,12 +139,20 @@ RadioLink R12Fは、2.4 GHz FHSSスペクトラム拡散アルゴリズムと67�
 
 <span id="r12f-w026" data-translation-unit="r12f-w026"></span>
 
+|プロトコル|PWM出力分解能|サーボ速度|チャンネル数|対応受信機|
+|---|---:|---|---:|---|
+|FHSS V1|2048|14 ms|8|T16D/T12Dに対応するすべての受信機|
+|FHSS V2|4096|3 ms／4 ms／14 msから選択|8|R16F、R16SM、R12F、R8FGH、R8FG V2.1以降、R4FGM V2.1以降、製造日が2023/4/26以降のR8FGおよびR4FGM|
+|FHSS V2.1|4096|3 ms／4 ms／14 msから選択|16|R16F、R16SM、R12F|
+
 <span id="r12f-w027" data-translation-unit="r12f-w027"></span>
 
 注記：
 1. FHSS V2とFHSS V2.1のPWM出力分解能は4096で、より精密な操作が可能です。
 
 <span id="r12f-w028" data-translation-unit="r12f-w028"></span>
+
+2. FHSS V2とFHSS V2.1は8チャンネルに対応します。R16Fおよび12Fを使用する場合、FHSS V1またはFHSS V2を選択すると、受信機で使用できるのは8チャンネルのみです。
 
 <span id="r12f-w029" data-translation-unit="r12f-w029"></span>
 
@@ -164,15 +176,28 @@ RadioLink R12Fは、2.4 GHz FHSSスペクトラム拡散アルゴリズムと67�
 
 <span id="r12f-w034" data-translation-unit="r12f-w034"></span>
 
+(1) T16D/T12D/RC8X/RC8P送信機を使用する場合は、送信機で受信機プロトコルを選択します。T16D/T12Dでは、図のように「MODULE SELECTION」で「Internal」が選択されていることも確認してください（第2章「受信機プロトコルの選択」参照）。
+注：RC6GS/RC4GS/T8S/T8FBなど、T16D/T12D/RC8X/RC8P以外の送信機を使用する場合は、手順(2)に進んでください。
+
 <span id="r12f-w035" data-translation-unit="r12f-w035"></span>
+
+<ManualFigure src="/assets/radiolink/r12f/web-ja-v1/r12f-p4-f1.jpeg" width={638} height={479} figureId="r12f-p4-f1" alt={"バインド手順で参照するRF SETTING画面。"} caption={"バインド手順で参照するRF SETTING画面。"} />
 
 <span id="r12f-w036" data-translation-unit="r12f-w036"></span>
 
+(2) 送信機と受信機を約30 cmの距離に近づけます。
+
 <span id="r12f-w037" data-translation-unit="r12f-w037"></span>
+
+(3) 送信機と受信機の電源を入れます。R12FのLEDがゆっくり点滅し始めます。
 
 <span id="r12f-w038" data-translation-unit="r12f-w038"></span>
 
+(4) 受信機側面の黒いバインドボタン（ID SET）を1秒より長く押してから離します。LEDが速く点滅し、バインド処理中であることを示します。
+
 <span id="r12f-w039" data-translation-unit="r12f-w039"></span>
+
+(5) LEDの点滅が止まり常灯すると、バインドは完了です。送信機のLCD画面上部に電波塔のアイコンが表示されます。失敗した場合はLEDがゆっくり点滅し続けます。上記の手順を繰り返してください。
 
 <span id="r12f-w040" data-translation-unit="r12f-w040"></span>
 
@@ -189,6 +214,8 @@ RadioLink R12Fは、2.4 GHz FHSSスペクトラム拡散アルゴリズムと67�
 ### 別のバインド方法
 
 <span id="r12f-w043" data-translation-unit="r12f-w043"></span>
+
+R12Fの電源を連続して3回オン・オフする方法でも送信機とバインドできます。1回の電源オン時間は1～5秒としてください（1秒未満は回数に含みません）。3回連続で繰り返すと、LEDが速く点滅し、バインド処理の開始を示します。LEDが常灯するとバインド完了です。
 
 <span id="r12f-w044" data-translation-unit="r12f-w044"></span>
 

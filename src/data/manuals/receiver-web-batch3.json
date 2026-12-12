@@ -16,7 +16,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "37411f23b4582b63fb54ad2e7873323076dbb87fd78b2f20c06a67829c0330db",
-      "mdx_sha256": "424518995ae5a6ff7273aa7e46b8ff924f467a6a6ea5226774278acf9905f4a8",
+      "mdx_sha256": "879078b34fd3b441d69a4eb9ad4a6aeacaa68cb4321a98cec1dbff74f4afab2a",
       "translation_qa_sha256": "5041491c6f50f4f73e89be88fd5d2b16a39686248a73e329a142ca43f8107af0",
       "unit_ids": [
         "r4fgm-w001",
@@ -126,23 +126,9 @@
         "r4fgm-w098",
         "r4fgm-folio-p10"
       ],
-      "withheld_unit_ids": [
-        "r4fgm-w030",
-        "r4fgm-w047",
-        "r4fgm-w050",
-        "r4fgm-w051",
-        "r4fgm-w052",
-        "r4fgm-w053",
-        "r4fgm-w054",
-        "r4fgm-w055",
-        "r4fgm-w062",
-        "r4fgm-w063",
-        "r4fgm-w068"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 18,
-      "withheld_figure_ids": [
-        "r4fgm-p6-f2"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "r4fgm-p1-f1",
@@ -310,6 +296,21 @@
           "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
         },
         {
+          "figure_id": "r4fgm-p6-f2",
+          "source_page": 6,
+          "source_bbox": [
+            384.1199951171875,
+            486.9599609375,
+            509.8800048828125,
+            536.0399780273438
+          ],
+          "source_xref": 101,
+          "width": 770,
+          "height": 300,
+          "path": "assets/r4fgm-p6-f2.jpeg",
+          "sha256": "47dc26907da30836cc0d5533ff297be07a088774fb74097af230966b6333fc48"
+        },
+        {
           "figure_id": "r4fgm-p7-f1",
           "source_page": 7,
           "source_bbox": [
@@ -411,7 +412,11 @@
       "english_figure_count": 18,
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "879078b34fd3b441d69a4eb9ad4a6aeacaa68cb4321a98cec1dbff74f4afab2a"
     },
     {
       "product_id": "er16-2-4g",
@@ -428,7 +433,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "4abec8c91a46c5f2e99406dcbaf88871ba79c6c3023819f702877561f1822a51",
-      "mdx_sha256": "c82daf4c03dfc32880c895d44dd36924d3da896e5b1d3febf5c8d3d28d4ee702",
+      "mdx_sha256": "7e379de15cce94734e4f19401d3286db01cb7cc1442f484f38711610d2980c7a",
       "translation_qa_sha256": "8c743abc22e1609b5f1db916d3f2f5397dc814cd8af3eb0de5cf0a535d300066",
       "unit_ids": [
         "er16-w001",
@@ -514,15 +519,9 @@
         "er16-w081",
         "er16-w082"
       ],
-      "withheld_unit_ids": [
-        "er16-w035",
-        "er16-w036",
-        "er16-w037"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 27,
-      "withheld_figure_ids": [
-        "er16-p5-f1"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "er16-p1-f1",
@@ -643,6 +642,21 @@
           "height": 231,
           "path": "assets/er16-p4-f3.jpeg",
           "sha256": "e7d5e9826fc2fd9f18ecbb1a16cab24d215eec90ae503a0168a0b8f27d4152f8"
+        },
+        {
+          "figure_id": "er16-p5-f1",
+          "source_page": 5,
+          "source_bbox": [
+            79.44000244140625,
+            123.72000122070312,
+            482.1600036621094,
+            264.1199951171875
+          ],
+          "source_xref": 83,
+          "width": 1678,
+          "height": 585,
+          "path": "assets/er16-p5-f1.jpeg",
+          "sha256": "d210223d14730369c0af8735b38f02089896a50e613ffcbf306dd7f1a7221e32"
         },
         {
           "figure_id": "er16-p5-f2",
@@ -927,7 +941,10 @@
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
       "web_qa_status": "QA_REQUIRED",
-      "withheld_notice_count": 0
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "7e379de15cce94734e4f19401d3286db01cb7cc1442f484f38711610d2980c7a"
     },
     {
       "product_id": "r12f",
@@ -944,7 +961,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "93bc3d53565dba44070ea4868404af6882b80ddb77ca6fd12968065cae2a290a",
-      "mdx_sha256": "4ccffd7f0ff8210a17e0b4bffa33982db9efa282de69500ca3ff19e2270b1454",
+      "mdx_sha256": "7cbed66f65fef2860d4131db5603c26f5c907719f3cc73cd0f0d4f3480b8260e",
       "translation_qa_sha256": "832d26edae7a3878f45283afa0b1d69068d5a9cd93ae699b58e3a61e8e0bf868",
       "unit_ids": [
         "r12f-w001",
@@ -1068,24 +1085,9 @@
         "r12f-w119",
         "r12f-w120"
       ],
-      "withheld_unit_ids": [
-        "r12f-w022",
-        "r12f-w024",
-        "r12f-w026",
-        "r12f-w028",
-        "r12f-w034",
-        "r12f-w035",
-        "r12f-w036",
-        "r12f-w037",
-        "r12f-w038",
-        "r12f-w039",
-        "r12f-w043"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 28,
-      "withheld_figure_ids": [
-        "r12f-p3-f3",
-        "r12f-p4-f1"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "r12f-p1-f1",
@@ -1236,6 +1238,36 @@
           "height": 270,
           "path": "assets/r12f-p3-f2.jpeg",
           "sha256": "5a7393fa3eb5ffcb9ec50f1267a669e2331672539f70f670b84c77ffb9612b78"
+        },
+        {
+          "figure_id": "r12f-p3-f3",
+          "source_page": 3,
+          "source_bbox": [
+            399.3599853515625,
+            675.719970703125,
+            552.239990234375,
+            790.5599365234375
+          ],
+          "source_xref": 78,
+          "width": 638,
+          "height": 479,
+          "path": "assets/r12f-p3-f3.jpeg",
+          "sha256": "9d5ea6df843e6750cc0e1815340cbf438215f8a4d3183448d40cfbf92d291022"
+        },
+        {
+          "figure_id": "r12f-p4-f1",
+          "source_page": 4,
+          "source_bbox": [
+            404.0400085449219,
+            499.3199768066406,
+            556.9200439453125,
+            614.1599731445312
+          ],
+          "source_xref": 78,
+          "width": 638,
+          "height": 479,
+          "path": "assets/r12f-p4-f1.jpeg",
+          "sha256": "9d5ea6df843e6750cc0e1815340cbf438215f8a4d3183448d40cfbf92d291022"
         },
         {
           "figure_id": "r12f-p5-f1",
@@ -1490,7 +1522,10 @@
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
       "web_qa_status": "QA_REQUIRED",
-      "withheld_notice_count": 0
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "7cbed66f65fef2860d4131db5603c26f5c907719f3cc73cd0f0d4f3480b8260e"
     },
     {
       "product_id": "r16sm",
@@ -1507,7 +1542,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "707b1723322680226bb3f21c95aa4d43ec2729a71f5626f9d221c7173d403438",
-      "mdx_sha256": "e5282af1f5c9ec20d018fc12309ce5daa7ccbc4b148ac5695b427c077ebc9492",
+      "mdx_sha256": "648233642bfaf5fe8121fc70b3ee1f079aef083666252c2f3e38d5de635e00d6",
       "translation_qa_sha256": "c18bc88aaf1b4748f167e0043ca0723c768174ce19b9c3c0093d0fe7f85d2de5",
       "unit_ids": [
         "r16sm-w001",
@@ -1633,53 +1668,9 @@
         "r16sm-w122",
         "r16sm-w123"
       ],
-      "withheld_unit_ids": [
-        "r16sm-w030",
-        "r16sm-w031",
-        "r16sm-w032",
-        "r16sm-w034",
-        "r16sm-w041",
-        "r16sm-w042",
-        "r16sm-w043",
-        "r16sm-w044",
-        "r16sm-w045",
-        "r16sm-w056",
-        "r16sm-w057",
-        "r16sm-w058",
-        "r16sm-w059",
-        "r16sm-w060",
-        "r16sm-w061",
-        "r16sm-w063",
-        "r16sm-w064",
-        "r16sm-w065",
-        "r16sm-w066",
-        "r16sm-w067",
-        "r16sm-w068",
-        "r16sm-w071",
-        "r16sm-w072",
-        "r16sm-w073",
-        "r16sm-w074",
-        "r16sm-w075",
-        "r16sm-w076",
-        "r16sm-w077",
-        "r16sm-w078",
-        "r16sm-w079",
-        "r16sm-w080",
-        "r16sm-w108"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 20,
-      "withheld_figure_ids": [
-        "r16sm-p11-f1",
-        "r16sm-p4-f2",
-        "r16sm-p6-f1",
-        "r16sm-p6-f2",
-        "r16sm-p7-f1",
-        "r16sm-p7-f2",
-        "r16sm-p8-f1",
-        "r16sm-p8-f2",
-        "r16sm-p8-f3",
-        "r16sm-p8-f4"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "r16sm-p1-f1",
@@ -1742,6 +1733,21 @@
           "sha256": "72544a967bb159ef3b3afd2c34cd7f0c17ec8e957b131964934a8ad5ccf85efb"
         },
         {
+          "figure_id": "r16sm-p4-f2",
+          "source_page": 4,
+          "source_bbox": [
+            417.8399963378906,
+            361.79998779296875,
+            567.239990234375,
+            473.3999938964844
+          ],
+          "source_xref": 80,
+          "width": 639,
+          "height": 477,
+          "path": "assets/r16sm-p4-f2.jpeg",
+          "sha256": "ebd3ebe3e8485afc3d8570026bd5c58c70eb77054ed7e032c477c2d0558376b3"
+        },
+        {
           "figure_id": "r16sm-p5-f1",
           "source_page": 5,
           "source_bbox": [
@@ -1770,6 +1776,126 @@
           "height": 480,
           "path": "assets/r16sm-p5-f2.jpeg",
           "sha256": "fdbcf1d513078f9fa4b214bd6559f8b3ee3060dc6830fe5f21c785613aa4ecd7"
+        },
+        {
+          "figure_id": "r16sm-p6-f1",
+          "source_page": 6,
+          "source_bbox": [
+            57.84000015258789,
+            155.760009765625,
+            539.6400146484375,
+            517.0800170898438
+          ],
+          "source_xref": 92,
+          "width": 800,
+          "height": 600,
+          "path": "assets/r16sm-p6-f1.jpeg",
+          "sha256": "948338d529dd8fb1deb1ba8f205a17e93b2c0a14c624ba06434975c21101a7ea"
+        },
+        {
+          "figure_id": "r16sm-p6-f2",
+          "source_page": 6,
+          "source_bbox": [
+            197.0399932861328,
+            595.7999877929688,
+            390.8399963378906,
+            741.47998046875
+          ],
+          "source_xref": 93,
+          "width": 640,
+          "height": 481,
+          "path": "assets/r16sm-p6-f2.jpeg",
+          "sha256": "3e8151e1dede42d3396befec37b25fce67207f9252bde3a8947954e6efb0060b"
+        },
+        {
+          "figure_id": "r16sm-p7-f1",
+          "source_page": 7,
+          "source_bbox": [
+            58.439998626708984,
+            126.72000122070312,
+            540.239990234375,
+            488.0400085449219
+          ],
+          "source_xref": 96,
+          "width": 800,
+          "height": 600,
+          "path": "assets/r16sm-p7-f1.jpeg",
+          "sha256": "b68c796f425daf4bebbed0e404259efb1ff8024f92fdcf9a5f1f4113202dff23"
+        },
+        {
+          "figure_id": "r16sm-p7-f2",
+          "source_page": 7,
+          "source_bbox": [
+            204.83999633789062,
+            599.8800048828125,
+            390.1199951171875,
+            739.6799926757812
+          ],
+          "source_xref": 97,
+          "width": 636,
+          "height": 480,
+          "path": "assets/r16sm-p7-f2.jpeg",
+          "sha256": "e5c40b05d5bfc877f417b35ae2b8a3713e05c7ee57d41a8184bd70819521cdde"
+        },
+        {
+          "figure_id": "r16sm-p8-f1",
+          "source_page": 8,
+          "source_bbox": [
+            116.25,
+            106.68000030517578,
+            431.7300109863281,
+            222.48001098632812
+          ],
+          "source_xref": 100,
+          "width": 677,
+          "height": 1843,
+          "path": "assets/r16sm-p8-f1.jpeg",
+          "sha256": "ccfde043248e100ca0b8de2b2f1c83f71dc060940d23b31e3dc578f6c2503a8a"
+        },
+        {
+          "figure_id": "r16sm-p8-f2",
+          "source_page": 8,
+          "source_bbox": [
+            197.0399932861328,
+            283.8000183105469,
+            390.8399963378906,
+            429.4800109863281
+          ],
+          "source_xref": 93,
+          "width": 640,
+          "height": 481,
+          "path": "assets/r16sm-p8-f2.jpeg",
+          "sha256": "3e8151e1dede42d3396befec37b25fce67207f9252bde3a8947954e6efb0060b"
+        },
+        {
+          "figure_id": "r16sm-p8-f3",
+          "source_page": 8,
+          "source_bbox": [
+            106.69000244140625,
+            462.3599853515625,
+            424.33001708984375,
+            579.0
+          ],
+          "source_xref": 101,
+          "width": 677,
+          "height": 1843,
+          "path": "assets/r16sm-p8-f3.jpeg",
+          "sha256": "d16ded7091a8fb6a7e6005a86f49484c38cf30f9908fce8c5f5ffdf901591364"
+        },
+        {
+          "figure_id": "r16sm-p8-f4",
+          "source_page": 8,
+          "source_bbox": [
+            204.83999633789062,
+            637.7999877929688,
+            390.1199951171875,
+            777.5999755859375
+          ],
+          "source_xref": 97,
+          "width": 636,
+          "height": 480,
+          "path": "assets/r16sm-p8-f4.jpeg",
+          "sha256": "e5c40b05d5bfc877f417b35ae2b8a3713e05c7ee57d41a8184bd70819521cdde"
         },
         {
           "figure_id": "r16sm-p9-f1",
@@ -1830,6 +1956,21 @@
           "height": 481,
           "path": "assets/r16sm-p10-f1.jpeg",
           "sha256": "3e8151e1dede42d3396befec37b25fce67207f9252bde3a8947954e6efb0060b"
+        },
+        {
+          "figure_id": "r16sm-p11-f1",
+          "source_page": 11,
+          "source_bbox": [
+            376.0799865722656,
+            81.5999984741211,
+            542.0399780273438,
+            207.0
+          ],
+          "source_xref": 115,
+          "width": 319,
+          "height": 241,
+          "path": "assets/r16sm-p11-f1.jpeg",
+          "sha256": "94b8e26ad3a2733ee4f48ad8fbf4c41e1e3dd613252bd1a8b29a98c9c27608f4"
         }
       ],
       "publication_readiness": "WEB_HOLD",
@@ -1843,7 +1984,11 @@
       "english_figure_count": 19,
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "QA_REQUIRED",
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "648233642bfaf5fe8121fc70b3ee1f079aef083666252c2f3e38d5de635e00d6"
     },
     {
       "product_id": "r8fgh",
@@ -1860,7 +2005,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "6461c10b591ef05e2afc0cd4cf8b0f8b172a00c3ee344335dcf4cbb917f626c0",
-      "mdx_sha256": "fe948a772c68dc4e8471ceeb2ff64c8704dc2e42f1e18bc5fb0173d0b74869e2",
+      "mdx_sha256": "00825772eb7d5c11e9c28ba3b5212503cbbb8ec9d558c42e49ead94f44c2188e",
       "translation_qa_sha256": "44b1e40a4792a356e35f98bd45b0046fce47087f873cabfd653c6ef37bb18998",
       "unit_ids": [
         "r8fgh-w001",
@@ -1995,28 +2140,9 @@
         "r8fgh-w132",
         "r8fgh-w133"
       ],
-      "withheld_unit_ids": [
-        "r8fgh-w010",
-        "r8fgh-w012",
-        "r8fgh-w039",
-        "r8fgh-w043",
-        "r8fgh-w045",
-        "r8fgh-w050",
-        "r8fgh-w055",
-        "r8fgh-w058",
-        "r8fgh-w059",
-        "r8fgh-w060",
-        "r8fgh-w080",
-        "r8fgh-w107"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 22,
-      "withheld_figure_ids": [
-        "r8fgh-p3-f1",
-        "r8fgh-p5-f1",
-        "r8fgh-p6-f1",
-        "r8fgh-p7-f1",
-        "r8fgh-p7-f2"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "r8fgh-p1-f1",
@@ -2062,6 +2188,21 @@
           "height": 380,
           "path": "assets/r8fgh-p1-f3.jpeg",
           "sha256": "5e07bf4db1072e92d1652172a274b20c71c492be60d5b833e249ee6b3383f67d"
+        },
+        {
+          "figure_id": "r8fgh-p3-f1",
+          "source_page": 3,
+          "source_bbox": [
+            56.7599983215332,
+            182.75999450683594,
+            537.719970703125,
+            411.7200012207031
+          ],
+          "source_xref": 72,
+          "width": 1050,
+          "height": 500,
+          "path": "assets/r8fgh-p3-f1.jpeg",
+          "sha256": "a57df58d5f7aa808a0c546258b7922253cd760f5346b6d20a4ecc0d2c454bcb5"
         },
         {
           "figure_id": "r8fgh-p3-f2",
@@ -2124,6 +2265,36 @@
           "sha256": "47dc26907da30836cc0d5533ff297be07a088774fb74097af230966b6333fc48"
         },
         {
+          "figure_id": "r8fgh-p5-f1",
+          "source_page": 5,
+          "source_bbox": [
+            155.75999450683594,
+            446.3999938964844,
+            359.6400146484375,
+            750.1199951171875
+          ],
+          "source_xref": 85,
+          "width": 433,
+          "height": 645,
+          "path": "assets/r8fgh-p5-f1.jpeg",
+          "sha256": "a1fa0df11f13253aef9c245e709103a3fd17780f2e9c7b3810ab73df2f9c1fc1"
+        },
+        {
+          "figure_id": "r8fgh-p6-f1",
+          "source_page": 6,
+          "source_bbox": [
+            155.75999450683594,
+            151.4400177001953,
+            343.32000732421875,
+            352.9200134277344
+          ],
+          "source_xref": 94,
+          "width": 433,
+          "height": 465,
+          "path": "assets/r8fgh-p6-f1.jpeg",
+          "sha256": "224208b9b97a5eb2926955d48307195f897af00b23fee49474119ac29d3c773d"
+        },
+        {
           "figure_id": "r8fgh-p6-f2",
           "source_page": 6,
           "source_bbox": [
@@ -2137,6 +2308,36 @@
           "height": 448,
           "path": "assets/r8fgh-p6-f2.jpeg",
           "sha256": "aff2c9f95ea3410b917d848805bcd07307650b5967a2ab1be04f6c9d6e67a553"
+        },
+        {
+          "figure_id": "r8fgh-p7-f1",
+          "source_page": 7,
+          "source_bbox": [
+            143.8800048828125,
+            130.67999267578125,
+            354.3599853515625,
+            324.9599914550781
+          ],
+          "source_xref": 99,
+          "width": 476,
+          "height": 439,
+          "path": "assets/r8fgh-p7-f1.jpeg",
+          "sha256": "2320489ca36c91923cd5aed8da62afb6bd9554c26ee041343e40a09c87396678"
+        },
+        {
+          "figure_id": "r8fgh-p7-f2",
+          "source_page": 7,
+          "source_bbox": [
+            56.7599983215332,
+            388.1999816894531,
+            538.3200073242188,
+            646.9199829101562
+          ],
+          "source_xref": 100,
+          "width": 2420,
+          "height": 1300,
+          "path": "assets/r8fgh-p7-f2.jpeg",
+          "sha256": "e7fc0d0cf40ceebd3f1548f458e2e915203f69ff22fe10a35d366746943e2bfd"
         },
         {
           "figure_id": "r8fgh-p8-f1",
@@ -2286,7 +2487,10 @@
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
       "web_qa_status": "QA_REQUIRED",
-      "withheld_notice_count": 0
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT",
+      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "upstream_mdx_sha256": "00825772eb7d5c11e9c28ba3b5212503cbbb8ec9d558c42e49ead94f44c2188e"
     }
   ]
 }

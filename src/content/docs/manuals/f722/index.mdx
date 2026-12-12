@@ -116,9 +116,19 @@ F722取扱説明書
 
 <span id="f722-p5-body" data-translation-unit="f722-p5-body"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+| 項目 | 原典記載 |
+|---|---|
+| ファームウェア | Betaflight |
+| ファームウェア名 | RADIOLINKF722 |
+| USBポート | 1（Type-C） |
+| RC入力信号 | SBUS／CRSF |
+| OSDテレメトリー | 対応、OSDモジュール内蔵 |
+| ESCプロトコル | PWM、双方向DShot、OneShot |
+| 入力電圧 | 3～6S |
+| BEC | 3.3 V／300 mA、4.5 V／500 mA、5 V／3 A、12 V／3 A |
+| 12 V BECスイッチ | 対応（USER1） |
+| 対応機体 | X8を含む2～8軸マルチローター、Airplane、A-tail Quad、Bicopter、Custom Airplane、Custom Tricopter、Dualcopter、Flying-wing、Gimbal、Helicopter120、HEL+、HEX H、HEX X、OCTO FLAT+、OCTO FLAT X、OCTO X8、OCTO X8+、PPM to Servo、Quad+、Quad X、Quad X 1234、Singlecopter、Tricopter、V-tail Quad、Y4、Y6 |
+| 動作温度 | -30～85°（原典に単位の明記なし） |
 
 <span id="f722-p5-folio" data-translation-unit="f722-p5-folio"></span>
 
@@ -140,29 +150,17 @@ F722取扱説明書
 
 ### LED表示
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="f722-p7-f1-unit" data-translation-unit="f722-p7-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f722/web-ja-v1/f722-p7-f1.jpeg" width={1769} height={1075} figureId="f722-p7-f1" alt={"LED表示：青色は状態表示、赤色は電源表示です。黄色・緑色LED（原典表記：Yellow and green LED）は12 V BEC表示で、12 V BECがONの間は常灯します。"} caption={"LED表示：青色は状態表示、赤色は電源表示です。黄色・緑色LED（原典表記：Yellow and green LED）は12 V BEC表示で、12 V BECがONの間は常灯します。"} />
 
 <span id="f722-p7-body-pads" data-translation-unit="f722-p7-body-pads"></span>
 
 ### はんだ付けパッドの定義
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="f722-p7-f2-unit" data-translation-unit="f722-p7-f2-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f722/web-ja-v1/f722-p7-f2.jpeg" width={1156} height={1280} figureId="f722-p7-f2" alt={"はんだ付けパッドの位置。上側はESC・受信機・カメラ用、下側はブザー・LEDストリップ・GPS・DJI HD映像伝送・アナログ映像伝送用です。"} caption={"はんだ付けパッドの位置。上側はESC・受信機・カメラ用、下側はブザー・LEDストリップ・GPS・DJI HD映像伝送・アナログ映像伝送用です。"} />
 
 <span id="f722-p7-folio" data-translation-unit="f722-p7-folio"></span>
 
@@ -172,15 +170,21 @@ F722取扱説明書
 
 ### コネクター端子の定義
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="f722-p8-f1-unit" data-translation-unit="f722-p8-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f722/web-ja-v1/f722-p8-f1.jpeg" width={1730} height={1430} figureId="f722-p8-f1" alt={"ソケット端子の定義。以下の順序は原図の端子ラベル順です。"} caption={"原典8頁の図"} />
+
+ソケット端子の定義。以下の順序は原図の端子ラベル順です。
+
+|接続先|端子ラベル順|
+|---|---|
+|ESC No.2|GND、BAT、M5、M6、M7、M8、CURR、TLM|
+|ESC No.1|GND、BAT、M1、M2、M3、M4、CURR、TLM|
+|カメラ|5V、GND、CAM、CC|
+|受信機|T2、R2、4V5、GND|
+|GPS|SCL、SDA、R6、T6、GND、4V5|
+|DJI O3映像伝送|12V、GND、T1、R1、GND、R2|
+|アナログ映像伝送|5V、GND、T1、VTX|
 
 <span id="f722-p8-folio" data-translation-unit="f722-p8-folio"></span>
 
@@ -190,21 +194,13 @@ F722取扱説明書
 
 ### フライトコントローラーとESCの接続
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="f722-p9-body-method1" data-translation-unit="f722-p9-body-method1"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+方式1：コネクター接続。
 
 <span id="f722-p9-f1-unit" data-translation-unit="f722-p9-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f722/web-ja-v1/f722-p9-f1.jpeg" width={1280} height={1035} figureId="f722-p9-f1" alt={"2台のESCをF722のソケットへ接続する原典図。ESC2側はBAT、CURR、TLMを接続しない図示です。直後の注意を参照してください。"} caption={"2台のESCをF722のソケットへ接続する原典図。ESC2側はBAT、CURR、TLMを接続しない図示です。直後の注意を参照してください。"} />
 
 <span id="f722-p9-body-warning" data-translation-unit="f722-p9-body-warning"></span>
 
@@ -216,15 +212,9 @@ F722取扱説明書
 
 ### 方式2：直接はんだ付け。
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="f722-p9-f2-unit" data-translation-unit="f722-p9-f2-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f722/web-ja-v1/f722-p9-f2.jpeg" width={1551} height={1144} figureId="f722-p9-f2" alt={"2台のESCの直接はんだ付け例。ESC1はモーター信号M1～M4、ESC2側はF722のM5～M8に対応する配線を示します。電源・電流・テレメトリーの配線は原図のまま保持しています。"} caption={"2台のESCの直接はんだ付け例。ESC1はモーター信号M1～M4、ESC2側はF722のM5～M8に対応する配線を示します。電源・電流・テレメトリーの配線は原図のまま保持しています。"} />
 
 <span id="f722-p9-folio" data-translation-unit="f722-p9-folio"></span>
 
@@ -234,21 +224,13 @@ F722取扱説明書
 
 ### 周辺機器の接続
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="f722-p10-body-method1" data-translation-unit="f722-p10-body-method1"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+方式1：コネクター接続。
 
 <span id="f722-p10-f1-unit" data-translation-unit="f722-p10-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f722/web-ja-v1/f722-p10-f1.jpeg" width={1767} height={2387} figureId="f722-p10-f1" alt={"コネクター接続の全体図。ESC1・ESC2、R9DS（SBUSチャンネル）・R8SM・ELRS受信機、カメラ、デジタル映像伝送、アナログ映像伝送、GPSを表示しています。複数の受信機や映像伝送機器の同時接続可否をこの図だけで確定していません。"} caption={"コネクター接続の全体図。ESC1・ESC2、R9DS（SBUSチャンネル）・R8SM・ELRS受信機、カメラ、デジタル映像伝送、アナログ映像伝送、GPSを表示しています。複数の受信機や映像伝送機器の同時接続可否をこの図だけで確定していません。"} />
 
 <span id="f722-p10-folio" data-translation-unit="f722-p10-folio"></span>
 
@@ -258,15 +240,9 @@ F722取扱説明書
 
 ### 方式2：直接はんだ付け。
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="f722-p11-f1-unit" data-translation-unit="f722-p11-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f722/web-ja-v1/f722-p11-f1.jpeg" width={1382} height={1934} figureId="f722-p11-f1" alt={"DSM（SPEKTRUM）、SBUS、ELRS受信機の直接はんだ付け例。DSMは3V3・T2・GND、SBUSはR2・4V5・GND、ELRSはT2・R2・4V5・GNDの配線が図示されています。受信機側のELRS電源ラベルは5Vです。"} caption={"DSM（SPEKTRUM）、SBUS、ELRS受信機の直接はんだ付け例。DSMは3V3・T2・GND、SBUSはR2・4V5・GND、ELRSはT2・R2・4V5・GNDの配線が図示されています。受信機側のELRS電源ラベルは5Vです。"} />
 
 <span id="f722-p11-folio" data-translation-unit="f722-p11-folio"></span>
 
@@ -274,21 +250,15 @@ F722取扱説明書
 
 <span id="f722-p12-f1-unit" data-translation-unit="f722-p12-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f722/web-ja-v1/f722-p12-f1.jpeg" width={1336} height={651} figureId="f722-p12-f1" alt={"カメラ接続図。電源5V、GND、CAMとVideo、CCとMenuの配線を表示しています。"} caption={"カメラ接続図。電源5V、GND、CAMとVideo、CCとMenuの配線を表示しています。"} />
 
 <span id="f722-p12-f2-unit" data-translation-unit="f722-p12-f2-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f722/web-ja-v1/f722-p12-f2.jpeg" width={1336} height={651} figureId="f722-p12-f2" alt={"ブザーとLEDストリップの接続図。ブザーはBZ-／BZ+、LEDストリップはLED・GND・5Vへ接続する配線です。"} caption={"ブザーとLEDストリップの接続図。ブザーはBZ-／BZ+、LEDストリップはLED・GND・5Vへ接続する配線です。"} />
 
 <span id="f722-p12-f3-unit" data-translation-unit="f722-p12-f3-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f722/web-ja-v1/f722-p12-f3.jpeg" width={1336} height={651} figureId="f722-p12-f3" alt={"GPS接続図。SCL・SDA、GPSのTXとF722のR6、GPSのRXとF722のT6、GNDを接続しています。GPS側の電源ラベルは5V、F722側は4V5です。"} caption={"GPS接続図。SCL・SDA、GPSのTXとF722のR6、GPSのRXとF722のT6、GNDを接続しています。GPS側の電源ラベルは5V、F722側は4V5です。"} />
 
 <span id="f722-p12-folio" data-translation-unit="f722-p12-folio"></span>
 
@@ -296,21 +266,17 @@ F722取扱説明書
 
 <span id="f722-p13-f1-unit" data-translation-unit="f722-p13-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f722/web-ja-v1/f722-p13-f1.jpeg" width={1340} height={651} figureId="f722-p13-f1" alt={"デジタル映像伝送の接続例。12V、GND、TX／RX、SBUSとF722のR2の配線を示します。R2の競合に関する直後の注意を必ず参照してください。"} caption={"デジタル映像伝送の接続例。12V、GND、TX／RX、SBUSとF722のR2の配線を示します。R2の競合に関する直後の注意を必ず参照してください。"} />
 
 <span id="f722-p13-body" data-translation-unit="f722-p13-body"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::caution[注意]
+注意：DJI映像伝送機器を接続すると、DJIのSBUSピンがF722のR2を使用します。DJIのSBUS信号で操縦する場合、R2・T2パッドまたは受信機用ソケットにつないだ機器を外してください。他の受信機がこれらを使用する場合は、DJI SBUS接続を外してください。
 :::
 
 <span id="f722-p13-f2-unit" data-translation-unit="f722-p13-f2-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f722/web-ja-v1/f722-p13-f2.jpeg" width={1372} height={716} figureId="f722-p13-f2" alt={"アナログ映像伝送の接続例。GND、5V、VIDとVTX、RXとT1の配線を示します。"} caption={"アナログ映像伝送の接続例。GND、5V、VIDとVTX、RXとT1の配線を示します。"} />
 
 <span id="f722-p13-folio" data-translation-unit="f722-p13-folio"></span>
 
@@ -320,39 +286,29 @@ F722取扱説明書
 
 ### フライトコントローラーのファームウェア更新
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="f722-p14-body-step1" data-translation-unit="f722-p14-body-step1"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+（1）DFUボタンを長押しした状態で、F722をUSBケーブルでパソコンにつなぎます。Betaflight ConfiguratorにDFUモードが表示されます（下図参照）。
 
 <span id="f722-p14-f1-unit" data-translation-unit="f722-p14-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f722/web-ja-v1/f722-p14-f1.jpeg" width={1280} height={775} figureId="f722-p14-f1" alt={"基板のDFUボタン位置。写真の基板表示は24:05:21 V1.0です。"} caption={"基板のDFUボタン位置。写真の基板表示は24:05:21 V1.0です。"} />
 
 <span id="f722-p14-f2-unit" data-translation-unit="f722-p14-f2-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f722/web-ja-v1/f722-p14-f2.jpeg" width={1433} height={514} figureId="f722-p14-f2" alt={"Betaflight ConfiguratorのDFU表示例。"} caption={"原典14頁の図"} />
+
+Betaflight ConfiguratorのDFU表示例。
+
+図中の警告・注意：Betaflight用ではないハードウェアへ書き込まないでください。書き込み中に基板を外したり、パソコンの電源を切ったりしないでください。STM32のブートローダーはROMに保存されています。Firmware Flasher内ではAuto-Connectは常に無効です。一部の更新・ダウングレードで設定が消えるため、バックアップを確保してください。書き込みに問題がある場合は、フライトコントローラーからすべてのケーブルを外す、再起動する、ドライバーを更新する方法を試します。USBソケットを直接接続する基板では、BetaflightマニュアルのUSB書き込みの節を読み、正しいソフトウェアとドライバーを用意してください。対象に合うファイルを使用することが重要で、誤った対象のバイナリーを書き込むと問題が生じるおそれがあります。
 
 <span id="f722-p14-body-step2" data-translation-unit="f722-p14-body-step2"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+（2）Betaflight ConfiguratorでRADIOLINKF722とファームウェア4.5.1を選択し、「Load Firmware [Online]」をクリックします。
 
 <span id="f722-p14-f3-unit" data-translation-unit="f722-p14-f3-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f722/web-ja-v1/f722-p14-f3.jpeg" width={1469} height={696} figureId="f722-p14-f3" alt={"RADIOLINKF722・4.5.1と「Load Firmware [Online]」の選択例。画面にはRadio Protocol CRSF、Motor Protocol DSHOT、Full chip eraseなども表示されています。同じ警告欄があり、非対応ハードウェアへの書き込み禁止、書き込み中の切断・PC電源OFF禁止、設定バックアップ、対象に合ったファイルの使用に関する注意を保持しています。"} caption={"RADIOLINKF722・4.5.1と「Load Firmware [Online]」の選択例。画面にはRadio Protocol CRSF、Motor Protocol DSHOT、Full chip eraseなども表示されています。同じ警告欄があり、非対応ハードウェアへの書き込み禁止、書き込み中の切断・PC電源OFF禁止、設定バックアップ、対象に合ったファイルの使用に関する注意を保持しています。"} />
 
 <span id="f722-p14-folio" data-translation-unit="f722-p14-folio"></span>
 
@@ -360,27 +316,23 @@ F722取扱説明書
 
 <span id="f722-p15-body" data-translation-unit="f722-p15-body"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+（3）ファームウェアの読み込み後、「Flash firmware」をクリックします。
 
 <span id="f722-p15-f1-unit" data-translation-unit="f722-p15-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f722/web-ja-v1/f722-p15-f1.jpeg" width={1027} height={69} figureId="f722-p15-f1" alt={"読み込まれたオンラインファームウェア名に4.5.1、STM32F7X2、RADIOLINKF722が表示され、「Flash Firmware」が強調されています。"} caption={"読み込まれたオンラインファームウェア名に4.5.1、STM32F7X2、RADIOLINKF722が表示され、「Flash Firmware」が強調されています。"} />
 
 <span id="f722-p15-body-step4" data-translation-unit="f722-p15-body-step4"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+（4）書き込み後、Betaflight Configuratorへ再接続します。ジャイロ、加速度センサー、気圧計、DataFlashの各アイコンが表示されます。
 
 <span id="f722-p15-f2-unit" data-translation-unit="f722-p15-f2-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f722/web-ja-v1/f722-p15-f2.jpeg" width={1434} height={756} figureId="f722-p15-f2" alt={"更新後の表示例。Gyro、Accel、Baro、DataFlashが示されていますが、左上のファームウェア表示は4.5.0 BTFLです。"} caption={"原典15頁の図"} />
+
+更新後の表示例。Gyro、Accel、Baro、DataFlashが示されていますが、左上のファームウェア表示は4.5.0 BTFLです。
+
+図中の加速度センサー校正の注意：基板または機体を水平面に置き、校正中は台を動かさないでください。Reset Settingsはフライトコントローラーを未設定状態へ戻し、Activate Boot Loader / DFUはブートローダー／DFUモードで再起動します。
 
 <span id="f722-p15-body-install" data-translation-unit="f722-p15-body-install"></span>
 
@@ -404,10 +356,6 @@ F722取扱説明書
 
 ### 2. コンデンサーの取り付け
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="f722-p16-body-polarity" data-translation-unit="f722-p16-body-polarity"></span>
 
 :::caution[注意]
@@ -416,9 +364,7 @@ ESC付属のコンデンサーを取り付け、はんだ付け不良がない�
 
 <span id="f722-p16-f1-unit" data-translation-unit="f722-p16-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/f722/web-ja-v1/f722-p16-f1.jpeg" width={681} height={626} figureId="f722-p16-f1" alt={"コンデンサーの負極（Negative）と正極（Positive）の原典写真。写っているF722基板は24:12:16 V1.3と表示され、ほかの配線図のV1.0とは異なります。"} caption={"コンデンサーの負極（Negative）と正極（Positive）の原典写真。写っているF722基板は24:12:16 V1.3と表示され、ほかの配線図のV1.0とは異なります。"} />
 
 <span id="f722-p16-body-capacitor-purpose" data-translation-unit="f722-p16-body-capacitor-purpose"></span>
 
