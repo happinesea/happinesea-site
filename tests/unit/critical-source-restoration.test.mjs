@@ -105,6 +105,22 @@ test('critical restoration updates no unrelated metadata records or release memb
   for (const snapshot of batch.metadata_preservation) {
     const parsed = JSON.parse(readFileSync(snapshot.path, 'utf8'));
     const records = Array.isArray(parsed) ? parsed : parsed.manuals;
+    const twcProof = JSON.parse(
+      readFileSync('docs/twc-official-html-restoration-dec13.json', 'utf8'),
+    );
+    const twcIndex = records.findIndex(
+      (entry) => entry.route === twcProof.route,
+    );
+    if (snapshot.path === 'src/data/manuals/remaining-web.json') {
+      assert.equal(
+        sha(JSON.stringify(records[twcIndex])),
+        twcProof.metadata_after_sha256,
+      );
+      records[twcIndex] = twcProof.metadata_before;
+    } else if (snapshot.path === 'src/data/manuals/initial-release.json') {
+      assert.deepEqual(records[twcIndex], twcProof.release_entry_after);
+      records[twcIndex] = twcProof.release_entry_before;
+    }
     // Later source-bound PRM03 isolation changes only this existing release binding.
     // Reconstruct that historical field for the immutable unrelated-record audit.
     if (snapshot.path === 'src/data/manuals/initial-release.json') {

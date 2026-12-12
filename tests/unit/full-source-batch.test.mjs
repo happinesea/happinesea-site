@@ -8,6 +8,7 @@ const sha = (b) => createHash('sha256').update(b).digest('hex');
 test('full-source batch preserves complete unit bodies and all figures with only the recorded source-safety isolations', () => {
   const established = [
     '/manuals/at10-ii/',
+    '/manuals/twc/',
     '/manuals/pixhawk/',
     '/manuals/crossrace/',
     '/manuals/mini-pix/',
@@ -153,6 +154,23 @@ test('full-source batch preserves complete unit bodies and all figures with only
   assert.equal(prmProof.preserved.new_reader_warnings, 0);
   assert.equal(prmProof.preserved.images_edited, 0);
   assert.equal(prmProof.verification.nonisolated_blocks_comparison, 'PASS');
+
+  const twc = batch.products.find((r) => r.route === '/manuals/twc/');
+  assert.equal(
+    twc.document_scope,
+    'CONFIRMED_OFFICIAL_HTML_ONLY_NOT_FULL_PRODUCT_MANUAL',
+  );
+  assert.equal(twc.units, 21);
+  assert.equal(twc.figures, 4);
+  const twcText = readFileSync(
+    'src/content/docs/manuals/twc/index.mdx',
+    'utf8',
+  );
+  assert.match(twcText, /ハードウェアV1\.0\.2以上/);
+  assert.match(twcText, /PPM受信機には、バッテリーや電源装置を接続しない/);
+  assert.match(twcText, /最大値を\+120、最小値を−120/);
+  assert.match(twcText, /PPM MINを450/);
+  assert.doesNotMatch(twcText, /画面の例示値を他機へ一律適用しません/);
 
   for (const receipt of batch.products) {
     const manual = data.manuals.find((m) => m.route === receipt.route);

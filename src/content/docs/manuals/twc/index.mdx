@@ -27,33 +27,23 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="twc-text-01" data-translation-unit="twc-text-01"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+注意：RadioLinkワイヤレストレーナーケーブルに対応する教官用送信機は、ハードウェアV1.0.2以上のT16D／T12Dのみです。現在の送信機のハードウェア版を確認するには、MAIN MENU → Transmitter Settings → ABOUTへ進んでください。
 
 <span id="twc-f1-unit" data-translation-unit="twc-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/twc/web-ja-v1/twc-f1.png" width={424} height={320} figureId="twc-f1" alt={"ABOUT画面例：Hardware versions V1.0.0、Software versions V1.0.9、Device Name T16D、Reset System Settings（システム設定のリセット）、Factory Reset（工場出荷時リセット）。"} caption={"ABOUT画面例：Hardware versions V1.0.0、Software versions V1.0.9、Device Name T16D、Reset System Settings（システム設定のリセット）、Factory Reset（工場出荷時リセット）。"} />
 
 <span id="twc-text-02" data-translation-unit="twc-text-02"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+必要な機器：T16D、T12D、R16F（T16Dとバインド済みであること）、PPM信号に対応する受信機（T12Dとバインド済みであること）、Type-C端子付きRadioLinkワイヤレストレーナーケーブル。
 
 <span id="twc-text-03" data-translation-unit="twc-text-03"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+1. R16FがT16Dと正常にバインドされていることを確認してください。もう一方の受信機がT12Dと正常にバインドされ、PPM動作モードになっていることを確認してください。
 
 <span id="twc-text-04" data-translation-unit="twc-text-04"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+2. PPM受信機をRadioLinkワイヤレストレーナーケーブルへ接続し、ケーブルをT16DのType-C端子へ差し込みます。
 
 <span id="twc-external-power-warning" data-translation-unit="twc-external-power-warning"></span>
 
@@ -63,15 +53,11 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="twc-text-05" data-translation-unit="twc-text-05"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+3. MAIN MENU → Transmitter Settings → TRAINERへ進みます。STATEをONにし（下図）、T16DのMODEをCoach mode、T12DをStudent modeに設定します。図のようにT16DのPWRをONにします。ONは、T16DのType-C端子がPPM受信機へ給電することを意味します。トレーナー機能のON／OFFにスイッチを割り当てることもできます。下図ではSWAでT16Dのトレーナー機能を操作します。
 
 <span id="twc-f2-unit" data-translation-unit="twc-f2-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/twc/web-ja-v1/twc-f2.png" width={423} height={316} figureId="twc-f2" alt={"T16D教官設定の画面例：SWITCH SWA_UP、STATE ON、MODE Coach Mode、PPM MIN 500／MID 1000／MAX 1500、PWR ON、CH1 IN 1000。"} caption={"T16D教官設定の画面例：SWITCH SWA_UP、STATE ON、MODE Coach Mode、PPM MIN 500／MID 1000／MAX 1500、PWR ON、CH1 IN 1000。"} />
 
 <span id="twc-text-06" data-translation-unit="twc-text-06"></span>
 
@@ -79,9 +65,7 @@ T16Dのトレーナー設定
 
 <span id="twc-f3-unit" data-translation-unit="twc-f3-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/twc/web-ja-v1/twc-f3.png" width={419} height={313} figureId="twc-f3" alt={"T12D生徒設定の画面例：SWITCH NULL、STATE ON、MODE Student Mode、PPM MIN 500／MID 1000／MAX 1500、PWR OFF、CH1 IN 1000。"} caption={"T12D生徒設定の画面例：SWITCH NULL、STATE ON、MODE Student Mode、PPM MIN 500／MID 1000／MAX 1500、PWR OFF、CH1 IN 1000。"} />
 
 <span id="twc-text-07" data-translation-unit="twc-text-07"></span>
 
@@ -89,9 +73,7 @@ T12Dのトレーナー設定
 
 <span id="twc-text-08" data-translation-unit="twc-text-08"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+4. SWAを上へ動かすとトレーナー機能がONになります。その後、T12DでR16Fを操作できます。
 
 <span id="twc-text-09" data-translation-unit="twc-text-09"></span>
 
@@ -99,44 +81,32 @@ T12Dのトレーナー設定
 
 <span id="twc-text-10" data-translation-unit="twc-text-10"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+他の生徒用送信機を使用する場合、教官用送信機と生徒用送信機が適合しないことがあります。原典は次の手順を示しています。
 
 <span id="twc-text-11" data-translation-unit="twc-text-11"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+1. 教官用と生徒用送信機のスティックが正しく校正され、両送信機のサーボ値設定が完全に一致していることを確認してください。
 
 <span id="twc-text-12" data-translation-unit="twc-text-12"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+2. 生徒用送信機のチャンネル1の最大・最小サーボ値を調整します。例えば、生徒用送信機のチャンネル1の最大サーボ範囲が±120なら、最大値を+120、最小値を−120に設定します。
 
 <span id="twc-text-13" data-translation-unit="twc-text-13"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+3. 教官用と生徒用送信機のトレーナー機能のSTATEをONにします。生徒用送信機のチャンネル1スティックを動かしながら、T16D／T12Dの右下にあるCH1 INの値を確認します。得られたCH1 INの値に基づき、PPM MIN、PPM MID、PPM MAXを設定します（下図）。例えば、生徒用送信機のチャンネル1スティックを最下位置へ動かしてCH1 INが450を示した場合、PPM MINを450に設定します。PPM MIDとPPM MAXも同じ方法で設定します。
 
 <span id="twc-f4-unit" data-translation-unit="twc-f4-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/twc/web-ja-v1/twc-f4.png" width={496} height={371} figureId="twc-f4" alt={"CH1 INを確認する教官設定画面例：CH1 IN 1000とPPM MID 1000が強調表示されています。PPM MIN 500、PPM MAX 1500、SWITCH SWA_UP、STATE ON、MODE Coach Mode、PWR ON。"} caption={"CH1 INを確認する教官設定画面例：CH1 IN 1000とPPM MID 1000が強調表示されています。PPM MIN 500、PPM MAX 1500、SWITCH SWA_UP、STATE ON、MODE Coach Mode、PWR ON。"} />
 
 <span id="twc-text-14" data-translation-unit="twc-text-14"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+4. 設定後、生徒用送信機のチャンネル1の最大・最小サーボ値を元の値へ戻します。初期値が100ならエンドポイントを100へ戻します。その後トレーナー機能が正常に動作すると原典は説明しています。
 
 <span id="twc-video-1" data-translation-unit="twc-video-1"></span>
 
-[T16D/T12D Trainer Function with Wireless Trainer Cable（原典の関連動画。動画内容の検証は未実施）](https://www.youtube.com/embed/zvdeMWUikUM)（動画内容は未検証）
+[T16D/T12D Trainer Function with Wireless Trainer Cable（原典の関連動画。動画内容の検証は未実施）](https://www.youtube.com/embed/zvdeMWUikUM)
 
 <span id="twc-video-2" data-translation-unit="twc-video-2"></span>
 
-[T16D/T8FB Trainer Function with Wireless Trainer Cable（原典の関連動画。動画内容の検証は未実施）](https://www.youtube.com/embed/mVzSuCRguLw)（動画内容は未検証）
+[T16D/T8FB Trainer Function with Wireless Trainer Cable（原典の関連動画。動画内容の検証は未実施）](https://www.youtube.com/embed/mVzSuCRguLw)

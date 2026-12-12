@@ -77028,9 +77028,9 @@
         "product_scope": "Type-C TWC; T16D coach / T12D student example; separate from legacy Trainer Cable PDF"
       },
       "canonical_revision": "web-ja-v1",
-      "canonical_sha256": "552fc4452e3b92951797b7307813fecd6649f984557cf859e0002642de413e4e",
-      "mdx_sha256": "9cac1cc7118238d97fe8953e3c5235ddfe41126ca407d0185451f78336cce552",
-      "translation_qa_sha256": "bf08af18a2ba6414a2ea890c12a88b79163b00a9230e08e1793a0595c1086f07",
+      "canonical_sha256": "d0776272627b962f249815ccf632e3216879cbc0ce4882e3fd7efe6dfe372fb2",
+      "mdx_sha256": "5e9df39654048462d874bc57d5b7d820e1cbbb1f77aaddb7fde2b3857ad0d2ba",
+      "translation_qa_sha256": "46c56764f05788d3a431cce6a7aae0a6c4d90f0c7b8cc6183fd12243780af1dc",
       "unit_ids": [
         "twc-text-01",
         "twc-f1-unit",
@@ -77054,31 +77054,87 @@
         "twc-video-1",
         "twc-video-2"
       ],
-      "withheld_unit_ids": [
-        "twc-text-01",
-        "twc-f1-unit",
-        "twc-text-02",
-        "twc-text-03",
-        "twc-text-04",
-        "twc-text-05",
-        "twc-f2-unit",
-        "twc-f3-unit",
-        "twc-text-08",
-        "twc-text-10",
-        "twc-text-11",
-        "twc-text-12",
-        "twc-text-13",
-        "twc-f4-unit",
-        "twc-text-14"
-      ],
+      "withheld_unit_ids": [],
       "source_figures_total": 4,
-      "withheld_figure_ids": [
-        "twc-f1",
-        "twc-f2",
-        "twc-f3",
-        "twc-f4"
+      "withheld_figure_ids": [],
+      "figures": [
+        {
+          "figure_id": "twc-f1",
+          "path": "assets/twc-f1.png",
+          "sha256": "3d4e2c3c993e48793780e89998e984d517ec4691b51ad92520517bcfdc7d6d16",
+          "source_url": "https://www.radiolink.com/7084086473dd1b98a7767a486be8856a.png",
+          "source_locator": {
+            "format": "HTML",
+            "container": "div.bookDiv",
+            "image_order": 1,
+            "after_text_node_order": 1
+          },
+          "width": 424,
+          "height": 320,
+          "translation_unit_id": "twc-f1-unit",
+          "caption_ja": "ABOUT画面例：Hardware versions V1.0.0、Software versions V1.0.9、Device Name T16D、Reset System Settings（システム設定のリセット）、Factory Reset（工場出荷時リセット）。",
+          "embedded_source_text_status": "DEFERRED",
+          "localization_status": "DEFERRED",
+          "web_disposition": "INCLUDED_IN_FULL_OFFICIAL_HTML_CANDIDATE"
+        },
+        {
+          "figure_id": "twc-f2",
+          "path": "assets/twc-f2.png",
+          "sha256": "921516a24dd8d835ad95d79bc8bf6e90ca72805f4fcc1a3164b14032405f92a0",
+          "source_url": "https://www.radiolink.com/0955abff3c88fec16501c69f9ce56206.png",
+          "source_locator": {
+            "format": "HTML",
+            "container": "div.bookDiv",
+            "image_order": 2,
+            "after_text_node_order": 5
+          },
+          "width": 423,
+          "height": 316,
+          "translation_unit_id": "twc-f2-unit",
+          "caption_ja": "T16D教官設定の画面例：SWITCH SWA_UP、STATE ON、MODE Coach Mode、PPM MIN 500／MID 1000／MAX 1500、PWR ON、CH1 IN 1000。",
+          "embedded_source_text_status": "DEFERRED",
+          "localization_status": "DEFERRED",
+          "web_disposition": "INCLUDED_IN_FULL_OFFICIAL_HTML_CANDIDATE"
+        },
+        {
+          "figure_id": "twc-f3",
+          "path": "assets/twc-f3.png",
+          "sha256": "40426858ad064e2d129222640f93a927f376eb3f303bd23597946b794b54e4c7",
+          "source_url": "https://www.radiolink.com/55b56606f96f60e50ef97acda0616576.png",
+          "source_locator": {
+            "format": "HTML",
+            "container": "div.bookDiv",
+            "image_order": 3,
+            "after_text_node_order": 6
+          },
+          "width": 419,
+          "height": 313,
+          "translation_unit_id": "twc-f3-unit",
+          "caption_ja": "T12D生徒設定の画面例：SWITCH NULL、STATE ON、MODE Student Mode、PPM MIN 500／MID 1000／MAX 1500、PWR OFF、CH1 IN 1000。",
+          "embedded_source_text_status": "DEFERRED",
+          "localization_status": "DEFERRED",
+          "web_disposition": "INCLUDED_IN_FULL_OFFICIAL_HTML_CANDIDATE"
+        },
+        {
+          "figure_id": "twc-f4",
+          "path": "assets/twc-f4.png",
+          "sha256": "342c4913dfc85bffbfbf0c5b2495f46230bd178701118f6235211e46bae822dd",
+          "source_url": "https://www.radiolink.com/cdca84c3f1aae2bde0c6e99ada91ee06.png",
+          "source_locator": {
+            "format": "HTML",
+            "container": "div.bookDiv",
+            "image_order": 4,
+            "after_text_node_order": 13
+          },
+          "width": 496,
+          "height": 371,
+          "translation_unit_id": "twc-f4-unit",
+          "caption_ja": "CH1 INを確認する教官設定画面例：CH1 IN 1000とPPM MID 1000が強調表示されています。PPM MIN 500、PPM MAX 1500、SWITCH SWA_UP、STATE ON、MODE Coach Mode、PWR ON。",
+          "embedded_source_text_status": "DEFERRED",
+          "localization_status": "DEFERRED",
+          "web_disposition": "INCLUDED_IN_FULL_OFFICIAL_HTML_CANDIDATE"
+        }
       ],
-      "figures": [],
       "publication_readiness": "WEB_HOLD",
       "publication_status": "UNPUBLISHED",
       "pdf": "DEFERRED",
@@ -77086,9 +77142,17 @@
       "batch_id": "receiver-web-batch8",
       "source_product_id": "typec_wireless_trainer_cable",
       "inventory_product_id": "typec_wireless_trainer_cable",
-      "web_qa_status": "PASS_RENDERED_SCOPE",
+      "web_qa_status": "QA_REQUIRED_FULL_OFFICIAL_HTML_SCOPE",
       "figure_localization": "DEFERRED",
-      "untranslated_figure_string_count": null
+      "untranslated_figure_string_count": null,
+      "projection": "FULL_SOURCE_DRAFT",
+      "review_item_ids": [
+        "twc-ri01",
+        "twc-ri02",
+        "twc-ri03",
+        "twc-ri04"
+      ],
+      "document_scope": "CONFIRMED_OFFICIAL_HTML_ONLY_NOT_FULL_PRODUCT_MANUAL"
     },
     {
       "product_id": "cb86-plus",
