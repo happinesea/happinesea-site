@@ -66,6 +66,11 @@ test('full-source batch preserves complete unit bodies and all figures with only
       '/manuals/prm-01/',
     ],
   );
+  established.push(
+    '/manuals/rc4gs-v3-official-edition/',
+    '/manuals/rc6gs-v3-official-edition/',
+    '/manuals/t8fb-bt/',
+  );
   const routes = batch.products.map((r) => r.route);
   assert.equal(new Set(routes).size, routes.length);
   assert(established.every((route) => routes.includes(route)));
@@ -85,16 +90,18 @@ test('full-source batch preserves complete unit bodies and all figures with only
     ),
   );
   const isolated = batch.products.flatMap((r) => r.preserved_withheld_units);
-  assert.equal(isolated.length, 22);
+  assert.equal(isolated.length, 23);
   assert(isolated.includes('d16pro-p2-battery-removal-ambiguous'));
   const firmware = batch.products.find(
     (r) => r.route === '/manuals/elrs-915mhz/',
   );
   assert.equal(firmware.specific_source_issue.id, 'elrs915receiver-ri02');
-  assert.equal(firmware.preserved_withheld_units.length, 21);
+  assert.equal(firmware.preserved_withheld_units.length, 22);
   assert(
-    firmware.preserved_withheld_units.every((id) =>
-      /^elrs915receiver-p[789]-/.test(id),
+    firmware.preserved_withheld_units.every(
+      (id) =>
+        /^elrs915receiver-p[789]-/.test(id) ||
+        id === firmware.region_scope_isolation.unit_id,
     ),
   );
   assert.equal(firmware.isolated_figure_ids.length, 10);

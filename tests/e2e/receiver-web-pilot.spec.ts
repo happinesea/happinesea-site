@@ -50,10 +50,7 @@ for (const manual of data.manuals) {
     expect(sourceMarkers.every((id) => manual.unit_ids.includes(id))).toBe(
       true,
     );
-    // T16D's projection groups source units under shared section anchors.
-    expect(sourceMarkers).toHaveLength(
-      manual.product_id === 't16d' ? 66 : manual.unit_ids.length,
-    );
+    expect(sourceMarkers).toHaveLength(manual.unit_ids.length);
     if (batchHasPreviewProduct)
       for (const cell of await page
         .locator('table :is(th, td):first-child')

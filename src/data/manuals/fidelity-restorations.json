@@ -1,57 +1,6 @@
 {
   "manuals": [
     {
-      "route": "/manuals/d460/",
-      "canonical_sha256": "2a674b87213b9aa3a24ea322f047789cf9aae7120727803f76601c71782cee7d",
-      "mdx_sha256": "9b47a0839885d17cf93d5e87daaa16d9e898164baa06dcb1b63bf76d7e66549f",
-      "partial_unit": "d460-p5-body",
-      "restored_table_count": 1,
-      "restored_figures": [
-        "d460-p5-f1",
-        "d460-p5-f2",
-        "d460-p5-f3",
-        "d460-p5-f4",
-        "d460-p5-f6",
-        "d460-p5-f7",
-        "d460-p5-f8",
-        "d460-p5-f9",
-        "d460-p5-f11",
-        "d460-p5-f12",
-        "d460-p5-f13",
-        "d460-p5-f14",
-        "d460-p5-f15",
-        "d460-p5-f16",
-        "d460-p5-f17"
-      ],
-      "remaining_review": ["d460-review-02", "d460-review-04"]
-    },
-    {
-      "route": "/manuals/su27/",
-      "canonical_sha256": "c339b35ca64af16d308f370300833076081bfef21f741ad262e54504bdf6d7ac",
-      "mdx_sha256": "e513fbf2194226c621edcf3cdc465e059b1c7869d4f1e7e5a1dec31f44bc22e9",
-      "partial_unit": "su27-p5-body",
-      "restored_table_count": 1,
-      "restored_figures": [
-        "su27-p5-f1",
-        "su27-p5-f2",
-        "su27-p5-f3",
-        "su27-p5-f4",
-        "su27-p5-f6",
-        "su27-p5-f7",
-        "su27-p5-f8",
-        "su27-p5-f9",
-        "su27-p5-f10",
-        "su27-p5-f12",
-        "su27-p5-f13",
-        "su27-p5-f14",
-        "su27-p5-f15",
-        "su27-p5-f16",
-        "su27-p5-f17",
-        "su27-p5-f18"
-      ],
-      "remaining_review": ["su27-review-03", "su27-review-05"]
-    },
-    {
       "route": "/manuals/r8fm/",
       "canonical_sha256": "e4ccd5edacf6c902373ad0524a1e8dbc68a5d698d4bb1879cd19a070c4363573",
       "mdx_sha256": "dc1cb5211b22bdad0d4213979e64629141a75a94038e5c5db416284520837d50",
@@ -61,38 +10,361 @@
     {
       "route": "/manuals/r6dsm/",
       "canonical_sha256": "bf6b5e999f1e1359684ec7e897dac3b4e8fee1d40027ec4b85ae0924b16d4fa8",
-      "mdx_sha256": "c14abd3bc71342eaac80349f202a5e9e37e1c034ef7d6a39247419671733b1d0",
+      "mdx_sha256": "d881b856554cde1a5a063cd46852b2a60f1b922622362a6fa9d93b7c31789c61",
       "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
-      "exception_unit_ids": ["r6dsm-w005", "r6dsm-w013"],
+      "exception_unit_ids": ["r6dsm-w005"],
       "restored_partial_units": ["r6dsm-w005"],
-      "remaining_review": ["r6dsm-button-time", "r6dsm-simultaneous-output"]
+      "remaining_review": ["r6dsm-button-time", "r6dsm-simultaneous-output"],
+      "product_id": "r6dsm"
     },
     {
       "route": "/manuals/r8sm/",
       "canonical_sha256": "c1e5da678dbee00f493143c0227e9d072d9e1f1463d3658fa5f8d7487686db6a",
-      "mdx_sha256": "9616c6a4637bce842331b4f8b30a25e489255e3ff4e38926895d6d600da2ed34",
+      "mdx_sha256": "0e22c99f1dc0f0b2928308fe6f30fbf05ff0e3b87ed1eaefda1b5e2d1731492b",
       "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
       "exception_unit_ids": ["r8sm-w021", "r8sm-w033"],
-      "restored_partial_units": ["r8sm-w033"],
-      "remaining_review": ["r8sm-power-order", "r8sm-restart-safety"]
+      "restored_partial_units": ["r8sm-w021", "r8sm-w033"],
+      "remaining_review": ["r8sm-power-order", "r8sm-restart-safety"],
+      "product_id": "r8sm"
     },
     {
       "route": "/manuals/cm210/",
       "canonical_sha256": "1636029e5e139887cc219e560705c006940400f9e544bcb83de5c5455a3144ba",
-      "mdx_sha256": "096b92b7c3bdf930ec2cadddabd661ee6d62fc14caf564673d1fe1d9d3fd53ce",
+      "mdx_sha256": "959eee2d0fe0ebe93edba62115e0203458edc8294a3f5a049abd443024cbaa29",
       "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
-      "exception_unit_ids": ["cm210-p4-function5", "cm210-p7-calibration"],
+      "exception_unit_ids": ["cm210-p7-calibration"],
       "restored_partial_units": [],
-      "remaining_review": ["cm210-w1-ri01", "cm210-w1-ri02"]
+      "remaining_review": ["cm210-w1-ri01", "cm210-w1-ri02"],
+      "product_id": "cm210"
     },
     {
       "route": "/manuals/r12ds/",
       "canonical_sha256": "88a135cfb00c2fbe97311ff8ea0a7591cfb1e64dfcc10b0d0d71439e57e2d20e",
-      "mdx_sha256": "505de8f8898d8e0a5db626d9614b9edfeb6a01aca58ee2e8f23bff1728c29293",
+      "mdx_sha256": "7e74ac5c5d0ecf6fefe83bd9cc6d3abe9237c1da3f113aafd83df76dd1b1adb4",
       "projection": "SOURCE_WITH_EXPLICIT_EXCLUSIONS",
-      "exception_unit_ids": ["r12ds-w007", "r12ds-w009", "r12ds-w023"],
-      "restored_partial_units": ["r12ds-w023"],
-      "remaining_review": ["r12ds-ri02", "r12ds-ri03"]
+      "exception_unit_ids": ["r12ds-w009"],
+      "restored_partial_units": ["r12ds-w009"],
+      "remaining_review": ["r12ds-ri02", "r12ds-ri03"],
+      "product_id": "r12ds"
+    },
+    {
+      "route": "/manuals/d460/",
+      "canonical_sha256": "2a674b87213b9aa3a24ea322f047789cf9aae7120727803f76601c71782cee7d",
+      "mdx_sha256": "f5529c702968395f46bebbd89d8f96b156a25c44a7b09598bc55e6f52ae143ea",
+      "partial_unit": "d460-p9-body-tail",
+      "restored_table_count": 0,
+      "notice_removed": false,
+      "remaining_review": [
+        {
+          "unit_id": "d460-p9-body-tail",
+          "source_page": 9,
+          "exact_removed_text": "原典では、D460は2S〜3S LiPoバッテリーに対応すると記載しています。",
+          "review_item_id": "d460-review-01",
+          "reason": "3S applicability conflicts with source ESC operating voltage 7.4–8.4 V. Standard supplied 2S specification remains.",
+          "dependent_figure_ids": []
+        }
+      ]
+    },
+    {
+      "route": "/manuals/d460/",
+      "canonical_sha256": "2a674b87213b9aa3a24ea322f047789cf9aae7120727803f76601c71782cee7d",
+      "mdx_sha256": "f5529c702968395f46bebbd89d8f96b156a25c44a7b09598bc55e6f52ae143ea",
+      "partial_unit": "d460-p13-body-safety-remainder",
+      "restored_table_count": 0,
+      "notice_removed": false,
+      "remaining_review": [
+        {
+          "unit_id": "d460-p13-body-safety-remainder",
+          "source_page": 13,
+          "exact_removed_text": "5. モーターのロックを解除するとジャイロが自動でオンになります。原典では、送信機のスティックを操作せずにD460を手で持って揺らし、操舵面が動かなければマニュアルモード、機体の動きに合わせて操舵面が動けばスタビライズモードまたはジャイロモードと判定するよう記載しています。",
+          "review_item_id": "d460-review-06",
+          "reason": "Hand-held movement after motor unlock lacks propeller handling/safety condition. Other checks and manufacturer propeller warnings remain.",
+          "dependent_figure_ids": []
+        }
+      ]
+    },
+    {
+      "route": "/manuals/d460/",
+      "canonical_sha256": "2a674b87213b9aa3a24ea322f047789cf9aae7120727803f76601c71782cee7d",
+      "mdx_sha256": "f5529c702968395f46bebbd89d8f96b156a25c44a7b09598bc55e6f52ae143ea",
+      "partial_unit": "d460-p17-body",
+      "restored_table_count": 0,
+      "notice_removed": false,
+      "remaining_review": [
+        {
+          "unit_id": "d460-p17-body",
+          "source_page": 17,
+          "exact_removed_text": "理由を述べる原典後半では「スタビライズモードではジャイロが関与しない」と記されており、前半のマニュアルモードという記載と一致しません。",
+          "review_item_id": "d460-review-11",
+          "reason": "Conflicting explanatory mode name only. Consistent manual-mode explanation and independent gyro-sensitivity section remain.",
+          "dependent_figure_ids": []
+        }
+      ]
+    },
+    {
+      "route": "/manuals/su27/",
+      "canonical_sha256": "c339b35ca64af16d308f370300833076081bfef21f741ad262e54504bdf6d7ac",
+      "mdx_sha256": "f6fb2400cd5184e58441b5e39cf6211e2d1cee9337a23d9e42b04992dc91b343",
+      "partial_unit": "su27-p9-body-tail",
+      "restored_table_count": 0,
+      "notice_removed": false,
+      "remaining_review": [
+        {
+          "unit_id": "su27-p9-body-tail",
+          "source_page": 9,
+          "exact_removed_text": "SU27は2S～3S LiPoバッテリーに対応します。",
+          "review_item_id": "su27-review-02",
+          "reason": "3S applicability conflicts with source ESC operating voltage 7.4–8.4 V. Standard supplied 2S specification remains.",
+          "dependent_figure_ids": []
+        }
+      ]
+    },
+    {
+      "route": "/manuals/su27/",
+      "canonical_sha256": "c339b35ca64af16d308f370300833076081bfef21f741ad262e54504bdf6d7ac",
+      "mdx_sha256": "f6fb2400cd5184e58441b5e39cf6211e2d1cee9337a23d9e42b04992dc91b343",
+      "partial_unit": "su27-p13-body-safety-remainder",
+      "restored_table_count": 0,
+      "notice_removed": false,
+      "remaining_review": [
+        {
+          "unit_id": "su27-p13-body-safety-remainder",
+          "source_page": 13,
+          "exact_removed_text": "5. モーターのロックを解除するとジャイロが自動で有効になります。送信機のスティックを操作せずにSU27を手に持って揺らしてください。舵面が動かなければマニュアルモード、機体の揺れに合わせて動けばスタビライズモードまたはジャイロモードです。",
+          "review_item_id": "su27-review-07",
+          "reason": "Hand-held movement after motor unlock lacks propeller handling/safety condition. Other checks and manufacturer propeller warnings remain.",
+          "dependent_figure_ids": []
+        }
+      ]
+    },
+    {
+      "route": "/manuals/su27/",
+      "canonical_sha256": "c339b35ca64af16d308f370300833076081bfef21f741ad262e54504bdf6d7ac",
+      "mdx_sha256": "f6fb2400cd5184e58441b5e39cf6211e2d1cee9337a23d9e42b04992dc91b343",
+      "partial_unit": "su27-p17-body",
+      "restored_table_count": 0,
+      "notice_removed": false,
+      "remaining_review": [
+        {
+          "unit_id": "su27-p17-body",
+          "source_page": 17,
+          "exact_removed_text": "理由を述べる原典後半では「スタビライズモードではジャイロが関与しない」と記されており、前半のマニュアルモードという記載と一致しません。",
+          "review_item_id": "su27-review-09",
+          "reason": "Conflicting explanatory mode name only. Consistent manual-mode explanation and independent gyro-sensitivity section remain.",
+          "dependent_figure_ids": []
+        }
+      ]
+    },
+    {
+      "route": "/manuals/t16d/",
+      "canonical_sha256": "5f323d10581de337861deb7ad34e5ebb8f7b11d88f4be886fd8efc67706d913e",
+      "mdx_sha256": "8e5d958972e14d90fff6e71354432f8c82cb188bf23e86ff465b74ac06001995",
+      "partial_unit": "t16d-transmitter-4-9",
+      "restored_table_count": 0,
+      "notice_removed": false,
+      "remaining_review": [
+        {
+          "unit_id": "t16d-transmitter-4-9",
+          "source_page": 41,
+          "review_item_id": "T16D-R02",
+          "manufacturer_question_id": "T16D-Q-09",
+          "exact_removed_text": "Reset System Settings（システム設定のリセット）：「System Settings」メニューの「Language」以外のすべてのパラメーターをリセットできます。「Reset System Settings」をクリックすると「Do you want to reset system settings?」と表示されます。「Yes」を選択すると、システム設定がリセットされます。",
+          "dependent_figure_ids": ["t16d-figure-41-0"],
+          "exact_removed_figure_mdx": "<ManualFigure src=\"/assets/radiolink/t16d/web-ja-v1/t16d-figure-41-0.png\" width={297} height={227} figureId=\"t16d-figure-41-0\" alt=\"T16D取扱説明書の図\" caption=\"英語原典 物理41頁の図\" />",
+          "reason": "Documented system-reset scope conflicts with confirmation screenshot current model parameters. Only this destructive reset paragraph and confirmation image are omitted; About information/menu, Factory Reset definition/procedure and original irreversible-all-model-deletion warning remain."
+        }
+      ]
+    },
+    {
+      "route": "/manuals/f125/",
+      "canonical_sha256": "d97aefd3cfbae0d761364dfa829145b60982a1952bf541017dbe7b014138e392",
+      "mdx_sha256": "b2794b848d8467387b3245b2eff6a4a91b54b90cc82c56f7f1d0cbed2197d646",
+      "partial_unit": "f125-p15-body-tail-2",
+      "restored_table_count": 0,
+      "notice_removed": false,
+      "remaining_review": [
+        {
+          "unit_id": "f125-p15-body-tail-2",
+          "source_page": 15,
+          "exact_removed_text": "T8SのCH5スイッチを後方へ押すと、F125は高度維持モード（低速）になります。",
+          "review_item_id": "f125-review-08",
+          "reason": "The same rearward CH5 position is assigned to incompatible flight modes in this source. Both conflicting rearward assignments are omitted without inferring which one is correct. Remaining mode descriptions, arming/disarming conditions and independent switch up/center/down illustrations are retained.",
+          "dependent_figure_ids": []
+        },
+        {
+          "unit_id": "f125-p15-body-tail-2",
+          "source_page": 15,
+          "exact_removed_text": "T8SのCH5スイッチを後方へ押すと、F125はスタビライズモードになります。",
+          "review_item_id": "f125-review-08",
+          "reason": "The same rearward CH5 position is assigned to incompatible flight modes in this source. Both conflicting rearward assignments are omitted without inferring which one is correct. Remaining mode descriptions, arming/disarming conditions and independent switch up/center/down illustrations are retained.",
+          "dependent_figure_ids": []
+        }
+      ]
+    },
+    {
+      "route": "/manuals/f121/",
+      "canonical_sha256": "00f246900efd78eeeaed5bf4cb752e5769c1e90005584cb1d427ddf0dfa8c200",
+      "mdx_sha256": "1354607334000aa7e0d8630c3ebd6616227a175c8b349e674290c6470a321ee0",
+      "partial_unit": "f121-p15-altitude",
+      "restored_table_count": 0,
+      "notice_removed": false,
+      "remaining_review": [
+        {
+          "unit_id": "f121-p15-altitude",
+          "source_page": 15,
+          "exact_removed_text": "T8SのCH5を後方へ動かすと低速高度維持モードになります。",
+          "review_item_id": "f121-osd-ri08",
+          "reason": "The same rearward CH5 position is assigned to incompatible flight modes in this source. Both conflicting rearward assignments are omitted without inferring which one is correct. Remaining mode descriptions, arming/disarming conditions and independent switch up/center/down illustrations are retained.",
+          "dependent_figure_ids": []
+        }
+      ]
+    },
+    {
+      "route": "/manuals/f121/",
+      "canonical_sha256": "00f246900efd78eeeaed5bf4cb752e5769c1e90005584cb1d427ddf0dfa8c200",
+      "mdx_sha256": "1354607334000aa7e0d8630c3ebd6616227a175c8b349e674290c6470a321ee0",
+      "partial_unit": "f121-p16-stabilize",
+      "restored_table_count": 0,
+      "notice_removed": false,
+      "remaining_review": [
+        {
+          "unit_id": "f121-p16-stabilize",
+          "source_page": 16,
+          "exact_removed_text": "T8SのCH5を後方へ動かすとスタビライズモードになります。",
+          "review_item_id": "f121-osd-ri08",
+          "reason": "The same rearward CH5 position is assigned to incompatible flight modes in this source. Both conflicting rearward assignments are omitted without inferring which one is correct. Remaining mode descriptions, arming/disarming conditions and independent switch up/center/down illustrations are retained.",
+          "dependent_figure_ids": []
+        }
+      ]
+    },
+    {
+      "route": "/manuals/f121-pro/",
+      "canonical_sha256": "ec826192715d45e91cf321a722b85b1a5abb1dbaa1b37cb2f1d5bab7accc0bc9",
+      "mdx_sha256": "4796665d04a6a5306efa5323e3ed86b62511246c33299a821a7c9cda90d82ba4",
+      "partial_unit": "f121-pro-p13",
+      "restored_table_count": 0,
+      "notice_removed": false,
+      "remaining_review": [
+        {
+          "unit_id": "f121-pro-p13",
+          "source_page": 13,
+          "exact_removed_text": "T8SのCH5を後方へ操作すると、高度保持モードになります。",
+          "review_item_id": "f121-pro-ri-controls",
+          "reason": "The same rearward CH5 position is assigned to incompatible flight modes in this source. Both conflicting rearward assignments are omitted without inferring which one is correct. Remaining mode descriptions, arming/disarming conditions and independent switch up/center/down illustrations are retained.",
+          "dependent_figure_ids": []
+        }
+      ]
+    },
+    {
+      "route": "/manuals/f121-pro/",
+      "canonical_sha256": "ec826192715d45e91cf321a722b85b1a5abb1dbaa1b37cb2f1d5bab7accc0bc9",
+      "mdx_sha256": "4796665d04a6a5306efa5323e3ed86b62511246c33299a821a7c9cda90d82ba4",
+      "partial_unit": "f121-pro-p14-mode-behavior",
+      "restored_table_count": 0,
+      "notice_removed": false,
+      "remaining_review": [
+        {
+          "unit_id": "f121-pro-p14-mode-behavior",
+          "source_page": 14,
+          "exact_removed_text": "T8SのCH5を後方へ操作するとマニュアルモードになり、",
+          "review_item_id": "f121-pro-ri-controls",
+          "reason": "The same rearward CH5 position is assigned to incompatible flight modes in this source. Both conflicting rearward assignments are omitted without inferring which one is correct. Remaining mode descriptions, arming/disarming conditions and independent switch up/center/down illustrations are retained.",
+          "dependent_figure_ids": []
+        }
+      ]
+    },
+    {
+      "route": "/manuals/byme-db/",
+      "canonical_sha256": "bda8a70730338197c6c22d26dadb87e2648c3ff15305582e13a3d4c8ab28de57",
+      "mdx_sha256": "6ff220a7a873da912e72ba8de0025a1438b38ac543f63fcc92fca16fe1553e88",
+      "partial_unit": "bymedb-p12-u02",
+      "restored_table_count": 0,
+      "notice_removed": false,
+      "remaining_review": [
+        {
+          "unit_id": "bymedb-p12-u02",
+          "source_page": 12,
+          "exact_removed_text": "これは、スタビライズモードではジャイロが関与しないためです。",
+          "review_item_id": "bymedb-ri01",
+          "reason": "Last Stabilize clause contradicts the source mode definition; the rest of Manual and all sensitivity explanation remain"
+        }
+      ]
+    },
+    {
+      "product_id": "r6dsm",
+      "route": "/manuals/r6dsm/",
+      "canonical_sha256": "bf6b5e999f1e1359684ec7e897dac3b4e8fee1d40027ec4b85ae0924b16d4fa8",
+      "mdx_sha256": "d881b856554cde1a5a063cd46852b2a60f1b922622362a6fa9d93b7c31789c61",
+      "partial_unit": "r6dsm-w005",
+      "restored_table_count": 0,
+      "notice_removed": false,
+      "remaining_review": [
+        {
+          "unit_id": "r6dsm-w005",
+          "source_page": 1,
+          "exact_removed_text": "SBUS、PPM、PWM信号を同時に出力します。",
+          "review_item_id": "r6dsm-simultaneous-output",
+          "reason": "Only the simultaneous three-protocol claim conflicts with the SBUS/PPM switching description. Other features and the source binding timing wording remain.",
+          "dependent_figure_ids": []
+        }
+      ]
+    },
+    {
+      "product_id": "r8sm",
+      "route": "/manuals/r8sm/",
+      "canonical_sha256": "c1e5da678dbee00f493143c0227e9d072d9e1f1463d3658fa5f8d7487686db6a",
+      "mdx_sha256": "0e22c99f1dc0f0b2928308fe6f30fbf05ff0e3b87ed1eaefda1b5e2d1731492b",
+      "partial_unit": "r8sm-w021",
+      "restored_table_count": 0,
+      "notice_removed": false,
+      "remaining_review": [
+        {
+          "unit_id": "r8sm-w021",
+          "source_page": 3,
+          "exact_removed_text": "1. 送信機と受信機を近づけ（約50 cm）、両方の電源を入れます。",
+          "review_item_id": "r8sm-power-order",
+          "reason": "This line powers both devices before the next line powers the transmitter again; the source does not establish the required safe power order. Only the conflicting line is removed, not the remaining binding unit.",
+          "dependent_figure_ids": []
+        }
+      ]
+    },
+    {
+      "product_id": "r8sm",
+      "route": "/manuals/r8sm/",
+      "canonical_sha256": "c1e5da678dbee00f493143c0227e9d072d9e1f1463d3658fa5f8d7487686db6a",
+      "mdx_sha256": "0e22c99f1dc0f0b2928308fe6f30fbf05ff0e3b87ed1eaefda1b5e2d1731492b",
+      "partial_unit": "r8sm-w033",
+      "restored_table_count": 0,
+      "notice_removed": false,
+      "remaining_review": [
+        {
+          "unit_id": "r8sm-w033",
+          "source_page": 4,
+          "exact_removed_text": "以上の手順がすべて完了したら、送信機の電源を一度切ってから再び入れ、受信機が正しくバインドされているか確認してください。",
+          "review_item_id": "r8sm-restart-safety",
+          "reason": "The transmitter-off/restart test conflicts with the source receiver-first power-off safety warning. Antenna placement and all surrounding seven precautions remain.",
+          "dependent_figure_ids": []
+        }
+      ]
+    },
+    {
+      "product_id": "r12ds",
+      "route": "/manuals/r12ds/",
+      "canonical_sha256": "88a135cfb00c2fbe97311ff8ea0a7591cfb1e64dfcc10b0d0d71439e57e2d20e",
+      "mdx_sha256": "7e74ac5c5d0ecf6fefe83bd9cc6d3abe9237c1da3f113aafd83df76dd1b1adb4",
+      "partial_unit": "r12ds-w009",
+      "restored_table_count": 0,
+      "notice_removed": false,
+      "remaining_review": [
+        {
+          "unit_id": "r12ds-w009",
+          "source_page": 2,
+          "exact_removed_text": "使用できるPWM信号のチャンネル数は、使用済みのS-BUS信号のチャンネル数によって決まります（例：S-BUS信号で4チャンネル使用した場合、PWM信号では8チャンネル使用できます）。",
+          "review_item_id": "r12ds-ri02",
+          "reason": "The usable-PWM-count dependency does not identify the applicable output ports/channels. Only this allocation sentence is isolated; explicit port tables, signal modes and other specifications remain.",
+          "dependent_figure_ids": []
+        }
+      ]
     }
   ]
 }

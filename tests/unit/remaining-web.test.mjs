@@ -59,9 +59,10 @@ test('Remaining manual candidates isolate held units and images and preserve sou
       assert.match(text, /:::caution\[安全上の注意\]/);
       assert.equal(manual.unit_ids.length, 143);
       assert.equal(manual.source_figures_total, 163);
-      for (const id of manual.withheld_unit_ids) {
-        assert(!text.includes(`data-translation-unit="${id}"`));
-      }
+      assert.deepEqual(manual.withheld_unit_ids, ['t16d-transmitter-4-9']);
+      assert(text.includes('data-translation-unit="t16d-transmitter-4-9"'));
+      assert(!text.includes('figureId="t16d-figure-41-0"'));
+      assert(text.includes('figureId="t16d-figure-41-2"'));
     }
     if (manual.product_id === 'f405') {
       assert.equal(
@@ -74,7 +75,7 @@ test('Remaining manual candidates isolate held units and images and preserve sou
       ['f121', 'f121-pro', 'ts100-m10n', 'vds200'].includes(
         manual.product_id,
       ) &&
-      manual.projection !== 'FULL_SOURCE_DRAFT'
+      !manual.projection?.startsWith('FULL_SOURCE_')
     ) {
       assert(manual.withheld_notice_count > 0);
       assert(manual.withheld_notice_count < manual.withheld_unit_ids.length);
@@ -89,11 +90,14 @@ test('Remaining manual candidates isolate held units and images and preserve sou
       assert.match(text, /CM120の給電元の出力電圧は5 Vを超えてはなりません/);
       assert.match(text, /FPVゴーグルのMicro USB充電端子はDC 5 V専用/);
       assert.match(text, /スロットルスティックを直ちに最下位置/);
-      assert.doesNotMatch(text, /25 MW|200 MW|CH5スイッチを後方へ/);
+      assert.doesNotMatch(text, /CH5スイッチを後方へ/);
+      assert.match(text, /原典表記で25 MW/);
+      assert.match(text, /原典では既定の送信出力は200 MW/);
     }
     if (manual.product_id === 'd460') {
       assert.match(mdx.toString(), /^## 第1章 D460の概要$/m);
-      assert.match(mdx.toString(), /^## D460（PNP）取扱説明書$/m);
+      // Full source uses a document H1; the shared renderer demotes it beneath Starlight's H1.
+      assert.match(mdx.toString(), /^# D460（PNP）取扱説明書$/m);
     }
     if (manual.product_id === 'd16pro-200') {
       const text = mdx.toString();

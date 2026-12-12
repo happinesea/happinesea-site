@@ -125,7 +125,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "bf6b5e999f1e1359684ec7e897dac3b4e8fee1d40027ec4b85ae0924b16d4fa8",
-      "mdx_sha256": "c14abd3bc71342eaac80349f202a5e9e37e1c034ef7d6a39247419671733b1d0",
+      "mdx_sha256": "d881b856554cde1a5a063cd46852b2a60f1b922622362a6fa9d93b7c31789c61",
       "translation_qa_sha256": "b100ba0ee4d0a184c0422617b6325716b8b7984f40e8476701d9aa1d28672912",
       "unit_ids": [
         "r6dsm-w001",
@@ -147,8 +147,7 @@
         "r6dsm-w017"
       ],
       "withheld_unit_ids": [
-        "r6dsm-w005",
-        "r6dsm-w013"
+        "r6dsm-w005"
       ],
       "source_figures_total": 2,
       "withheld_figure_ids": [],
@@ -190,7 +189,8 @@
       "knowledge": "DEFERRED",
       "translation_qa_status": "WEB_TRANSLATION_QA_PASSED_WITH_SOURCE_HOLDS",
       "web_qa_status": "QA_REQUIRED",
-      "withheld_notice_count": 0
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT"
     },
     {
       "product_id": "r8sm",
@@ -207,7 +207,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "c1e5da678dbee00f493143c0227e9d072d9e1f1463d3658fa5f8d7487686db6a",
-      "mdx_sha256": "9616c6a4637bce842331b4f8b30a25e489255e3ff4e38926895d6d600da2ed34",
+      "mdx_sha256": "0e22c99f1dc0f0b2928308fe6f30fbf05ff0e3b87ed1eaefda1b5e2d1731492b",
       "translation_qa_sha256": "8b2e1eedc0d64ffe27d76e77164653c9489da541a6da2043076ab64ed8b33c9f",
       "unit_ids": [
         "r8sm-w001",
@@ -365,7 +365,8 @@
       "knowledge": "DEFERRED",
       "translation_qa_status": "WEB_TRANSLATION_QA_PASSED_WITH_SOURCE_HOLDS",
       "web_qa_status": "QA_REQUIRED",
-      "withheld_notice_count": 0
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT"
     },
     {
       "product_id": "r12ds",
@@ -382,7 +383,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "88a135cfb00c2fbe97311ff8ea0a7591cfb1e64dfcc10b0d0d71439e57e2d20e",
-      "mdx_sha256": "505de8f8898d8e0a5db626d9614b9edfeb6a01aca58ee2e8f23bff1728c29293",
+      "mdx_sha256": "7e74ac5c5d0ecf6fefe83bd9cc6d3abe9237c1da3f113aafd83df76dd1b1adb4",
       "translation_qa_sha256": "f1bc782cce0ae5a04d01dd493038f9245e9c50d069b5feae77458409fcf731ec",
       "unit_ids": [
         "r12ds-w001",
@@ -410,14 +411,10 @@
         "r12ds-w023"
       ],
       "withheld_unit_ids": [
-        "r12ds-w007",
-        "r12ds-w009",
-        "r12ds-w023"
+        "r12ds-w009"
       ],
       "source_figures_total": 7,
-      "withheld_figure_ids": [
-        "r12ds-p1-f2"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "r12ds-p1-f1",
@@ -433,6 +430,21 @@
           "height": 245,
           "path": "assets/r12ds-p1-f1.jpeg",
           "sha256": "c25291547b84e62fcb95ad00d9ccee502473db195cd82abcd43a8a7867134089"
+        },
+        {
+          "figure_id": "r12ds-p1-f2",
+          "source_page": 1,
+          "source_bbox": [
+            98.80000305175781,
+            491.9159851074219,
+            514.7999877929688,
+            759.64599609375
+          ],
+          "source_xref": 15,
+          "width": 738,
+          "height": 475,
+          "path": "assets/r12ds-p1-f2.jpeg",
+          "sha256": "58631ad835b177ab86456b17865be709ceb5a7b744515ab382b068f07d46cc07"
         },
         {
           "figure_id": "r12ds-p2-f1",
@@ -516,7 +528,8 @@
       "knowledge": "DEFERRED",
       "translation_qa_status": "PASS_WITH_SOURCE_HOLDS",
       "web_qa_status": "QA_REQUIRED",
-      "withheld_notice_count": 0
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_DRAFT"
     },
     {
       "product_id": "r8ef",

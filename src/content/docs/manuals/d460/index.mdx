@@ -131,16 +131,22 @@ Radiolinkの固定翼機D460をお買い上げいただき、ありがとうご�
 | 送信機 | RadioLink T8S（注2） | 図2 | 0 | 1 |
 | 受信機 | RadioLink R8XM | 図3 | 0 | 1 |
 | フライトコントローラー | RadioLink Byme-DB | 図4 | 1 | 1 |
+| バッテリー | 2S、7.4 V、800 mAhのリチウムバッテリー | 図5 | 1 | 1 |
 | モーター | SZ-SPEED 2204HA1-1600KV ブラシレスモーター | 図6 | 1 | 1 |
 | ESC | FLYCOLOR 15 A ブラシレスESC | 図7 | 1 | 1 |
 | プロペラ | GEMFAN 7052、直径177.8 mm（固定用ゴムバンド1本付き） | 図8 | 2 | 2 |
 | サーボ | 4.3 gサーボ | 図9 | 2 | 2 |
+| 充電器 | 2S LiPo用RadioLinkバランス充電器CM210 | 図10 | 0 | 1 |
 | その他付属品 | 2.0プラスドライバー | 図11 | 1 | 1 |
 | その他付属品 | T8S充電・アップデート用ケーブル | 図12 | 0 | 1 |
 | その他付属品 | 予備ラダーホーン | 図13 | 1 | 1 |
 | その他付属品 | 予備繊維テープ | 図14 | 1 | 1 |
 | その他付属品 | 取扱説明書 | 図15 | 1 | 1 |
 | 包装（2種類のうち1つ） | 手提げ可能なバックパック（図16）またはカラー箱（図17） | 図16・図17 | 1 | 1 |
+
+注1：D460の機体は赤と紫の2色があります。実際の色は販売ページで確認してください。
+
+注2：本書ではT8Sを例にしています。他のRadioLink製送信機・受信機を選んでD460を操作することもできます。原典に記載された送信機の選択肢はT8S、T8FB、T16D、AT9S Pro、AT10IIです。
 
 注意：実際の梱包内容は販売ページで確認してください。
 
@@ -162,6 +168,8 @@ Radiolinkの固定翼機D460をお買い上げいただき、ありがとうご�
 
 <span id="d460-p5-f5-unit" data-translation-unit="d460-p5-f5-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p5-f5.jpeg" width={140} height={88} figureId="d460-p5-f5" alt={"2Sバッテリー"} caption={"2Sバッテリー"} />
+
 <span id="d460-p5-f6-unit" data-translation-unit="d460-p5-f6-unit"></span>
 
 <ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p5-f6.jpeg" width={112} height={92} figureId="d460-p5-f6" alt={"ブラシレスモーター"} caption={"ブラシレスモーター"} />
@@ -179,6 +187,8 @@ Radiolinkの固定翼機D460をお買い上げいただき、ありがとうご�
 <ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p5-f9.jpeg" width={103} height={77} figureId="d460-p5-f9" alt={"サーボ"} caption={"サーボ"} />
 
 <span id="d460-p5-f10-unit" data-translation-unit="d460-p5-f10-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p5-f10.jpeg" width={194} height={77} figureId="d460-p5-f10" alt={"CM210充電器"} caption={"CM210充電器"} />
 
 <span id="d460-p5-f11-unit" data-translation-unit="d460-p5-f11-unit"></span>
 
@@ -210,13 +220,20 @@ Radiolinkの固定翼機D460をお買い上げいただき、ありがとうご�
 
 <span id="d460-p6-body" data-translation-unit="d460-p6-body"></span>
 
-## 第1章 D460の概要
+# 第1章 D460の概要
 
 ## 1.1 D460の概要
 
+- 図1：右エルロン（CH2）、垂直尾翼、受信機（R8XM）、左エルロン（CH1）、フライトコントローラー（Byme-DB）、ESC（CH3）、モーター（ESCに接続）、プロペラ、バッテリー、磁石式キャビンカバー。
+- 図2：左サーボ、右サーボ、左・右エルロンの連結ロッド、PVC製サーボ保護パッド。
+
 <span id="d460-p6-f1-unit" data-translation-unit="d460-p6-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p6-f1.png" width={1375} height={793} figureId="d460-p6-f1" alt={"機体上側と搭載機器の名称"} caption={"機体上側と搭載機器の名称"} />
+
 <span id="d460-p6-f2-unit" data-translation-unit="d460-p6-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p6-f2.png" width={1375} height={877} figureId="d460-p6-f2" alt={"機体下側のサーボと連結ロッド"} caption={"機体下側のサーボと連結ロッド"} />
 
 <span id="d460-p7-body" data-translation-unit="d460-p7-body"></span>
 
@@ -236,13 +253,21 @@ Radiolinkの固定翼機D460をお買い上げいただき、ありがとうご�
 
 ### 1.2.2 送信機と受信機
 
+D460 RTF（Ready To Fly）版には、RadioLinkの8チャンネル送信機T8S（またはT8FB）と小型受信機R8XMが付属します。安定した操縦距離は最大4,000 mで、リアルタイムテレメトリーを内蔵しています。最大距離は障害物と干渉のない場所で測定した値で、地域の法令により異なる場合があります。
+
+PNP版を購入した場合は、使用する送信機と受信機の取扱説明書を参照してください。
+
 #### スティックモード
+
+初心者は、各スティックがどのチャンネルに対応するかを理解し、適したモードを選ぶことが重要です。スロットルはスティックを上下に動かして操作します。上端が最大100%、下端が最小0%です。以下では左側のスティックがスロットルのMODE 2を例とします。
+
+- 左スティック：上下でモーターを操作します。上へ動かすと加速し、下へ動かすと減速します。左右に動かしてもD460の操舵面は動きません。
+- 右スティック：上下でD460のエレベーターミックス、左右でエルロンミックスを操作します。
 
 #### T8S送信機の使い方
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+- 送信機のバッテリーが満充電であることを確認してください。T8SのLEDで残量を確認できます。LED1個が25%を表し、4個すべてが点灯していれば満充電です。
+- 送信機を交換した場合、使用前に再度バインドが必要です。詳細はT8Sの取扱説明書を参照してください。https://www.radiolink.com/t8s_manual
 
 <span id="d460-p7-body-tail-shutdown" data-translation-unit="d460-p7-body-tail-shutdown"></span>
 
@@ -252,21 +277,45 @@ Radiolinkの固定翼機D460をお買い上げいただき、ありがとうご�
 
 <span id="d460-p7-body-tail-safety-remainder" data-translation-unit="d460-p7-body-tail-safety-remainder"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+D460標準付属の受信機R8XMは、RSSI、受信機電圧、機体電圧のリアルタイム送信に対応します。テレメトリーの範囲は操縦距離と同じ4,000 mです。R8XMは最大6S（25.2 V）のバッテリー電圧テレメトリーに対応します。R8XMと各機器の接続は1.2.3「フライトコントローラー Byme-DB」を参照してください。
+
+受信したRSSI、受信機電圧、機体電圧がそれぞれ設定した警告値を下回ると、送信機が警告音を鳴らします。
 
 <span id="d460-p7-f1-unit" data-translation-unit="d460-p7-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p7-f1.jpeg" width={988} height={372} figureId="d460-p7-f1" alt={"MODE 2のスロットル、エルロン、エレベーターの操作方向"} caption={"MODE 2のスロットル、エルロン、エレベーターの操作方向"} />
 
 <span id="d460-p8-body" data-translation-unit="d460-p8-body"></span>
 
 #### 警告音（続き）
 
+1. 送信機電圧低下：短い警告音「DDDD」が素早く連続して鳴ります。T8Sはバッテリーを内蔵し、バッテリー電圧の警告値は初期値3.7 Vから変更できません。
+2. 機体電圧低下：警告音3回「DDD」を1組として、繰り返し鳴ります。
+3. RSSI低下：警告音4回「DDDD」を1組として、繰り返し鳴ります。
+4. 受信機電圧低下：警告音5回「DDDDD」を1組として、繰り返し鳴ります。
+
+機体電圧テレメトリーの警告値は初期設定で7.4 V（2Sバッテリー）です。D460のバッテリー電圧が7.4 Vを下回ると、送信機は警告音を3回「DDD」と鳴らします。
+
+R8XM受信機の詳細はRadioLink公式サイトの取扱説明書を参照してください。https://www.radiolink.com/r8xm_manual
+
 ### 1.2.3 フライトコントローラー Byme-DB
+
+D460 RTF版には初期状態でフライトコントローラーByme-DBが搭載されています。取り付けや交換の際は、Byme-DBの矢印が機首を向くことを確認してください。3M製接着剤で機体に水平に固定します。機体の重心付近への取り付けを推奨します。固定が不十分だと、スタビライズモードとジャイロモードで飛行中に機体が異常に振動します。フライトコントローラー、サーボ、受信機、ESC、モーター、バッテリーの接続は原典図を参照してください。
+
+| チャンネル（CH） | 内容 |
+| --- | --- |
+| CH1 | エルロンミックス。左サーボに接続 |
+| CH2 | エレベーターミックス。右サーボに接続 |
+| CH3 | スロットル。ESCに接続 |
+| SBUS/PPM | SBUS/PPM信号。受信機に接続 |
 
 ### 1.2.4 モーター
 
+D460にはSZ-SPEED 2204HA1-1600KVブラシレスモーターが搭載されています。原典では、KV値が高いほど回転速度が高くトルクが小さくなり、KV値が低いほど回転速度が低くトルクが大きくなると説明しています。
+
 #### モーターの使い方
+
+1. モーターが確実に取り付けられ、滑らかに回転することを確認してください。回転しない場合はモーターの損傷を防ぐため、送信機での操作を直ちに中止し、スロットルを最下位置にしてください。
 
 <span id="d460-p8-body-motor" data-translation-unit="d460-p8-body-motor"></span>
 
@@ -279,17 +328,23 @@ Radiolinkの固定翼機D460をお買い上げいただき、ありがとうご�
 
 <span id="d460-p8-f1-unit" data-translation-unit="d460-p8-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p8-f1.jpeg" width={969} height={946} figureId="d460-p8-f1" alt={"Byme-DBと各機器の配線およびチャンネル表"} caption={"Byme-DBと各機器の配線およびチャンネル表"} />
 
 <span id="d460-p9-body" data-translation-unit="d460-p9-body"></span>
 
 ### 1.2.5 ESC
 
+ESCは直流を交流に変換してモーターに給電し、スロットルの指令に応じて回転速度を変えます。また、原典では、D460用バッテリーの動作電圧が7.4〜8.4 Vであるため、受信機用に機体電圧を5 Vに降圧すると説明しています。そのためESCには、バッテリー、モーター、受信機それぞれへの配線があります。D460には15 AのブラシレスESCを使用しています。
+
+機体の電源を入れたときにESCから確認音が鳴ることを確認してください。
+
 ### 1.2.6 サーボ
 
+D460は4.3 gサーボを使用し、機体の左右に1個ずつ、計2個を取り付けています。
+
 ### 1.2.7 プロペラ
+
+工場出荷時には正回転用プロペラが2枚付属します。プロペラの交換時は表裏を見分けてください。表裏を逆に取り付けると、スロットルを最大にしても離陸できません。文字のある面をD460の機首側に向けます。モーターとプロペラの回転方向を合わせます。モーターが時計回りに回転する場合、プロペラも時計回りです。
 
 <span id="d460-p9-body-propeller" data-translation-unit="d460-p9-body-propeller"></span>
 
@@ -305,41 +360,120 @@ Radiolinkの固定翼機D460をお買い上げいただき、ありがとうご�
 
 ### 1.2.8 バッテリー
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+D460には2S、7.4 V、800 mAhのLiPoバッテリーが付属します。
+
+図の端子表示：バランスポート（バッテリーを充電するため充電器に接続）、JST（ESCへ電力を供給するため接続）。
+
+1. 送信機と機体の電源接続部が乾いていることを確認してください。
+2. 送信機と機体のバッテリーが満充電であることを確認してください。
+3. 送信機から低電圧警告音「DDD」が鳴り、スロットルを上げたときに機体の出力が落ちる場合は、機体のバッテリー電圧が不足しています。機体が電圧不足で帰還できなくなることやバッテリーの過放電を避けるため、直ちに帰還させてください。
 
 <span id="d460-p9-f1-unit" data-translation-unit="d460-p9-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p9-f1.jpeg" width={761} height={408} figureId="d460-p9-f1" alt={"バッテリーのバランスポートとJST端子"} caption={"バッテリーのバランスポートとJST端子"} />
 
 <span id="d460-p10-body" data-translation-unit="d460-p10-body"></span>
 
 ### 1.2.9 充電器
 
+原典では、D460のバッテリーを充電するためにRadioLinkのバランス充電器CM210（2S LiPoバッテリー専用）が付属すると記載しています。
+
+| CM210の仕様 | 値 |
+| --- | --- |
+| 寸法 | 40.5 × 21 × 15 mm |
+| 重量 | 9 g |
+| 入力電圧 | 5 V |
+| 対応バッテリー | 2S LiPoバッテリー |
+| 充電精度 | 0.02 V |
+| 充電電圧 | 1セルあたり最大4.2 V |
+| 充電電流 | 1.5 A |
+| バランス電流 | 0.8 A |
+| 最大出力 | 20 W |
+| 電源入力端子 | USB Type-C入力 |
+| 充電端子 | 3ピン XH2.54 |
+| 動作モード | 充電、バランス、修復（自動切替、設定不要） |
+
+図はCM210、バッテリー、ケーブルの接続を示します。USBポート（モバイルバッテリー、パソコン、アダプター、車載充電器などの電源に接続）、標準USBケーブル、USB Type-C入力、充電端子、バッテリー電圧・充電状態表示LEDが記載されています。
+
 #### CM210の使い方
 
+1. 標準USBケーブルの一端をCM210のType-C入力端子に差し込み、他端をモバイルバッテリー、パソコン、携帯電話用アダプターなどの電源機器に接続します。正しく接続すると赤LEDが点灯し続けます。
+2. D460標準の2Sリチウムバッテリーのバランス端子をCM210の充電端子に差し込みます。緑LEDが点滅し、充電が始まります。注意：充電中の緑LEDの点滅は正常を、赤LEDの点滅は異常を示します。原典では異常を切り分けるため、バッテリーとケーブルを接続し直すよう記載しています。
+3. 4個すべてのLEDが緑に点灯すると満充電です。充電器は自動で充電を停止します。
+4. バッテリーを取り外してから電源を切り離します。
+
+| LEDの色 | 状態 | 意味 |
+| --- | --- | --- |
+| 赤 | 点滅 | 充電器が異常を検出 |
+| 赤 | 点灯し続ける | バッテリー未接続 |
+| 緑 | 4個すべて1回点滅 | 充電器に電源が入った |
+| 緑 | 1個目が点滅し、残りは消灯 | バッテリー電圧が7.4 V未満 |
+| 緑 | 1個目が点灯し続け、2個目が点滅。残りは消灯 | バッテリー電圧が7.8 V未満 |
+
 <span id="d460-p10-f1-unit" data-translation-unit="d460-p10-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p10-f1.jpeg" width={1218} height={601} figureId="d460-p10-f1" alt={"CM210と電源・バッテリーの接続図"} caption={"CM210と電源・バッテリーの接続図"} />
 
 <span id="d460-p11-body" data-translation-unit="d460-p11-body"></span>
 
 #### CM210のLED表示（続き）
 
+| LEDの色 | 状態 | 意味 |
+| --- | --- | --- |
+| 緑 | 最初の2個が点灯し続け、3個目が点滅。残りは消灯 | バッテリー電圧が8.2 V未満 |
+| 緑 | 最初の3個が点灯し続け、4個目が点滅。原典には「残り1個は消灯」とも記載 | バッテリー電圧が8.4 V未満 |
+| 緑 | 4個すべて点灯し続ける | バッテリーは満充電 |
+
 #### CM210のトラブルシューティング
+
+1. 充電器に電源を入れ、バッテリーを差し込んだ直後または1分以内に赤LEDが点滅する場合：
+   1. 電流検出用抵抗が焼損し、MCUが過大な電流を検出しています。
+   2. スイッチ素子が破損し、正常に切り替えられません。電流が出力されていないか、電源の出力電流が小さすぎます。
+2. バッテリーを差し込んでしばらく正常に充電した後で赤LEDが点滅する場合、電源の出力電流が小さすぎるか、バッテリーが損傷しています。
+
+対処：原典では電源またはバッテリーを交換して再充電し、異常が続く場合は充電器が破損していると説明しています。
 
 ## 第2章 飛行モードの設定
 
+送信機のCH5に3位置スイッチを割り当て、スタビライズモード、ジャイロモード、マニュアルモードを切り替えます。D460の初期設定はT8SのCH5です。図は下がスタビライズ、中央がジャイロ、上がマニュアルと示します。
+
+MODE 2の送信機図には、3位置スイッチCH7（SWA、モーター安全ロック）、ノブスイッチCH8（VRA、PTZ調整）、バッテリー表示、3位置スイッチCH5（SWB、飛行モード切替）、押しボタンスイッチCH6（VRB、カメラのシャッター）、スロットル／ラダースティック、エルロン／エレベータースティック、電源ボタン、トリマーボタンが示されています。
+
 <span id="d460-p11-f1-unit" data-translation-unit="d460-p11-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p11-f1.jpeg" width={958} height={517} figureId="d460-p11-f1" alt={"T8SのCH5と飛行モードの対応"} caption={"T8SのCH5と飛行モードの対応"} />
+
 <span id="d460-p11-f2-unit" data-translation-unit="d460-p11-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p11-f2.jpeg" width={1586} height={753} figureId="d460-p11-f2" alt={"T8S MODE 2のスティック・スイッチ・ボタン表示"} caption={"T8S MODE 2のスティック・スイッチ・ボタン表示"} />
 
 <span id="d460-p12-body" data-translation-unit="d460-p12-body"></span>
 
 ## 第3章 モーターの安全ロック
 
+送信機のCH7でモーターをロックまたは解除できます。ロック中は、スロットルスティックが最上位置でもモーターは回転しません。最下位置にしてからCH7スイッチを切り替えてロックを解除します。長い確認音が2回鳴ると解除完了です。原典では、ロック中にByme-DBのジャイロが自動でオフになり、ロック解除後に自動でオンになると説明しています。
+
+注意：CH7スイッチを解除側に切り替えても確認音が1回のみの場合は、解除できていません。スロットルが最下位置にあることを確認してください。最下位置にない場合は、2回目の長い確認音が鳴るまで最下位置へ動かします。この音が解除完了を示します。
+
+D460の初期設定はT8SのCH7です。図は下・中央がロック解除、上がロックと示します。
+
 ## 第4章 送信機の設定
+
+T8Sのチャンネルの動作方向は設定済みですが、離陸前に再確認してください。T8S Parameter Setup APPの基本メニューに入り、図のとおりCH1／CH2／CH4をNORM、CH3をREVに設定します。
+
+Android版T8S Parameter Setup APPは公式配布ページからダウンロードできます。https://www.radiolink.com/t8s_apps
+
+Apple製のスマートフォンでは、App Storeで「T8S」を検索してダウンロードしてください。
+
+T8Sの詳細な取扱説明書はRadioLink公式サイトを参照してください。https://www.radiolink.com/t8s_manual
 
 <span id="d460-p12-f1-unit" data-translation-unit="d460-p12-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p12-f1.jpeg" width={1004} height={493} figureId="d460-p12-f1" alt={"T8SのCH7とモーターのロック状態の対応"} caption={"T8SのCH7とモーターのロック状態の対応"} />
+
 <span id="d460-p12-f2-unit" data-translation-unit="d460-p12-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p12-f2.jpeg" width={756} height={337} figureId="d460-p12-f2" alt={"T8S Parameter Setup APPのチャンネル動作方向の表示"} caption={"T8S Parameter Setup APPのチャンネル動作方向の表示"} />
 
 <span id="d460-p13-body-mixing" data-translation-unit="d460-p13-body-mixing"></span>
 
@@ -351,10 +485,6 @@ Radiolinkの固定翼機D460をお買い上げいただき、ありがとうご�
 
 ## 第5章 飛行時の注意
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="d460-p13-body-preflight" data-translation-unit="d460-p13-body-preflight"></span>
 
 :::caution[注意]
@@ -365,9 +495,9 @@ Radiolinkの固定翼機D460をお買い上げいただき、ありがとうご�
 
 <span id="d460-p13-body-safety-remainder" data-translation-unit="d460-p13-body-safety-remainder"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+4. 送信機で各チャンネルの動作方向を設定した後、姿勢を一度校正します。次にサーボの動作方向を確認します。スティックを動かし、操舵面の動きが正しいかを確認してください。正しくない場合はフライトコントローラー側で該当するチャンネルの動作方向を変更してください。
+
+6. 送信機が低電圧警告音「DDD」を発した場合、バッテリーの過放電を防ぐため、別のバッテリーへの交換を推奨します。
 
 <span id="d460-p13-body-land" data-translation-unit="d460-p13-body-land"></span>
 
@@ -379,9 +509,7 @@ Radiolinkの固定翼機D460をお買い上げいただき、ありがとうご�
 
 ## 第6章 電源投入とジャイロの自己診断
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+D460の電源を入れるたびに、フライトコントローラーのジャイロが自己診断を行います。自己診断が完了するには機体が静止している必要があります。原典では先にバッテリーを装着し、機体の電源を入れて静止させることを推奨しています。電源投入後はCH3の緑LEDが点灯し続けます。自己診断に合格すると操舵面がわずかに動き、CH1やCH2など他のチャンネルの緑LEDも点灯状態になります。
 
 <span id="d460-p13-body-tail-throttle" data-translation-unit="d460-p13-body-tail-throttle"></span>
 
@@ -393,93 +521,182 @@ Radiolinkの固定翼機D460をお買い上げいただき、ありがとうご�
 
 ## 第7章 機体姿勢の校正
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+機体のバランスを確保するため、Byme-DBの姿勢・水平を校正する必要があります。校正時は機体を平らな地面に置くことができます。原典は初心者が滑らかに飛行できるよう、機首を一定角度持ち上げることを勧め、推奨角を20度としています。校正が正常に完了するとフライトコントローラーに記録されます。
 
 <span id="d460-p13-f1-unit" data-translation-unit="d460-p13-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p13-f1.jpeg" width={1179} height={414} figureId="d460-p13-f1" alt={"機首を持ち上げた姿勢校正の原典図"} caption={"機首を持ち上げた姿勢校正の原典図"} />
 
 <span id="d460-p14-body" data-translation-unit="d460-p14-body"></span>
 
 ## 第7章 姿勢キャリブレーション（続き）
 
+図のように左スティックを左下、右スティックを右下に倒し、3秒を超えて保持します。緑色LEDが1回点滅したら、キャリブレーションは完了です。
+
 ## 第8章 サーボの動作方向
 
 ### 8.1 サーボの動作方向の確認
 
+先に第7章の姿勢キャリブレーションを完了してからサーボの動作方向を確認してください。そうしないと、操舵面が異常に動くおそれがあります。
+
+CH5スイッチでマニュアルモードを選択し、エルロンスティックの動きとエルロンの動作方向が一致するかを確認してください。送信機はMode 2を例とします。
+
+原図では、エルロンスティックを左へ倒したとき、左エルロンが上がり、右エルロンが下がります。エレベータースティックを下へ倒したときは、左右のエルロンが上がります。
+
 ### 8.2 サーボの動作方向の調整
+
+エルロンの動作方向がスティック操作と一致しない場合は、Byme-DB正面のボタンを押してサーボの動作方向を調整してください。
 
 <span id="d460-p14-visual-01-unit" data-translation-unit="d460-p14-visual-01-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p14-visual-01.jpeg" width={775} height={407} figureId="d460-p14-visual-01" alt={"原典14頁：左右のスティックを下側の対角方向へ倒す姿勢キャリブレーション図"} caption={"原典14頁：左右のスティックを下側の対角方向へ倒す姿勢キャリブレーション図"} />
+
 <span id="d460-p14-visual-02-unit" data-translation-unit="d460-p14-visual-02-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p14-visual-02.jpeg" width={1344} height={853} figureId="d460-p14-visual-02" alt={"原典14頁：エルロン／エレベータースティック操作と左右の舵面方向、Mode 2図"} caption={"原典14頁：エルロン／エレベータースティック操作と左右の舵面方向、Mode 2図"} />
 
 <span id="d460-p15-body" data-translation-unit="d460-p15-body"></span>
 
+サーボの動作方向の調整方法
+
+| サーボ動作方向の確認結果 | 原因 | 対処 | LED表示 |
+| --- | --- | --- | --- |
+| エルロンスティックを左に倒したとき、エルロンの動作方向が逆 | エルロンミキシングが逆方向 | ボタンを1回短押し | CH1の緑色LEDが点灯／消灯 |
+| エレベータースティックを下に倒したとき、エルロンの動作方向が逆 | エレベーターミキシングが逆方向 | ボタンを2回短押し | CH2の緑色LEDが点灯／消灯 |
+| ラダースティックを操作したとき、ラダーサーボの動作方向が逆 | CH4が逆方向 | ボタンを4回短押し | CH4の緑色LEDが点灯／消灯 |
+
+注意：
+1. CH3の緑色LEDは常時点灯します。
+2. 緑色LEDの点灯／消灯だけでは、動作方向が逆かどうかは判定できません。対応するスティックを操作して、サーボの動作方向を確認してください。フライトコントローラー側のサーボの動作方向が逆の場合は、フライトコントローラーのボタンで調整します。送信機側での調整は不要です。
+
 ## 第9章 3つのフライトモード
+
+送信機のCH5で、スタビライズモード、ジャイロモード、マニュアルモードを切り替えられます。以下ではMode 2の送信機を例に説明します。
 
 ### 9.1 スタビライズモード
 
+フライトコントローラーによる姿勢安定機能を使用し、初心者の水平飛行の練習に適したモードです。スティックで機体の姿勢（傾斜角）を操作します。スティックを中央に戻すと機体は水平に戻ります。最大傾斜角はロール方向70°、ピッチ方向45°です。
+
 <span id="d460-p15-visual-01-unit" data-translation-unit="d460-p15-visual-01-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p15-visual-01.jpeg" width={1000} height={400} figureId="d460-p15-visual-01" alt={"原典15頁：Byme-DBのサーボ動作方向変更ボタンと製品本体図 原図表示はByme-DB V1.0、Input 5–6 V、CH1／CH2／CH3／CH4、SBUS／PPM、Gyro Phase。機体の給電定格や搭載個体の版の確定には使用しない。"} caption={"原典15頁：Byme-DBのサーボ動作方向変更ボタンと製品本体図 原図表示はByme-DB V1.0、Input 5–6 V、CH1／CH2／CH3／CH4、SBUS／PPM、Gyro Phase。機体の給電定格や搭載個体の版の確定には使用しない。"} />
 
 <span id="d460-p16-body" data-translation-unit="d460-p16-body"></span>
 
+スタビライズモードの操作と機体姿勢（前頁からの続き）
+
+- エルロンスティックを左に倒すと、機体が左に傾きます。右に倒すと、機体が右に傾きます。
+- エレベータースティックを下に倒すと、機首が上がります。上に倒すと、機首が下がります。
+- スティックを中央に戻すと、機体は水平になります。
+
 <span id="d460-p16-f1-unit" data-translation-unit="d460-p16-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p16-f1.jpeg" width={1109} height={928} figureId="d460-p16-f1" alt={"スタビライズモード：エルロンスティックを左／右に倒した場合の機体の傾き"} caption={"スタビライズモード：エルロンスティックを左／右に倒した場合の機体の傾き"} />
 
 <span id="d460-p16-f2-unit" data-translation-unit="d460-p16-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p16-f2.jpeg" width={1120} height={937} figureId="d460-p16-f2" alt={"スタビライズモード：エレベータースティックを下／上に倒した場合の機首の上げ下げ"} caption={"スタビライズモード：エレベータースティックを下／上に倒した場合の機首の上げ下げ"} />
+
 <span id="d460-p16-f3-unit" data-translation-unit="d460-p16-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p16-f3.jpeg" width={1132} height={367} figureId="d460-p16-f3" alt={"スタビライズモード：スティックを中央に戻した場合の水平姿勢"} caption={"スタビライズモード：スティックを中央に戻した場合の水平姿勢"} />
 
 <span id="d460-p17-body" data-translation-unit="d460-p17-body"></span>
 
 ### 9.2 ジャイロモード
+スティックで機体の回転（角速度）を操作します。内蔵の3軸ジャイロが安定性を補助します。
+ジャイロモードは上級者向けの飛行モードです。スティックを中央に戻しても機体は水平に戻りません。
 
 ### 9.3 マニュアルモード
+フライトコントローラーの制御やジャイロの補助はなく、飛行中の機体の動きはすべて手動で操作するため、最も高度な操縦技術が必要です。マニュアルモードでは、送信機を操作しないときに操舵面が動かないのは正常です。
 
 ## 第10章 ジャイロ感度
+Byme-DBのPID制御には一定の安定余裕があります。機体や模型の大きさが異なり、ジャイロ補正が不足する場合や補正が強すぎる場合には、原典はサーボアームの取り付け穴の位置を変えてジャイロ感度を調整する方法を試せると説明しています。
 
 <span id="d460-p17-f1-unit" data-translation-unit="d460-p17-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p17-f1.jpeg" width={1146} height={990} figureId="d460-p17-f1" alt={"ジャイロモードのエルロン・エレベーター操作と機体の回転"} caption={"ジャイロモードのエルロン・エレベーター操作と機体の回転"} />
+
 <span id="d460-p18-body" data-translation-unit="d460-p18-body"></span>
 
-## D460（PNP）取扱説明書
+# D460（PNP）取扱説明書
 
 ## 免責事項と警告
+D460 RTF版の「免責事項と警告」を参照してください。
 
 ## 梱包内容
+D460 RTF版の「梱包内容」を参照してください。
 
 ## 第1章 D460の概要
-
 ### 1.1 D460の概要と各機器の使用方法
+D460 RTF版の第1章を参照してください。D460 PNP版には送信機、受信機、充電器が付属しません。各機器の使い方は、それぞれの取扱説明書を参照してください。
 
 ### 1.2 受信機の接続
+D460 PNP版には、送信機と受信機を用意する必要があります。原典では、SBUS／PPM信号に対応する全受信機に対応すると説明しています。
+1. まず受信機を機体に取り付けます。受信機をSBUS／PPM信号モードに切り替えたことを確認し、Byme-DBフライトコントローラーに接続します。接続方法はRTF版の1.2.3「フライトコントローラー」を参照してください。
+
+注意：Byme-DBには受信機接続ケーブルが付属します。サーボとESCのケーブルをByme-DBに接続する前に、Byme-DBのソケットや端子に適合するか確認してください。適合しない場合、原典ではサーボとESCのケーブルを変更してから接続するよう記載しています。
+
+Byme-DBの端子仕様：CH1、CH2、CH4は3ピンのSH1.00ソケット、受信機接続用は3ピンのPH1.25ソケット、CH3は3ピン・2.54 mmのDupont端子です。
+
+2. 次に、D460のESCのスロットル範囲を校正します。原典で示された始動と校正の手順は以下のとおりです。
+   1. 送信機の電源を入れます。CH7スイッチを切り替えてモーターのロックを解除し、スロットルスティックを最上位置にします。
+   2. バッテリーをESCに接続し、モーターが短い確認音を鳴らすまで待ちます。この音はフルスロットル位置が記憶されたことを示します。
+   3. フライトコントローラーの自己診断が完了したら、スロットルスティックを最下位置へ動かします。モーターの短い確認音はゼロスロットル位置が記憶されたことを示します。
+   4. ESCの校正が完了し、原典ではD460が離陸できる状態になったと説明しています。
+
+ESCの詳しい使い方はRadiolink公式のマニュアル配布ページを参照してください。
+https://www.radiolink.com/manuals_download
 
 <span id="d460-p19-body" data-translation-unit="d460-p19-body"></span>
 
 ## 第2章 飛行モードの設定
+送信機のCH5に3位置スイッチを割り当て、スタビライズ、ジャイロ、マニュアルの3つのモードを切り替えます。他社製送信機を使う場合のCH5の値域は原典図を参照してください。図は上位置1000〜1300がスタビライズ、中位置1300〜1700がジャイロ、下位置1700〜2125がマニュアルと記載しています。Radiolink AT9S Proの例ではCH5に3位置スイッチSWCを用います。
 
 ## 第3章 モーターの安全ロック
+モーターのロックと解除には送信機のCH7を使うため、7チャンネル以上の送信機を使用してください。
+ロック中はスロットルスティックが最上位置でもモーターは回転しません。スロットルを最下位置にしてからCH7のスイッチを切り替えて解除します。長い確認音が2回鳴れば解除完了です。モーターのロック中はByme-DBのジャイロが自動的にオフになり、解除すると自動的にオンになります。
+
+注意：CH7スイッチを解除側に切り替えても確認音が1回のみの場合は、解除できていません。
+1. スロットルが最下位置にあるか確認してください。最下位置にない場合はそこまで動かし、2回目の長い確認音が鳴れば解除完了です。
+2. 送信機によりPWM値の幅が異なります。Radiolink T8FB／T8S以外の送信機でスロットルが最下位置でも解除できない場合、原典では送信機側のスロットルトラベルを増やすよう記載しています。CH7スイッチの解除位置への切り替えと調整の具体的な説明は次頁に続きます。
 
 <span id="d460-p19-f1-unit" data-translation-unit="d460-p19-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p19-f1.jpeg" width={841} height={420} figureId="d460-p19-f1" alt={"他社製送信機のCH5スイッチ位置・数値範囲・飛行モード"} caption={"他社製送信機のCH5スイッチ位置・数値範囲・飛行モード"} />
+
 <span id="d460-p19-f2-unit" data-translation-unit="d460-p19-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p19-f2.jpeg" width={877} height={561} figureId="d460-p19-f2" alt={"AT9S ProのSWC位置と飛行モード"} caption={"AT9S ProのSWC位置と飛行モード"} />
 
 <span id="d460-p20-body" data-translation-unit="d460-p20-body"></span>
 
 ### モーターの安全ロック（続き）
+CH7スイッチを解除側にして、2回目の長い確認音が鳴るまで、スロットルトラベルを100、101、102、103…と調整します。音が鳴れば解除完了です。調整中は、プロペラの回転によるけがを防ぐため、必ず機体を安定させてください。
+他社製送信機のCH7の値域は原典図に示されています。図は上位置1000〜1300がロック解除、下位置1700〜2125がロックと記載しています。Radiolink AT9S Proの例では、CH7に2位置スイッチSWDを用います。
 
 ## 第4章 送信機の設定
-
 ### 4.1 モデルタイプの設定
+D460 PNP版のモデルタイプは固定翼に設定します。以下はAT9S Proの例です（AT10II／AT9S／AT10／AT9も同様）。
+電源を入れ、Modeを長押ししてBASIC MENUを開きます。DialでMODEL TYPEを選び、Pushを押して開き、Dialを回してACROBASICを選びます。Pushを1秒間長押しすると「ARE YOU SURE」が表示されます。再度Pushを押すと「Please wait...」が表示され、「DEE」という確認音が鳴って設定が完了します。
 
 <span id="d460-p20-f1-unit" data-translation-unit="d460-p20-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p20-f1.jpeg" width={930} height={344} figureId="d460-p20-f1" alt={"他社製送信機のCH7スイッチ位置とモーターのロック状態"} caption={"他社製送信機のCH7スイッチ位置とモーターのロック状態"} />
+
 <span id="d460-p20-f2-unit" data-translation-unit="d460-p20-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p20-f2.jpeg" width={939} height={526} figureId="d460-p20-f2" alt={"AT9S ProのSWD位置とモーターロック"} caption={"AT9S ProのSWD位置とモーターロック"} />
+
 <span id="d460-p20-f3-unit" data-translation-unit="d460-p20-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p20-f3.jpeg" width={498} height={370} figureId="d460-p20-f3" alt={"AT9S ProのMODEL TYPE画面"} caption={"AT9S ProのMODEL TYPE画面"} />
 
 <span id="d460-p21-body" data-translation-unit="d460-p21-body"></span>
 
 ### 4.2 送信機側の動作方向の設定
+他社製送信機を使用する場合、原典では送信機側の動作方向の設定は不要としています。CH3はReverse、CH1／CH2／CH4はNormalに設定します。以下はAT9S Proの例です（AT10II／AT9S／AT10／AT9も同様）。
+Modeを長押ししてBASIC MENUを開き、DialでREVERSEを選びます。Pushを押してメニューを開き、Dialで3:THROを選び、NORをREVへ切り替えます。Pushを1秒間長押しして確定します。
 
 <span id="d460-p21-body-mixing" data-translation-unit="d460-p21-body-mixing"></span>
 
@@ -490,12 +707,12 @@ Radiolinkの固定翼機D460をお買い上げいただき、ありがとうご�
 <span id="d460-p21-body-tail" data-translation-unit="d460-p21-body-tail"></span>
 
 ## 第5章 飛行時の注意
+D460 RTF版の第5章を参照してください。
 
 ## 第6章 電源投入とジャイロの自己診断
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+D460は電源を入れるたびにフライトコントローラーのジャイロが自己診断を行います。自己診断は機体が静止している状態でのみ完了します。原典では先にバッテリーを機体に装着し、機体の電源を入れて静止させることを推奨しています。電源投入後はCH3の緑LEDが点灯し続けます。自己診断に合格すると操舵面がわずかに動き、CH1やCH2など他のチャンネルの緑LEDも点灯状態になります。
+注意：
+1. 機体、送信機などの差によっては、Byme-DBの自己診断完了後もCH1やCH2などの緑LEDが点灯しないことがあります。自己診断が完了したかどうかは、操舵面がわずかに動くかを確認してください。
 
 <span id="d460-p21-body-tail-throttle" data-translation-unit="d460-p21-body-tail-throttle"></span>
 
@@ -506,22 +723,32 @@ Radiolinkの固定翼機D460をお買い上げいただき、ありがとうご�
 <span id="d460-p21-body-tail-safety-remainder" data-translation-unit="d460-p21-body-tail-safety-remainder"></span>
 
 ## 第7章 機体姿勢の校正
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+機体のバランスを確保するため、Byme-DBの姿勢・水平を校正する必要があります。校正時は機体を水平な地面に置くことができます。原典は初心者が滑らかに飛行できるよう、機首を一定角度持ち上げることを勧め、推奨角を20度としています。校正が正常に完了するとフライトコントローラーに記録されます。
 
 <span id="d460-p21-f1-unit" data-translation-unit="d460-p21-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p21-f1.jpeg" width={559} height={416} figureId="d460-p21-f1" alt={"AT9S ProのREVERSE画面"} caption={"AT9S ProのREVERSE画面"} />
 
 <span id="d460-p22-body" data-translation-unit="d460-p22-body"></span>
 
 ### 機体姿勢の校正（続き）
+原典図のとおり、左スティックを左下、右スティックを右下へ動かし、3秒を超えて保持します。緑LEDが1回点滅すると校正完了です。
+注意：他社製送信機でこの操作によって校正できない場合、原典では送信機側でチャンネルの方向を変更するよう記載しています。スティックを図の位置に動かしたときの値は、CH1・CH2が2000 µs、CH3・CH4が1000 µsです。
+オープンソース送信機の例では、校正時のサーボ表示は原典図のとおりです。
+- CH1 2000 µs（OpenTX +100）、CH2 2000 µs（OpenTX +100）
+- CH3 1000 µs（OpenTX -100）、CH4 1000 µs（OpenTX -100）
 
 <span id="d460-p22-f1-unit" data-translation-unit="d460-p22-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p22-f1.jpeg" width={1179} height={414} figureId="d460-p22-f1" alt={"姿勢校正時の機体の置き方"} caption={"姿勢校正時の機体の置き方"} />
+
 <span id="d460-p22-f2-unit" data-translation-unit="d460-p22-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p22-f2.jpeg" width={760} height={500} figureId="d460-p22-f2" alt={"姿勢校正時のスティック位置"} caption={"姿勢校正時のスティック位置"} />
+
 <span id="d460-p22-f3-unit" data-translation-unit="d460-p22-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p22-f3.jpeg" width={750} height={300} figureId="d460-p22-f3" alt={"OpenTXのチャンネルモニター 原図の画面表示は CHANNELS MONITOR、MENU、PAGE、EXIT。"} caption={"OpenTXのチャンネルモニター 原図の画面表示は CHANNELS MONITOR、MENU、PAGE、EXIT。"} />
 
 <span id="d460-p23-body" data-translation-unit="d460-p23-body"></span>
 
@@ -549,8 +776,8 @@ Radiolink製品をお選びいただき、ありがとうございます。
 
 <span id="d460-p23-f2-unit" data-translation-unit="d460-p23-f2-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p23-f2.jpeg" width={190} height={190} figureId="d460-p23-f2" alt={"D460取扱説明書のQRコード"} caption={"D460取扱説明書のQRコード"} />
 
 <span id="d460-p23-f3-unit" data-translation-unit="d460-p23-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/d460/web-ja-v1/d460-p23-f3.jpeg" width={188} height={188} figureId="d460-p23-f3" alt={"D460チュートリアルのQRコード"} caption={"D460チュートリアルのQRコード"} />

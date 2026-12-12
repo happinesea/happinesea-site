@@ -137,7 +137,7 @@
       "canonical_sha256": "8169ec668ce9f60d7944a047a5253d1da0a0c991b0ba8098732c5864fa982589",
       "source_sha256": "dc7011dbb4559f7afa36e0094500e61c002c472ff5bd20d1db430257af2ffcf7",
       "previous_mdx_sha256": "e76f38bde9719a8ca9865e4d14af9eab6612291ac6b40a46a499f775c1959a98",
-      "mdx_sha256": "5b907fd96f6574f8bb91c0924b5284413f03fd11861cedd688b3843acea48250",
+      "mdx_sha256": "ba16183906141c96c35c642b50c84a7abc1ad1406d9672aab6787323e4535bbc",
       "units": 105,
       "figures": 15,
       "previous_figures": 13,
@@ -163,9 +163,10 @@
         "elrs915receiver-p8-u04",
         "elrs915receiver-p9-f1-unit",
         "elrs915receiver-p9-f2-unit",
-        "elrs915receiver-p9-u01"
+        "elrs915receiver-p9-u01",
+        "elrs915receiver-p3-u05"
       ],
-      "nonisolated_unit_blocks_sha256": "02d7a6babfcd0b3d9849ffed5b80c3f07aef319f5705be069b948b45603d4d23",
+      "nonisolated_unit_blocks_sha256": "b5f230ab049658c28779c0f17b14aa2f0e6ad9e3248d422c391d3afd6aaf71fa",
       "table_count": 0,
       "isolated_figure_ids": [
         "elrs915receiver-p7-f1",
@@ -187,6 +188,11 @@
           "Happymodel 900MHz / Happymodel ES900 RX"
         ],
         "scope": "Only configuration/build/upload steps and dependent screenshots on physical7-9; source default label and installer section remain"
+      },
+      "region_scope_isolation": {
+        "unit_id": "elrs915receiver-p3-u05",
+        "review_item_id": "elrs915receiver-ri01",
+        "reason": "The worldwide-use statement conflicts with the separate FCC/EU regional specifications. Regional specifications remain in the source projection."
       }
     },
     {
@@ -881,6 +887,54 @@
       "nonisolated_unit_blocks_sha256": "e4a1388a7b8bcb65fc11990e1282e78134fe62dfa01df89635571113694d3ef2",
       "table_count": 0,
       "projection_origin": "SCOPED_CANDIDATE_BODY_RESTORED"
+    },
+    {
+      "product_id": "t8fb_bt",
+      "route": "/manuals/t8fb-bt/",
+      "source_candidate_sha256": "5a2b8d33d1b9945d537258e6a15401357aabfa5fb166a233e55d6b013ca03704",
+      "canonical_sha256": "15cb0c87f06786003daa33ed96fddcb71b7439a6a915423089ad0ff5edd660c9",
+      "source_sha256": "544a6f447dedae042029c983d39f3bf029cbb10f7077eec55f60eca48b6a3afe",
+      "previous_mdx_sha256": "8d0223a45483f834a7085c689119eae0d7a37981cd82fed73b39c3300cb66d84",
+      "mdx_sha256": "5a2b8d33d1b9945d537258e6a15401357aabfa5fb166a233e55d6b013ca03704",
+      "units": 109,
+      "figures": 69,
+      "previous_figures": 3,
+      "previous_withheld_units": 99,
+      "preserved_withheld_units": [],
+      "nonisolated_unit_blocks_sha256": "a869c2f8e31921984e88bab94268189e15d069252a35cd69d2bc20539d2d23fc",
+      "table_count": 5
+    },
+    {
+      "product_id": "rc6gsv3",
+      "route": "/manuals/rc6gs-v3-official-edition/",
+      "source_candidate_sha256": "b99b5a03e186601387f36056cb78303bf06dfe17ae06e16b7eb9f9a1348aeb87",
+      "canonical_sha256": "7b9dd67371ddc70bdb405426aa772fbd6ee1a50d2c93e90350939f543e00b168",
+      "source_sha256": "377476a9bec1ed9717187bf08fcd67953b0e81d72ae51331eff1cc6e2f717e08",
+      "previous_mdx_sha256": "20e36763c7a2e4e07e36701a0b6913195c9b65aa680dabb162d8e90e3becc407",
+      "mdx_sha256": "b99b5a03e186601387f36056cb78303bf06dfe17ae06e16b7eb9f9a1348aeb87",
+      "units": 91,
+      "figures": 65,
+      "previous_figures": 3,
+      "previous_withheld_units": 78,
+      "preserved_withheld_units": [],
+      "nonisolated_unit_blocks_sha256": "525bdaa727e4845e439976a1441ab8a989165cdaf6e60948900182f6a9698e43",
+      "table_count": 5
+    },
+    {
+      "product_id": "rc4gsv3",
+      "route": "/manuals/rc4gs-v3-official-edition/",
+      "source_candidate_sha256": "caa23a67e9c91e7109fdcdfd6b723c48c8ad6da9b6404e2db9f0cc59479adb9a",
+      "canonical_sha256": "1a80cf8cb21bd73f47ba2a76b36cede5f4bdcca533fc9d858f2d3d2ec432c7bd",
+      "source_sha256": "22ce7be55d2a95c9328da5ccc5eb4146058a3e206c25e6ae477e3311d59e445d",
+      "previous_mdx_sha256": "6a159eef6710d8e955d345fb17e5df823dac57f27fc6c71fcddd383a9efbdfb1",
+      "mdx_sha256": "caa23a67e9c91e7109fdcdfd6b723c48c8ad6da9b6404e2db9f0cc59479adb9a",
+      "units": 77,
+      "figures": 59,
+      "previous_figures": 3,
+      "previous_withheld_units": 68,
+      "preserved_withheld_units": [],
+      "nonisolated_unit_blocks_sha256": "ea967ee160c913a977a4095d67cf191f372e98e024c4a187d3a9f596d2f82199",
+      "table_count": 4
     }
   ]
 }
