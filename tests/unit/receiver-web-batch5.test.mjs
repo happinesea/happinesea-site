@@ -69,8 +69,24 @@ test('batch5 copies retain independent provenance, untranslated original figures
         sha(fs.readFileSync(`${dir}/${f.path.split('/').at(-1)}`)),
         f.sha256,
       );
-    for (const id of m.withheld_figure_ids)
-      assert(!fs.readdirSync(dir).some((name) => name.startsWith(id + '.')));
+    for (const id of m.withheld_figure_ids) {
+      assert(!mdx.toString().includes(`figureId="${id}"`));
+      if (m.product_id === 'prm-03' && id === 'prm03-p3-f2') {
+        const proof = JSON.parse(
+          fs.readFileSync(
+            'docs/prm03-port-dependency-isolation-dec12.json',
+            'utf8',
+          ),
+        );
+        const retained = proof.isolations.find(
+          (item) => item.figure_id === id,
+        ).retained_asset;
+        assert.equal(retained.path, `${dir}/${id}.jpeg`);
+        assert.equal(sha(fs.readFileSync(retained.path)), retained.sha256);
+      } else {
+        assert(!fs.readdirSync(dir).some((name) => name.startsWith(id + '.')));
+      }
+    }
     if (m.withheld_unit_ids.length)
       assert.equal(m.publication_readiness, 'WEB_HOLD');
   }

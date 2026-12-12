@@ -406,7 +406,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "716d14485237dfbad2c96d82ffa6179667759e8706fe027f6ba7b8c73eae7036",
-      "mdx_sha256": "472441a03a92967d3895cd8190ba7aed33b047bccaf67264d8bff753a6c038e5",
+      "mdx_sha256": "b26548e64d613d7d5b7fe4f643229d0990dcf88ddad12bda85d3227ae04dac94",
       "translation_qa_sha256": "04fa9eff0a48bc7210ef7d5232af8792a1119620fbf33e2910138d2cfdb766d6",
       "unit_ids": [
         "prm03-w001",
@@ -472,9 +472,14 @@
         "prm03-w061",
         "prm03-w062"
       ],
-      "withheld_unit_ids": [],
+      "withheld_unit_ids": [
+        "prm03-w026",
+        "prm03-w051"
+      ],
       "source_figures_total": 14,
-      "withheld_figure_ids": [],
+      "withheld_figure_ids": [
+        "prm03-p3-f2"
+      ],
       "figures": [
         {
           "figure_id": "prm03-p1-f1",
@@ -535,21 +540,6 @@
           "height": 58,
           "path": "assets/prm03-p3-f1.png",
           "sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618"
-        },
-        {
-          "figure_id": "prm03-p3-f2",
-          "source_page": 3,
-          "source_bbox": [
-            90.0,
-            313.89996337890625,
-            505.20001220703125,
-            661.699951171875
-          ],
-          "source_xref": 36,
-          "width": 740,
-          "height": 620,
-          "path": "assets/prm03-p3-f2.jpeg",
-          "sha256": "4ac5536cfebb2b22584f9637b381615922ac3431495c205de971646078aff15f"
         },
         {
           "figure_id": "prm03-p4-f1",
@@ -696,13 +686,13 @@
       "batch_id": "receiver-web-batch5",
       "translation_qa_status": "PASS",
       "figure_localization": "DEFERRED",
-      "english_figure_count": 14,
+      "english_figure_count": 13,
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
       "web_qa_status": "QA_REQUIRED",
       "withheld_notice_count": 0,
       "projection": "FULL_SOURCE_DRAFT",
-      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "draft_scope": "FULL_CANONICAL_WITH_TARGETED_SOURCE_SAFETY_ISOLATION",
       "upstream_mdx_sha256": "472441a03a92967d3895cd8190ba7aed33b047bccaf67264d8bff753a6c038e5"
     },
     {

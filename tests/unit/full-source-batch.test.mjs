@@ -90,7 +90,7 @@ test('full-source batch preserves complete unit bodies and all figures with only
     ),
   );
   const isolated = batch.products.flatMap((r) => r.preserved_withheld_units);
-  assert.equal(isolated.length, 25);
+  assert.equal(isolated.length, 27);
   assert(isolated.includes('d16pro-p2-battery-removal-ambiguous'));
   const firmware = batch.products.find(
     (r) => r.route === '/manuals/elrs-915mhz/',
@@ -124,6 +124,35 @@ test('full-source batch preserves complete unit bodies and all figures with only
     trainerText,
     /A\.従来のHOLDモード：教官側|TRAINER MIX: ON と表示されれば/,
   );
+
+  const prm = batch.products.find((r) => r.route === '/manuals/prm-03/');
+  assert.deepEqual(prm.preserved_withheld_units, ['prm03-w026', 'prm03-w051']);
+  assert.deepEqual(prm.isolated_figure_ids, ['prm03-p3-f2']);
+  const prmText = readFileSync(
+    'src/content/docs/manuals/prm-03/index.mdx',
+    'utf8',
+  );
+  assert.match(prmText, /もう一端をPIXのTELEMポートに接続してください/);
+  assert.doesNotMatch(
+    prmText,
+    /PIXまたはAPMのTELEMポート|figureId="prm03-p3-f2"/,
+  );
+  for (const figureId of [
+    'prm03-p1-f2',
+    'prm03-p5-f2',
+    'prm03-p6-f2',
+    'prm03-p7-f2',
+  ]) {
+    assert(prmText.includes(`figureId="${figureId}"`));
+  }
+  const prmProof = JSON.parse(
+    readFileSync('docs/prm03-port-dependency-isolation-dec12.json', 'utf8'),
+  );
+  assert.equal(prmProof.before_mdx_sha256, prm.source_candidate_sha256);
+  assert.equal(prmProof.after_mdx_sha256, prm.mdx_sha256);
+  assert.equal(prmProof.preserved.new_reader_warnings, 0);
+  assert.equal(prmProof.preserved.images_edited, 0);
+  assert.equal(prmProof.verification.nonisolated_blocks_comparison, 'PASS');
 
   for (const receipt of batch.products) {
     const manual = data.manuals.find((m) => m.route === receipt.route);

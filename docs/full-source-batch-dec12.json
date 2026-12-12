@@ -410,14 +410,25 @@
       "canonical_sha256": "716d14485237dfbad2c96d82ffa6179667759e8706fe027f6ba7b8c73eae7036",
       "source_sha256": "75b273379a2d7a19f71c022e2c43bb270b95f75a3cea1bfd9da901e0fc232e85",
       "previous_mdx_sha256": "a873e21756c08bab97fcb375d9b697465b54c9c99c1f163a41cb3f2a4a07841b",
-      "mdx_sha256": "472441a03a92967d3895cd8190ba7aed33b047bccaf67264d8bff753a6c038e5",
+      "mdx_sha256": "b26548e64d613d7d5b7fe4f643229d0990dcf88ddad12bda85d3227ae04dac94",
       "units": 62,
-      "figures": 14,
+      "figures": 13,
       "previous_figures": 8,
       "previous_withheld_units": 17,
-      "preserved_withheld_units": [],
-      "nonisolated_unit_blocks_sha256": "d6964dd86c5b9c5c625f63ab9adf7ac2e5e5d0c6b19eda79d88979147bbb6017",
-      "table_count": 0
+      "preserved_withheld_units": ["prm03-w026", "prm03-w051"],
+      "nonisolated_unit_blocks_sha256": "54a5ad2e16e434189b6734171792a946a8e3ababf7394c6fd633f27887fc1bf1",
+      "table_count": 0,
+      "isolated_figure_ids": ["prm03-p3-f2"],
+      "specific_source_issue": {
+        "id": "prm03-ri02",
+        "source_pages": [3, 6],
+        "receipt": "docs/prm03-port-dependency-isolation-dec12.json",
+        "partial_unit_isolation": {
+          "unit_id": "prm03-w051",
+          "exact_removed_fragment": "またはAPM",
+          "preserved_port_target": "PIXのTELEMポート"
+        }
+      }
     },
     {
       "product_id": "su04",

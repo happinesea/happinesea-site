@@ -105,6 +105,17 @@ test('critical restoration updates no unrelated metadata records or release memb
   for (const snapshot of batch.metadata_preservation) {
     const parsed = JSON.parse(readFileSync(snapshot.path, 'utf8'));
     const records = Array.isArray(parsed) ? parsed : parsed.manuals;
+    // Later source-bound PRM03 isolation changes only this existing release binding.
+    // Reconstruct that historical field for the immutable unrelated-record audit.
+    if (snapshot.path === 'src/data/manuals/initial-release.json') {
+      const proof = JSON.parse(
+        readFileSync('docs/prm03-port-dependency-isolation-dec12.json', 'utf8'),
+      );
+      const entry = records.find((item) => item.route === proof.route);
+      assert.equal(entry.canonical_sha256, proof.canonical_sha256);
+      assert.equal(entry.mdx_sha256, proof.after_mdx_sha256);
+      entry.mdx_sha256 = proof.before_mdx_sha256;
+    }
     const unaffected = records.filter(
       (entry) => !snapshot.excluded_routes.includes(entry.route),
     );
