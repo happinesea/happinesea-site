@@ -458,14 +458,22 @@
       "canonical_sha256": "38d65f1c4613de4b3050c64aa694fa88fb3e7a331a5cf4323840e28a6abaf637",
       "source_sha256": "a0e1a367722cd1ed2b30e325eec66982033bf38b96b9969e7a593a5ce01728d4",
       "previous_mdx_sha256": "b68dda0f67c1902d3c5b407dda53537e2dc91b336087d081146e84a664b615b9",
-      "mdx_sha256": "c73490397432a8424af9cb910d81e3e525fcb47c16e1a984d7ecdf2b4795a257",
+      "mdx_sha256": "c0a1faf49257318eb57936a6137b019a9c6ef08fc63cbebe65d73f71869351c9",
       "units": 42,
       "figures": 9,
       "previous_figures": 6,
       "previous_withheld_units": 13,
-      "preserved_withheld_units": [],
-      "nonisolated_unit_blocks_sha256": "dfb38561aa279c0619a051dd86ee5e91082456d72634d1a6a98f3ee29637ac7d",
-      "table_count": 1
+      "preserved_withheld_units": [
+        "trainercable-p3-u08",
+        "trainercable-p5-u04"
+      ],
+      "nonisolated_unit_blocks_sha256": "79e77bfe304d1582f96f7ed7573f93a7b3c29b856b0bb876898ad4a832634006",
+      "table_count": 1,
+      "control_authority_conflict": {
+        "original_pages": [3, 5],
+        "units": ["trainercable-p3-u08", "trainercable-p5-u04"],
+        "reason": "Source HOLD description gives the instructor control with SWH pressed, while the operating check gives the student control in the same switch position. Other instructions and the manufacturer test-before-training warning are retained."
+      }
     },
     {
       "product_id": "cm120",

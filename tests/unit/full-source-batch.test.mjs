@@ -90,7 +90,7 @@ test('full-source batch preserves complete unit bodies and all figures with only
     ),
   );
   const isolated = batch.products.flatMap((r) => r.preserved_withheld_units);
-  assert.equal(isolated.length, 23);
+  assert.equal(isolated.length, 25);
   assert(isolated.includes('d16pro-p2-battery-removal-ambiguous'));
   const firmware = batch.products.find(
     (r) => r.route === '/manuals/elrs-915mhz/',
@@ -105,6 +105,26 @@ test('full-source batch preserves complete unit bodies and all figures with only
     ),
   );
   assert.equal(firmware.isolated_figure_ids.length, 10);
+  const trainer = batch.products.find(
+    (r) => r.route === '/manuals/trainer-cable/',
+  );
+  assert.deepEqual(trainer.preserved_withheld_units, [
+    'trainercable-p3-u08',
+    'trainercable-p5-u04',
+  ]);
+  const trainerText = readFileSync(
+    'src/content/docs/manuals/trainer-cable/index.mdx',
+    'utf8',
+  );
+  assert.match(
+    trainerText,
+    /正常に動作することを確認してから講習に使用してください/,
+  );
+  assert.doesNotMatch(
+    trainerText,
+    /A\.従来のHOLDモード：教官側|TRAINER MIX: ON と表示されれば/,
+  );
+
   for (const receipt of batch.products) {
     const manual = data.manuals.find((m) => m.route === receipt.route);
     assert.equal(manual.canonical_sha256, receipt.canonical_sha256);

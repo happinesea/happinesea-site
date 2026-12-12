@@ -18,7 +18,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "38d65f1c4613de4b3050c64aa694fa88fb3e7a331a5cf4323840e28a6abaf637",
-      "mdx_sha256": "c73490397432a8424af9cb910d81e3e525fcb47c16e1a984d7ecdf2b4795a257",
+      "mdx_sha256": "c0a1faf49257318eb57936a6137b019a9c6ef08fc63cbebe65d73f71869351c9",
       "translation_qa_sha256": "70803332df823cfe2ad3a43b6c1b64e18b05c4d0a4982a399730b0eb1a825157",
       "unit_ids": [
         "trainercable-p1-u01",
@@ -64,7 +64,10 @@
         "trainercable-p5-u08",
         "trainercable-p5-u09"
       ],
-      "withheld_unit_ids": [],
+      "withheld_unit_ids": [
+        "trainercable-p3-u08",
+        "trainercable-p5-u04"
+      ],
       "source_figures_total": 9,
       "withheld_figure_ids": [],
       "figures": [
@@ -215,8 +218,8 @@
       "untranslated_figure_string_count": null,
       "web_qa_status": "QA_REQUIRED",
       "withheld_notice_count": 0,
-      "projection": "FULL_SOURCE_DRAFT",
-      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "projection": "FULL_SOURCE_WITH_TARGETED_ISOLATION",
+      "draft_scope": "SOURCE_CONTROL_AUTHORITY_CONFLICT_ONLY",
       "upstream_mdx_sha256": "c73490397432a8424af9cb910d81e3e525fcb47c16e1a984d7ecdf2b4795a257"
     },
     {

@@ -20,6 +20,12 @@ const quickGuide =
   'document_scope' in manual.source &&
   manual.source.document_scope === 'QUICK_START_GUIDE_NOT_FULL_MANUAL';
 const showManual = canShowGeneratedManual(manual);
+const additionalManuals = manuals.manuals.filter(
+  (entry) =>
+    entry.product_id !== manual.product_id &&
+    entry.product_route === manual.product_route &&
+    canShowGeneratedManual(entry),
+);
 const initialRelease =
   process.env.PUBLICATION_MODE === 'production' &&
   isInitialManualRelease(manual);
@@ -73,6 +79,17 @@ const initialRelease =
         </a>
       </p>
     )}
+    {additionalManuals.map((entry) => (
+      <p class="my-4">
+        <a
+          href={withBase(entry.route)}
+          class="font-bold text-teal-800 underline"
+          data-receiver-manual-link
+        >
+          {generatedManualLabel(entry)}
+        </a>
+      </p>
+    ))}
     {showManual && (
       <p>
         操作・接続の前に、取扱説明書の安全上の注意とお使いの機器への適用条件を確認してください。
