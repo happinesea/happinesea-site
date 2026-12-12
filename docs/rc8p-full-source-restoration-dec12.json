@@ -34,10 +34,15 @@
   },
   "page_sha256": {
     "chapter-01": "4356026d5035e0757a30ca06de4f716bc958efc3658ae4ee1f29c35bc394e9f7",
-    "chapter-02": "86e8fa6c41434e3bbd0eb39a33307808879e775c6a26cbe5e612fbdd68486cda",
+    "chapter-02": "d5f5ca6902db74e07dfb8f4245293a38f1fd1f3c0cb7f88f909f0cc5a218a34d",
     "chapter-03": "ee062c3a7e2898ed1be70aee9bf3e9acf166f5d6c224569925ba125ad59a5216",
     "chapter-04": "4e354a2ac7d5845a351e0f4090c8b22307b6173371baa99a507c81ac27034da7"
   },
   "new_generic_instructions": false,
-  "technical_approval": "UNCHANGED_NOT_IMPLIED_BY_SOURCE_TRANSLATION"
+  "technical_approval": "UNCHANGED_NOT_IMPLIED_BY_SOURCE_TRANSLATION",
+  "isolation": {
+    "section": "2.11",
+    "exact_removed_text": "信号が失われるとスロットル出力を停止し、ステアリングサーボは最後の指令位置を保持します。",
+    "reason": "The documented zero setting, output stop and signal-loss steering behavior do not establish electrical behavior for receiver revisions. Retain the source range and runaway warning."
+  }
 }

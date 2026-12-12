@@ -1478,7 +1478,8 @@ test('manual rendering omits editorial states and preserves source safety warnin
   const r6fEntry = receiverManuals.manuals.find(
     (entry) => entry.product_id === 'r6f',
   );
-  assert(r6fEntry.withheld_unit_ids.includes('r6f-w009'));
+  assert.match(r6f, /data-source-figure="r6f-p1-f3"/);
+  assert.match(r6f, /写真の表示はRadioLink、R6F V2/);
   for (const id of r6fEntry.withheld_figure_ids)
     assert(!r6f.includes(`data-source-figure="${id}"`));
   const byme = await route('manuals/byme-db/index.html');
@@ -1486,8 +1487,9 @@ test('manual rendering omits editorial states and preserves source safety warnin
 
   const rc8p = await route('manuals/rc8p/chapter-02/index.html');
   assert.match(rc8p, /制御不能に前進または後退/);
-  assert.match(rc8p, /信号を失ったときのスロットル出力とフェイルセーフ設定/);
-  assert.doesNotMatch(rc8p, /スロットル出力を停止|CH8の左右を120/);
+  assert.match(rc8p, /設定範囲は-120～\+120/);
+  assert.doesNotMatch(rc8p, /スロットル出力を停止/);
+  assert.match(rc8p, /FHSS V1受信機/);
   const power = await route('manuals/rc8p/chapter-03/index.html');
   assert.match(power, /USB接続を外したり、RC8Pの電源を切ったりしない/);
 

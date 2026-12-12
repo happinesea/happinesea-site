@@ -1452,6 +1452,1030 @@
       "source_commit": "4c42c09",
       "draft_scope": "FULL_SOURCE_DRAFT",
       "batch_id": "manual-continuation-dec11"
+    },
+    {
+      "product_id": "pix6-plane-quadplane",
+      "model": "PIX6 固定翼・QuadPlane版",
+      "route": "/manuals/pix6-plane-quadplane/",
+      "product_route": "/radiolink/pix6/",
+      "source": {
+        "document_id": "pix6_official_plane_quadplane_user_manual",
+        "repository_path": "manuals/pix6/web-ja-v1/plane-quadplane/pix6-plane-quadplane-official-english.pdf",
+        "source_url": "https://www.radiolink.com/download/f5d53e1ede6a66359bd80616aee1f48f-13957",
+        "sha256": "f60bafbd4b8b31be024133ecc137c393a1f9eb76486848a5156fe9a20e43d62d",
+        "page_count": 102,
+        "version": null,
+        "official_filename_version": "2026.5.29",
+        "product_scope": "PIX6 Plane and QuadPlane",
+        "document_scope": "PLANE_QUADPLANE_FULL_MANUAL"
+      },
+      "canonical_revision": "web-ja-v1-plane-quadplane",
+      "canonical_sha256": "1695c466a3efedffd2954279e836463fd5775d9cc8eec4ca4649898770c4b6fe",
+      "mdx_sha256": "a5a28c7b1f1d7e58a6a0d18a3b6eabd9c7e41602ceb8793fd33e1ecb85a7c17f",
+      "translation_qa_sha256": "d08e890ea7b6f2b4d4b4217899fd1f6c05bc1bb8dd0208616a884ca6409386fd",
+      "unit_ids": [
+        "pix6-plane-p1-body",
+        "pix6-plane-p1-f1-unit",
+        "pix6-plane-p1-f2-unit",
+        "pix6-plane-p1-f3-unit",
+        "pix6-plane-p2-body",
+        "pix6-plane-p3-body",
+        "pix6-plane-p4-body",
+        "pix6-plane-p5-body",
+        "pix6-plane-p6-body",
+        "pix6-plane-p6-f1-unit",
+        "pix6-plane-p7-body",
+        "pix6-plane-p7-f1-unit",
+        "pix6-plane-p8-body",
+        "pix6-plane-p8-f1-unit",
+        "pix6-plane-p8-f2-unit",
+        "pix6-plane-p9-body",
+        "pix6-plane-p10-body",
+        "pix6-plane-p11-body",
+        "pix6-plane-p11-f1-unit",
+        "pix6-plane-p11-f2-unit",
+        "pix6-plane-p12-body",
+        "pix6-plane-p12-f1-unit",
+        "pix6-plane-p13-body",
+        "pix6-plane-p13-f1-unit",
+        "pix6-plane-p14-body",
+        "pix6-plane-p14-f1-unit",
+        "pix6-plane-p14-f2-unit",
+        "pix6-plane-p15-body",
+        "pix6-plane-p15-f1-unit",
+        "pix6-plane-p15-f2-unit",
+        "pix6-plane-p15-f3-unit",
+        "pix6-plane-p16-body",
+        "pix6-plane-p16-f1-unit",
+        "pix6-plane-p16-f2-unit",
+        "pix6-plane-p16-f3-unit",
+        "pix6-plane-p17-body",
+        "pix6-plane-p17-f1-unit",
+        "pix6-plane-p18-body",
+        "pix6-plane-p18-f1-unit",
+        "pix6-plane-p18-f2-unit",
+        "pix6-plane-p18-f3-unit",
+        "pix6-plane-p18-f4-unit",
+        "pix6-plane-p19-body",
+        "pix6-plane-p19-f1-unit",
+        "pix6-plane-p19-f2-unit",
+        "pix6-plane-p20-body",
+        "pix6-plane-p20-f1-unit",
+        "pix6-plane-p20-f2-unit",
+        "pix6-plane-p21-body",
+        "pix6-plane-p21-f1-unit",
+        "pix6-plane-p21-f2-unit",
+        "pix6-plane-p22-body",
+        "pix6-plane-p22-f1-unit",
+        "pix6-plane-p23-body",
+        "pix6-plane-p24-body",
+        "pix6-plane-p25-body",
+        "pix6-plane-p25-f1-unit",
+        "pix6-plane-p25-f2-unit",
+        "pix6-plane-p26-body",
+        "pix6-plane-p27-body",
+        "pix6-plane-p28-body",
+        "pix6-plane-p29-body",
+        "pix6-plane-p29-f1-unit",
+        "pix6-plane-p30-body",
+        "pix6-plane-p30-f1-unit",
+        "pix6-plane-p31-body",
+        "pix6-plane-p31-f1-unit",
+        "pix6-plane-p32-body",
+        "pix6-plane-p32-f1-unit",
+        "pix6-plane-p33-body",
+        "pix6-plane-p33-f1-unit",
+        "pix6-plane-p33-f2-unit",
+        "pix6-plane-p34-body",
+        "pix6-plane-p34-f1-unit",
+        "pix6-plane-p35-body",
+        "pix6-plane-p36-body",
+        "pix6-plane-p37-body",
+        "pix6-plane-p37-f1-unit",
+        "pix6-plane-p37-f2-unit",
+        "pix6-plane-p38-body",
+        "pix6-plane-p38-f1-unit",
+        "pix6-plane-p39-body",
+        "pix6-plane-p39-f1-unit",
+        "pix6-plane-p39-f2-unit",
+        "pix6-plane-p40-body",
+        "pix6-plane-p40-f2-unit",
+        "pix6-plane-p40-f1-unit",
+        "pix6-plane-p41-body",
+        "pix6-plane-p42-body",
+        "pix6-plane-p42-f1-unit",
+        "pix6-plane-p42-f2-unit",
+        "pix6-plane-p43-body",
+        "pix6-plane-p44-body",
+        "pix6-plane-p45-body",
+        "pix6-plane-p46-body",
+        "pix6-plane-p47-body",
+        "pix6-plane-p48-body",
+        "pix6-plane-p49-body",
+        "pix6-plane-p50-body",
+        "pix6-plane-p51-body",
+        "pix6-plane-p52-body",
+        "pix6-plane-p53-body",
+        "pix6-plane-p54-body",
+        "pix6-plane-p55-body",
+        "pix6-plane-p56-body",
+        "pix6-plane-p57-body",
+        "pix6-plane-p58-body",
+        "pix6-plane-p59-body",
+        "pix6-plane-p60-body",
+        "pix6-plane-p61-body",
+        "pix6-plane-p62-body",
+        "pix6-plane-p63-body",
+        "pix6-plane-p63-f1-unit",
+        "pix6-plane-p63-f3-unit",
+        "pix6-plane-p63-f2-unit",
+        "pix6-plane-p64-body",
+        "pix6-plane-p65-body",
+        "pix6-plane-p66-body",
+        "pix6-plane-p67-body",
+        "pix6-plane-p68-body",
+        "pix6-plane-p69-body",
+        "pix6-plane-p70-body",
+        "pix6-plane-p71-body",
+        "pix6-plane-p72-body",
+        "pix6-plane-p73-body",
+        "pix6-plane-p74-body",
+        "pix6-plane-p75-body",
+        "pix6-plane-p76-body",
+        "pix6-plane-p77-body",
+        "pix6-plane-p78-body",
+        "pix6-plane-p79-body",
+        "pix6-plane-p79-f1-unit",
+        "pix6-plane-p80-body",
+        "pix6-plane-p81-body",
+        "pix6-plane-p82-body",
+        "pix6-plane-p83-body",
+        "pix6-plane-p84-body",
+        "pix6-plane-p85-body",
+        "pix6-plane-p86-body",
+        "pix6-plane-p87-body",
+        "pix6-plane-p88-body",
+        "pix6-plane-p89-body",
+        "pix6-plane-p90-body",
+        "pix6-plane-p91-body",
+        "pix6-plane-p92-body",
+        "pix6-plane-p93-body",
+        "pix6-plane-p94-body",
+        "pix6-plane-p95-body",
+        "pix6-plane-p96-body",
+        "pix6-plane-p97-body",
+        "pix6-plane-p98-body",
+        "pix6-plane-p99-body",
+        "pix6-plane-p99-f1-unit",
+        "pix6-plane-p100-body",
+        "pix6-plane-p100-f1-unit",
+        "pix6-plane-p101-body",
+        "pix6-plane-p101-f1-unit",
+        "pix6-plane-p102-body",
+        "pix6-plane-p102-f1-unit",
+        "pix6-plane-p102-f2-unit"
+      ],
+      "withheld_unit_ids": [],
+      "source_figures_total": 58,
+      "withheld_figure_ids": [],
+      "figures": [
+        {
+          "figure_id": "pix6-plane-p1-f1",
+          "source_page": 1,
+          "source_xref": 9,
+          "source_bbox": [
+            112.80000305175781, 291.7200012207031, 486.5999755859375,
+            647.760009765625
+          ],
+          "path": "assets/pix6-plane-p1-f1.jpeg",
+          "sha256": "afe4232d7713ad9bb5f345ec746f7b8da3e5423873ab0cfd116e401388fe86ee",
+          "caption_ja": "PIX6固定翼・QuadPlane版物理1頁の図1",
+          "width": 797,
+          "height": 759
+        },
+        {
+          "figure_id": "pix6-plane-p1-f2",
+          "source_page": 1,
+          "source_xref": 10,
+          "source_bbox": [
+            497.3999938964844, 772.800048828125, 541.2000122070312,
+            798.8400268554688
+          ],
+          "path": "assets/pix6-plane-p1-f2.jpeg",
+          "sha256": "5e07bf4db1072e92d1652172a274b20c71c492be60d5b833e249ee6b3383f67d",
+          "caption_ja": "PIX6固定翼・QuadPlane版物理1頁の図2",
+          "width": 640,
+          "height": 380
+        },
+        {
+          "figure_id": "pix6-plane-p1-f3",
+          "source_page": 1,
+          "source_xref": 11,
+          "source_bbox": [
+            132.0, 70.07999420166016, 461.1600036621094, 168.83999633789062
+          ],
+          "path": "assets/pix6-plane-p1-f3.jpeg",
+          "sha256": "b419f9cddb66a2bf9d9ebb09122093104b66502756768b2a91ece764cd1de5cc",
+          "caption_ja": "PIX6固定翼・QuadPlane版物理1頁の図3",
+          "width": 600,
+          "height": 180
+        },
+        {
+          "figure_id": "pix6-plane-p6-f1",
+          "source_page": 6,
+          "source_xref": 341,
+          "source_bbox": [
+            56.7599983215332, 113.4000244140625, 523.2000122070312,
+            753.8400268554688
+          ],
+          "path": "assets/pix6-plane-p6-f1.jpeg",
+          "sha256": "c2b3e501a14896ce96b259606eace5e211cd028c219d5df0ce5683f41b965b56",
+          "caption_ja": "PIX6固定翼・QuadPlane版物理6頁の図1",
+          "width": 1141,
+          "height": 1567
+        },
+        {
+          "figure_id": "pix6-plane-p7-f1",
+          "source_page": 7,
+          "source_xref": 346,
+          "source_bbox": [
+            56.7599983215332, 79.199951171875, 550.5599975585938,
+            698.1599731445312
+          ],
+          "path": "assets/pix6-plane-p7-f1.jpeg",
+          "sha256": "91d8750fccca769e4e126bbed90f91d7bc0c72eaa2c0b6872e048c66912a18d3",
+          "caption_ja": "PIX6固定翼・QuadPlane版物理7頁の図1",
+          "width": 1265,
+          "height": 1585
+        },
+        {
+          "figure_id": "pix6-plane-p8-f1",
+          "source_page": 8,
+          "source_xref": 350,
+          "source_bbox": [
+            58.31999969482422, 368.3999938964844, 531.1199951171875,
+            789.47998046875
+          ],
+          "path": "assets/pix6-plane-p8-f1.jpeg",
+          "sha256": "4ac186057fcbbb53e20edbaff53ea5b790a953165f2259a136794c71e4b91e44",
+          "caption_ja": "PIX6固定翼・QuadPlane版物理8頁の図1",
+          "width": 3783,
+          "height": 3369
+        },
+        {
+          "figure_id": "pix6-plane-p8-f2",
+          "source_page": 8,
+          "source_xref": 351,
+          "source_bbox": [
+            56.7599983215332, 90.83998107910156, 538.5599975585938,
+            336.3599853515625
+          ],
+          "path": "assets/pix6-plane-p8-f2.jpeg",
+          "sha256": "cd5a1b99314e9849079e35ac34b5255b834a2177c9f805d7221ee0b7ab9c2449",
+          "caption_ja": "PIX6固定翼・QuadPlane版物理8頁の図2",
+          "width": 1544,
+          "height": 787
+        },
+        {
+          "figure_id": "pix6-plane-p11-f1",
+          "source_page": 11,
+          "source_xref": 360,
+          "source_bbox": [
+            148.0800018310547, 132.24000549316406, 431.6400146484375,
+            354.6000061035156
+          ],
+          "path": "assets/pix6-plane-p11-f1.jpeg",
+          "sha256": "4da2555ff5dbfdf35f6116ccd7aa3ac7186b49a39e1f1c041262a135e17c569e",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理11頁の図1",
+          "width": 496,
+          "height": 389
+        },
+        {
+          "figure_id": "pix6-plane-p11-f2",
+          "source_page": 11,
+          "source_xref": 361,
+          "source_bbox": [
+            96.95999908447266, 449.6400146484375, 483.9599914550781,
+            682.2000122070312
+          ],
+          "path": "assets/pix6-plane-p11-f2.jpeg",
+          "sha256": "b4109aaacaf793ecb26279ab4395f36c11ea23540191aad7f166f8feeb9acf40",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理11頁の図2",
+          "width": 516,
+          "height": 310
+        },
+        {
+          "figure_id": "pix6-plane-p12-f1",
+          "source_page": 12,
+          "source_xref": 369,
+          "source_bbox": [
+            56.15999984741211, 488.760009765625, 542.5199584960938,
+            744.9600219726562
+          ],
+          "path": "assets/pix6-plane-p12-f1.jpeg",
+          "sha256": "9def3187bb166a079afed5b38ca08826b4185a0ef05114212e21195b362e8e8c",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理12頁の図1",
+          "width": 1597,
+          "height": 841
+        },
+        {
+          "figure_id": "pix6-plane-p13-f1",
+          "source_page": 13,
+          "source_xref": 381,
+          "source_bbox": [54.0, 509.2799987792969, 540.9599609375, 654.0],
+          "path": "assets/pix6-plane-p13-f1.jpeg",
+          "sha256": "25161ead9a79a515b05f3b59ce7dac93215657dc2a96e1d045d0c936bacea694",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理13頁の図1",
+          "width": 1599,
+          "height": 475
+        },
+        {
+          "figure_id": "pix6-plane-p14-f1",
+          "source_page": 14,
+          "source_xref": 386,
+          "source_bbox": [
+            56.7599983215332, 177.0, 543.8399658203125, 420.8399963378906
+          ],
+          "path": "assets/pix6-plane-p14-f1.jpeg",
+          "sha256": "cd7f52072cd4a82a188e516a8733f02ccdfde503536b82c9f826fdb30cbff1d9",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理14頁の図1",
+          "width": 1281,
+          "height": 641
+        },
+        {
+          "figure_id": "pix6-plane-p14-f2",
+          "source_page": 14,
+          "source_xref": 387,
+          "source_bbox": [
+            56.7599983215332, 492.1199951171875, 538.3200073242188,
+            634.4400024414062
+          ],
+          "path": "assets/pix6-plane-p14-f2.jpeg",
+          "sha256": "04a688e3fb860646d30647a82f8f74fe9c36e074ffb12b1871ab496404944736",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理14頁の図2",
+          "width": 1597,
+          "height": 472
+        },
+        {
+          "figure_id": "pix6-plane-p15-f1",
+          "source_page": 15,
+          "source_xref": 391,
+          "source_bbox": [
+            56.7599983215332, 56.75999450683594, 225.72000122070312,
+            265.55999755859375
+          ],
+          "path": "assets/pix6-plane-p15-f1.jpeg",
+          "sha256": "7caea9fb483fdbd881e8ad7cd4bf5f4d92a71574429c9d4a941cf4474cec8662",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理15頁の図1",
+          "width": 344,
+          "height": 425
+        },
+        {
+          "figure_id": "pix6-plane-p15-f2",
+          "source_page": 15,
+          "source_xref": 392,
+          "source_bbox": [
+            67.91999816894531, 318.96002197265625, 195.72000122070312,
+            515.8800048828125
+          ],
+          "path": "assets/pix6-plane-p15-f2.jpeg",
+          "sha256": "bf7b8d44f345ddc67bf86ddce8d49ad806d6066c7c273b6b8b6d3b851a5a62a8",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理15頁の図2",
+          "width": 328,
+          "height": 505
+        },
+        {
+          "figure_id": "pix6-plane-p15-f3",
+          "source_page": 15,
+          "source_xref": 393,
+          "source_bbox": [
+            61.20000076293945, 587.1599731445312, 183.47999572753906,
+            766.7999877929688
+          ],
+          "path": "assets/pix6-plane-p15-f3.jpeg",
+          "sha256": "6047267ab7a0de1ad9b36cfe4a874202a6661735cdbfe39b5b9efe99ba13c8e6",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理15頁の図3",
+          "width": 348,
+          "height": 511
+        },
+        {
+          "figure_id": "pix6-plane-p16-f1",
+          "source_page": 16,
+          "source_xref": 396,
+          "source_bbox": [
+            63.36000061035156, 81.48001098632812, 196.8000030517578,
+            280.32000732421875
+          ],
+          "path": "assets/pix6-plane-p16-f1.jpeg",
+          "sha256": "1767db3ce864a9c1721184f46acbd6021e3b8095ea30088936ea73b3a1948841",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理16頁の図1",
+          "width": 464,
+          "height": 691
+        },
+        {
+          "figure_id": "pix6-plane-p16-f2",
+          "source_page": 16,
+          "source_xref": 397,
+          "source_bbox": [
+            61.20000076293945, 333.2400207519531, 217.8000030517578,
+            524.4000244140625
+          ],
+          "path": "assets/pix6-plane-p16-f2.jpeg",
+          "sha256": "f875f07191daac06a1bb17819cb3dc4b579dcd44a8f48f3f2223434d68c42d37",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理16頁の図2",
+          "width": 314,
+          "height": 383
+        },
+        {
+          "figure_id": "pix6-plane-p16-f3",
+          "source_page": 16,
+          "source_xref": 398,
+          "source_bbox": [
+            56.7599983215332, 552.6000366210938, 192.1199951171875,
+            728.52001953125
+          ],
+          "path": "assets/pix6-plane-p16-f3.jpeg",
+          "sha256": "450ab3474c9d454fc10f7dba29ddd6b779ac20ac0374e912e906444d728d742c",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理16頁の図3",
+          "width": 320,
+          "height": 416
+        },
+        {
+          "figure_id": "pix6-plane-p17-f1",
+          "source_page": 17,
+          "source_xref": 401,
+          "source_bbox": [
+            180.24000549316406, 531.3599853515625, 364.44000244140625,
+            670.7999877929688
+          ],
+          "path": "assets/pix6-plane-p17-f1.jpeg",
+          "sha256": "a67b1516577111e9fe7137b67623f58da5559f9ca386b96b75e835c5778141e9",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理17頁の図1",
+          "width": 317,
+          "height": 240
+        },
+        {
+          "figure_id": "pix6-plane-p18-f1",
+          "source_page": 18,
+          "source_xref": 405,
+          "source_bbox": [192.0, 66.0, 384.1199951171875, 210.9600067138672],
+          "path": "assets/pix6-plane-p18-f1.jpeg",
+          "sha256": "538450c4d2feebbd40d06cc6e86614b6b05a42e1d25dc356d5704bb18c2bd3a0",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理18頁の図1",
+          "width": 318,
+          "height": 240
+        },
+        {
+          "figure_id": "pix6-plane-p18-f2",
+          "source_page": 18,
+          "source_xref": 406,
+          "source_bbox": [
+            56.7599983215332, 326.3999938964844, 537.9600219726562,
+            481.0799865722656
+          ],
+          "path": "assets/pix6-plane-p18-f2.jpeg",
+          "sha256": "b7edb00cff2f5b3bc9943a11ee65a3cc428025b9448de99da58e1c34aa254d4d",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理18頁の図2",
+          "width": 1596,
+          "height": 513
+        },
+        {
+          "figure_id": "pix6-plane-p18-f3",
+          "source_page": 18,
+          "source_xref": 407,
+          "source_bbox": [
+            105.0, 545.0399780273438, 471.1199951171875, 646.7999877929688
+          ],
+          "path": "assets/pix6-plane-p18-f3.jpeg",
+          "sha256": "af10a525f520f09006c538f3a03d6a226acea6f8064e89a77761558704eeb87f",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理18頁の図3",
+          "width": 571,
+          "height": 159
+        },
+        {
+          "figure_id": "pix6-plane-p18-f4",
+          "source_page": 18,
+          "source_xref": 408,
+          "source_bbox": [
+            137.27999877929688, 650.1600341796875, 443.2799987792969,
+            757.2000122070312
+          ],
+          "path": "assets/pix6-plane-p18-f4.jpeg",
+          "sha256": "74288271654f6442ccafa94d5f447e5c5ab3803e1875d138cf40bdeba267e9e8",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理18頁の図4",
+          "width": 471,
+          "height": 165
+        },
+        {
+          "figure_id": "pix6-plane-p19-f1",
+          "source_page": 19,
+          "source_xref": 411,
+          "source_bbox": [
+            54.2400016784668, 535.6799926757812, 535.2000122070312,
+            709.3200073242188
+          ],
+          "path": "assets/pix6-plane-p19-f1.jpeg",
+          "sha256": "c3dd72aad7d53ab3f6af8a3655579990ee260609295f42b3c12cb0abbec3425f",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理19頁の図1",
+          "width": 1595,
+          "height": 576
+        },
+        {
+          "figure_id": "pix6-plane-p19-f2",
+          "source_page": 19,
+          "source_xref": 412,
+          "source_bbox": [
+            56.7599983215332, 236.87998962402344, 537.719970703125,
+            390.3599853515625
+          ],
+          "path": "assets/pix6-plane-p19-f2.jpeg",
+          "sha256": "17ca0c6330b6cc45ca899f6ad3b1d2a579676beb863283bc79905bc0012837fc",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理19頁の図2",
+          "width": 1595,
+          "height": 509
+        },
+        {
+          "figure_id": "pix6-plane-p20-f1",
+          "source_page": 20,
+          "source_xref": 418,
+          "source_bbox": [
+            174.60000610351562, 414.6000061035156, 419.760009765625,
+            764.8800048828125
+          ],
+          "path": "assets/pix6-plane-p20-f1.jpeg",
+          "sha256": "d4099e87baf0aa2c69ec558e803112e65b285c82bb298a1a3b1db74c8451954e",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理20頁の図1",
+          "width": 700,
+          "height": 1000
+        },
+        {
+          "figure_id": "pix6-plane-p20-f2",
+          "source_page": 20,
+          "source_xref": 419,
+          "source_bbox": [
+            55.91999816894531, 93.239990234375, 536.8800048828125,
+            261.239990234375
+          ],
+          "path": "assets/pix6-plane-p20-f2.jpeg",
+          "sha256": "eacd05cdac560aa04130ccf8c1c34638383f04c16bce069a4f76f41376945e98",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理20頁の図2",
+          "width": 1595,
+          "height": 557
+        },
+        {
+          "figure_id": "pix6-plane-p21-f1",
+          "source_page": 21,
+          "source_xref": 422,
+          "source_bbox": [
+            120.36000061035156, 576.3599853515625, 443.6400146484375,
+            760.0799560546875
+          ],
+          "path": "assets/pix6-plane-p21-f1.jpeg",
+          "sha256": "10f85911e1d2ace218c08a637d5e8b0a62289945d1350b4c6bc6e513f93e3d47",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理21頁の図1",
+          "width": 431,
+          "height": 245
+        },
+        {
+          "figure_id": "pix6-plane-p21-f2",
+          "source_page": 21,
+          "source_xref": 423,
+          "source_bbox": [
+            56.7599983215332, 131.760009765625, 533.0399780273438,
+            352.32000732421875
+          ],
+          "path": "assets/pix6-plane-p21-f2.jpeg",
+          "sha256": "b8ce95be85324c73971616cf011e1df9b615c8c45802d242e8056c357b3ffe38",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理21頁の図2",
+          "width": 635,
+          "height": 294
+        },
+        {
+          "figure_id": "pix6-plane-p22-f1",
+          "source_page": 22,
+          "source_xref": 427,
+          "source_bbox": [
+            55.08000183105469, 148.6800079345703, 536.6400146484375,
+            283.20001220703125
+          ],
+          "path": "assets/pix6-plane-p22-f1.jpeg",
+          "sha256": "b6f92838aea6f912a6ebc3816542993e0819f0f177ef55f55d6d8374421cd1c4",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理22頁の図1",
+          "width": 1593,
+          "height": 445
+        },
+        {
+          "figure_id": "pix6-plane-p25-f1",
+          "source_page": 25,
+          "source_xref": 467,
+          "source_bbox": [
+            56.7599983215332, 164.8800048828125, 538.3200073242188,
+            340.32000732421875
+          ],
+          "path": "assets/pix6-plane-p25-f1.jpeg",
+          "sha256": "c978c1b6dda4c8f5af9ca8d54bab660eac7037a75c9ede105c582d25e9e94142",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理25頁の図1",
+          "width": 1597,
+          "height": 582
+        },
+        {
+          "figure_id": "pix6-plane-p25-f2",
+          "source_page": 25,
+          "source_xref": 468,
+          "source_bbox": [
+            55.91999816894531, 385.79998779296875, 537.1199951171875,
+            538.9199829101562
+          ],
+          "path": "assets/pix6-plane-p25-f2.jpeg",
+          "sha256": "22411c5edf2ed4b899aeeef463df2698711cf22c2fa9121d6905e62ddca322e4",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理25頁の図2",
+          "width": 1596,
+          "height": 508
+        },
+        {
+          "figure_id": "pix6-plane-p29-f1",
+          "source_page": 29,
+          "source_xref": 350,
+          "source_bbox": [
+            73.08000183105469, 399.3600158691406, 515.4000244140625,
+            793.3200073242188
+          ],
+          "path": "assets/pix6-plane-p29-f1.jpeg",
+          "sha256": "4ac186057fcbbb53e20edbaff53ea5b790a953165f2259a136794c71e4b91e44",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理29頁の図1",
+          "width": 3783,
+          "height": 3369
+        },
+        {
+          "figure_id": "pix6-plane-p30-f1",
+          "source_page": 30,
+          "source_xref": 509,
+          "source_bbox": [
+            56.7599983215332, 79.19999694824219, 538.3200073242188,
+            236.39999389648438
+          ],
+          "path": "assets/pix6-plane-p30-f1.jpeg",
+          "sha256": "12575e2d1750d90c5686630a88b1d3728a637b416d08f8260b82f6ce65c07933",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理30頁の図1",
+          "width": 1593,
+          "height": 520
+        },
+        {
+          "figure_id": "pix6-plane-p31-f1",
+          "source_page": 31,
+          "source_xref": 513,
+          "source_bbox": [
+            62.7599983215332, 538.199951171875, 543.3599853515625,
+            741.719970703125
+          ],
+          "path": "assets/pix6-plane-p31-f1.jpeg",
+          "sha256": "d8e4f34a9aff617373d55c74368a6fabbd8a12be0d95f67fcd92b5980177e5e1",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理31頁の図1",
+          "width": 1913,
+          "height": 810
+        },
+        {
+          "figure_id": "pix6-plane-p32-f1",
+          "source_page": 32,
+          "source_xref": 519,
+          "source_bbox": [
+            71.5199966430664, 653.0399780273438, 140.51998901367188,
+            729.47998046875
+          ],
+          "path": "assets/pix6-plane-p32-f1.jpeg",
+          "sha256": "f8ed30689595e1635085101806b42a2b9258ac0755f4cbb21bb6412d370e3caa",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理32頁の図1",
+          "width": 92,
+          "height": 102
+        },
+        {
+          "figure_id": "pix6-plane-p33-f1",
+          "source_page": 33,
+          "source_xref": 522,
+          "source_bbox": [
+            87.0, 442.5599670410156, 155.16000366210938, 528.719970703125
+          ],
+          "path": "assets/pix6-plane-p33-f1.jpeg",
+          "sha256": "3a18b80346ad8c3750cf8f0be3514475dd44aeb4295183f111571e6f3762382b",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理33頁の図1",
+          "width": 91,
+          "height": 115
+        },
+        {
+          "figure_id": "pix6-plane-p33-f2",
+          "source_page": 33,
+          "source_xref": 523,
+          "source_bbox": [
+            55.91999816894531, 105.72000122070312, 537.5999755859375,
+            241.0800018310547
+          ],
+          "path": "assets/pix6-plane-p33-f2.jpeg",
+          "sha256": "07785b0ddb3cd485a10969af32ae038fe06663aa4fb459aa0768356e4a4416b4",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理33頁の図2",
+          "width": 1917,
+          "height": 539
+        },
+        {
+          "figure_id": "pix6-plane-p34-f1",
+          "source_page": 34,
+          "source_xref": 527,
+          "source_bbox": [
+            57.0, 155.39999389648438, 535.2000122070312, 406.67999267578125
+          ],
+          "path": "assets/pix6-plane-p34-f1.jpeg",
+          "sha256": "0cbce82eb172ca19ca6517deda2d7b993c4f0cda64300d7c9bbafd635b120330",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理34頁の図1",
+          "width": 1597,
+          "height": 839
+        },
+        {
+          "figure_id": "pix6-plane-p37-f1",
+          "source_page": 37,
+          "source_xref": 564,
+          "source_bbox": [
+            60.0, 59.63999938964844, 541.2000122070312, 215.8800048828125
+          ],
+          "path": "assets/pix6-plane-p37-f1.jpeg",
+          "sha256": "39b347a3ca685d1fe2fb12d7ac10751861e5e1633713677133700b996ddf7859",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理37頁の図1",
+          "width": 1596,
+          "height": 518
+        },
+        {
+          "figure_id": "pix6-plane-p37-f2",
+          "source_page": 37,
+          "source_xref": 565,
+          "source_bbox": [
+            161.39999389648438, 297.8399963378906, 431.1600036621094,
+            495.1199951171875
+          ],
+          "path": "assets/pix6-plane-p37-f2.jpeg",
+          "sha256": "93d17a0943396f7f354f9c91bdcd1cfdc0463e1bae4d77686e28be992d7e0e93",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理37頁の図2",
+          "width": 395,
+          "height": 289
+        },
+        {
+          "figure_id": "pix6-plane-p38-f1",
+          "source_page": 38,
+          "source_xref": 568,
+          "source_bbox": [
+            184.55999755859375, 54.600006103515625, 407.3999938964844,
+            338.0400085449219
+          ],
+          "path": "assets/pix6-plane-p38-f1.jpeg",
+          "sha256": "5c9fdecdcf2148c7e4494ff739e7d74adb2e74e251a0d3413ca663e4740fc864",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理38頁の図1",
+          "width": 496,
+          "height": 631
+        },
+        {
+          "figure_id": "pix6-plane-p39-f1",
+          "source_page": 39,
+          "source_xref": 572,
+          "source_bbox": [
+            56.7599983215332, 56.76000213623047, 543.9600219726562,
+            157.0800018310547
+          ],
+          "path": "assets/pix6-plane-p39-f1.jpeg",
+          "sha256": "2c782ddcff637d72ad323ce18ea0d968ea7124daa0d97e394169ffaa279f5e07",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理39頁の図1",
+          "width": 1596,
+          "height": 329
+        },
+        {
+          "figure_id": "pix6-plane-p39-f2",
+          "source_page": 39,
+          "source_xref": 573,
+          "source_bbox": [
+            56.7599983215332, 225.9600067138672, 538.5599975585938,
+            364.44000244140625
+          ],
+          "path": "assets/pix6-plane-p39-f2.jpeg",
+          "sha256": "262465b692afe88b161d8322a06276a66ba8573a1b62c487cc62158ac3ea9a0e",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理39頁の図2",
+          "width": 1594,
+          "height": 458
+        },
+        {
+          "figure_id": "pix6-plane-p40-f1",
+          "source_page": 40,
+          "source_xref": 577,
+          "source_bbox": [
+            125.4000015258789, 307.08001708984375, 475.0799865722656,
+            510.72003173828125
+          ],
+          "path": "assets/pix6-plane-p40-f1.jpeg",
+          "sha256": "09f98ac745087008827adad28fad91be18074fd17603af6c9779723f2d886373",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理40頁の図1",
+          "width": 1200,
+          "height": 699
+        },
+        {
+          "figure_id": "pix6-plane-p40-f2",
+          "source_page": 40,
+          "source_xref": 578,
+          "source_bbox": [
+            198.0, 78.84001159667969, 389.3999938964844, 206.8800048828125
+          ],
+          "path": "assets/pix6-plane-p40-f2.jpeg",
+          "sha256": "04681850ec68a46fee1c7451e72afab0f57fa87736cb3071c32fdffc501e0966",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理40頁の図2",
+          "width": 441,
+          "height": 295
+        },
+        {
+          "figure_id": "pix6-plane-p42-f1",
+          "source_page": 42,
+          "source_xref": 585,
+          "source_bbox": [
+            54.959999084472656, 62.27998352050781, 536.52001953125,
+            312.239990234375
+          ],
+          "path": "assets/pix6-plane-p42-f1.jpeg",
+          "sha256": "c50834159ed3902c9a6e684b806da0a4eca291f63e0891d3f9b05e6c89472fc3",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理42頁の図1",
+          "width": 1593,
+          "height": 827
+        },
+        {
+          "figure_id": "pix6-plane-p42-f2",
+          "source_page": 42,
+          "source_xref": 586,
+          "source_bbox": [
+            57.2400016784668, 381.96002197265625, 538.7999877929688,
+            631.3200073242188
+          ],
+          "path": "assets/pix6-plane-p42-f2.jpeg",
+          "sha256": "a005b65ecef066ab6626bd85cffbea6b52eba52605fa582636491c34934fd837",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理42頁の図2",
+          "width": 1593,
+          "height": 825
+        },
+        {
+          "figure_id": "pix6-plane-p63-f1",
+          "source_page": 63,
+          "source_xref": 1121,
+          "source_bbox": [
+            56.400001525878906, 149.16000366210938, 197.51998901367188,
+            290.2799987792969
+          ],
+          "path": "assets/pix6-plane-p63-f1.jpeg",
+          "sha256": "1c4c4bff4b034e5ea37d1818a59dff317c89c2342aca38723b25fefdc33891a1",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理63頁の図1",
+          "width": 573,
+          "height": 573
+        },
+        {
+          "figure_id": "pix6-plane-p63-f2",
+          "source_page": 63,
+          "source_xref": 1122,
+          "source_bbox": [
+            58.91999816894531, 650.8800048828125, 276.1199951171875,
+            737.280029296875
+          ],
+          "path": "assets/pix6-plane-p63-f2.jpeg",
+          "sha256": "f10005e87749650f93b7d9f20e94734044de59dc29cc4fedd87ae003a9ab20e6",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理63頁の図2",
+          "width": 573,
+          "height": 228
+        },
+        {
+          "figure_id": "pix6-plane-p63-f3",
+          "source_page": 63,
+          "source_xref": 1123,
+          "source_bbox": [
+            56.7599983215332, 349.9200134277344, 238.55999755859375,
+            532.3200073242188
+          ],
+          "path": "assets/pix6-plane-p63-f3.jpeg",
+          "sha256": "f22e7d24f44bd98674125a250db1802a3fdbd6745c6ea0f9f43be01bcd996cc1",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理63頁の図3",
+          "width": 573,
+          "height": 575
+        },
+        {
+          "figure_id": "pix6-plane-p79-f1",
+          "source_page": 79,
+          "source_xref": 1491,
+          "source_bbox": [
+            93.23999786376953, 317.9999694824219, 479.7599792480469,
+            607.9199829101562
+          ],
+          "path": "assets/pix6-plane-p79-f1.jpeg",
+          "sha256": "1ac4719d09a50f5deebbe551413d995bf8aa414e93046a0f9ce0c763214bd0f9",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理79頁の図1",
+          "width": 800,
+          "height": 600
+        },
+        {
+          "figure_id": "pix6-plane-p99-f1",
+          "source_page": 99,
+          "source_xref": 2040,
+          "source_bbox": [
+            56.7599983215332, 56.75999450683594, 543.3599853515625,
+            305.5199890136719
+          ],
+          "path": "assets/pix6-plane-p99-f1.jpeg",
+          "sha256": "3d33729e519a4ab70a76c17307bcb5ef82669cc684bf7970b443bd76a0a9a1dd",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理99頁の図1",
+          "width": 1594,
+          "height": 815
+        },
+        {
+          "figure_id": "pix6-plane-p100-f1",
+          "source_page": 100,
+          "source_xref": 2045,
+          "source_bbox": [
+            57.36000061035156, 188.27999877929688, 538.5599975585938,
+            436.44000244140625
+          ],
+          "path": "assets/pix6-plane-p100-f1.jpeg",
+          "sha256": "2ed7ed10fe3e4cd3061560e741b3355cb6c13ecefebab216ff92b76fd0c8bbaa",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理100頁の図1",
+          "width": 1596,
+          "height": 823
+        },
+        {
+          "figure_id": "pix6-plane-p101-f1",
+          "source_page": 101,
+          "source_xref": 2056,
+          "source_bbox": [
+            56.15999984741211, 238.8000030517578, 537.719970703125,
+            481.55999755859375
+          ],
+          "path": "assets/pix6-plane-p101-f1.jpeg",
+          "sha256": "08ed999c0b10252c4423b1841a0eb256b8820e068d55c1f478b59b09460c10aa",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理101頁の図1",
+          "width": 1597,
+          "height": 805
+        },
+        {
+          "figure_id": "pix6-plane-p102-f1",
+          "source_page": 102,
+          "source_xref": 2066,
+          "source_bbox": [
+            56.7599983215332, 56.760009765625, 543.1199951171875,
+            311.8800048828125
+          ],
+          "path": "assets/pix6-plane-p102-f1.jpeg",
+          "sha256": "8d25631f757fd10bde9335cf7a4319ae7f19cc2ddcaa8a15d331da801cf7f345",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理102頁の図1",
+          "width": 1597,
+          "height": 838
+        },
+        {
+          "figure_id": "pix6-plane-p102-f2",
+          "source_page": 102,
+          "source_xref": 2067,
+          "source_bbox": [
+            56.7599983215332, 314.4000244140625, 543.9600219726562,
+            588.8400268554688
+          ],
+          "path": "assets/pix6-plane-p102-f2.jpeg",
+          "sha256": "19f8257dc6d1e90efce582f5f30a8990ac75a4a48240524e0571c80c8b986731",
+          "caption_ja": "PIX6固定翼・QuadPlane版 原典物理102頁の図2",
+          "width": 783,
+          "height": 441
+        }
+      ],
+      "publication_readiness": "QA_REQUIRED",
+      "publication_status": "UNPUBLISHED",
+      "pdf": "DEFERRED",
+      "knowledge": "DEFERRED",
+      "projection": "FULL_SOURCE_DRAFT",
+      "review_item_ids": [
+        "pix6-plane-r01",
+        "pix6-plane-r02",
+        "pix6-plane-r03",
+        "pix6-plane-r04",
+        "pix6-plane-r05",
+        "pix6-plane-r06",
+        "pix6-plane-r07",
+        "pix6-plane-r08",
+        "pix6-plane-r09",
+        "pix6-plane-r10",
+        "pix6-plane-r11",
+        "pix6-plane-r12",
+        "pix6-plane-r13",
+        "pix6-plane-r14",
+        "pix6-plane-r15",
+        "pix6-plane-r16",
+        "pix6-plane-r17",
+        "pix6-plane-r18",
+        "pix6-plane-r19",
+        "pix6-plane-r20",
+        "pix6-plane-r21",
+        "pix6-plane-r22",
+        "pix6-plane-r23",
+        "pix6-plane-r24",
+        "pix6-plane-r25"
+      ],
+      "source_commit": "26f1753",
+      "withheld_notice_count": 0,
+      "semantic_sections": [],
+      "batch_id": "manual-continuation-dec12",
+      "draft_scope": "PLANE_QUADPLANE_FULL_MANUAL"
     }
   ]
 }

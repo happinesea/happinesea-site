@@ -51,3 +51,39 @@ test('TURBO PiX full source candidate retains all units and source assets withou
     1,
   );
 });
+
+test('PIX6 fixed-wing and QuadPlane retains its distinct source and stays outside the approved release', () => {
+  const manual = continuation.manuals.find(
+    (entry) => entry.product_id === 'pix6-plane-quadplane',
+  );
+  const multirotor = manuals.manuals.find(
+    (entry) => entry.product_id === 'pix6',
+  );
+  const text = readFileSync(
+    'src/content/docs/manuals/pix6-plane-quadplane/index.mdx',
+    'utf8',
+  );
+  assert.equal(sha(Buffer.from(text)), manual.mdx_sha256);
+  assert.equal(manual.source.document_scope, 'PLANE_QUADPLANE_FULL_MANUAL');
+  assert.equal(manual.source.page_count, 102);
+  assert.equal(manual.unit_ids.length, 160);
+  assert.deepEqual(
+    [...text.matchAll(/data-translation-unit="([^"]+)"/g)].map((m) => m[1]),
+    manual.unit_ids,
+  );
+  assert.equal(manual.figures.length, 58);
+  assert.equal((text.match(/<ManualFigure\s/g) ?? []).length, 58);
+  for (const figure of manual.figures) {
+    const name = figure.path.split('/').at(-1);
+    const asset = `/assets/radiolink/pix6-plane-quadplane/web-ja-v1/${name}`;
+    assert(text.includes(asset));
+    assert.equal(sha(readFileSync(`public${asset}`)), figure.sha256);
+  }
+  assert.equal(multirotor.source.document_scope, 'MULTIROTOR_FULL_MANUAL');
+  assert.equal(manual.product_route, multirotor.product_route);
+  assert.notEqual(manual.source.sha256, multirotor.source.sha256);
+  assert.equal(isInitialManualRelease(manual), false);
+  assert.equal(manual.publication_status, 'UNPUBLISHED');
+  assert.match(text, /^status: draft$/m);
+  assert.match(text, /noindex, nofollow/);
+});
