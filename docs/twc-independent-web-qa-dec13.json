@@ -1,0 +1,27 @@
+{
+  "reviewer": "control_label_review independent of restoration author",
+  "date": "2026-12-13",
+  "candidate_commit": "37f8c0a",
+  "environment": "local fidelity preview at 127.0.0.1:4359, not production deployment",
+  "viewports": [
+    1440,
+    390
+  ],
+  "results": {
+    "horizontal_overflow": false,
+    "original_images_loaded": 4,
+    "tables_in_source_and_output": 0,
+    "anchors_checked": 3,
+    "broken_anchors": 0,
+    "document_scope": "CONFIRMED_OFFICIAL_HTML_ONLY_NOT_FULL_PRODUCT_MANUAL",
+    "robots": "noindex,nofollow",
+    "local_sitemap_contains_twc": false,
+    "preview_navigation_visible": true
+  },
+  "screenshots": [
+    "test-results/twc-independent-qa-desktop-dec13.png",
+    "test-results/twc-independent-qa-mobile-dec13.png"
+  ],
+  "status": "PASS_RENDERED_CONFIRMED_HTML_SCOPE",
+  "publication_change": "NONE; existing initial release membership unchanged; preview behavior distinguished from production"
+}
