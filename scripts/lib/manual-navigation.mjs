@@ -114,7 +114,7 @@ export function catalogueManualSidebar({
     // RTC8 has a draft detail route but is outside the official product catalogue.
     if (entry.product_id === 'rtc8' && !products.has('rtc8')) continue;
     const slug = entry.route.slice(1, -1);
-    const productSlug = entry.product_route.split('/')[2];
+    const productSlug = entry.product_route.split('/').filter(Boolean).at(-1);
     const product = products.get(productSlug);
     if (!product)
       throw new Error(`Manual missing catalogue product: ${productSlug}`);

@@ -12,6 +12,7 @@ for (const manual of data.manuals) {
   test(`${manual.model}: source units, figures, anchors and product navigation`, async ({
     page,
   }, testInfo) => {
+    if (manual.figures.length > 300) test.setTimeout(120_000);
     const source = readFileSync(
       `src/content/docs${manual.route}index.mdx`,
       'utf8',
@@ -50,10 +51,7 @@ for (const manual of data.manuals) {
     expect(sourceMarkers.every((id) => manual.unit_ids.includes(id))).toBe(
       true,
     );
-    // T16D's projection groups source units under shared section anchors.
-    expect(sourceMarkers).toHaveLength(
-      manual.product_id === 't16d' ? 66 : manual.unit_ids.length,
-    );
+    expect(sourceMarkers).toHaveLength(manual.unit_ids.length);
     if (batchHasPreviewProduct)
       for (const cell of await page
         .locator('table :is(th, td):first-child')
@@ -70,10 +68,11 @@ for (const manual of data.manuals) {
           '[data-manual-figure] img',
         ),
       ];
-      for (const img of figures) {
-        img.loading = 'eager';
-        await img.decode();
-      }
+      for (const img of figures) img.loading = 'eager';
+      for (let offset = 0; offset < figures.length; offset += 16)
+        await Promise.all(
+          figures.slice(offset, offset + 16).map((img) => img.decode()),
+        );
       const ids = [...document.querySelectorAll('[id]')].map((n) => n.id);
       return {
         overflow: document.documentElement.scrollWidth > innerWidth + 1,
@@ -111,14 +110,35 @@ for (const manual of data.manuals) {
     });
     await expect.poll(() => page.evaluate(() => scrollY)).toBe(0);
     const screenshot = `.superpowers/receiver-web-qa/${manual.product_id}-${testInfo.project.name}.png`;
-    if (
+    const captureSize = await page.evaluate(() => ({
+      height: document.documentElement.scrollHeight,
+      viewport: innerHeight,
+    }));
+    if (captureSize.height > 60_000) {
+      // The DOM, all images and anchors were checked above. Keep readable samples
+      // instead of attempting one enormous screenshot of a validated long manual.
+      const end = captureSize.height - captureSize.viewport;
+      for (const [name, top] of [
+        ['start', 0],
+        ['middle', Math.floor(end / 2)],
+        ['end', end],
+      ] as const) {
+        await page.evaluate((y) => window.scrollTo(0, y), top);
+        await expect.poll(() => page.evaluate(() => scrollY)).toBe(top);
+        await page.screenshot({
+          path: screenshot.replace(/\.png$/, `-${name}.png`),
+          scale: 'css',
+        });
+      }
+    } else if (
       'batch_id' in manual &&
       (manual.batch_id === 'receiver-web-batch3' ||
         manual.batch_id === 'receiver-web-batch4' ||
         manual.batch_id === 'receiver-web-batch5' ||
         manual.batch_id === 'receiver-web-batch6' ||
         manual.batch_id === 'receiver-web-batch7' ||
-        manual.batch_id === 'receiver-web-batch8')
+        manual.batch_id === 'receiver-web-batch8' ||
+        manual.batch_id.startsWith('manual-continuation-'))
     )
       await captureManualPage(page, screenshot);
     else

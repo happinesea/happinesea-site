@@ -1,0 +1,941 @@
+{
+  "source_commit": "1c40ab88fa63fc46e20bea394cb7882dd17a5a65",
+  "publication": "DRAFT_PR_ONLY_NO_DEPLOY",
+  "products": [
+    {
+      "product_id": "R6DSM",
+      "route": "/manuals/r6dsm/",
+      "publication": "DRAFT_NOT_PUBLISHED",
+      "source": {
+        "document_id": "r6dsm_manual",
+        "repository_path": "sources/en/r6dsm_manual.pdf",
+        "sha256": "fa81d941364cae6f8745964152d825efabba21889b0225e6613434751c0104d1",
+        "source_url": "https://www.radiolink.com/download/8fdcaf19b0a889b91cc22f7c46cccb0f.pdf",
+        "version": null,
+        "page_count": 2
+      },
+      "canonical_sha256": "bf6b5e999f1e1359684ec7e897dac3b4e8fee1d40027ec4b85ae0924b16d4fa8",
+      "original_candidate_path": "manuals/web-remaining/full-source-drafts/r6dsm.mdx",
+      "original_candidate_sha256": "774a88f41db25603ce51c2561f3d76de08d69938ad3db7a015a2283aed83213b",
+      "candidate_mdx_sha256": "d881b856554cde1a5a063cd46852b2a60f1b922622362a6fa9d93b7c31789c61",
+      "isolations": [
+        {
+          "unit_id": "r6dsm-w005",
+          "source_page": 1,
+          "exact_removed_text": "SBUS、PPM、PWM信号を同時に出力します。",
+          "review_item_id": "r6dsm-simultaneous-output",
+          "reason": "Only the simultaneous three-protocol claim conflicts with the SBUS/PPM switching description. Other features and the source binding timing wording remain.",
+          "dependent_figure_ids": []
+        }
+      ],
+      "assets": [
+        {
+          "figure_id": "r6dsm-p1-f1",
+          "source_page": 1,
+          "source_repository_path": "manuals/r6dsm/web-ja-v1/assets/r6dsm-p1-f1.jpeg",
+          "source_sha256": "9c7b1dd729a2e496d146808beea745fba9db3725b1578fa66152848c81d093de",
+          "display_repository_path": "manuals/r6dsm/web-ja-v1/assets/r6dsm-p1-f1.jpeg",
+          "display_sha256": "9c7b1dd729a2e496d146808beea745fba9db3725b1578fa66152848c81d093de",
+          "public_url": "/assets/radiolink/r6dsm/web-ja-v1/r6dsm-p1-f1.jpeg",
+          "staged_asset_path": null
+        },
+        {
+          "figure_id": "r6dsm-p1-f2",
+          "source_page": 1,
+          "source_repository_path": "manuals/r6dsm/web-ja-v1/assets/r6dsm-p1-f2.jpeg",
+          "source_sha256": "58652604a40c8528d3f61afbd7cbdb39056dce561c41aafda3956c9ae23f2ee5",
+          "display_repository_path": "manuals/r6dsm/web-ja-v1/assets/r6dsm-p1-f2.jpeg",
+          "display_sha256": "58652604a40c8528d3f61afbd7cbdb39056dce561c41aafda3956c9ae23f2ee5",
+          "public_url": "/assets/radiolink/r6dsm/web-ja-v1/r6dsm-p1-f2.jpeg",
+          "staged_asset_path": null
+        }
+      ],
+      "counts": {
+        "canonical_units": 17,
+        "output_unit_markers": 17,
+        "canonical_textual_units": 15,
+        "fully_matching_textual_units_before": 13,
+        "fully_matching_textual_units_after": 14,
+        "partially_isolated_textual_units": 1,
+        "fully_isolated_textual_units": 0,
+        "source_text_characters": 1323,
+        "isolated_characters": 24,
+        "retained_text_character_ratio": 0.981859410430839,
+        "source_table_count": 0,
+        "table_count_before": 0,
+        "table_count_after": 0,
+        "source_figure_count": 2,
+        "figure_count_before": 2,
+        "figure_count_after": 2,
+        "staged_missing_assets": 0,
+        "preserved_explicit_old_anchors": 17,
+        "restored_text_unit_bodies_vs_existing": 1,
+        "restored_text_unit_body_characters_vs_existing": 177
+      },
+      "validation": {
+        "source_candidate_minus_exact_isolations_and_asset_variants": "PASS",
+        "raw_source_figure_sha": "PASS",
+        "canonical_sha": "PASS",
+        "manufacturer_warning_units": "PASS",
+        "existing_anchors": "PASS",
+        "new_generic_ai_warning": "NONE",
+        "production_build": "NOT_RUN_IN_WORKER_SCOPE",
+        "browser": "NOT_RUN_IN_WORKER_SCOPE",
+        "retained_canonical_text_after_whitespace_normalization": "PASS",
+        "unmatched_retained_textual_units": []
+      },
+      "restored_text_unit_bodies": [
+        {
+          "unit_id": "r6dsm-w013",
+          "retained_canonical_characters": 177
+        }
+      ],
+      "site_product_id": "r6dsm",
+      "site_page": "src/content/docs/manuals/r6dsm/index.mdx",
+      "metadata_file": "src/data/manuals/receiver-web-pilot.json",
+      "unit_ids": [
+        "r6dsm-w001",
+        "r6dsm-w002",
+        "r6dsm-w006",
+        "r6dsm-w003",
+        "r6dsm-w004",
+        "r6dsm-w005",
+        "r6dsm-w007",
+        "r6dsm-w008",
+        "r6dsm-w009",
+        "r6dsm-w010",
+        "r6dsm-w011",
+        "r6dsm-w012",
+        "r6dsm-w013",
+        "r6dsm-w014",
+        "r6dsm-w015",
+        "r6dsm-w016",
+        "r6dsm-w017"
+      ],
+      "old_explicit_anchor_ids": [
+        "r6dsm-w001",
+        "r6dsm-w002",
+        "r6dsm-w006",
+        "r6dsm-w003",
+        "r6dsm-w004",
+        "r6dsm-w005",
+        "r6dsm-w007",
+        "r6dsm-w008",
+        "r6dsm-w009",
+        "r6dsm-w010",
+        "r6dsm-w011",
+        "r6dsm-w012",
+        "r6dsm-w013",
+        "r6dsm-w014",
+        "r6dsm-w015",
+        "r6dsm-w016",
+        "r6dsm-w017"
+      ],
+      "source_minus_isolations_normalized_sha256": "ff0a44f0a39136256fda0992cf232a98febd01f6f64ce67e9011b1cc5895d596",
+      "manufacturer_warning_texts": [
+        "1. 送信機と受信機を1 m以内に近づけます。\n2. 送信機の電源を入れてから、R6DSMの電源を入れます。\n3. R6DSMをESC、フライトコントローラー、またはサーボに接続します。\n4. R6DSMの黒いバインドボタンを1秒以内に押し、受信機のランプが点滅し始めたら離します。約8回点滅した後、受信機の信号LEDが点灯し続ければ、バインド成功です。"
+      ],
+      "preserved_publication_fields": {
+        "route": "/manuals/r6dsm/",
+        "product_route": "/radiolink/r6dsm/",
+        "source": {
+          "document_id": "r6dsm_manual",
+          "repository_path": "sources/en/r6dsm_manual.pdf",
+          "sha256": "fa81d941364cae6f8745964152d825efabba21889b0225e6613434751c0104d1",
+          "source_url": "https://www.radiolink.com/download/8fdcaf19b0a889b91cc22f7c46cccb0f.pdf",
+          "version": null,
+          "page_count": 2
+        },
+        "canonical_sha256": "bf6b5e999f1e1359684ec7e897dac3b4e8fee1d40027ec4b85ae0924b16d4fa8",
+        "translation_qa_sha256": "b100ba0ee4d0a184c0422617b6325716b8b7984f40e8476701d9aa1d28672912",
+        "publication_status": "UNPUBLISHED",
+        "publication_readiness": "HOLD",
+        "web_qa_status": "QA_REQUIRED"
+      },
+      "previous_site_mdx_sha256": "c14abd3bc71342eaac80349f202a5e9e37e1c034ef7d6a39247419671733b1d0",
+      "partial_unit_ids": ["r6dsm-w005"]
+    },
+    {
+      "product_id": "R8SM",
+      "route": "/manuals/r8sm/",
+      "publication": "DRAFT_NOT_PUBLISHED",
+      "source": {
+        "document_id": "r8sm_manual",
+        "repository_path": "sources/en/r8sm_manual.pdf",
+        "sha256": "de510db909eedba5bea2f67b203a78e97e9e82c746b2a0875493ec5d526f29fc",
+        "source_url": "https://www.radiolink.com/download/6e596270439a179da236fa709580eb9c.pdf",
+        "version": null,
+        "page_count": 4
+      },
+      "canonical_sha256": "c1e5da678dbee00f493143c0227e9d072d9e1f1463d3658fa5f8d7487686db6a",
+      "original_candidate_path": "manuals/web-remaining/full-source-drafts/r8sm.mdx",
+      "original_candidate_sha256": "0af6e2e53225063e8b9a2e4fdaa6eadf83b97f595bac21839de7f2037ac1d29f",
+      "candidate_mdx_sha256": "0e22c99f1dc0f0b2928308fe6f30fbf05ff0e3b87ed1eaefda1b5e2d1731492b",
+      "isolations": [
+        {
+          "unit_id": "r8sm-w021",
+          "source_page": 3,
+          "exact_removed_text": "1. 送信機と受信機を近づけ（約50 cm）、両方の電源を入れます。",
+          "review_item_id": "r8sm-power-order",
+          "reason": "This line powers both devices before the next line powers the transmitter again; the source does not establish the required safe power order. Only the conflicting line is removed, not the remaining binding unit.",
+          "dependent_figure_ids": []
+        },
+        {
+          "unit_id": "r8sm-w033",
+          "source_page": 4,
+          "exact_removed_text": "以上の手順がすべて完了したら、送信機の電源を一度切ってから再び入れ、受信機が正しくバインドされているか確認してください。",
+          "review_item_id": "r8sm-restart-safety",
+          "reason": "The transmitter-off/restart test conflicts with the source receiver-first power-off safety warning. Antenna placement and all surrounding seven precautions remain.",
+          "dependent_figure_ids": []
+        }
+      ],
+      "assets": [
+        {
+          "figure_id": "r8sm-p1-f1",
+          "source_page": 1,
+          "source_repository_path": "manuals/r8sm/web-ja-v1/assets/r8sm-p1-f1.png",
+          "source_sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618",
+          "display_repository_path": "manuals/r8sm/web-ja-v1/assets/r8sm-p1-f1.png",
+          "display_sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618",
+          "public_url": "/assets/radiolink/r8sm/web-ja-v1/r8sm-p1-f1.png",
+          "staged_asset_path": null
+        },
+        {
+          "figure_id": "r8sm-p1-f2",
+          "source_page": 1,
+          "source_repository_path": "manuals/r8sm/web-ja-v1/assets/r8sm-p1-f2.jpeg",
+          "source_sha256": "aa10dabc1d8f68b970faa6bb0f51877053845adcff280891dc661cc8b4f78e37",
+          "display_repository_path": "manuals/r8sm/web-ja-v1/assets/r8sm-p1-f2.jpeg",
+          "display_sha256": "aa10dabc1d8f68b970faa6bb0f51877053845adcff280891dc661cc8b4f78e37",
+          "public_url": "/assets/radiolink/r8sm/web-ja-v1/r8sm-p1-f2.jpeg",
+          "staged_asset_path": null
+        },
+        {
+          "figure_id": "r8sm-p2-f1",
+          "source_page": 2,
+          "source_repository_path": "manuals/r8sm/web-ja-v1/assets/r8sm-p2-f1.png",
+          "source_sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618",
+          "display_repository_path": "manuals/r8sm/web-ja-v1/assets/r8sm-p2-f1.png",
+          "display_sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618",
+          "public_url": "/assets/radiolink/r8sm/web-ja-v1/r8sm-p2-f1.png",
+          "staged_asset_path": null
+        },
+        {
+          "figure_id": "r8sm-p2-f2",
+          "source_page": 2,
+          "source_repository_path": "manuals/r8sm/web-ja-v1/assets/r8sm-p2-f2.png",
+          "source_sha256": "3276d6e6d419f9b243f55f61e4480c38d95cc93187342cfe9f17c18052e514c4",
+          "display_repository_path": "manuals/r8sm/web-ja-v1/assets/r8sm-p2-f2.png",
+          "display_sha256": "3276d6e6d419f9b243f55f61e4480c38d95cc93187342cfe9f17c18052e514c4",
+          "public_url": "/assets/radiolink/r8sm/web-ja-v1/r8sm-p2-f2.png",
+          "staged_asset_path": null
+        },
+        {
+          "figure_id": "r8sm-p3-f1",
+          "source_page": 3,
+          "source_repository_path": "manuals/r8sm/web-ja-v1/assets/r8sm-p3-f1.png",
+          "source_sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618",
+          "display_repository_path": "manuals/r8sm/web-ja-v1/assets/r8sm-p3-f1.png",
+          "display_sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618",
+          "public_url": "/assets/radiolink/r8sm/web-ja-v1/r8sm-p3-f1.png",
+          "staged_asset_path": null
+        },
+        {
+          "figure_id": "r8sm-p3-f2",
+          "source_page": 3,
+          "source_repository_path": "manuals/r8sm/web-ja-v1/assets/r8sm-p3-f2.jpeg",
+          "source_sha256": "aa10dabc1d8f68b970faa6bb0f51877053845adcff280891dc661cc8b4f78e37",
+          "display_repository_path": "manuals/r8sm/web-ja-v1/assets/r8sm-p3-f2.jpeg",
+          "display_sha256": "aa10dabc1d8f68b970faa6bb0f51877053845adcff280891dc661cc8b4f78e37",
+          "public_url": "/assets/radiolink/r8sm/web-ja-v1/r8sm-p3-f2.jpeg",
+          "staged_asset_path": null
+        },
+        {
+          "figure_id": "r8sm-p4-f1",
+          "source_page": 4,
+          "source_repository_path": "manuals/r8sm/web-ja-v1/assets/r8sm-p4-f1.png",
+          "source_sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618",
+          "display_repository_path": "manuals/r8sm/web-ja-v1/assets/r8sm-p4-f1.png",
+          "display_sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618",
+          "public_url": "/assets/radiolink/r8sm/web-ja-v1/r8sm-p4-f1.png",
+          "staged_asset_path": null
+        }
+      ],
+      "counts": {
+        "canonical_units": 35,
+        "output_unit_markers": 35,
+        "canonical_textual_units": 28,
+        "fully_matching_textual_units_before": 22,
+        "fully_matching_textual_units_after": 22,
+        "partially_isolated_textual_units": 2,
+        "fully_isolated_textual_units": 0,
+        "source_text_characters": 2390,
+        "isolated_characters": 94,
+        "retained_text_character_ratio": 0.9606694560669456,
+        "source_table_count": 0,
+        "table_count_before": 0,
+        "table_count_after": 0,
+        "source_figure_count": 7,
+        "figure_count_before": 7,
+        "figure_count_after": 7,
+        "staged_missing_assets": 0,
+        "preserved_explicit_old_anchors": 35,
+        "restored_text_unit_bodies_vs_existing": 1,
+        "restored_text_unit_body_characters_vs_existing": 180,
+        "canonical_nonfigure_units_including_repeated_publisher_headers": 28,
+        "substantive_textual_units": 24,
+        "raw_canonical_nonfigure_characters": 2616
+      },
+      "validation": {
+        "source_candidate_minus_exact_isolations_and_asset_variants": "PASS",
+        "raw_source_figure_sha": "PASS",
+        "canonical_sha": "PASS",
+        "manufacturer_warning_units": "PASS",
+        "existing_anchors": "PASS",
+        "new_generic_ai_warning": "NONE",
+        "production_build": "NOT_RUN_IN_WORKER_SCOPE",
+        "browser": "NOT_RUN_IN_WORKER_SCOPE",
+        "retained_canonical_text_after_whitespace_normalization": "PASS_SUBSTANTIVE_TEXT; repeated publisher headers excluded explicitly",
+        "unmatched_retained_textual_units": []
+      },
+      "restored_text_unit_bodies": [
+        {
+          "unit_id": "r8sm-w021",
+          "retained_canonical_characters": 180
+        }
+      ],
+      "repeated_publisher_headers_not_rendered_in_reused_full_candidate": [
+        {
+          "unit_id": "r8sm-w001",
+          "canonical_text": "RadioLink Electronic Ltd               \nwww.radiolink.com",
+          "reason": "Repeated publisher/site header; omitted already by the reused full-source candidate, not an operational body omission or new technical hold."
+        },
+        {
+          "unit_id": "r8sm-w007",
+          "canonical_text": "RadioLink Electronic Ltd             \nwww.radiolink.com",
+          "reason": "Repeated publisher/site header; omitted already by the reused full-source candidate, not an operational body omission or new technical hold."
+        },
+        {
+          "unit_id": "r8sm-w015",
+          "canonical_text": "RadioLink Electronic Ltd               \nwww.radiolink.com",
+          "reason": "Repeated publisher/site header; omitted already by the reused full-source candidate, not an operational body omission or new technical hold."
+        },
+        {
+          "unit_id": "r8sm-w029",
+          "canonical_text": "RadioLink Electronic Ltd               \nwww.radiolink.com",
+          "reason": "Repeated publisher/site header; omitted already by the reused full-source candidate, not an operational body omission or new technical hold."
+        }
+      ],
+      "site_product_id": "r8sm",
+      "site_page": "src/content/docs/manuals/r8sm/index.mdx",
+      "metadata_file": "src/data/manuals/receiver-web-pilot.json",
+      "unit_ids": [
+        "r8sm-w001",
+        "r8sm-w005",
+        "r8sm-w002",
+        "r8sm-w003",
+        "r8sm-w006",
+        "r8sm-w004",
+        "r8sm-w013",
+        "r8sm-w007",
+        "r8sm-w008",
+        "r8sm-w014",
+        "r8sm-w009",
+        "r8sm-w010",
+        "r8sm-w011",
+        "r8sm-w012",
+        "r8sm-w027",
+        "r8sm-w015",
+        "r8sm-w016",
+        "r8sm-w017",
+        "r8sm-w028",
+        "r8sm-w018",
+        "r8sm-w019",
+        "r8sm-w020",
+        "r8sm-w021",
+        "r8sm-w022",
+        "r8sm-w023",
+        "r8sm-w024",
+        "r8sm-w025",
+        "r8sm-w026",
+        "r8sm-w035",
+        "r8sm-w029",
+        "r8sm-w030",
+        "r8sm-w031",
+        "r8sm-w032",
+        "r8sm-w033",
+        "r8sm-w034"
+      ],
+      "old_explicit_anchor_ids": [
+        "r8sm-w001",
+        "r8sm-w005",
+        "r8sm-w002",
+        "r8sm-w003",
+        "r8sm-w006",
+        "r8sm-w004",
+        "r8sm-w013",
+        "r8sm-w007",
+        "r8sm-w008",
+        "r8sm-w014",
+        "r8sm-w009",
+        "r8sm-w010",
+        "r8sm-w011",
+        "r8sm-w012",
+        "r8sm-w027",
+        "r8sm-w015",
+        "r8sm-w016",
+        "r8sm-w017",
+        "r8sm-w028",
+        "r8sm-w018",
+        "r8sm-w019",
+        "r8sm-w020",
+        "r8sm-w021",
+        "r8sm-w022",
+        "r8sm-w023",
+        "r8sm-w024",
+        "r8sm-w025",
+        "r8sm-w026",
+        "r8sm-w035",
+        "r8sm-w029",
+        "r8sm-w030",
+        "r8sm-w031",
+        "r8sm-w032",
+        "r8sm-w033",
+        "r8sm-w034"
+      ],
+      "source_minus_isolations_normalized_sha256": "1c8790bf6fbbe398f9c4ee2fa28d5b6a0ea8ab94221ad74e521aa0e9dca5decd",
+      "manufacturer_warning_texts": [
+        "- 悪天候下では模型を絶対に操作しないでください。視界不良によって方向が分からなくなり、模型を制御できなくなるおそれがあります。\n- 人混みや使用が法律で禁じられた場所では、本製品を絶対に使用しないでください。\n- 受信機を接続する前に、トリムレバーが0で、バッテリーが適切に充電されていることを必ず確認してください。\n- 走行・飛行のたびに、すべてのサーボと接続を必ず確認してください。\n- 電源を切るときは、送信機より先に受信機の電源を必ず切ってください。",
+        "本製品は玩具ではなく、14歳未満のお子様には適していません。大人の方は本製品をお子様の手の届かない場所に保管し、お子様がいる場所で操作する際は十分注意してください。\n水や湿気がアンテナやスティックの隙間から送信機内部に入り、模型の動作が不安定になったり、制御不能になったりする場合があります。競技などで雨天時の使用を避けられない場合は、必ずビニール袋や防水布で送信機を覆ってください。"
+      ],
+      "preserved_publication_fields": {
+        "route": "/manuals/r8sm/",
+        "product_route": "/radiolink/r8sm/",
+        "source": {
+          "document_id": "r8sm_manual",
+          "repository_path": "sources/en/r8sm_manual.pdf",
+          "sha256": "de510db909eedba5bea2f67b203a78e97e9e82c746b2a0875493ec5d526f29fc",
+          "source_url": "https://www.radiolink.com/download/6e596270439a179da236fa709580eb9c.pdf",
+          "version": null,
+          "page_count": 4
+        },
+        "canonical_sha256": "c1e5da678dbee00f493143c0227e9d072d9e1f1463d3658fa5f8d7487686db6a",
+        "translation_qa_sha256": "8b2e1eedc0d64ffe27d76e77164653c9489da541a6da2043076ab64ed8b33c9f",
+        "publication_status": "UNPUBLISHED",
+        "publication_readiness": "HOLD",
+        "web_qa_status": "QA_REQUIRED"
+      },
+      "previous_site_mdx_sha256": "9616c6a4637bce842331b4f8b30a25e489255e3ff4e38926895d6d600da2ed34",
+      "partial_unit_ids": ["r8sm-w021", "r8sm-w033"]
+    },
+    {
+      "product_id": "CM210",
+      "route": "/manuals/cm210/",
+      "publication": "DRAFT_NOT_PUBLISHED",
+      "source": {
+        "document_id": "cm210_manual",
+        "repository_path": "manuals/cm210/web-ja-v1/original.pdf",
+        "sha256": "245a8dbfeb425e68c278286c808e8c305b3c48c7fcc6b38d4cd9bcdc089ad5f5",
+        "source_url": "https://www.radiolink.com/download/96cc344938a013713d7c9b48158ebbb1-1169",
+        "page_count": 7,
+        "version": null
+      },
+      "canonical_sha256": "1636029e5e139887cc219e560705c006940400f9e544bcb83de5c5455a3144ba",
+      "original_candidate_path": "manuals/web-remaining/full-source-drafts/cm210.mdx",
+      "original_candidate_sha256": "9e7c9b9c77c9c9a5298b311d28be695df73bb85fac80a644fcb672e0300aa1ae",
+      "candidate_mdx_sha256": "959eee2d0fe0ebe93edba62115e0203458edc8294a3f5a049abd443024cbaa29",
+      "isolations": [
+        {
+          "unit_id": "cm210-p7-calibration",
+          "source_page": 7,
+          "exact_removed_text": "3台の電源が必要です。バッテリー側には5V、0.1Aの電源を2台用意します。バッテリー側を接続したら、バッテリー側の電源を入れます。充電側の電源電圧を5V、電流を3Aに設定します。電源側を接続したら、充電側の電源を入れます。するとMCUが内部の校正プログラムを実行します。緑色LEDがすべて同時に点灯してから消灯すると、校正完了です。",
+          "review_item_id": "cm210-w1-ri01",
+          "reason": "The source connects three power supplies at battery/charging ends without terminal mapping or polarity. Only this calibration instruction is isolated; normal 2S charging and other source features remain.",
+          "dependent_figure_ids": []
+        }
+      ],
+      "assets": [
+        {
+          "figure_id": "cm210-p1-f1",
+          "source_page": 1,
+          "source_repository_path": "manuals/cm210/web-ja-v1/assets/cm210-p1-f1.jpeg",
+          "source_sha256": "cb743d437f067aa72f056af79764cc31419bfd037021377879443c8f8d665f64",
+          "display_repository_path": "manuals/cm210/web-ja-v1/assets/cm210-p1-f1.png",
+          "display_sha256": "90302b433f159663428d40443357bb32593d0fc6f5c0588571f1a4fc1c9fd8a1",
+          "public_url": "/assets/radiolink/cm210/web-ja-v1/cm210-p1-f1.png",
+          "staged_asset_path": null
+        },
+        {
+          "figure_id": "cm210-p1-f2",
+          "source_page": 1,
+          "source_repository_path": "manuals/cm210/web-ja-v1/assets/cm210-p1-f2.jpeg",
+          "source_sha256": "898b78bee935360b9fc0e356cb55d5378c9f17bcc21de47873cdaec87e04ec2e",
+          "display_repository_path": "manuals/cm210/web-ja-v1/assets/cm210-p1-f2.jpeg",
+          "display_sha256": "898b78bee935360b9fc0e356cb55d5378c9f17bcc21de47873cdaec87e04ec2e",
+          "public_url": "/assets/radiolink/cm210/web-ja-v1/cm210-p1-f2.jpeg",
+          "staged_asset_path": null
+        },
+        {
+          "figure_id": "cm210-p6-f1",
+          "source_page": 6,
+          "source_repository_path": "manuals/cm210/web-ja-v1/assets/cm210-p6-f1.jpeg",
+          "source_sha256": "39d3de8f1731e6dfd89b6ffb935b58d3223bf7175392daab14998b8d59f1936a",
+          "display_repository_path": "manuals/cm210/web-ja-v1/assets/cm210-p6-f1.jpeg",
+          "display_sha256": "39d3de8f1731e6dfd89b6ffb935b58d3223bf7175392daab14998b8d59f1936a",
+          "public_url": "/assets/radiolink/cm210/web-ja-v1/cm210-p6-f1.jpeg",
+          "staged_asset_path": null
+        }
+      ],
+      "counts": {
+        "canonical_units": 48,
+        "output_unit_markers": 48,
+        "canonical_textual_units": 45,
+        "fully_matching_textual_units_before": 43,
+        "fully_matching_textual_units_after": 44,
+        "partially_isolated_textual_units": 0,
+        "fully_isolated_textual_units": 1,
+        "source_text_characters": 3155,
+        "isolated_characters": 167,
+        "retained_text_character_ratio": 0.947068145800317,
+        "source_table_count": 1,
+        "table_count_before": 1,
+        "table_count_after": 1,
+        "source_figure_count": 3,
+        "figure_count_before": 3,
+        "figure_count_after": 3,
+        "staged_missing_assets": 0,
+        "preserved_explicit_old_anchors": 48,
+        "restored_text_unit_bodies_vs_existing": 1,
+        "restored_text_unit_body_characters_vs_existing": 74
+      },
+      "validation": {
+        "source_candidate_minus_exact_isolations_and_asset_variants": "PASS",
+        "raw_source_figure_sha": "PASS",
+        "canonical_sha": "PASS",
+        "manufacturer_warning_units": "PASS",
+        "existing_anchors": "PASS",
+        "new_generic_ai_warning": "NONE",
+        "production_build": "NOT_RUN_IN_WORKER_SCOPE",
+        "browser": "NOT_RUN_IN_WORKER_SCOPE",
+        "retained_canonical_text_after_whitespace_normalization": "PASS",
+        "unmatched_retained_textual_units": []
+      },
+      "source_issues_retained_without_isolation": [
+        {
+          "review_item_id": "cm210-w1-ri02",
+          "unit_ids": ["cm210-p4-function5"],
+          "reason": "The literal 3.7 V/predetermined-current feature claim remains. No current value, direction or charger recommendation is inferred."
+        }
+      ],
+      "restored_text_unit_bodies": [
+        {
+          "unit_id": "cm210-p4-function5",
+          "retained_canonical_characters": 74
+        }
+      ],
+      "site_product_id": "cm210",
+      "site_page": "src/content/docs/manuals/cm210/index.mdx",
+      "metadata_file": "src/data/manuals/remaining-web.json",
+      "unit_ids": [
+        "cm210-p1-f1-unit",
+        "cm210-p1-title",
+        "cm210-p1-f2-unit",
+        "cm210-p1-note",
+        "cm210-p2-header",
+        "cm210-p2-contents",
+        "cm210-p2-folio",
+        "cm210-p3-header",
+        "cm210-p3-heading",
+        "cm210-p3-safety",
+        "cm210-p3-support",
+        "cm210-p3-children",
+        "cm210-p3-folio",
+        "cm210-p4-header",
+        "cm210-p4-heading",
+        "cm210-p4-function1",
+        "cm210-p4-function2",
+        "cm210-p4-function3",
+        "cm210-p4-function4",
+        "cm210-p4-function5",
+        "cm210-p4-function6",
+        "cm210-p4-function7",
+        "cm210-p4-function8",
+        "cm210-p4-function9",
+        "cm210-p4-function10",
+        "cm210-p4-folio",
+        "cm210-p5-header",
+        "cm210-p5-heading",
+        "cm210-p5-specifications",
+        "cm210-p5-use-heading",
+        "cm210-p5-step1",
+        "cm210-p5-step2",
+        "cm210-p5-folio",
+        "cm210-p6-header",
+        "cm210-p6-step3",
+        "cm210-p6-step4",
+        "cm210-p6-f1-unit",
+        "cm210-p6-led-heading",
+        "cm210-p6-led-table",
+        "cm210-p6-folio",
+        "cm210-p7-header",
+        "cm210-p7-calibration-heading",
+        "cm210-p7-calibration",
+        "cm210-p7-troubleshooting-heading",
+        "cm210-p7-problem1",
+        "cm210-p7-problem2",
+        "cm210-p7-thanks",
+        "cm210-p7-folio"
+      ],
+      "old_explicit_anchor_ids": [
+        "cm210-p1-f1-unit",
+        "cm210-p1-title",
+        "cm210-p1-f2-unit",
+        "cm210-p1-note",
+        "cm210-p2-header",
+        "cm210-p2-contents",
+        "cm210-p2-folio",
+        "cm210-p3-header",
+        "cm210-p3-heading",
+        "cm210-p3-safety",
+        "cm210-p3-support",
+        "cm210-p3-children",
+        "cm210-p3-folio",
+        "cm210-p4-header",
+        "cm210-p4-heading",
+        "cm210-p4-function1",
+        "cm210-p4-function2",
+        "cm210-p4-function3",
+        "cm210-p4-function4",
+        "cm210-p4-function5",
+        "cm210-p4-function6",
+        "cm210-p4-function7",
+        "cm210-p4-function8",
+        "cm210-p4-function9",
+        "cm210-p4-function10",
+        "cm210-p4-folio",
+        "cm210-p5-header",
+        "cm210-p5-heading",
+        "cm210-p5-specifications",
+        "cm210-p5-use-heading",
+        "cm210-p5-step1",
+        "cm210-p5-step2",
+        "cm210-p5-folio",
+        "cm210-p6-header",
+        "cm210-p6-step3",
+        "cm210-p6-step4",
+        "cm210-p6-f1-unit",
+        "cm210-p6-led-heading",
+        "cm210-p6-led-table",
+        "cm210-p6-folio",
+        "cm210-p7-header",
+        "cm210-p7-calibration-heading",
+        "cm210-p7-calibration",
+        "cm210-p7-troubleshooting-heading",
+        "cm210-p7-problem1",
+        "cm210-p7-problem2",
+        "cm210-p7-thanks",
+        "cm210-p7-folio"
+      ],
+      "source_minus_isolations_normalized_sha256": "d9450f820ebf6f55d7ac049f2613935b3d883206ff6f7197d65eb021eb4bea19",
+      "manufacturer_warning_texts": [
+        "(1) CM210を安全に操作するため、使用前に本書をよくお読みください。\n\n(2) 先にCM210を電源へ接続してから、充電する2S LiPoバッテリーを接続してください。\n\n(3) 充電器は常に子供やペットから離してください。\n\n(4) 充電中は充電器を監視してください。\n\n(5) バッテリーに漏液、膨張、外皮の剥離、変色、変形などの異常がある場合は充電しないでください。\n\n(6) 充電器を改造・分解しないでください。\n\n(7) 使用中は充電器やバッテリーを可燃物に近づけないでください。\n\n(8) 充電できない乾電池を充電しようとしないでください。",
+        "注意：14歳未満の子供に本製品を触らせないでください。本製品は玩具ではありません。子供がいる場所での操作には十分注意してください。",
+        "4. バッテリーを取り外してから、電源を切り離します。"
+      ],
+      "preserved_publication_fields": {
+        "route": "/manuals/cm210/",
+        "product_route": "/radiolink/cm210/",
+        "source": {
+          "document_id": "cm210_manual",
+          "repository_path": "manuals/cm210/web-ja-v1/original.pdf",
+          "sha256": "245a8dbfeb425e68c278286c808e8c305b3c48c7fcc6b38d4cd9bcdc089ad5f5",
+          "source_url": "https://www.radiolink.com/download/96cc344938a013713d7c9b48158ebbb1-1169",
+          "page_count": 7,
+          "version": null
+        },
+        "canonical_sha256": "1636029e5e139887cc219e560705c006940400f9e544bcb83de5c5455a3144ba",
+        "translation_qa_sha256": "d57242607bf158f907afe4c54804a11a4f6099fb2bc7d715461260096dfa1001",
+        "publication_status": "UNPUBLISHED",
+        "publication_readiness": "WEB_HOLD",
+        "web_qa_status": "QA_REQUIRED"
+      },
+      "previous_site_mdx_sha256": "096b92b7c3bdf930ec2cadddabd661ee6d62fc14caf564673d1fe1d9d3fd53ce",
+      "partial_unit_ids": []
+    },
+    {
+      "product_id": "R12DS",
+      "route": "/manuals/r12ds/",
+      "publication": "DRAFT_NOT_PUBLISHED",
+      "source": {
+        "document_id": "r12ds_manual",
+        "repository_path": "sources/en/r12ds_manual.pdf",
+        "sha256": "2b53d848c0f1db993688d8c369402a06087c6dabb30db3a042aef54b5bc8c957",
+        "source_url": "https://www.radiolink.com/download/a51f09b44c4df3c00402beb57933e164.pdf",
+        "version": null,
+        "page_count": 5
+      },
+      "canonical_sha256": "88a135cfb00c2fbe97311ff8ea0a7591cfb1e64dfcc10b0d0d71439e57e2d20e",
+      "original_candidate_path": "manuals/web-remaining/full-source-drafts/r12ds.mdx",
+      "original_candidate_sha256": "32bcd0f92d689402f5ec7c76f02b9f52fbc0f035b6c0db9a0268115517bd166d",
+      "candidate_mdx_sha256": "7e74ac5c5d0ecf6fefe83bd9cc6d3abe9237c1da3f113aafd83df76dd1b1adb4",
+      "isolations": [
+        {
+          "unit_id": "r12ds-w009",
+          "source_page": 2,
+          "exact_removed_text": "使用できるPWM信号のチャンネル数は、使用済みのS-BUS信号のチャンネル数によって決まります（例：S-BUS信号で4チャンネル使用した場合、PWM信号では8チャンネル使用できます）。",
+          "review_item_id": "r12ds-ri02",
+          "reason": "The usable-PWM-count dependency does not identify the applicable output ports/channels. Only this allocation sentence is isolated; explicit port tables, signal modes and other specifications remain.",
+          "dependent_figure_ids": []
+        }
+      ],
+      "assets": [
+        {
+          "figure_id": "r12ds-p1-f1",
+          "source_page": 1,
+          "source_repository_path": "manuals/r12ds/web-ja-v1/assets/r12ds-p1-f1.jpeg",
+          "source_sha256": "c25291547b84e62fcb95ad00d9ccee502473db195cd82abcd43a8a7867134089",
+          "display_repository_path": "manuals/r12ds/web-ja-v1/assets/r12ds-p1-f1.jpeg",
+          "display_sha256": "c25291547b84e62fcb95ad00d9ccee502473db195cd82abcd43a8a7867134089",
+          "public_url": "/assets/radiolink/r12ds/web-ja-v1/r12ds-p1-f1.jpeg",
+          "staged_asset_path": null
+        },
+        {
+          "figure_id": "r12ds-p1-f2",
+          "source_page": 1,
+          "source_repository_path": "manuals/r12ds/web-ja-v1/assets/r12ds-p1-f2.jpeg",
+          "source_sha256": "58631ad835b177ab86456b17865be709ceb5a7b744515ab382b068f07d46cc07",
+          "display_repository_path": "manuals/r12ds/web-ja-v1/assets/r12ds-p1-f2.jpeg",
+          "display_sha256": "58631ad835b177ab86456b17865be709ceb5a7b744515ab382b068f07d46cc07",
+          "public_url": "/assets/radiolink/r12ds/web-ja-v1/r12ds-p1-f2.jpeg",
+          "staged_asset_path": ".superpowers/critical-source-restoration-dec12/r12ds/assets/r12ds-p1-f2.jpeg"
+        },
+        {
+          "figure_id": "r12ds-p2-f1",
+          "source_page": 2,
+          "source_repository_path": "manuals/r12ds/web-ja-v1/assets/r12ds-p2-f1.jpeg",
+          "source_sha256": "33533ee6bfcde3d849d583ce9aa52fbc8482e47613966fd6b770035adc14a103",
+          "display_repository_path": "manuals/r12ds/web-ja-v1/assets/r12ds-p2-f1.jpeg",
+          "display_sha256": "33533ee6bfcde3d849d583ce9aa52fbc8482e47613966fd6b770035adc14a103",
+          "public_url": "/assets/radiolink/r12ds/web-ja-v1/r12ds-p2-f1.jpeg",
+          "staged_asset_path": null
+        },
+        {
+          "figure_id": "r12ds-p3-f1",
+          "source_page": 3,
+          "source_repository_path": "manuals/r12ds/web-ja-v1/assets/r12ds-p3-f1.png",
+          "source_sha256": "3568c0e3aa6e653d160280e28f9b872add54222428369189488a20718782635f",
+          "display_repository_path": "manuals/r12ds/web-ja-v1/assets/r12ds-p3-f1.png",
+          "display_sha256": "3568c0e3aa6e653d160280e28f9b872add54222428369189488a20718782635f",
+          "public_url": "/assets/radiolink/r12ds/web-ja-v1/r12ds-p3-f1.png",
+          "staged_asset_path": null
+        },
+        {
+          "figure_id": "r12ds-p3-f2",
+          "source_page": 3,
+          "source_repository_path": "manuals/r12ds/web-ja-v1/assets/r12ds-p3-f2.png",
+          "source_sha256": "21a96b3cd4a10c22e3823075c8f9eeec8b49df89904cfc3f1f9d5aff0679a4b9",
+          "display_repository_path": "manuals/r12ds/web-ja-v1/assets/r12ds-p3-f2.png",
+          "display_sha256": "21a96b3cd4a10c22e3823075c8f9eeec8b49df89904cfc3f1f9d5aff0679a4b9",
+          "public_url": "/assets/radiolink/r12ds/web-ja-v1/r12ds-p3-f2.png",
+          "staged_asset_path": null
+        },
+        {
+          "figure_id": "r12ds-p4-f1",
+          "source_page": 4,
+          "source_repository_path": "manuals/r12ds/web-ja-v1/assets/r12ds-p4-f1.jpeg",
+          "source_sha256": "33176ea999b71660b7e28a8f416394e01e9edeb1a48590e9e6e76e1caf322652",
+          "display_repository_path": "manuals/r12ds/web-ja-v1/assets/r12ds-p4-f1.jpeg",
+          "display_sha256": "33176ea999b71660b7e28a8f416394e01e9edeb1a48590e9e6e76e1caf322652",
+          "public_url": "/assets/radiolink/r12ds/web-ja-v1/r12ds-p4-f1.jpeg",
+          "staged_asset_path": null
+        },
+        {
+          "figure_id": "r12ds-p4-f2",
+          "source_page": 4,
+          "source_repository_path": "manuals/r12ds/web-ja-v1/assets/r12ds-p4-f2.jpeg",
+          "source_sha256": "71263c3b1c27a61768acc9a027e5636956c4078c1dfacaa1ea3b908a63c83dc2",
+          "display_repository_path": "manuals/r12ds/web-ja-v1/assets/r12ds-p4-f2.jpeg",
+          "display_sha256": "71263c3b1c27a61768acc9a027e5636956c4078c1dfacaa1ea3b908a63c83dc2",
+          "public_url": "/assets/radiolink/r12ds/web-ja-v1/r12ds-p4-f2.jpeg",
+          "staged_asset_path": null
+        }
+      ],
+      "counts": {
+        "canonical_units": 23,
+        "output_unit_markers": 23,
+        "canonical_textual_units": 16,
+        "fully_matching_textual_units_before": 14,
+        "fully_matching_textual_units_after": 15,
+        "partially_isolated_textual_units": 1,
+        "fully_isolated_textual_units": 0,
+        "source_text_characters": 1958,
+        "isolated_characters": 92,
+        "retained_text_character_ratio": 0.9530132788559755,
+        "source_table_count": 2,
+        "table_count_before": 1,
+        "table_count_after": 2,
+        "source_figure_count": 7,
+        "figure_count_before": 6,
+        "figure_count_after": 7,
+        "staged_missing_assets": 1,
+        "preserved_explicit_old_anchors": 23,
+        "restored_text_unit_bodies_vs_existing": 2,
+        "restored_text_unit_body_characters_vs_existing": 625
+      },
+      "validation": {
+        "source_candidate_minus_exact_isolations_and_asset_variants": "PASS",
+        "raw_source_figure_sha": "PASS",
+        "canonical_sha": "PASS",
+        "manufacturer_warning_units": "PASS",
+        "existing_anchors": "PASS",
+        "new_generic_ai_warning": "NONE",
+        "production_build": "NOT_RUN_IN_WORKER_SCOPE",
+        "browser": "NOT_RUN_IN_WORKER_SCOPE",
+        "retained_canonical_text_after_whitespace_normalization": "PASS",
+        "unmatched_retained_textual_units": []
+      },
+      "source_issues_retained_without_isolation": [
+        {
+          "review_item_id": "r12ds-ri03",
+          "unit_ids": ["r12ds-w002", "r12ds-w007", "r12ds-w010", "r12ds-w023"],
+          "reason": "Casing photographs/labels state 4.6–10 V/DC; operating specification states 4.8–10 V. Both literal source locations remain distinct. The same 10 V maximum and 0.2 V lower-bound discrepancy do not demonstrate a dangerous over-voltage instruction; source-faithful publication is not a hardware voltage guarantee. Technical review and Agent answer permission remain unchanged."
+        }
+      ],
+      "restored_text_unit_bodies": [
+        {
+          "unit_id": "r12ds-w009",
+          "retained_canonical_characters": 153
+        },
+        {
+          "unit_id": "r12ds-w023",
+          "retained_canonical_characters": 472
+        }
+      ],
+      "site_product_id": "r12ds",
+      "site_page": "src/content/docs/manuals/r12ds/index.mdx",
+      "metadata_file": "src/data/manuals/receiver-web-pilot.json",
+      "unit_ids": [
+        "r12ds-w001",
+        "r12ds-w002",
+        "r12ds-w003",
+        "r12ds-w004",
+        "r12ds-w005",
+        "r12ds-w006",
+        "r12ds-w007",
+        "r12ds-w008",
+        "r12ds-w009",
+        "r12ds-w010",
+        "r12ds-w011",
+        "r12ds-w012",
+        "r12ds-w013",
+        "r12ds-w014",
+        "r12ds-w015",
+        "r12ds-w016",
+        "r12ds-w017",
+        "r12ds-w018",
+        "r12ds-w019",
+        "r12ds-w020",
+        "r12ds-w021",
+        "r12ds-w022",
+        "r12ds-w023"
+      ],
+      "old_explicit_anchor_ids": [
+        "r12ds-w001",
+        "r12ds-w002",
+        "r12ds-w003",
+        "r12ds-w004",
+        "r12ds-w005",
+        "r12ds-w006",
+        "r12ds-w007",
+        "r12ds-w008",
+        "r12ds-w009",
+        "r12ds-w010",
+        "r12ds-w011",
+        "r12ds-w012",
+        "r12ds-w013",
+        "r12ds-w014",
+        "r12ds-w015",
+        "r12ds-w016",
+        "r12ds-w017",
+        "r12ds-w018",
+        "r12ds-w019",
+        "r12ds-w020",
+        "r12ds-w021",
+        "r12ds-w022",
+        "r12ds-w023"
+      ],
+      "source_minus_isolations_normalized_sha256": "d9c924cea5ce363099b0a80d2403e123a48cc51ba4e05422265a4aec403789ab",
+      "manufacturer_warning_texts": [
+        "### 送信機とのバインド（リンク）方法\n1. 送信機と受信機を50 cm以内に近づけます。\n2. 送信機の電源を入れてから、R12DSに電源を供給します。\n3. R12DSのCH3をESC、フライトコントローラー、またはサーボに接続します。\n4. R12DSの黒いバインドボタンを、細い棒またはペンで1秒間押し、受信機のLEDが点滅し始めたら放します。約8回点滅した後、受信機の信号LEDが点灯状態になれば、バインド完了です。"
+      ],
+      "preserved_publication_fields": {
+        "route": "/manuals/r12ds/",
+        "product_route": "/radiolink/r12ds/",
+        "source": {
+          "document_id": "r12ds_manual",
+          "repository_path": "sources/en/r12ds_manual.pdf",
+          "sha256": "2b53d848c0f1db993688d8c369402a06087c6dabb30db3a042aef54b5bc8c957",
+          "source_url": "https://www.radiolink.com/download/a51f09b44c4df3c00402beb57933e164.pdf",
+          "version": null,
+          "page_count": 5
+        },
+        "canonical_sha256": "88a135cfb00c2fbe97311ff8ea0a7591cfb1e64dfcc10b0d0d71439e57e2d20e",
+        "translation_qa_sha256": "f1bc782cce0ae5a04d01dd493038f9245e9c50d069b5feae77458409fcf731ec",
+        "publication_status": "UNPUBLISHED",
+        "publication_readiness": "HOLD",
+        "web_qa_status": "QA_REQUIRED"
+      },
+      "previous_site_mdx_sha256": "505de8f8898d8e0a5db626d9614b9edfeb6a01aca58ee2e8f23bff1728c29293",
+      "partial_unit_ids": ["r12ds-w009"]
+    }
+  ],
+  "metadata_preservation": [
+    {
+      "path": "src/data/manuals/receiver-web-pilot.json",
+      "excluded_routes": [
+        "/manuals/cm210/",
+        "/manuals/r12ds/",
+        "/manuals/r6dsm/",
+        "/manuals/r8sm/"
+      ],
+      "unrelated_records_count": 2,
+      "unrelated_records_sha256": "66a02107c53948d422a0e9ccbc17f1334750660b7fb0f4004ca2f49907f78b1e"
+    },
+    {
+      "path": "src/data/manuals/remaining-web.json",
+      "excluded_routes": [
+        "/manuals/cm210/",
+        "/manuals/r12ds/",
+        "/manuals/r6dsm/",
+        "/manuals/r8sm/",
+        "/manuals/elrs-915mhz/"
+      ],
+      "unrelated_records_count": 39,
+      "unrelated_records_sha256": "586924a59be06d939b585ee14834c31266fb1e71892149c36dcd9c9e5c1ed6d7"
+    },
+    {
+      "path": "src/data/manuals/fidelity-restorations.json",
+      "excluded_routes": [
+        "/manuals/cm210/",
+        "/manuals/r12ds/",
+        "/manuals/r6dsm/",
+        "/manuals/r8sm/"
+      ],
+      "unrelated_records_count": 14,
+      "unrelated_records_sha256": "e644932143d9cfd0829d9dcb40dc23a97d4a0bc490e0793a351a328b1dc3db62"
+    },
+    {
+      "path": "src/data/manuals/initial-release.json",
+      "excluded_routes": [
+        "/manuals/cm210/",
+        "/manuals/r12ds/",
+        "/manuals/r6dsm/",
+        "/manuals/r8sm/",
+        "/manuals/elrs-915mhz/",
+        "/manuals/trainer-cable/"
+      ],
+      "unrelated_records_count": 51,
+      "unrelated_records_sha256": "90b39dabd039e5c0cbbb122b567bb2593b084ba06ace478a0b8f5f56f38a56db"
+    }
+  ]
+}

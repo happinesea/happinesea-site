@@ -23,12 +23,6 @@ import { withBase } from '../../../../lib/urls';
 
 この日本語版はhappinesea hobbyによる翻訳です。メーカー公式の日本語版ではありません。
 
-:::caution[確認待ちの手順について]
-保留表示を含む一連の操作・接続手順は実行しないでください。手順番号を飛ばして進めず、確認が取れるまで参照用として扱ってください。
-:::
-
-挿図は英語原図のまま掲載しています。
-
 適用資料：Radiolink SU04 公式英語取扱説明書（文書版・発行日不明、14頁）。製品・Firmwareの適用範囲は原典記載によります。
 
 <span id="su04-w001" data-translation-unit="su04-w001"></span>
@@ -59,10 +53,6 @@ www.radiolink.com
 
 SU04は送受信一体型の超音波センサーで、PIXHAWKおよびMINI PIXに対応します。ドローンの水平8方向の自律障害物回避、上方向の障害物回避、下方向の高度保持を支援します。検出距離は40 cm～450 cmです。フライトコントローラーには3つのモジュールを同時接続でき、接続ポートはtelem1、telem2、i2cです。
 
-:::note[原典について]
-文書版・発行日・対象SU04 Revisionは不明です。写真のMini Pix V1.0や基板上の版表示をSU04の文書版として確定しません。写真SR05とSU04との製品Identity未確認は、別項目su04-ri08のHOLDとして扱います。
-:::
-
 <span id="su04-w008" data-translation-unit="su04-w008"></span>
 
 ### 障害物回避
@@ -71,61 +61,41 @@ SU04は送受信一体型の超音波センサーで、PIXHAWKおよびMINI PIX�
 
 ### ファームウェアの更新要件
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w010" data-translation-unit="su04-w010"></span>
 
 #### Mini Pix用ファームウェア
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w011" data-translation-unit="su04-w011"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+RadioLinkの地上局Mission Plannerを使用して、最新ファームウェア（原文ではV3.5.5より上のファームウェア）を直接書き込みます。
 
 <span id="su04-w012" data-translation-unit="su04-w012"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+Mini Pix用ファームウェアのダウンロード先：
+https://www.radiolink.com/minipix_firmware
 
 <span id="su04-w013" data-translation-unit="su04-w013"></span>
 
 #### PIXHAWK用ファームウェア
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w014" data-translation-unit="su04-w014"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+自動障害物回避機能には、PIXHAWKのファームウェア3.6以降が必要です。MPからV3.6より上のファームウェアを書き込めます。
 
 <span id="su04-w015" data-translation-unit="su04-w015"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::caution[注意]
+注：3.5未満のファームウェアには対応していません。
 :::
 
 <span id="su04-w016" data-translation-unit="su04-w016"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+ファームウェアを書き込んでも、従来の機能とパラメーターは変更されず、キャリブレーションも必要ありません。
 
 <span id="su04-w017" data-translation-unit="su04-w017"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+PIXHAWK用ファームウェアのダウンロード先：
+https://www.radiolink.com/pixhwak_firmware
 
 <span id="su04-w018" data-translation-unit="su04-w018"></span>
 
@@ -153,23 +123,13 @@ SU04は送受信一体型の超音波センサーで、PIXHAWKおよびMINI PIX�
 SU04を使用するときは、LiPoバッテリーで給電してください。USBケーブルで直接給電しないでください。
 :::
 
-:::note[原典について]
-パソコン接続時のLED説明がありますが、これはUSB給電で使用可能という意味にはしません。2頁と9頁のLiPo給電・USB給電禁止を保持し、接続ケーブルや給電経路は推測で追加しません。
-:::
-
 <span id="su04-w024" data-translation-unit="su04-w024"></span>
 
 #### Mini Pixへの接続
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w025" data-translation-unit="su04-w025"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+3本の配線だけを使用する4ピン－6ピンケーブルを用います。下図のように、4ピン側をモジュールに、6ピン側をフライトコントローラーに接続します。
 
 <span id="su04-w026" data-translation-unit="su04-w026"></span>
 
@@ -177,45 +137,27 @@ SU04を使用するときは、LiPoバッテリーで給電してください。
 
 <span id="su04-w027" data-translation-unit="su04-w027"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/su04/web-ja-v1/su04-p3-f1.jpeg" width={348} height={375} figureId="su04-p3-f1" alt={"Mini Pixとセンサー基板の接続写真。Mini PixにはV1.0、TELEM1、TELEM2の表示があり、センサー基板にはSR05と読める表示があります。4ピン－6ピンケーブルのうち3線で接続する本文の例です。基板表示をSU04の確定Revisionとは扱いません。"} caption={"Mini Pixとセンサー基板の接続写真。Mini PixにはV1.0、TELEM1、TELEM2の表示があり、センサー基板にはSR05と読める表示があります。4ピン－6ピンケーブルのうち3線で接続する本文の例です。基板表示をSU04の確定Revisionとは扱いません。"} />
 
 <span id="su04-w028" data-translation-unit="su04-w028"></span>
 
 ### 設定方法
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w029" data-translation-unit="su04-w029"></span>
 
 #### モジュールの種類の設定
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w030" data-translation-unit="su04-w030"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+PIXHAWKは4種類の障害物回避モジュールに対応しています。Mission PlannerのPRX_TYPEを設定してSU04を使用できます。
 
 <span id="su04-w031" data-translation-unit="su04-w031"></span>
 
 #### 設定手順
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w032" data-translation-unit="su04-w032"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+設定／調整（CONFIG/TUNING）を選択し、全パラメーター一覧（Full Parameter List）をクリックします。検索欄に「PRX_TYPE」（障害物回避モジュールの種類）と入力してEnterキーを押すと、MPに近接センサーの種類の選択肢が表示されます。値を2に設定します（SU04をTELEMポート経由のMAVLink通信でフライトコントローラーに接続する設定です）。すべてのパラメーターの設定後、パラメーター書き込み（Write Params）をクリックして保存します。
 
 <span id="su04-w033" data-translation-unit="su04-w033"></span>
 
@@ -223,53 +165,35 @@ SU04を使用するときは、LiPoバッテリーで給電してください。
 
 <span id="su04-w034" data-translation-unit="su04-w034"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/su04/web-ja-v1/su04-p4-f1.jpeg" width={1024} height={501} figureId="su04-p4-f1" alt={"モジュール種類の設定画面。手順1：CONFIG/TUNING、2：Full Parameter List、3：検索欄PRX_TYPE、4：PRX_TYPEの値2（MAVLink）、5：Write Paramsを示します。選択肢は0:None、1:LightWareSF40C、2:MAVLink、3:TeraRangerTower、4:RangeFinderです。画面タイトルにはMission Planner For Radiolink 1.3.49.6、APM:Copter V3.5.5と表示されています。"} caption={"モジュール種類の設定画面。手順1：CONFIG/TUNING、2：Full Parameter List、3：検索欄PRX_TYPE、4：PRX_TYPEの値2（MAVLink）、5：Write Paramsを示します。選択肢は0:None、1:LightWareSF40C、2:MAVLink、3:TeraRangerTower、4:RangeFinderです。画面タイトルにはMission Planner For Radiolink 1.3.49.6、APM:Copter V3.5.5と表示されています。"} />
 
 <span id="su04-w035" data-translation-unit="su04-w035"></span>
 
 #### 障害物回避の有効化設定
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w036" data-translation-unit="su04-w036"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+（1）SU04の障害物回避距離は、AVOID_DIST_MAXまたはAVOID_MARGINの値を変更して設定できます。
 
 <span id="su04-w037" data-translation-unit="su04-w037"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/su04/web-ja-v1/su04-p4-f2.jpeg" width={1020} height={550} figureId="su04-p4-f2" alt={"障害物回避の設定画面。CONFIG/TUNING→Full Parameter Tree→AVOIDを開き、AVOID_DIST_MAX=3、AVOID_ENABLE=2、AVOID_MARGIN=3とし、Write Paramsで保存する順序を示します。AVOID_DIST_MAXのUnit欄はm、Range欄は3 30、AVOID_MARGINの範囲は1 10です。AVOID_DIST_MAXはAltHoldでの障害物からの距離、AVOID_MARGINの説明はGPSモードで障害物から少なくとも確保する距離（m）です。原図の値と範囲を本文の別表現へ置換していません。"} caption={"障害物回避の設定画面。CONFIG/TUNING→Full Parameter Tree→AVOIDを開き、AVOID_DIST_MAX=3、AVOID_ENABLE=2、AVOID_MARGIN=3とし、Write Paramsで保存する順序を示します。AVOID_DIST_MAXのUnit欄はm、Range欄は3 30、AVOID_MARGINの範囲は1 10です。AVOID_DIST_MAXはAltHoldでの障害物からの距離、AVOID_MARGINの説明はGPSモードで障害物から少なくとも確保する距離（m）です。原図の値と範囲を本文の別表現へ置換していません。"} />
 
 <span id="su04-w038" data-translation-unit="su04-w038"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+① AVOID_DIST_MAX：高度保持（AltHold）モードでの最大回避距離です。単位はメートルです。
 
 <span id="su04-w039" data-translation-unit="su04-w039"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+② AVOID_MARGIN：位置保持（Loiter）モードでの最大回避距離です。単位はメートルです。
 
 <span id="su04-w040" data-translation-unit="su04-w040"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+（2）SU04の障害物回避の有効／無効は、AVOID_ENABLEの値を変更して設定できます。
 
 <span id="su04-w041" data-translation-unit="su04-w041"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+AVOID_ENABLE：値0（選択肢「None」）は障害物回避機能OFF、値2（選択肢「Use Proximity Sensor」）は障害物回避機能ONを示します。
 
 <span id="su04-w042" data-translation-unit="su04-w042"></span>
 
@@ -279,69 +203,41 @@ SU04を使用するときは、LiPoバッテリーで給電してください。
 
 #### 設定手順
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w044" data-translation-unit="su04-w044"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+「CONFIG/TUNING」を選択し、全パラメーターツリー（Full Parameter Tree）→「AVOID」をクリックすると、AVOID_DIST_MAX、AVOID_ENABLE、AVOID_MARGINが表示されます。AVOID_DIST_MAXを3（3 m）に設定します。原文では、これにより最大回避距離の有効値が3 m～4.5 mになると説明されています。AVOID_ENABLEを2（use proximity sensor）に設定すると、障害物回避センサーが有効になります。AVOID_MARGINを3（3 m、有効値は1～10）に設定します。原文では、GPSモード中に障害物から少なくとも1 m～10 mの距離を保とうとすると説明されています。すべてのパラメーターの設定後、「Write Params」をクリックして保存します。
 
 <span id="su04-w045" data-translation-unit="su04-w045"></span>
 
 #### 送信機による障害物回避の設定
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w046" data-translation-unit="su04-w046"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+送信機で障害物回避機能の有効／無効を切り替える設定を行うかどうかは、使用習慣に応じて選択します。
 
 <span id="su04-w047" data-translation-unit="su04-w047"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+PIXHAWKの初期設定では、AltHoldモードとLoiterモードで障害物回避機能が常に自動で有効になり、Stabilizeモードに切り替えると自動で無効になります。
 
 <span id="su04-w048" data-translation-unit="su04-w048"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+送信機から障害物回避機能の有効／無効を切り替える場合は、Mission Plannerで設定する必要があります。
 
 <span id="su04-w049" data-translation-unit="su04-w049"></span>
 
 ### パラメーターの設定
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w050" data-translation-unit="su04-w050"></span>
 
 #### Mission Plannerでの設定
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w051" data-translation-unit="su04-w051"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+「CONFIG/TUNING」→「Full Parameter List」をクリックし、検索欄に「CH7_OPT」（障害物回避の有効／無効の切り替えにCH7を使用する設定）と入力してEnterキーを押します。対応する値を設定することで、CH7のPWM値が1800より大きいときに実行する機能を選択できます。
 
 <span id="su04-w052" data-translation-unit="su04-w052"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/su04/web-ja-v1/su04-p5-f1.jpeg" width={1021} height={478} figureId="su04-p5-f1" alt={"CH7の機能割り当て画面。CONFIG/TUNING→Full Parameter List→検索CH7_OPT→値40（Object Avoidance）→Write Paramsの順序です。CH7が1800 pwmより大きいときに実行する機能を選ぶという説明があります。"} caption={"CH7の機能割り当て画面。CONFIG/TUNING→Full Parameter List→検索CH7_OPT→値40（Object Avoidance）→Write Paramsの順序です。CH7が1800 pwmより大きいときに実行する機能を選ぶという説明があります。"} />
 
 <span id="su04-w053" data-translation-unit="su04-w053"></span>
 
@@ -349,35 +245,23 @@ SU04を使用するときは、LiPoバッテリーで給電してください。
 
 <span id="su04-w054" data-translation-unit="su04-w054"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+値を40（Object Avoidance）に設定します。CH7を制御するスイッチを操作すると、障害物回避機能の有効／無効を切り替えられます。すべてのパラメーターの設定後、「Write Params」をクリックして保存します。
 
 <span id="su04-w055" data-translation-unit="su04-w055"></span>
 
 #### 送信機での設定
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w056" data-translation-unit="su04-w056"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+CH7を制御する2ポジションスイッチ（例：AT9SのSWA）を選択します。MPのフェイルセーフ（FailSafe）メニューでCH7のPWM値を確認できます。
 
 <span id="su04-w057" data-translation-unit="su04-w057"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+初期設定（INITIAL SETUP）→「FailSafe」をクリックします。SWAを下側にするとCH7のPWM値が1800より大きくなり、障害物回避機能が有効になります。SWAを上側にするとCH7のPWM値が1800より小さくなり、障害物回避機能が無効になります。
 
 <span id="su04-w058" data-translation-unit="su04-w058"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/su04/web-ja-v1/su04-p6-f1.jpeg" width={827} height={708} figureId="su04-p6-f1" alt={"AT9SのSWAを下側へ操作した例。図中の英語は「SWAを下側にするとCH7のPWM値が1800より大きくなり、障害物回避機能が有効になる」という意味です。Radio 7は1933、Radio 8も1933と表示。その他の表示例はRadio 1=1497、2=1495、3=1073、4=1502、5=1065、6=1431です。"} caption={"AT9SのSWAを下側へ操作した例。図中の英語は「SWAを下側にするとCH7のPWM値が1800より大きくなり、障害物回避機能が有効になる」という意味です。Radio 7は1933、Radio 8も1933と表示。その他の表示例はRadio 1=1497、2=1495、3=1073、4=1502、5=1065、6=1431です。"} />
 
 <span id="su04-w059" data-translation-unit="su04-w059"></span>
 
@@ -385,43 +269,27 @@ SU04を使用するときは、LiPoバッテリーで給電してください。
 
 <span id="su04-w060" data-translation-unit="su04-w060"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/su04/web-ja-v1/su04-p7-f1.jpeg" width={947} height={708} figureId="su04-p7-f1" alt={"AT9SのSWAを上側へ操作した例。図中の英語は「SWAを上側にするとCH7のPWM値が1800より小さくなり、障害物回避機能が無効になる」という意味です。INITIAL SETUP→FailSafeでRadio 7を確認し、1065と表示されています。"} caption={"AT9SのSWAを上側へ操作した例。図中の英語は「SWAを上側にするとCH7のPWM値が1800より小さくなり、障害物回避機能が無効になる」という意味です。INITIAL SETUP→FailSafeでRadio 7を確認し、1065と表示されています。"} />
 
 <span id="su04-w061" data-translation-unit="su04-w061"></span>
 
 #### 障害物回避の動作確認
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w062" data-translation-unit="su04-w062"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+すべてのパラメーターを設定し、SU04をPIXHAWKに接続したら、SU04の障害物回避動作を確認できます。
 
 <span id="su04-w063" data-translation-unit="su04-w063"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+PIXHAWKを切断し、Mission Plannerを開き直すと、SU04の動作状態を示す新しいメニューが自動で開きます。自動で開かない場合は、デスクトップのタスクバーにあるセンサーのアイコンをクリックしてください。
 
 <span id="su04-w064" data-translation-unit="su04-w064"></span>
 
 #### 飛行モード
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w065" data-translation-unit="su04-w065"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+PIXHAWKのパラメーター設定が完了し、SU04が正常に動作してから、飛行モードを設定します。基本の飛行モードは、1：Stabilize、2：AltHold、3：Loiterです。
 
 <span id="su04-w066" data-translation-unit="su04-w066"></span>
 
@@ -429,59 +297,41 @@ SU04を使用するときは、LiPoバッテリーで給電してください。
 
 <span id="su04-w067" data-translation-unit="su04-w067"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/su04/web-ja-v1/su04-p8-f1.jpeg" width={645} height={417} figureId="su04-p8-f1" alt={"飛行モード設定画面。INITIAL SETUP→Flight Modesを選び、Flight Mode 1=Stabilize、2=AltHold、3=Loiterとする箇所が強調されています。4～6はRTL、Current ModeはBrake、Current PWM 5は1065と表示されています。Save Modesはモード設定の保存ボタンです。画面内の中国語併記を日本語UIとみなさず、原画像を保持します。"} caption={"飛行モード設定画面。INITIAL SETUP→Flight Modesを選び、Flight Mode 1=Stabilize、2=AltHold、3=Loiterとする箇所が強調されています。4～6はRTL、Current ModeはBrake、Current PWM 5は1065と表示されています。Save Modesはモード設定の保存ボタンです。画面内の中国語併記を日本語UIとみなさず、原画像を保持します。"} />
 
 <span id="su04-w068" data-translation-unit="su04-w068"></span>
 
 #### 動作条件
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w069" data-translation-unit="su04-w069"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::caution[注意]
+注意：上記のすべてのパラメーターを設定した後、PIXHAWKを再接続し、MPを開き直してください。
 :::
 
 <span id="su04-w070" data-translation-unit="su04-w070"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+すべてのパラメーターが正しく設定できたことを確認したら、初回飛行時は、壁などの障害物がある広い場所を選んで試験します。
 
 <span id="su04-w071" data-translation-unit="su04-w071"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+通常の飛行試験の手順は次のとおりです。
 
 <span id="su04-w072" data-translation-unit="su04-w072"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+1. ドローンの電源を入れ、PIXHAWKの初期化完了を示す青LEDの点滅を待ちます。
 
 <span id="su04-w073" data-translation-unit="su04-w073"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+2. PIXHAWKの青LEDが点滅している状態で、セーフティスイッチの赤LEDが点灯するまで、セーフティスイッチを約1～2秒押します。
 
 <span id="su04-w074" data-translation-unit="su04-w074"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+3. 原文では「Disarmed」と記載され、Mode 2の送信機ではスロットルスティックを右下隅へ、Mode 1の送信機ではスロットルスティックを左下隅へ、エルロンスティックを下へ動かすと説明されています。また、この「disarmed」が成功するとモーターが動き始めると記載されています。その後、スロットルスティックをゆっくり上げ、ドローンが飛び立とうとするときにLoiterモードへ切り替えるという記述です。
 
 <span id="su04-w075" data-translation-unit="su04-w075"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+4. SWA（または最初に設定した別の2ポジションスイッチ）を操作して障害物回避機能を有効にします。スロットルとエルロンのスティックを操作し、ドローンを壁や障害物へ近づけます。ドローンは接近速度を制御し、壁や障害物の3 m手前で自動停止します。速度が高すぎたり慣性の影響を受けたりして障害物との距離が3 m未満になった場合は、自動で障害物から3 m離れた位置へ戻ります。
 
 <span id="su04-w076" data-translation-unit="su04-w076"></span>
 
@@ -497,45 +347,33 @@ SU04を使用するときは、LiPoバッテリーで給電してください。
 1. SU04を使用するときは、PIXHAWKにLiPoバッテリーで給電する必要があります。USB給電は使用できません。パソコンに接続したUSBケーブルで給電すると、SU04は正常に動作しません。
 :::
 
-:::note[原典について]
-パソコン接続時のLED説明がありますが、これはUSB給電で使用可能という意味にはしません。2頁と9頁のLiPo給電・USB給電禁止を保持し、接続ケーブルや給電経路は推測で追加しません。
-:::
-
 <span id="su04-w079" data-translation-unit="su04-w079"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::caution[注意]
+2. 初回飛行時は、安全な飛行のためドローンを低速で飛行させてください。
 :::
 
 <span id="su04-w080" data-translation-unit="su04-w080"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::caution[注意]
+3. AltHoldモードでは、障害物に遭遇すると、ドローンの傾斜角にピッチとロールを組み合わせて応答するため、全速飛行ではブレーキが間に合わない場合があります。一方、原文ではPosHoldモードではピッチとロールがどれほど速くても、障害物に遭遇すると前進を止めると説明されています。そのため、水平方向の障害物回避機能をPosHoldモードで使用することを推奨しています。
 :::
 
 <span id="su04-w081" data-translation-unit="su04-w081"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+4. SU04は水平8方向の自律障害物回避を支援します。モジュールのボタンを押すと方向設定を変更できます（初期方向は前方です）。1回押すごとに時計回りに45°変わり、センサーのLEDは押した回数と同じ回数点滅します。例えば、2回押すと90°変わり、LEDは2回点滅します。
 
 <span id="su04-w082" data-translation-unit="su04-w082"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/su04/web-ja-v1/su04-p9-f1.jpeg" width={640} height={378} figureId="su04-p9-f1" alt={"方向変更ボタンを赤枠で示した基板写真。コネクター横の表示は5V、SCL / TX、SDA / RX、GNDです。GNDはグランド、SCL/SDAはI2C側、TX/RXは送受信側の端子表示として原文字を保持します。基板にはSR05 V1.0、RadioLink、080115、上辺にG 5 D C Gとあります。これらをSU04の正式Revisionや適用FWとは推定しません。"} caption={"方向変更ボタンを赤枠で示した基板写真。コネクター横の表示は5V、SCL / TX、SDA / RX、GNDです。GNDはグランド、SCL/SDAはI2C側、TX/RXは送受信側の端子表示として原文字を保持します。基板にはSR05 V1.0、RadioLink、080115、上辺にG 5 D C Gとあります。これらをSU04の正式Revisionや適用FWとは推定しません。"} />
 
 <span id="su04-w083" data-translation-unit="su04-w083"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+このボタンを押して障害物回避の方向を変更します。1回押すごとに時計回りに45°変わります。
 
 <span id="su04-w084" data-translation-unit="su04-w084"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+MPでセンサーの方向を確認できます。
 
 <span id="su04-w085" data-translation-unit="su04-w085"></span>
 
@@ -543,53 +381,35 @@ SU04を使用するときは、LiPoバッテリーで給電してください。
 
 <span id="su04-w086" data-translation-unit="su04-w086"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/su04/web-ja-v1/su04-p10-f1.png" width={535} height={421} figureId="su04-p10-f1" alt={"右方向の障害物検出例。右側の距離は1.8 m、その他7方向は4.5 mと表示されています。ウィンドウ上部は半径5 m、MAVサイズ0.8 mの表示です。"} caption={"右方向の障害物検出例。右側の距離は1.8 m、その他7方向は4.5 mと表示されています。ウィンドウ上部は半径5 m、MAVサイズ0.8 mの表示です。"} />
 
 <span id="su04-w087" data-translation-unit="su04-w087"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+この図は、障害物回避の方向が右向きであることを示しています。
 
 <span id="su04-w088" data-translation-unit="su04-w088"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+5. モジュールの緑LEDが点灯し続けている場合は、SU04が障害物を検出しています。点滅している場合は、障害物を検出していません。
 
 <span id="su04-w089" data-translation-unit="su04-w089"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+6. パソコンに接続すると、モジュールのLEDが4～6回素早く点滅し、接続に成功すると点灯し続けます。
 
 <span id="su04-w090" data-translation-unit="su04-w090"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+7. SU04の不感領域はゼロですが、検出距離が40 cm未満の場合は40 cmと表示します。SU04は送受信一体型の超音波センサーで、検出距離は40 cm～450 cmです。
 
 <span id="su04-w091" data-translation-unit="su04-w091"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+8. SU04のメニューで確認できるのは水平方向の検出距離だけです。検出距離の値が表示されない場合は、障害物回避の方向が上向きになっている可能性があります。この場合はDataFlash Logsで距離を確認する必要があります。
 
 <span id="su04-w092" data-translation-unit="su04-w092"></span>
 
 ### 上方向の衝突回避
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w093" data-translation-unit="su04-w093"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+1. 上方向の衝突回避機能は障害物回避機能と同じで、方向ボタンを押して回避方向を上向きに設定します。方向調整LEDは最初に約5～6回素早く点滅します。下図のように値を確認できます。
 
 <span id="su04-w094" data-translation-unit="su04-w094"></span>
 
@@ -597,62 +417,40 @@ SU04を使用するときは、LiPoバッテリーで給電してください。
 
 <span id="su04-w095" data-translation-unit="su04-w095"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/su04/web-ja-v1/su04-p11-f1.png" width={743} height={586} figureId="su04-p11-f1" alt={"上向き設定時の表示例として掲載された画面。水平8方向はそれぞれ4.5 m、上部は半径5 m、MAVサイズ0.8 mです。この画面だけでは上方向の検出距離を読み取れず、本文のDataFlash Logsによる確認案内を保持します。"} caption={"上向き設定時の表示例として掲載された画面。水平8方向はそれぞれ4.5 m、上部は半径5 m、MAVサイズ0.8 mです。この画面だけでは上方向の検出距離を読み取れず、本文のDataFlash Logsによる確認案内を保持します。"} />
 
 <span id="su04-w096" data-translation-unit="su04-w096"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+この図は、障害物回避の方向が上向きであることを示しています。
 
 <span id="su04-w097" data-translation-unit="su04-w097"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+衝突回避距離は、MPのAVOID_MARGINで設定できます。
 
 <span id="su04-w098" data-translation-unit="su04-w098"></span>
 
 ### 高度保持（AltHold）機能
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w099" data-translation-unit="su04-w099"></span>
 
 #### 接続方法
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
 
 <span id="su04-w100" data-translation-unit="su04-w100"></span>
 
 #### PIXHAWKへの接続
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w101" data-translation-unit="su04-w101"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+下図のように、4ピンケーブルの一端をPIXHAWKのI2Cポートに、もう一端をSU04に接続します。
 
 <span id="su04-w102" data-translation-unit="su04-w102"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/su04/web-ja-v1/su04-p11-f2.jpeg" width={267} height={211} figureId="su04-p11-f2" alt={"高度保持用にセンサーをPIXHAWKのI2Cへ接続した写真。本文は4ピンケーブルの両端接続とセンサー下向きの条件を示しています。"} caption={"高度保持用にセンサーをPIXHAWKのI2Cへ接続した写真。本文は4ピンケーブルの両端接続とセンサー下向きの条件を示しています。"} />
 
 <span id="su04-w103" data-translation-unit="su04-w103"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::caution[注意]
+必ずセンサーの方向を下向きにしてください。
 :::
 
 <span id="su04-w104" data-translation-unit="su04-w104"></span>
@@ -663,39 +461,25 @@ SU04を使用するときは、LiPoバッテリーで給電してください。
 
 #### Mini Pixへの接続
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w106" data-translation-unit="su04-w106"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+下図のように、ケーブルの6ピン側をMINI PIXのI2Cポートに、4ピン側をSU04に接続します。
 
 <span id="su04-w107" data-translation-unit="su04-w107"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/su04/web-ja-v1/su04-p12-f1.jpeg" width={334} height={353} figureId="su04-p12-f1" alt={"Mini Pixとセンサーの直接接続例。Mini PixのGPS/I2C表示の端子へケーブルが接続されています。本文はMini Pix側6ピン、センサー側4ピンの接続を説明しています。写真上のV1.0をSU04のRevisionとは扱いません。"} caption={"Mini Pixとセンサーの直接接続例。Mini PixのGPS/I2C表示の端子へケーブルが接続されています。本文はMini Pix側6ピン、センサー側4ピンの接続を説明しています。写真上のV1.0をSU04のRevisionとは扱いません。"} />
 
 <span id="su04-w108" data-translation-unit="su04-w108"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+または、I2C拡張基板を介して接続します。
 
 <span id="su04-w109" data-translation-unit="su04-w109"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+下図のように、4ピンケーブルの一端をMINI PIXのI2C拡張基板に、もう一端をSU04に接続します。
 
 <span id="su04-w110" data-translation-unit="su04-w110"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/su04/web-ja-v1/su04-p12-f2.jpeg" width={356} height={373} figureId="su04-p12-f2" alt={"Mini PixのI2C拡張基板を介したセンサー接続例。本文は拡張基板とセンサーを4ピンケーブルで接続する説明です。写真にMini Pix V1.0、GPS/I2C、センサー基板のSR05表示があります。"} caption={"Mini PixのI2C拡張基板を介したセンサー接続例。本文は拡張基板とセンサーを4ピンケーブルで接続する説明です。写真にMini Pix V1.0、GPS/I2C、センサー基板のSR05表示があります。"} />
 
 <span id="su04-w111" data-translation-unit="su04-w111"></span>
 
@@ -705,33 +489,21 @@ SU04を使用するときは、LiPoバッテリーで給電してください。
 
 #### 高度保持（AltHold）のパラメーター設定
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="su04-w113" data-translation-unit="su04-w113"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+「INITIAL SETUP」→追加ハードウェア（Optional Hardware）→距離センサー（Range Finder）をクリックし、RangeFinderを「MaxbotixI2C」または「LightWareI2C」に設定します。
 
 <span id="su04-w114" data-translation-unit="su04-w114"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/su04/web-ja-v1/su04-p13-f1.jpeg" width={619} height={713} figureId="su04-p13-f1" alt={"距離センサーの設定画面。INITIAL SETUP→Optional Hardware→Range Finderを開き、MaxbotixI2CまたはLightWareI2Cを設定する順序を示します。選択欄にはMaxbotixI2C、右側にはDistance:0、Voltage:0の表示があります。"} caption={"距離センサーの設定画面。INITIAL SETUP→Optional Hardware→Range Finderを開き、MaxbotixI2CまたはLightWareI2Cを設定する順序を示します。選択欄にはMaxbotixI2C、右側にはDistance:0、Voltage:0の表示があります。"} />
 
 <span id="su04-w115" data-translation-unit="su04-w115"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+Range Finderの設定後、フライトコントローラーを再接続して、この設定メニューに戻ります。検出距離の詳細が表示されれば、Range Finderのパラメーター設定はすべて成功しています。
 
 <span id="su04-w116" data-translation-unit="su04-w116"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+RNGFND_MAX_CMを450、RNGFND_MIN_CMを40に設定します（原文では単位はmeterと記載）。すべてのパラメーターの設定後、「Write Params」をクリックして保存します。
 
 <span id="su04-w117" data-translation-unit="su04-w117"></span>
 
@@ -739,27 +511,19 @@ SU04を使用するときは、LiPoバッテリーで給電してください。
 
 <span id="su04-w118" data-translation-unit="su04-w118"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/su04/web-ja-v1/su04-p14-f1.jpeg" width={1024} height={697} figureId="su04-p14-f1" alt={"検出距離の設定画面。CONFIG/TUNING→Full Parameter Listを開き、RNGFND_MAX_CMを検索して450、RNGFND_MIN_CMを検索して40に設定し、Write Paramsで保存します。双方のUnit欄はcmです。最大値は距離センサーが確実に読み取れる最大距離、最小値は距離センサーが確実に読み取れる最小距離という画面説明です。13頁本文のmeterという表記とは一致しません。"} caption={"検出距離の設定画面。CONFIG/TUNING→Full Parameter Listを開き、RNGFND_MAX_CMを検索して450、RNGFND_MIN_CMを検索して40に設定し、Write Paramsで保存します。双方のUnit欄はcmです。最大値は距離センサーが確実に読み取れる最大距離、最小値は距離センサーが確実に読み取れる最小距離という画面説明です。13頁本文のmeterという表記とは一致しません。"} />
 
 <span id="su04-w119" data-translation-unit="su04-w119"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+RNGFND_MAX_CMは、AltHoldモードで識別できる最大検出距離を表します。
 
 <span id="su04-w120" data-translation-unit="su04-w120"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+RNGFND_MIN_CMは、AltHoldモードで識別できる最小検出距離を表します。
 
 <span id="su04-w121" data-translation-unit="su04-w121"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+センサーと障害物との距離が450 cmを超える場合は、フライトコントローラーで検出距離を識別できないため、気圧計で高度を保持します。
 
 <span id="su04-w122" data-translation-unit="su04-w122"></span>
 

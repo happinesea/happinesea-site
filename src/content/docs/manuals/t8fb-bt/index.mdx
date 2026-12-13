@@ -33,7 +33,7 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="t8fb-bt-p1-f1-unit" data-translation-unit="t8fb-bt-p1-f1-unit"></span>
 
-<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p1-f1.png" width={943} height={943} figureId="t8fb-bt-p1-f1" alt={"原典物理1頁の図1"} caption={"原典物理1頁の図1"} />
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p1-f1.jpeg" width={943} height={943} figureId="t8fb-bt-p1-f1" alt={"原典物理1頁の図1"} caption={"原典物理1頁の図1"} />
 
 <span id="t8fb-bt-p1-f2-unit" data-translation-unit="t8fb-bt-p1-f2-unit"></span>
 
@@ -41,7 +41,7 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="t8fb-bt-p1-f3-unit" data-translation-unit="t8fb-bt-p1-f3-unit"></span>
 
-<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p1-f3.png" width={600} height={180} figureId="t8fb-bt-p1-f3" alt={"原典物理1頁の図3"} caption={"原典物理1頁の図3"} />
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p1-f3.jpeg" width={600} height={180} figureId="t8fb-bt-p1-f3" alt={"原典物理1頁の図3"} caption={"原典物理1頁の図3"} />
 
 <span id="t8fb-bt-p2-body" data-translation-unit="t8fb-bt-p2-body"></span>
 
@@ -111,9 +111,7 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="t8fb-bt-p4-weather-exception" data-translation-unit="t8fb-bt-p4-weather-exception"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+競技会など、やむを得ず湿度の高い環境で本製品を使用する場合は、送信機と受信機を防水布で覆い、雷が発生しているときは飛行させないでください。
 
 <span id="t8fb-bt-p4-safety-remaining" data-translation-unit="t8fb-bt-p4-safety-remaining"></span>
 
@@ -127,9 +125,9 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="t8fb-bt-p4-body" data-translation-unit="t8fb-bt-p4-body"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+9. T8FBの動作電圧は4.8～18 Vです。自分で電池を交換する際は、この範囲外の電池を使用しないでください。
+10. T8FBはR8EF／R8F／R8FM／R8XM／R8SM／R8FG／R7FG／R6FG／R6F／R4FGM／R4Fの各受信機に対応します。他社製受信機は使用できません。
+11. スロットルを左右のどちらのスティックで操作するかの変更や、スティックをセンター復帰式に変更する方法は、https://www.youtube.com/watch?v=hp4g-NTMqMg をご覧ください。
 
 <span id="t8fb-bt-p4-usage-warning" data-translation-unit="t8fb-bt-p4-usage-warning"></span>
 
@@ -143,57 +141,185 @@ import { withBase } from '../../../../lib/urls';
 
 #### 1.2.1 仕様
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+**T8FB送信機**
+
+| 項目 | 値 |
+|---|---|
+| 寸法 | 173 × 102 × 206 mm（6.81 × 4.02 × 8.11 in） |
+| 重量（R8EFを含む） | 0.47 kg（13.05 oz、原典表記） |
+| チャンネル数 | 8チャンネル |
+| 操縦距離 | 空中2,000 m、地上500 m（実際の距離は環境によって異なります） |
+| 動作電流 | 80 mA未満 |
+| 動作電圧 | 4.8～18 V |
+| 出力周波数 | 2.4 GHz ISM帯（2,400～2,483.5 MHz） |
+| 変調方式 | GFSK |
+| チャンネル帯域幅 | 400 kHz |
+| チャンネル間隔 | 1,200 kHz |
+| スペクトラム拡散方式 | FHSS、67チャンネルの疑似ランダム周波数ホッピング |
+| 隣接チャンネル除去比 | 36 dBM超（原典表記） |
+| 送信出力 | 100 mW未満（20 dBM、原典表記） |
+| 受信感度 | −104 dBM（原典表記） |
+| 伝送速度 | 38 kbps |
+| PWM出力範囲 | 1.0～2.0 ms |
+| 分解能 | 4,096、1区分あたり0.5 μs |
+| 周期 | 1フレームあたり15 ms |
+| 電池ボックス寸法 | 115 × 36 × 23.5 mm（4.53 × 1.42 × 0.93 in） |
+| 動作温度 | −20～85 ℃（−4～185 ℉） |
+| 対応受信機 | R8EF（標準）、R8SM、R8FM、R8XM、R8F、R8FG、R7FG、R6FG、R6F、R4FGM、R4F |
+
+**R8EF受信機**
+
+| 項目 | 値 |
+|---|---|
+| 寸法 | 41.5 × 21.5 × 11.5 mm（1.63 × 0.85 × 0.45 in） |
+| 重量 | 7 g |
+| アンテナ長 | 210 mm（8.26 in） |
+| チャンネル数 | 8チャンネル |
+| 操縦距離 | 空中2,000 m、地上500 m（実際の距離は環境によって異なります） |
+| 動作電流 | 5 Vで38～45 mA |
+| 動作電圧 | DC 3～15 V |
+| 出力信号 | PWM（赤色LED）、PWM／SBUS／PPM（青色または紫色LED） |
+| 分解能 | 4,096、1区分あたり0.25 μs |
+| 対応送信機 | T8FB／T8S／RC8X／RC6GS V3／RC4GS V3／RC6GS V2／RC4GS V2／RC6GS／RC4GS |
 
 <span id="t8fb-bt-p6-body" data-translation-unit="t8fb-bt-p6-body"></span>
 
 #### 1.2.2 同梱品
 
+| 品名 | 数量 |
+|---|---:|
+| T8FB送信機 | 1 |
+| R8EF受信機 | 1 |
+| 取扱説明書 | 1 |
+| スロットル復帰用部品 | 1 |
+| 梱包箱 | 1 |
+
 #### 1.2.3 送信機の各部
+
+図はT8FBのMode 2です。
+
+注意：設定ソフトウェアやアプリのパラメーターを変更しなくても、対応するリバーススイッチを切り替えて4チャンネルの方向を変更できます。
 
 <span id="t8fb-bt-p6-f1-unit" data-translation-unit="t8fb-bt-p6-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p6-f1.jpeg" width={1060} height={750} figureId="t8fb-bt-p6-f1" alt={"原典物理6頁の図1"} caption={"原典物理6頁の図1"} />
+
 <span id="t8fb-bt-p6-f2-unit" data-translation-unit="t8fb-bt-p6-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p6-f2.jpeg" width={441} height={256} figureId="t8fb-bt-p6-f2" alt={"原典物理6頁の図2"} caption={"原典物理6頁の図2"} />
 
 <span id="t8fb-bt-p6-f3-unit" data-translation-unit="t8fb-bt-p6-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p6-f3.jpeg" width={198} height={249} figureId="t8fb-bt-p6-f3" alt={"原典物理6頁の図3"} caption={"原典物理6頁の図3"} />
+
 <span id="t8fb-bt-p6-f4-unit" data-translation-unit="t8fb-bt-p6-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p6-f4.jpeg" width={235} height={235} figureId="t8fb-bt-p6-f4" alt={"原典物理6頁の図4"} caption={"原典物理6頁の図4"} />
 
 <span id="t8fb-bt-p6-f5-unit" data-translation-unit="t8fb-bt-p6-f5-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p6-f5.jpeg" width={255} height={255} figureId="t8fb-bt-p6-f5" alt={"原典物理6頁の図5"} caption={"原典物理6頁の図5"} />
+
 <span id="t8fb-bt-p6-f6-unit" data-translation-unit="t8fb-bt-p6-f6-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p6-f6.jpeg" width={236} height={217} figureId="t8fb-bt-p6-f6" alt={"原典物理6頁の図6"} caption={"原典物理6頁の図6"} />
 
 <span id="t8fb-bt-p7-body" data-translation-unit="t8fb-bt-p7-body"></span>
 
+**T8FBのボタンとスイッチ**
+
+- 電源ボタン：上下に動かして電源を入れたり切ったりします。
+- スロットル／ラダー／エルロン／エレベータースティック：初期設定ではチャンネル1～4で機体のロール、ピッチ、スロットル、ヨーを操作します。
+- トリムボタン：1組2個のボタンが4組あり、それぞれロール、ピッチ、スロットル、ヨーをトリム調整します。飛行中に機体をすばやく調整するために使用します。
+- スイッチA／B：SWA（CH7）は2ポジション、SWB（CH5）は3ポジションです。アプリで補助チャンネルに割り当て、接続機器を操作できます。RadiolinkのT8FB同梱RTFセットでは、既定でSWB（CH5）にフライトモード切り替えが割り当てられています。
+- スライダー：VRA（CH8）とVRB（CH6）は設定アプリで必要に応じて設定でき、主にパン／チルト／ズームの調整に使います。
+
+**T8FBの背面端子**
+
+| 番号 | 原典表記 |
+|---:|---|
+| 1 | GND |
+| 2 | Null（接続なし） |
+| 3 | 電圧出力：4.8～18 V |
+| 4 | PPM出力 |
+| 5 | RSSI入力 |
+
 #### 1.2.4 送信機の電池
+
+T8FBの動作電圧は4.8～18 Vで、低電圧警報は自動で設定されます。例えば2Sリチウム電池で給電している場合、個別に設定しなくても、電圧が7.3 Vになったときに警報音が鳴ります。標準電池ボックスに単3形電池4本を入れるか、2S／3S／4Sのリチウム電池で給電できます。
+
+注意：（1）電池を入れる際は正極と負極が正しい向きであることを確認してください。原典によると、T8FBには逆接保護機能があり、極性を逆にすると電源は入らず、送信機は損傷しません。極性が逆の場合は正しい向きに入れ直してください。
 
 <span id="t8fb-bt-p7-f1-unit" data-translation-unit="t8fb-bt-p7-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p7-f1.jpeg" width={793} height={577} figureId="t8fb-bt-p7-f1" alt={"原典物理7頁の図1"} caption={"原典物理7頁の図1"} />
+
 <span id="t8fb-bt-p7-f2-unit" data-translation-unit="t8fb-bt-p7-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p7-f2.jpeg" width={294} height={210} figureId="t8fb-bt-p7-f2" alt={"原典物理7頁の図2"} caption={"原典物理7頁の図2"} />
+
 <span id="t8fb-bt-p8-body" data-translation-unit="t8fb-bt-p8-body"></span>
+
+（2）単3形電池4本で給電する場合、電源を入れた直後にD音が鳴るときは、警報電圧を下回っている可能性があります。充電済みの電池に交換してください。
 
 ### 1.3 R8EF受信機
 
 #### 1.3.1 受信機の動作モードと信号切り替え
 
+T8FBの標準付属品はR8EFです。PWMおよびSBUS／PPM信号の出力に対応する8チャンネル受信機です。
+
+（1）PWM動作モード：受信機のLEDは赤色で、全8チャンネルからPWM信号を出力します。
+
 <span id="t8fb-bt-p8-f1-unit" data-translation-unit="t8fb-bt-p8-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p8-f1.jpeg" width={700} height={419} figureId="t8fb-bt-p8-f1" alt={"原典物理8頁の図1"} caption={"原典物理8頁の図1"} />
 
 <span id="t8fb-bt-p8-f2-unit" data-translation-unit="t8fb-bt-p8-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p8-f2.jpeg" width={1144} height={740} figureId="t8fb-bt-p8-f2" alt={"原典物理8頁の図2"} caption={"原典物理8頁の図2"} />
+
 <span id="t8fb-bt-p9-body" data-translation-unit="t8fb-bt-p9-body"></span>
+
+（2）SBUS／PPM動作モード：受信機LEDは青色（紫色）で、計8チャンネルを出力します。CH1はSBUS信号、CH2はPPM信号、CH3～8はPWM信号です。
+
+注意：図はフライトコントローラー搭載の固定翼機を例としています。
+
+**SBUS／PPM信号とPWM信号の切り替え**
+
+受信機のバインドボタンを1秒以内に短く2回押して、SBUS／PPM信号からPWM信号へ切り替えます。
 
 <span id="t8fb-bt-p9-f1-unit" data-translation-unit="t8fb-bt-p9-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p9-f1.jpeg" width={700} height={419} figureId="t8fb-bt-p9-f1" alt={"原典物理9頁の図1"} caption={"原典物理9頁の図1"} />
+
 <span id="t8fb-bt-p9-f2-unit" data-translation-unit="t8fb-bt-p9-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p9-f2.jpeg" width={1370} height={742} figureId="t8fb-bt-p9-f2" alt={"原典物理9頁の図2"} caption={"原典物理9頁の図2"} />
 
 <span id="t8fb-bt-p10-body" data-translation-unit="t8fb-bt-p10-body"></span>
 
 #### 1.3.2 受信機の取り付け
 
+1. 模型を操作する前にRSSI（受信信号強度指標）を確認してください。方法はhttps://www.radiolink.com/newsinfo/477894.html をご覧ください。
+2. 受信機のアンテナが損傷している場合は、速やかに新しいアンテナまたは受信機に交換してください。
+3. 有効な操縦距離を短くしないようアンテナはできるだけまっすぐにしてください。アンテナは一般にドローンの本体より長くなりますが、本体に収めるために折ったり短くしたりしないでください。
+4. 大型模型に電波に影響する金属部品がある場合は、どの向きでも信号状態をできるだけ良くするため、アンテナを模型の両側に配置してください。
+5. アンテナは金属導体とカーボン繊維から少なくとも1/2インチ離し、過度に曲げないでください。
+6. アンテナをモーター、ESC、その他の干渉源から離してください。
+7. 受信機には精密な電子部品が使われています。強い振動と高温を避けてください。
+8. 受信機はフォーム材やゴム布など、RC用の防振材で包んで保護します。十分に密閉したビニール袋に入れると、制御を失う原因となる湿気やほこりを防げます。燃料や残留物の侵入防止にもなります。
+
 #### 1.3.3 バインディング
+
+送信機ごとに固有のIDコードがあります。使用する前に、送信機と機体上の受信機のバインディングが必要です。完了するとIDコードが受信機に保存され、別の送信機と使用するとき以外は再度バインドする必要はありません。新しく購入した対応受信機は使用前にバインドしてください。
+
+1. 送信機と受信機を約50 cm離し、互いに平行に置きます。
+2. 電源スイッチを操作し、T8FBの電源を入れます。
+3. R8EFの電源を入れます。LEDがゆっくり点滅します。
+4. 受信機側面のバインドボタン（ID SET）を、LEDが速く点滅するまで押して放します。バインディングが始まります。
+5. LEDが点滅から点灯に変わると完了です。完了せずゆっくり点滅し続ける場合は、手順を繰り返してください。
+
+バインディングの動画： https://www.youtube.com/watch?v=D2cwvloIMDM
 
 <span id="t8fb-bt-p11-body" data-translation-unit="t8fb-bt-p11-body"></span>
 
@@ -203,27 +329,74 @@ import { withBase } from '../../../../lib/urls';
 
 #### 2.1.1 スマートフォンアプリのインストール
 
+**Android**： https://www.radiolink.com/t8fb_bt_app からAndroidアプリをダウンロードすると、Bluetooth接続でT8FBのパラメーターを設定できます。
+
+注意：原典によると、アプリはユーザー情報を収集せず、インターネットに接続しなくても利用できます。位置情報へのアクセス許可は接続とテレメトリーの機能に使われると記載されています。
+
+**Apple**：Appleのストアで「Radiolink」を検索し、右の図を参照してダウンロードします。
+
 #### 2.1.2 スマートフォンアプリとの接続
+
+AndroidアプリとAppleアプリの接続方法は同じです。
+
+1. 設定アプリのインストールが完了したら、電源ボタンを操作し、T8FBの電源を入れます。
+2. アプリを開きます。Bluetooth機能をオンにする許可を求めるメッセージが表示されます。
+3. 画面左上のCONNECTを押すと機器一覧が表示されます。
+4. RadioLink機器を選択します。右端のLED 2個が点滅し、D音が2回鳴ります。
 
 <span id="t8fb-bt-p11-f1-unit" data-translation-unit="t8fb-bt-p11-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p11-f1.jpeg" width={1485} height={465} figureId="t8fb-bt-p11-f1" alt={"原典物理11頁の図1"} caption={"原典物理11頁の図1"} />
+
 <span id="t8fb-bt-p11-f2-unit" data-translation-unit="t8fb-bt-p11-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p11-f2.jpeg" width={724} height={310} figureId="t8fb-bt-p11-f2" alt={"原典物理11頁の図2"} caption={"原典物理11頁の図2"} />
 
 <span id="t8fb-bt-p11-f3-unit" data-translation-unit="t8fb-bt-p11-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p11-f3.jpeg" width={424} height={339} figureId="t8fb-bt-p11-f3" alt={"原典物理11頁の図3"} caption={"原典物理11頁の図3"} />
+
 <span id="t8fb-bt-p12-body" data-translation-unit="t8fb-bt-p12-body"></span>
+
+5. いずれかのトリムボタンを押すとD音が止まります。アプリにサーボの動作範囲が表示されれば接続完了です。
+
+注意：サーボの動作範囲が表示されない場合は、接続できていません。再接続してください。CONNECTを押しても「RadioLink」というBluetooth機器が見つからない場合は、スマートフォンの位置情報がオンになっていることを確認し、オフならオンにします。位置情報がオンでも見つからない場合は、スマートフォンの設定からアプリ管理、T8S&amp;T8FBの権限、位置情報へ進み、「使用中のみ許可」を「許可しない」に変更してから「使用中のみ許可」に戻します。以上の手順でも接続できない場合、原典ではV603のダウンロードを案内しています。
 
 #### 2.1.3 スマートフォンアプリのパラメーター設定メニュー
 
+AndroidとAppleの設定方法は同じです。設定メニューにはSERVO、BASIC、ADVANCE、PROG.MIXがあります。PROG.MIXを開くと、4組のPROG.MIX設定、SYSTEM、TH/CURE、DR/CURE、RESETがあります。詳しい設定方法は3.2 BASICメニューを参照してください。
+
 <span id="t8fb-bt-p12-f1-unit" data-translation-unit="t8fb-bt-p12-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p12-f1.jpeg" width={2499} height={1059} figureId="t8fb-bt-p12-f1" alt={"原典物理12頁の図1"} caption={"原典物理12頁の図1"} />
 
 <span id="t8fb-bt-p12-f2-unit" data-translation-unit="t8fb-bt-p12-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p12-f2.jpeg" width={2499} height={1059} figureId="t8fb-bt-p12-f2" alt={"原典物理12頁の図2"} caption={"原典物理12頁の図2"} />
+
 <span id="t8fb-bt-p12-f3-unit" data-translation-unit="t8fb-bt-p12-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p12-f3.jpeg" width={467} height={310} figureId="t8fb-bt-p12-f3" alt={"原典物理12頁の図3"} caption={"原典物理12頁の図3"} />
 
 <span id="t8fb-bt-p12-f4-unit" data-translation-unit="t8fb-bt-p12-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p12-f4.jpeg" width={711} height={301} figureId="t8fb-bt-p12-f4" alt={"原典物理12頁の図4"} caption={"原典物理12頁の図4"} />
+
 <span id="t8fb-bt-p13-body" data-translation-unit="t8fb-bt-p13-body"></span>
+
+設定画面の上部には機能ボタンがあります。
+
+- **(DIS)CONNECT**：アプリを開いてT8FBの電源を入れ、CONNECTを押します。Bluetooth機器の一覧からRadioLink機器を選択します。右端のLED 2個が点滅してD音が2回鳴ります。いずれかのトリムボタンを押すとD音が止まり、サーボの動作範囲がアプリに表示されます。失敗した場合はDISCONNECTを押し、CONNECTを押し直します。
+- **READ**：押すと短いD音が2回鳴り、アプリがT8FBのデータの読み取りを開始します。アプリを開き直すたびに初期値が表示されます。変更後の値を表示するにはREADを再度押します。
+- **WRITE**：押してゆっくりしたD音が3回鳴れば書き込み成功です。音が鳴らなければ書き込みに失敗しています。T8FBとアプリを再接続し、書き込み直してください。設定を変えるたびにWRITEを押して送信機に入力してください。押さなければ変更内容は保存されません。工場出荷時の設定に戻すには、アプリに再接続してResetを押します。
+- **LOAD（モデルの読み込み／新規作成／削除）**：既存モデルの読み込み、選択、新規追加を行えます。
+  1. 読み込み：LOADを押すと選択画面が開きます。SELECTでモデルデータを読み込みます。モデルが保存されていなければ、表示は空欄です。
+  2. 新規作成：NEWを押して、例として「RacingDrone1」と入力します。YESで名前を保存します。モデル名を押すと選択画面上部の灰色のタイトルバーがRacingDrone1に変わります。SELECTでモデルを選択し、機体に合わせてパラメーターを設定して、STOREで保存します。「/mode/RacingDrone1.txt」が表示されれば設定成功です。
+  3. 削除：選択画面からモデル名（例：RacingDrone1）を選択します。タイトルバーがその名前に変わったら、原典表記の「DELECT」を押します。確認画面でYESを押すとデータが削除されます。
+- **STORE**：アプリのデータをスマートフォンにファイルとして保存します。モデルデータは件数の上限なく保存でき、スマートフォンで検索できます。ファイル名を変更し忘れてModel-Newのまま保存すると、同名のファイルを新しく作成したときに既存のデータが自動的に消去されます。
+- **CLOSE**：アプリを終了します。
+
+注意：各画面に送信機電圧、受信機電圧、RSSI、動力用バッテリー電圧のテレメトリーを表示できます。電圧テレメトリーの例は、対応するR8FG、R7FG、R8F、R8XMを使用する場合です。
 
 <span id="t8fb-bt-p14-body" data-translation-unit="t8fb-bt-p14-body"></span>
 
@@ -231,15 +404,39 @@ import { withBase } from '../../../../lib/urls';
 
 #### 2.2.1 パソコン用設定ソフトウェアのインストール
 
+公式サイト https://www.radiolink.com/t8fb_bt_app からパソコン用設定ソフトウェアをダウンロードし、図に示すプログラムを実行します。初めて使う場合は、使用する前にドライバーをインストールしてください。ドライバーの入手先は http://www.radiolink.com.cn/firmware/transmitter/T8FB(BT)/ です。または after_service@radiolink.com.cn にメールでお問い合わせください。
+
 #### 2.2.2 パソコン用設定ソフトウェアとの接続
+
+ドライバーのインストール後にT8FBをパソコン用設定ソフトウェアへ接続できます。
+
+1. T8FBの電源を入れ、USBデータケーブルでパソコンに接続します。
+2. ダウンロードした設定ソフトウェアを開きます。ポート番号を選択し、OPENを押して接続します。COMポートはパソコンによって異なります。
+
+注意：ドライバーが正常にインストールされてもT8FBに接続したCOMポートが検出されない場合は、別のUSBデータケーブルを試してください。充電用USBケーブルは使用しないでください。
 
 <span id="t8fb-bt-p14-f1-unit" data-translation-unit="t8fb-bt-p14-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p14-f1.jpeg" width={1102} height={712} figureId="t8fb-bt-p14-f1" alt={"原典物理14頁の図1"} caption={"原典物理14頁の図1"} />
+
 <span id="t8fb-bt-p14-f2-unit" data-translation-unit="t8fb-bt-p14-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p14-f2.jpeg" width={771} height={307} figureId="t8fb-bt-p14-f2" alt={"原典物理14頁の図2"} caption={"原典物理14頁の図2"} />
 
 <span id="t8fb-bt-p15-body" data-translation-unit="t8fb-bt-p15-body"></span>
 
+3. T8FBからD音が2回鳴ります。いずれかのトリムボタンを押して音を止めます。
+
+- **READ**：押すと短いD音が2回鳴り、ソフトウェアがT8FBのデータを読み取り始めます。ソフトウェアを開き直すたびに初期値が表示されます。変更後の値を表示するにはREADを押し直します。
+- **WRITE**：押してゆっくりしたD音が3回鳴れば書き込み成功です。音が鳴らなければ失敗しています。T8FBとソフトウェアを再接続して書き込み直します。変更のたびにWRITEを押し、値がT8FBに書き込まれるようにしてください。書き込まなければ変更は有効になりません。工場出荷時の設定に戻すにはFactory Settingsを押します。
+- **LOAD**：押すとModel Selectが開きます。データが保存されていなければ空欄です。新規ファイルを作成するか、保存済みファイルを選択できます。
+- **SAVE**：設定ソフトウェアのデータをパソコンにファイルとして保存します。
+
+注意：各画面に送信機電圧、受信機電圧、RSSI、テレメトリーによるバッテリー電圧を表示できます。電圧テレメトリーは対応するR8FG、R7FG、R8F、R8XMを使用する場合に利用できます。
+
 <span id="t8fb-bt-p15-f1-unit" data-translation-unit="t8fb-bt-p15-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p15-f1.jpeg" width={1094} height={699} figureId="t8fb-bt-p15-f1" alt={"原典物理15頁の図1"} caption={"原典物理15頁の図1"} />
 
 <span id="t8fb-bt-p16-body" data-translation-unit="t8fb-bt-p16-body"></span>
 
@@ -247,9 +444,17 @@ import { withBase } from '../../../../lib/urls';
 
 ### 3.1 SERVOメニュー
 
+8個の長方形は左からCH1～CH8のサーボの動作範囲をリアルタイムに表示します。基本の4チャンネルと補助の4チャンネルがあります。CH1はエルロン、CH2はエレベーター、CH3はスロットル、CH4はラダー、CH5～CH8は補助チャンネルです。各チャンネルのスイッチを切り替えると表示がすぐに変わるため、複雑なミキシング制御の設定に適しています。
+
+原図：スマートフォン用設定アプリの画面、パソコン用設定ソフトウェアの画面。
+
 <span id="t8fb-bt-p16-f1-unit" data-translation-unit="t8fb-bt-p16-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p16-f1.jpeg" width={1094} height={699} figureId="t8fb-bt-p16-f1" alt={"原典物理16頁の図1"} caption={"原典物理16頁の図1"} />
+
 <span id="t8fb-bt-p16-f2-unit" data-translation-unit="t8fb-bt-p16-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p16-f2.jpeg" width={2499} height={1059} figureId="t8fb-bt-p16-f2" alt={"原典物理16頁の図2"} caption={"原典物理16頁の図2"} />
 
 <span id="t8fb-bt-p17-body" data-translation-unit="t8fb-bt-p17-body"></span>
 
@@ -257,151 +462,383 @@ import { withBase } from '../../../../lib/urls';
 
 #### 3.2.1 リバース（REVERSE）
 
+送信機の操作に対するサーボの動作方向を反転します。すべてのサーボが意図した方向に動くことを必ず確認してください。
+
+注意：固定翼機やグライダーでVテールなどのプログラムミキシング機能を使用して複数のサーボを操作する場合は、混同を避けるため、あらかじめ動作方向を設定してください。
+
+原図：スマートフォン用設定アプリの画面、パソコン用設定ソフトウェアの画面。
+
+チャンネルの動作方向を変更した場合、機体上の該当チャンネルを操作し、応答方向が正しいことを確認します。送信機の操作に対する各サーボの応答が正しいことを確認してください。
+
 <span id="t8fb-bt-p17-f1-unit" data-translation-unit="t8fb-bt-p17-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p17-f1.jpeg" width={1021} height={655} figureId="t8fb-bt-p17-f1" alt={"原典物理17頁の図1"} caption={"原典物理17頁の図1"} />
+
 <span id="t8fb-bt-p17-f2-unit" data-translation-unit="t8fb-bt-p17-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p17-f2.jpeg" width={1454} height={532} figureId="t8fb-bt-p17-f2" alt={"原典物理17頁の図2"} caption={"原典物理17頁の図2"} />
 
 <span id="t8fb-bt-p18-body" data-translation-unit="t8fb-bt-p18-body"></span>
 
 #### 3.2.2 サブトリム（SUB-TRIM）
 
+各サーボのニュートラル位置を微調整します。工場出荷時は0で、サブトリムはかかっていません。範囲は−100～+100で、必要に応じて調整できます。
+
+原図：スマートフォン用設定アプリの画面、パソコン用設定ソフトウェアの画面。
+
+この機能はサーボのニュートラル位置を設定するためのもので、舵面を水平にするためのものではありません。原典の推奨手順は次のとおりです。
+
+- サーボが舵面に接続されていない状態でSUB-TRIMを0にし、SUB-TRIMでサーボのニュートラル位置を調整します。
+- SUB-TRIMを0にします。
+- 舵面をできるだけ正確なニュートラル位置にできるよう、サーボアームとリンケージを取り付けます。
+- SUB-TRIMの値を少量変更して微調整します。
+
 <span id="t8fb-bt-p18-f1-unit" data-translation-unit="t8fb-bt-p18-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p18-f1.jpeg" width={1102} height={703} figureId="t8fb-bt-p18-f1" alt={"原典物理18頁の図1"} caption={"原典物理18頁の図1"} />
+
 <span id="t8fb-bt-p18-f2-unit" data-translation-unit="t8fb-bt-p18-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p18-f2.jpeg" width={1481} height={542} figureId="t8fb-bt-p18-f2" alt={"原典物理18頁の図2"} caption={"原典物理18頁の図2"} />
 
 <span id="t8fb-bt-p19-body" data-translation-unit="t8fb-bt-p19-body"></span>
 
 #### 3.2.3 エンドポイント調整（EPA）
 
+チャンネルに接続したサーボの動作範囲を設定します。模型の設定時や初飛行後に、スティックを最大まで操作しても模型の動きが小さい場合は、該当チャンネルのサーボの動作範囲を広げられます。最大値は120、初期値は96です。EPA-LとEPA-Rはニュートラル位置の左右それぞれの動作範囲です。調整する側を選び、動作範囲を百分率で設定します。
+
+原図：スマートフォン用設定アプリの画面、パソコン用設定ソフトウェアの画面。
+
 #### 3.2.4 フェイルセーフ（F/S）
+
+操縦距離の限界に達した場合、飛行区域で強い干渉が発生した場合、送受信機間に障害物がある場合、またはT8FBが低電圧の場合は、操縦できなくなるおそれがあります。原典では、操縦不能になった後も設定したF/S値で模型を動作させるため、フェイルセーフを設定できると説明しています。
 
 <span id="t8fb-bt-p19-f1-unit" data-translation-unit="t8fb-bt-p19-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p19-f1.jpeg" width={1101} height={703} figureId="t8fb-bt-p19-f1" alt={"原典物理19頁の図1"} caption={"原典物理19頁の図1"} />
+
 <span id="t8fb-bt-p19-f2-unit" data-translation-unit="t8fb-bt-p19-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p19-f2.jpeg" width={1358} height={497} figureId="t8fb-bt-p19-f2" alt={"原典物理19頁の図2"} caption={"原典物理19頁の図2"} />
 
 <span id="t8fb-bt-p20-body" data-translation-unit="t8fb-bt-p20-body"></span>
 
+F/Sは事前に設定する必要があります。チャンネルごとに個別に設定できます。必要に応じて、そのチャンネルから出力するサーボの動作量を設定します。原典によると、設定後に受信機が送信機の制御を失うと、設定値に従ってサーボの動作量を出力し続けます。
+
+原図：スマートフォン用設定アプリの画面、パソコン用設定ソフトウェアの画面。
+
+注意：
+
+1. スロットルのF/S設定は電池の低電圧にも適用されると原典は記載しています。F/S値の0はスロットルスティックの最下点、50は中央を表します。
+2. 原典は、特定の競技で機体が飛び去って落下する前に安全に着陸できるようF/Sを使えると説明しています。また、飛行時間を最大限に延ばすため、すべてのサーボをニュートラル位置にする用途も挙げています。
+
 <span id="t8fb-bt-p20-f1-unit" data-translation-unit="t8fb-bt-p20-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p20-f1.jpeg" width={1098} height={707} figureId="t8fb-bt-p20-f1" alt={"原典物理20頁の図1"} caption={"原典物理20頁の図1"} />
+
 <span id="t8fb-bt-p20-f2-unit" data-translation-unit="t8fb-bt-p20-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p20-f2.jpeg" width={1481} height={542} figureId="t8fb-bt-p20-f2" alt={"原典物理20頁の図2"} caption={"原典物理20頁の図2"} />
 
 <span id="t8fb-bt-p21-body" data-translation-unit="t8fb-bt-p21-body"></span>
 
 #### 3.2.5 ディレー（DELAY）
 
+サーボ位置と実際の操作の同期割合を調整します。工場出荷時の初期値は100で、遅延はありません。
+
+原図：スマートフォン用設定アプリの画面、パソコン用設定ソフトウェアの画面。
+
 ### 3.3 ADVANCEDメニュー
 
 #### 3.3.1 D/R（デュアルレート）
 
+スイッチでサーボ動作範囲を切り替えられます。この機能を使う前に、MixをINHからONに切り替えます。CH1／2／3／4を個別に選んで設定できます。切り替えスイッチはSWAまたはSWBを選べます。UpとDownはスイッチ位置に対応し、それぞれの値が設定した最大サーボ動作範囲です。
+
 <span id="t8fb-bt-p21-f1-unit" data-translation-unit="t8fb-bt-p21-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p21-f1.jpeg" width={1098} height={704} figureId="t8fb-bt-p21-f1" alt={"原典物理21頁の図1"} caption={"原典物理21頁の図1"} />
 
 <span id="t8fb-bt-p21-f2-unit" data-translation-unit="t8fb-bt-p21-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p21-f2.jpeg" width={1481} height={542} figureId="t8fb-bt-p21-f2" alt={"原典物理21頁の図2"} caption={"原典物理21頁の図2"} />
+
 <span id="t8fb-bt-p22-body" data-translation-unit="t8fb-bt-p22-body"></span>
+
+CH1～4に異なるサーボ動作範囲を設定できます。1チャンネルだけを設定する場合は、該当チャンネルのD/R値を設定してWRITEを押します。4チャンネルを設定する場合も、チャンネルごとに値を設定してWRITEを押します。例えばCH1のD/R値を設定してWRITEで保存し、CH2に切り替えて値を設定し、WRITEで保存します。CH3とCH4も同じ手順です。
+
+**DR/CURE**：カーブを調整する指数値です。未設定時の初期値は0で、該当チャンネルのサーボ出力はスティック操作量に比例します。調整範囲は−100～+100%です。指数値を変更しても最大・最小のサーボ動作量は変わりません。原典によると、機体の操作では通常、負の値を設定します。
+
+- 負の場合、負の度合いが大きいほど、スティック中央付近の感度は低く、両端の感度は高くなります。
+- 正の場合、値が大きいほどスティック中央付近の感度は高く、両端の感度は低くなります。
+
+原図：スマートフォン用設定アプリの画面。
 
 <span id="t8fb-bt-p22-f1-unit" data-translation-unit="t8fb-bt-p22-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p22-f1.jpeg" width={1384} height={507} figureId="t8fb-bt-p22-f1" alt={"原典物理22頁の図1"} caption={"原典物理22頁の図1"} />
+
 <span id="t8fb-bt-p22-f2-unit" data-translation-unit="t8fb-bt-p22-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p22-f2.jpeg" width={1311} height={480} figureId="t8fb-bt-p22-f2" alt={"原典物理22頁の図2"} caption={"原典物理22頁の図2"} />
 
 <span id="t8fb-bt-p23-body" data-translation-unit="t8fb-bt-p23-body"></span>
 
+原図：パソコン用設定ソフトウェアの画面。
+
 #### 3.3.2 ATTITUDE（姿勢）
+
+CH5～CH8から希望するチャンネルを選択します。原典によれば、マルチローター用ファームウェアを使用するPIXHAWK／MINI PIX／crossflight／APM／TURBO PIXに接続した場合、姿勢切り替えの既定はCH5です。固定翼用ファームウェアではCH8、DJIのフライトコントローラーではCH7が既定です。既定の姿勢切り替えチャンネルについては、フライトコントローラーの取扱説明書を参照してください。
+
+注意：ATTITUDEをオンにすると、既定ではCH5とCH7のスイッチで姿勢チャンネル出力を制御します。
+
+各チャンネル欄の値は異なる制御信号を出力するための制御割合を示します。姿勢ごとのT8FB初期値は、PIXHAWK／MINI PIX／crossflight／APM／TURBO PIXの値に対応していると原典は説明しています。これらをT8FBと使用する場合は、特定のパラメーターを設定せず、Mission Plannerで姿勢を選択できると記載されています。ATTI 1～ATTI 6には異なる値を設定でき、CH5／CH7で切り替えられます。
 
 <span id="t8fb-bt-p23-f1-unit" data-translation-unit="t8fb-bt-p23-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p23-f1.jpeg" width={1095} height={706} figureId="t8fb-bt-p23-f1" alt={"原典物理23頁の図1"} caption={"原典物理23頁の図1"} />
+
 <span id="t8fb-bt-p23-f2-unit" data-translation-unit="t8fb-bt-p23-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p23-f2.jpeg" width={1094} height={704} figureId="t8fb-bt-p23-f2" alt={"原典物理23頁の図2"} caption={"原典物理23頁の図2"} />
 
 <span id="t8fb-bt-p24-body" data-translation-unit="t8fb-bt-p24-body"></span>
 
+原図：スマートフォン用設定アプリの画面、パソコン用設定ソフトウェアの画面。
+
 #### 3.3.3 エレボン（ELEVON）
+
+エレベーターミキシングはデルタ翼ミキシングとも呼ばれ、デルタ翼機によく用いられます。機体の左右の舵面を別々のサーボで操作し、エルロンとエレベーターの機能を持たせます。MIXをINHからONにするとAILEとELEVが有効になります。有効にするとCH1とCH2の両方が応答し、サーボ動作範囲は個別に調整できます。
+
+- AILE 1とELEV 2は、エルロン操作とエレベーター操作に対するCH1の応答割合です。
+- AILE 2とELEV 1は、同じ操作に対するCH2の応答割合です。
 
 <span id="t8fb-bt-p24-f1-unit" data-translation-unit="t8fb-bt-p24-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p24-f1.jpeg" width={1413} height={517} figureId="t8fb-bt-p24-f1" alt={"原典物理24頁の図1"} caption={"原典物理24頁の図1"} />
+
 <span id="t8fb-bt-p24-f2-unit" data-translation-unit="t8fb-bt-p24-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p24-f2.jpeg" width={1094} height={705} figureId="t8fb-bt-p24-f2" alt={"原典物理24頁の図2"} caption={"原典物理24頁の図2"} />
 
 <span id="t8fb-bt-p25-body" data-translation-unit="t8fb-bt-p25-body"></span>
 
+値は、該当チャンネルがエルロンまたはエレベーターとして動作するときのサーボ動作範囲です。正と負の値は異なる動作方向を表します。
+
+原図：スマートフォン用設定アプリの画面、パソコン用設定ソフトウェアの画面。
+
 #### 3.3.4 Vテール（V-TAIL）
+
+Vテールの固定翼機に使用します。機体の左右の舵面を別々のサーボで操作します。原典のこの箇所ではエルロンとエレベーターを操作すると記載されています。MIXをINHからONにするとELEVとRUDDが有効になります。有効にするとCH2とCH4の両方が応答し、各サーボの動作範囲を個別に調整できます。
 
 <span id="t8fb-bt-p25-f1-unit" data-translation-unit="t8fb-bt-p25-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p25-f1.jpeg" width={1481} height={542} figureId="t8fb-bt-p25-f1" alt={"原典物理25頁の図1"} caption={"原典物理25頁の図1"} />
+
 <span id="t8fb-bt-p25-f2-unit" data-translation-unit="t8fb-bt-p25-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p25-f2.jpeg" width={1095} height={702} figureId="t8fb-bt-p25-f2" alt={"原典物理25頁の図2"} caption={"原典物理25頁の図2"} />
+
 <span id="t8fb-bt-p26-body" data-translation-unit="t8fb-bt-p26-body"></span>
+
+原図：スマートフォン用設定アプリの画面。
+
+ELEV 1とRUDD 2は、エレベーター操作とラダー操作に対するCH2の応答割合です。ELEV 2とRUDD 1は同じ操作に対するCH4の応答割合です。値は、該当チャンネルがエレベーターまたはラダーとして動作するときのサーボ動作範囲です。正と負の値は異なる動作方向を表します。
+
+原図：パソコン用設定ソフトウェアの画面。
 
 ### 3.4 PROG.MIXメニュー
 
 #### 3.4.1 PROG.MIX
 
+プログラムミキシングはカスタムミキシング設定です。マスターチャンネルとスレーブチャンネルを個別に選択でき、機体の姿勢変化を補正するためによく使われます。
+
 <span id="t8fb-bt-p26-f1-unit" data-translation-unit="t8fb-bt-p26-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p26-f1.jpeg" width={1375} height={503} figureId="t8fb-bt-p26-f1" alt={"原典物理26頁の図1"} caption={"原典物理26頁の図1"} />
 
 <span id="t8fb-bt-p26-f2-unit" data-translation-unit="t8fb-bt-p26-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p26-f2.jpeg" width={1094} height={701} figureId="t8fb-bt-p26-f2" alt={"原典物理26頁の図2"} caption={"原典物理26頁の図2"} />
+
 <span id="t8fb-bt-p27-body" data-translation-unit="t8fb-bt-p27-body"></span>
+
+プログラムミキシングは4組設定できます。用途は次のとおりです。
+
+1. 機体の姿勢変化に別の動きを加える（例：ラダー操作にロール動作を連動させる）。
+2. 2個以上のサーボで1軸を制御する（例：ラダーサーボ2個）。
+3. 特定の動作を自動補正する（例：フラップとエレベーターのサーボを同時に下げる）。
+4. 1番目のチャンネルの動きに2番目を連動させる（例：高速に応じてスモークオイルを増量するが、スモークのスイッチを入れたときだけ動作させる）。
+5. 特定の条件で主制御を停止する（例：双発機で、一方のモーターを止めるか増速または減速し、ラダーでの旋回を補助する）。
+
+**MAS**：マスターチャンネル。ほかのチャンネルはマスターの動作に連動します。**SLA**：スレーブチャンネル。1つのマスターチャンネルで複数のミキシングを制御します。
+
+MIXをINHからONに切り替え、マスターとスレーブを設定します。UPとDOWNを同じ値に設定します。この値が、スレーブチャンネルのサーボ動作範囲と動作方向を決めます。
+
+原図：スマートフォン用設定アプリの画面、パソコン用設定ソフトウェアの画面。
 
 <span id="t8fb-bt-p27-f1-unit" data-translation-unit="t8fb-bt-p27-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p27-f1.jpeg" width={1323} height={484} figureId="t8fb-bt-p27-f1" alt={"原典物理27頁の図1"} caption={"原典物理27頁の図1"} />
+
 <span id="t8fb-bt-p27-f2-unit" data-translation-unit="t8fb-bt-p27-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p27-f2.jpeg" width={1096} height={704} figureId="t8fb-bt-p27-f2" alt={"原典物理27頁の図2"} caption={"原典物理27頁の図2"} />
 
 <span id="t8fb-bt-p28-body" data-translation-unit="t8fb-bt-p28-body"></span>
 
 #### 3.4.2 スロットルカーブ（TH/CURE）
 
+スロットル入力に対応する出力範囲を設定し、モーターの応答をスロットル操作に合わせる機能です。横軸はスティック位置、縦軸はスロットル出力です。TH-SWをOFFからONにすると機能が有効になります。7点を調整します。範囲は0～100です。値が大きいほど、スロットルスティックを対応する位置に動かしたときの出力が大きくなります。
+
+原図：スマートフォン用設定アプリの画面、パソコン用設定ソフトウェアの画面。
+
 <span id="t8fb-bt-p28-f1-unit" data-translation-unit="t8fb-bt-p28-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p28-f1.jpeg" width={1421} height={520} figureId="t8fb-bt-p28-f1" alt={"原典物理28頁の図1"} caption={"原典物理28頁の図1"} />
+
 <span id="t8fb-bt-p28-f2-unit" data-translation-unit="t8fb-bt-p28-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p28-f2.jpeg" width={1094} height={703} figureId="t8fb-bt-p28-f2" alt={"原典物理28頁の図2"} caption={"原典物理28頁の図2"} />
 
 <span id="t8fb-bt-p29-body" data-translation-unit="t8fb-bt-p29-body"></span>
 
 #### 3.4.3 デュアルレートカーブ（DR/CURE）
 
+3.3 ADVANCEDメニューを参照してください。
+
 #### 3.4.4 SYSTEMメニュー
+
+##### 3.4.4.1 補助チャンネル（AUX.CH）
+
+T8FB送信機のCH1／2／3／4は基本チャンネル、CH5／6／7／8は補助チャンネルです。基本チャンネルのスイッチは変更できません。CH5／6／7／8を設定して、異なるスイッチで、餌ホッパーの開閉やスモーク放出などの補助機能を操作できます。各補助チャンネルに3ポジションスイッチ、トグルスイッチ、押しボタンスイッチのいずれかを割り当てられます。同じ種類のスイッチを異なるチャンネルに割り当てることもできます。結果はSERVO MENUの画面で確認できます。
+
+注意：スイッチを切り替えたときに2チャンネルが変化する場合は、2つの補助チャンネルに同じスイッチが割り当てられていないか確認してください。
+
+CH5／6／7／8の補助機能を選択すると、SWA、SWB、VrA、VrB、NULLの5項目が表示されます。NULLはスイッチで制御しない設定です。
+
+原図：スマートフォン用設定アプリの画面。
 
 <span id="t8fb-bt-p29-f1-unit" data-translation-unit="t8fb-bt-p29-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p29-f1.jpeg" width={1481} height={542} figureId="t8fb-bt-p29-f1" alt={"原典物理29頁の図1"} caption={"原典物理29頁の図1"} />
+
 <span id="t8fb-bt-p29-f2-unit" data-translation-unit="t8fb-bt-p29-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p29-f2.jpeg" width={1481} height={542} figureId="t8fb-bt-p29-f2" alt={"原典物理29頁の図2"} caption={"原典物理29頁の図2"} />
 
 <span id="t8fb-bt-p30-body" data-translation-unit="t8fb-bt-p30-body"></span>
 
+原図：パソコン用設定ソフトウェアの画面。
+
+##### 3.4.4.2 アラーム（ALARM）
+
+**TX-ALARM（送信機低電圧）**：使用する電池によって既定の低電圧値が自動設定されます。2S LiPoは7.3 V、3S LiPoは11 V、1.5 Vの単3形電池4本は5 Vです。送信機電圧が警報値を下回ると、T8FBは連続したD音で警告します。
+
+**RX-ALARM（受信機低電圧）**：既定値は4 Vで、微調整も可能です。使用する受信機が受信機電圧テレメトリーに対応しており、電圧が設定値を下回ると、T8FBはDDDDDのまとまりで警告します。注意：R8EFは受信機電圧テレメトリーに対応していません。
+
+**EXT-ALARM（模型用バッテリー電圧）**：模型の電圧を送信機へ伝えるには、テレメトリー機能のあるRadiolink製R8XM、R8FG、R7FG、R8Fを使用します。微調整も可能です。模型の電圧が設定値を下回ると、T8FBはDDDのまとまりで警告します。原典は2Sリチウム電池に7.4 V、3Sに11.1 V、4Sに14.8 Vを推奨しています。
+
+**RSSI-ALARM（受信信号強度）**：既定値は−100 dBmです。信号が弱くなって模型の制御を失うことを防ぐため、実際の状況に合わせて値を設定できます。RSSIが設定値を下回るとDDDDのまとまりで警告します。原典は、飛行場所での操縦距離試験に基づいて値を選ぶよう記載しています。例として、試験した距離が2,000 mで、そのときのRSSIが−86 dBmなら、警報値に−86 dBmを設定できると説明しています。
+
 <span id="t8fb-bt-p30-f1-unit" data-translation-unit="t8fb-bt-p30-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p30-f1.jpeg" width={1100} height={704} figureId="t8fb-bt-p30-f1" alt={"原典物理30頁の図1"} caption={"原典物理30頁の図1"} />
 
 <span id="t8fb-bt-p31-body" data-translation-unit="t8fb-bt-p31-body"></span>
 
+##### 3.4.4.3 バージョン・モード
+
+**STK-MODE（スティックモード）**：T8FB送信機にはMode 1（原文 Japanese hand）、Mode 2（American hand）、Mode 3（Chinese hand）、Mode 4（その他）の4種類があります。工場出荷時はMode 1またはMode 2で、好みに合わせて変更できます。
+
+| モード | 左スティック | 右スティック |
+|---|---|---|
+| Mode 1 | ラダーとエレベーター | エルロンとスロットル |
+| Mode 2 | ラダーとスロットル | エルロンとエレベーター |
+| Mode 3 | エルロンとエレベーター | ラダーとスロットル |
+| Mode 4 | エルロンとスロットル | ラダーとエレベーター |
+
+**VERSION**：数字は現在のファームウェアバージョンです。更新手順について、この箇所の原典では第2章を参照するよう記載されています。
+
 <span id="t8fb-bt-p31-f1-unit" data-translation-unit="t8fb-bt-p31-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p31-f1.jpeg" width={1093} height={702} figureId="t8fb-bt-p31-f1" alt={"原典物理31頁の図1"} caption={"原典物理31頁の図1"} />
 
 <span id="t8fb-bt-p31-f2-unit" data-translation-unit="t8fb-bt-p31-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p31-f2.jpeg" width={1246} height={456} figureId="t8fb-bt-p31-f2" alt={"原典物理31頁の図2"} caption={"原典物理31頁の図2"} />
+
 <span id="t8fb-bt-p31-f3-unit" data-translation-unit="t8fb-bt-p31-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p31-f3.jpeg" width={1660} height={1825} figureId="t8fb-bt-p31-f3" alt={"原典物理31頁の図3"} caption={"原典物理31頁の図3"} />
 
 <span id="t8fb-bt-p32-body" data-translation-unit="t8fb-bt-p32-body"></span>
 
+**APP-VERSION**：数字は現在の設定アプリのバージョンです。
+
+##### 3.4.4.4 リセット（RESET）
+
+必要な場合に工場出荷時の設定へ戻す機能です。RESETを押し、T8FBからゆっくりしたD音が3回鳴れば、既定値に設定されています。
+
+原図：スマートフォン用設定アプリの画面。
+
 <span id="t8fb-bt-p32-f1-unit" data-translation-unit="t8fb-bt-p32-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p32-f1.jpeg" width={1481} height={542} figureId="t8fb-bt-p32-f1" alt={"原典物理32頁の図1"} caption={"原典物理32頁の図1"} />
 
 <span id="t8fb-bt-p32-f2-unit" data-translation-unit="t8fb-bt-p32-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p32-f2.jpeg" width={1481} height={542} figureId="t8fb-bt-p32-f2" alt={"原典物理32頁の図2"} caption={"原典物理32頁の図2"} />
+
 <span id="t8fb-bt-p32-f3-unit" data-translation-unit="t8fb-bt-p32-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p32-f3.jpeg" width={1097} height={702} figureId="t8fb-bt-p32-f3" alt={"原典物理32頁の図3"} caption={"原典物理32頁の図3"} />
+
 <span id="t8fb-bt-p33-body" data-translation-unit="t8fb-bt-p33-body"></span>
+
+原図：パソコン用設定ソフトウェアの画面。
 
 ## 第4章 ファームウェアの更新
 
 ### 4.1 ファームウェアバージョン
 
+スマートフォンまたはパソコンでファームウェアのバージョンを確認できます。現在のT8FBのバージョン番号を基に、更新が必要か判断できます。
+
+原図：スマートフォン用設定アプリの画面。
+
 <span id="t8fb-bt-p33-f1-unit" data-translation-unit="t8fb-bt-p33-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p33-f1.jpeg" width={1096} height={703} figureId="t8fb-bt-p33-f1" alt={"原典物理33頁の図1"} caption={"原典物理33頁の図1"} />
 
 <span id="t8fb-bt-p33-f2-unit" data-translation-unit="t8fb-bt-p33-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p33-f2.jpeg" width={1481} height={542} figureId="t8fb-bt-p33-f2" alt={"原典物理33頁の図2"} caption={"原典物理33頁の図2"} />
+
 <span id="t8fb-bt-p34-body" data-translation-unit="t8fb-bt-p34-body"></span>
+
+原図：パソコン用設定ソフトウェアの画面。
 
 ### 4.2 ファームウェア更新手順
 
+最新のT8FBファームウェアのダウンロードと詳しい更新手順は https://www.radiolink.com/t8fb_bt_firmwares を参照してください。
+
 ## 第5章 T8FBのスティック校正
+
+T8FBのスティック位置が中央になっていないときや、動作量の差が大きいときは、スティックの校正が必要です。原典に記載された方法は次のとおりです。
+
+1. 送信機の電源を切った状態で、両方のスティックを中央にします。ラダートリムを左に押しながら送信機の電源を入れます。赤色と緑色のLEDが点滅し、校正の準備ができたことを示します。
+2. 範囲の校正：両方のスティック（CH1～4）を最大位置と最小位置まで動かし、中央位置に戻します。下の図を参照してください。
 
 <span id="t8fb-bt-p34-f1-unit" data-translation-unit="t8fb-bt-p34-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p34-f1.jpeg" width={914} height={457} figureId="t8fb-bt-p34-f1" alt={"原典物理34頁の図1"} caption={"原典物理34頁の図1"} />
+
 <span id="t8fb-bt-p34-f2-unit" data-translation-unit="t8fb-bt-p34-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p34-f2.jpeg" width={1096} height={703} figureId="t8fb-bt-p34-f2" alt={"原典物理34頁の図2"} caption={"原典物理34頁の図2"} />
+
 <span id="t8fb-bt-p35-body" data-translation-unit="t8fb-bt-p35-body"></span>
+
+3. 中央位置の校正：両方のスティックを中央に戻した状態でラダートリムを右に押します。赤色と緑色のLEDが点灯し続ければ校正完了です。その後、T8FBの電源を切り、入れ直します。
 
 <span id="t8fb-bt-p35-support" data-translation-unit="t8fb-bt-p35-support"></span>
 
@@ -411,14 +848,20 @@ Facebook MessengerでRadioLink RLに連絡、T8FB取扱説明書、T8FBチュー
 
 <span id="t8fb-bt-p35-f1-unit" data-translation-unit="t8fb-bt-p35-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p35-f1.jpeg" width={700} height={265} figureId="t8fb-bt-p35-f1" alt={"原典物理35頁の図1"} caption={"原典物理35頁の図1"} />
 
 <span id="t8fb-bt-p35-f2-unit" data-translation-unit="t8fb-bt-p35-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p35-f2.jpeg" width={990} height={495} figureId="t8fb-bt-p35-f2" alt={"原典物理35頁の図2"} caption={"原典物理35頁の図2"} />
+
 <span id="t8fb-bt-p35-f3-unit" data-translation-unit="t8fb-bt-p35-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p35-f3.jpeg" width={271} height={271} figureId="t8fb-bt-p35-f3" alt={"原典物理35頁の図3"} caption={"原典物理35頁の図3"} />
 
 <span id="t8fb-bt-p35-f4-unit" data-translation-unit="t8fb-bt-p35-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p35-f4.jpeg" width={271} height={268} figureId="t8fb-bt-p35-f4" alt={"原典物理35頁の図4"} caption={"原典物理35頁の図4"} />
+
 <span id="t8fb-bt-p35-f5-unit" data-translation-unit="t8fb-bt-p35-f5-unit"></span>
+
+<ManualFigure src="/assets/radiolink/t8fb-bt/web-ja-v1/t8fb-bt-p35-f5.jpeg" width={269} height={269} figureId="t8fb-bt-p35-f5" alt={"原典物理35頁の図5"} caption={"原典物理35頁の図5"} />

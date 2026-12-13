@@ -14,9 +14,9 @@
         "page_count": 13
       },
       "canonical_revision": "web-ja-v1",
-      "canonical_sha256": "7f31a5a5b7c071ae3104cbd8ce632147ca6744bf2be1bbd3a017c8d57d68c919",
-      "mdx_sha256": "1eb62455cee0d1108984c1ad14667b69fb4eafab4bd4108b60032365cf2807f5",
-      "translation_qa_sha256": "a7c6f0798289c1e0749784c3ccab36628c48a1b1b0a5b50fa773eafbc131ce73",
+      "canonical_sha256": "bda8a70730338197c6c22d26dadb87e2648c3ff15305582e13a3d4c8ab28de57",
+      "mdx_sha256": "6ff220a7a873da912e72ba8de0025a1438b38ac543f63fcc92fca16fe1553e88",
+      "translation_qa_sha256": "4cbec7ba85597767ad62704684caba6f32063aaddb251405ec1cbc2ffa884215",
       "unit_ids": [
         "bymedb-p1-u01",
         "bymedb-p1-f1-unit",
@@ -87,20 +87,10 @@
       ],
       "withheld_unit_ids": [
         "bymedb-p5-u03",
-        "bymedb-p7-u02",
-        "bymedb-p7-u04",
-        "bymedb-p7-f1-unit",
-        "bymedb-p7-f2-unit",
-        "bymedb-p7-f3-unit",
-        "bymedb-p12-u02",
-        "bymedb-p12-u03"
+        "bymedb-p12-u02"
       ],
       "source_figures_total": 28,
-      "withheld_figure_ids": [
-        "bymedb-p7-f1",
-        "bymedb-p7-f2",
-        "bymedb-p7-f3"
-      ],
+      "withheld_figure_ids": [],
       "figures": [
         {
           "figure_id": "bymedb-p1-f1",
@@ -281,6 +271,51 @@
           "height": 500,
           "path": "assets/bymedb-p6-f3.jpeg",
           "sha256": "2b2eb2e07a88c138c70bfe7a282682bf9f8aeb4ec4cc8a1883164aaa119099f7"
+        },
+        {
+          "figure_id": "bymedb-p7-f1",
+          "source_page": 7,
+          "source_bbox": [
+            142.8000030517578,
+            272.4000244140625,
+            429.84002685546875,
+            433.20001220703125
+          ],
+          "source_xref": 242,
+          "width": 1000,
+          "height": 560,
+          "path": "assets/bymedb-p7-f1.jpeg",
+          "sha256": "002b2a6ea11ff703ea0016c174a51dea20857a0e0ef04fc75c5a70288edcbb2e"
+        },
+        {
+          "figure_id": "bymedb-p7-f2",
+          "source_page": 7,
+          "source_bbox": [
+            140.39999389648438,
+            477.3599853515625,
+            426.3599853515625,
+            631.7999877929688
+          ],
+          "source_xref": 244,
+          "width": 1000,
+          "height": 540,
+          "path": "assets/bymedb-p7-f2.jpeg",
+          "sha256": "0fc6ad08b934404af9b599cce4dc292dce6dfaf0665a31a7e59118af8c507000"
+        },
+        {
+          "figure_id": "bymedb-p7-f3",
+          "source_page": 7,
+          "source_bbox": [
+            130.8000030517578,
+            693.8400268554688,
+            435.239990234375,
+            806.52001953125
+          ],
+          "source_xref": 243,
+          "width": 1000,
+          "height": 370,
+          "path": "assets/bymedb-p7-f3.jpeg",
+          "sha256": "51c439a88c5c3b21e9f40c2436ac17565b2fb051f9b9d86a492a09c88935f7de"
         },
         {
           "figure_id": "bymedb-p8-f1",
@@ -485,9 +520,13 @@
       "batch_id": "receiver-web-batch7",
       "source_product_id": "bymedb",
       "inventory_product_id": "bymedb",
-      "web_qa_status": "PASS_RENDERED_SCOPE",
+      "web_qa_status": "QA_REQUIRED",
       "figure_localization": "DEFERRED",
-      "untranslated_figure_string_count": null
+      "untranslated_figure_string_count": null,
+      "withheld_notice_count": 0,
+      "projection": "FULL_SOURCE_WITH_TARGETED_ISOLATION",
+      "draft_scope": "CABLE_PINOUT_AND_MODE_CONTRADICTION_ONLY",
+      "upstream_mdx_sha256": "af54a3146cedc10cc74acb2fe654568c64aa8b2aa9984e078d3f5836ab0c93f6"
     }
   ]
 }

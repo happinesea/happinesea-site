@@ -1,0 +1,60 @@
+{
+  "product_id": "prm03",
+  "route": "/manuals/prm-03/",
+  "publication": "DRAFT_PR_ONLY_NO_DEPLOY",
+  "source_sha256": "75b273379a2d7a19f71c022e2c43bb270b95f75a3cea1bfd9da901e0fc232e85",
+  "canonical_sha256": "716d14485237dfbad2c96d82ffa6179667759e8706fe027f6ba7b8c73eae7036",
+  "before_mdx_sha256": "472441a03a92967d3895cd8190ba7aed33b047bccaf67264d8bff753a6c038e5",
+  "after_mdx_sha256": "b26548e64d613d7d5b7fe4f643229d0990dcf88ddad12bda85d3227ae04dac94",
+  "review_method": "Direct official English PDF physical pages 3 and 6 native text and rendered page visual inspection",
+  "specific_source_issue_id": "prm03-ri02",
+  "observed_source_conflict": {
+    "page_3_figure_id": "prm03-p3-f2",
+    "page_3_figure_label": "I2C of APM",
+    "page_6_unit_id": "prm03-w051",
+    "page_6_english": "the other end to the TELEM port of PIX or APM.",
+    "reason": "Same device APM is assigned different electrical interface ports by the cable figure and connection instruction. No source evidence establishes which APM instruction is correct or a pin mapping that resolves the difference. Do not choose an APM wiring method by inference.",
+    "technical_correctness": "NOT_ESTABLISHED"
+  },
+  "isolations": [
+    {
+      "unit_id": "prm03-w026",
+      "scope": "one indivisible mixed cable figure and its caption",
+      "figure_id": "prm03-p3-f2",
+      "reason": "The APM branch is part of one original image; deleting only that branch would modify the manufacturer image. The same image also contains Mini Pix, PIXHAWK, receiver and battery cable labels; those labels are unavoidably omitted with this one image. Other pages connection photographs and text remain.",
+      "exact_removed_mdx": "<ManualFigure src=\"/assets/radiolink/prm-03/web-ja-v1/prm03-p3-f2.jpeg\" width={740} height={620} figureId=\"prm03-p3-f2\" alt={\"PRM-03と付属ケーブルの図。「connect to R12DS/R9DS」は受信機へ、「TELEM1/2 of Mini Pix」はMini PixのTELEM1/2へ、「I2C of APM」はAPMのI2Cへ、「TELEM1/2 of PIXHAWK」はPIXHAWKのTELEM1/2へ、「connect to battery」はバッテリーへの接続を示します。\"} caption={\"PRM-03と付属ケーブルの図。「connect to R12DS/R9DS」は受信機へ、「TELEM1/2 of Mini Pix」はMini PixのTELEM1/2へ、「I2C of APM」はAPMのI2Cへ、「TELEM1/2 of PIXHAWK」はPIXHAWKのTELEM1/2へ、「connect to battery」はバッテリーへの接続を示します。\"} />",
+      "retained_asset": {
+        "path": "public/assets/radiolink/prm-03/web-ja-v1/prm03-p3-f2.jpeg",
+        "sha256": "4ac5536cfebb2b22584f9637b381615922ac3431495c205de971646078aff15f"
+      }
+    },
+    {
+      "unit_id": "prm03-w051",
+      "scope": "only APM alternative within the existing sentence",
+      "exact_removed_fragment": "またはAPM",
+      "preserved_text": "もう一端をPIXのTELEMポートに接続してください。"
+    }
+  ],
+  "preserved": {
+    "canonical": "UNCHANGED_FULL_SOURCE_TRANSLATION",
+    "old_broad_hold_reinstated": false,
+    "source_units": 62,
+    "unit_markers": 62,
+    "source_figures": 14,
+    "displayed_figures": 13,
+    "other_figures_preserved": [
+      "prm03-p1-f2",
+      "prm03-p5-f2",
+      "prm03-p6-f2",
+      "prm03-p7-f2"
+    ],
+    "new_reader_warnings": 0,
+    "images_edited": 0,
+    "manufacturer_question_ledger": "UNCHANGED"
+  },
+  "verification": {
+    "unrelated_unit_blocks_sha256": "54a5ad2e16e434189b6734171792a946a8e3ababf7394c6fd633f27887fc1bf1",
+    "nonisolated_blocks_comparison": "PASS",
+    "source_sha_and_canonical_unchanged": "PASS"
+  }
+}

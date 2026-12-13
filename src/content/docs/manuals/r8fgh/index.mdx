@@ -80,11 +80,15 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="r8fgh-w010" data-translation-unit="r8fgh-w010"></span>
 
+RadioLink R8FGHは、最大14S（58.8 V）の模型用バッテリー電圧のテレメトリーに対応する2.4 GHz・8チャンネル受信機です。防滴仕様で、逆極性保護回路と本格的なドリフト走行用のジャイロを内蔵し、高電圧サーボに対応します。
+
 <span id="r8fgh-w011" data-translation-unit="r8fgh-w011"></span>
 
 R8FGH受信機は、RadioLink RC8X/RC6GS V3/RC4GS V3/RC6GS V2/RC4GS V2/RC6GS（3ポジションスイッチ版）/RC4GS（P.D AFTER 180101の版）/T8FB(BT)/T8S(BT)/T8FB(OTG)/T8S(OTG)送信機に対応します。
 
 <span id="r8fgh-w012" data-translation-unit="r8fgh-w012"></span>
+
+<ManualFigure src="/assets/radiolink/r8fgh/web-ja-v1/r8fgh-p3-f1.jpeg" width={1050} height={500} figureId="r8fgh-p3-f1" alt={"R8FGHの端子配置。未使用端子、信号／VCC／GND、CH1ステアリング、CH2スロットル、CH3～CH7補助、CH8補助／SBUS、ID SET、模型用バッテリー電圧テレメトリーポート。"} caption={"R8FGHの端子配置。未使用端子、信号／VCC／GND、CH1ステアリング、CH2スロットル、CH3～CH7補助、CH8補助／SBUS、ID SET、模型用バッテリー電圧テレメトリーポート。"} />
 
 <span id="r8fgh-w013" data-translation-unit="r8fgh-w013"></span>
 
@@ -199,6 +203,8 @@ RC8XでFHSS V2を選択すると、「Servo Speed」が画面に表示されま�
 
 <span id="r8fgh-w039" data-translation-unit="r8fgh-w039"></span>
 
+R8FGHはRSSI、受信機電圧、模型用バッテリー電圧などのリアルタイム飛行情報を送信機へ伝送できます。
+
 <span id="r8fgh-w040" data-translation-unit="r8fgh-w040"></span>
 
 この機能を使用するには、RC6GS（3ポジションスイッチ版）をファームウェアRC6GS_RadioLink_bin_1d15_V_6_1_2に更新してください。ダウンロード先：
@@ -215,11 +221,15 @@ RC8X、RC6GS V3、RC6GS V2、RC4GS V3、RC4GS V2を使用する場合、既定�
 
 <span id="r8fgh-w043" data-translation-unit="r8fgh-w043"></span>
 
+RC8XとR8FGH受信機の電源を入れます。バインドが成功し、テレメトリーケーブルが正しく接続されていれば、RC8Xのホーム画面に信号やその他のテレメトリー情報が表示されます。
+
 <span id="r8fgh-w044" data-translation-unit="r8fgh-w044"></span>
 
 RC8Xのホーム画面：
 
 <span id="r8fgh-w045" data-translation-unit="r8fgh-w045"></span>
+
+<ManualFigure src="/assets/radiolink/r8fgh/web-ja-v1/r8fgh-p5-f1.jpeg" width={433} height={645} figureId="r8fgh-p5-f1" alt={"RC8Xホーム画面のテレメトリー表示例。"} caption={"RC8Xホーム画面のテレメトリー表示例。"} />
 
 <span id="r8fgh-w046" data-translation-unit="r8fgh-w046"></span>
 
@@ -238,6 +248,8 @@ RC8XとR8FGH受信機の電源を入れてバインドします。成功する�
 RC8Xのホーム画面：
 
 <span id="r8fgh-w050" data-translation-unit="r8fgh-w050"></span>
+
+<ManualFigure src="/assets/radiolink/r8fgh/web-ja-v1/r8fgh-p6-f1.jpeg" width={433} height={465} figureId="r8fgh-p6-f1" alt={"RC8Xホーム画面の信号とRSSIの表示例。"} caption={"RC8Xホーム画面の信号とRSSIの表示例。"} />
 
 <span id="r8fgh-w051" data-translation-unit="r8fgh-w051"></span>
 
@@ -259,15 +271,23 @@ RC8Xのホーム画面：
 
 <span id="r8fgh-w055" data-translation-unit="r8fgh-w055"></span>
 
+受信機電圧と模型用バッテリー電圧の伝送に加え、R8FGHは最大14S（58.8 V）の模型用バッテリーのテレメトリーに対応します。必要に応じて、模型用バッテリーの低電圧警報値を個別に設定できます。テレメトリー設定の「Engine battery voltage」で警報電圧や警報音の種類などを設定します。通常は1セルあたり3.7 Vを警報値とします。例えば模型の車に3Sリチウムバッテリーを使用する場合は、11.1 V（3.7 V × 3S = 11.1 V）に設定します。
+
 <span id="r8fgh-w056" data-translation-unit="r8fgh-w056"></span>
 
 原典印刷ページ：6
 
 <span id="r8fgh-w058" data-translation-unit="r8fgh-w058"></span>
 
+<ManualFigure src="/assets/radiolink/r8fgh/web-ja-v1/r8fgh-p7-f1.jpeg" width={476} height={439} figureId="r8fgh-p7-f1" alt={"模型用バッテリー電圧の警報設定画面。"} caption={"模型用バッテリー電圧の警報設定画面。"} />
+
 <span id="r8fgh-w059" data-translation-unit="r8fgh-w059"></span>
 
+下図のように、バッテリーケーブルのオス側をESCに、メス側をバッテリーに接続し、JSTコネクター付きの線をR8FGHのTelemetry（＋－）ポートに接続すると、模型用バッテリー電圧を送信機へ伝送できます。追加モジュールは不要です。
+
 <span id="r8fgh-w060" data-translation-unit="r8fgh-w060"></span>
+
+<ManualFigure src="/assets/radiolink/r8fgh/web-ja-v1/r8fgh-p7-f2.jpeg" width={2420} height={1300} figureId="r8fgh-p7-f2" alt={"模型用バッテリー電圧のテレメトリー配線図。モーター、ESC、バッテリー、受信機の電源、サーボを表示。"} caption={"模型用バッテリー電圧のテレメトリー配線図。モーター、ESC、バッテリー、受信機の電源、サーボを表示。"} />
 
 <span id="r8fgh-w061" data-translation-unit="r8fgh-w061"></span>
 
@@ -352,6 +372,18 @@ RC8Xは複数の受信機とバインドできます。RC8Xと複数の受信機
 R8FGHはジャイロを内蔵し、PWM信号だけでなくSBUS信号も出力できます。通常のPWMモード、SBUSモード、ジャイロモード、ジャイロ＋SBUSモードの4種類があります。各モードのチャンネル信号は次のとおりです。
 
 <span id="r8fgh-w080" data-translation-unit="r8fgh-w080"></span>
+
+|チャンネル|PWMモード|SBUSモード|ジャイロモード|ジャイロ＋SBUSモード|備考|
+|---|---|---|---|---|---|
+|Telemetry|模型用バッテリー電圧のテレメトリーポート（＋－）|同左|同左|同左|TELEMETRYポートは2S～8Sバッテリー電圧のテレメトリー専用です。受信機への電源供給には使用できません。|
+|1|PWM|PWM|PWM|PWM|ステアリング|
+|2|PWM|PWM|PWM|PWM|スロットル|
+|3|PWM|PWM|PWM|PWM|補助|
+|4|PWM|PWM|PWM|PWM|補助|
+|5|PWM|PWM|PWM|PWM|補助|
+|6|PWM|PWM|PWM|PWM|補助|
+|7|PWM|PWM|PWM|PWM|補助|
+|8/SBUS|PWM|S.BUS|PWM|S.BUS|補助|
 
 <span id="r8fgh-w081" data-translation-unit="r8fgh-w081"></span>
 
@@ -473,6 +505,8 @@ RC4GS/RC6GSでは、既定でVRロータリースイッチがジャイロ感度�
 |信号出力|SBUS＆PWM|
 
 <span id="r8fgh-w107" data-translation-unit="r8fgh-w107"></span>
+
+テレメトリー：模型用バッテリー電圧（3.0～58.8 V）、RSSI、受信機電圧のリアルタイム内蔵テレメトリー。
 
 <span id="r8fgh-w108" data-translation-unit="r8fgh-w108"></span>
 

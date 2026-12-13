@@ -98,7 +98,9 @@
     [data-translation-unit^='lda40-'],
     [data-translation-unit^='d460-'],
     [data-translation-unit^='su27-'],
-    [data-translation-unit^='d16pro-']
+    [data-translation-unit^='d16pro-'],
+    [data-translation-unit^='pix6-mr-'],
+    [data-translation-unit^='turbopix-']
   )
   table
   :is(th, td):first-child {
@@ -124,4 +126,11 @@
   [data-manual-figure]
   img {
   max-height: none;
+}
+
+/* Full-source generated manuals keep table labels legible inside scroll containers. */
+.sl-markdown-content:has([data-translation-unit])
+  table
+  :is(th, td):first-child {
+  min-width: 8em;
 }

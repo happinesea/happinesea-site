@@ -1,0 +1,33 @@
+{
+  "route": "/manuals/byme-db/",
+  "source": {
+    "document_id": "bymedb_manual",
+    "repository_path": "sources/en/bymedb_manual.pdf",
+    "sha256": "9eceaf246a14071238ab8f3d5bfb59c55e0cbbdb947b15fcdfd3e3607cdb53c7",
+    "source_url": "https://www.radiolink.com/download/a72a7284dc880570b0940146d00254ce.pdf",
+    "version": "V1.0",
+    "page_count": 13
+  },
+  "canonical_sha256": "bda8a70730338197c6c22d26dadb87e2648c3ff15305582e13a3d4c8ab28de57",
+  "source_candidate_mdx_sha256": "af54a3146cedc10cc74acb2fe654568c64aa8b2aa9984e078d3f5836ab0c93f6",
+  "mdx_sha256": "6ff220a7a873da912e72ba8de0025a1438b38ac543f63fcc92fca16fe1553e88",
+  "previous": {
+    "canonical_sha256": "7f31a5a5b7c071ae3104cbd8ce632147ca6744bf2be1bbd3a017c8d57d68c919",
+    "mdx_sha256": "1eb62455cee0d1108984c1ad14667b69fb4eafab4bd4108b60032365cf2807f5",
+    "figures": 25,
+    "held_units": 8
+  },
+  "units": 66,
+  "figures": 28,
+  "isolated_units": ["bymedb-p5-u03", "bymedb-p12-u02"],
+  "partial_isolation": {
+    "unit_id": "bymedb-p12-u02",
+    "source_page": 12,
+    "exact_removed_text": "これは、スタビライズモードではジャイロが関与しないためです。",
+    "review_item_id": "bymedb-ri01",
+    "reason": "Last Stabilize clause contradicts the source mode definition; the rest of Manual and all sensitivity explanation remain"
+  },
+  "independent_translation_delta_qa_sha256": "4f3f9e95e9d7eb1f116315731ebaf4f733efdb02dfe96e4001ded7aec0c154b4",
+  "cable_modification_disposition": "Only the source cable-modification instruction remains withheld because connector mapping/polarity is absent; canonical text preserved",
+  "publication_status": "DRAFT_PR_NOT_DEPLOYED"
+}

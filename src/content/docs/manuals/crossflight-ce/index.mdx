@@ -35,7 +35,7 @@ CrossFlight-CE
 
 <span id="crossflight-ce-p1-f1-unit" data-translation-unit="crossflight-ce-p1-f1-unit"></span>
 
-<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p1-f1.png" width={600} height={180} figureId="crossflight-ce-p1-f1" alt={"CrossFlight-CE 原典物理1頁の図1"} caption={"CrossFlight-CE 原典物理1頁の図1"} />
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p1-f1.jpeg" width={600} height={180} figureId="crossflight-ce-p1-f1" alt={"CrossFlight-CE 原典物理1頁の図1"} caption={"CrossFlight-CE 原典物理1頁の図1"} />
 
 <span id="crossflight-ce-p1-f2-unit" data-translation-unit="crossflight-ce-p1-f2-unit"></span>
 
@@ -172,93 +172,256 @@ RadioLinkフライトコントローラーCrossFlight-CEをお買い上げいた
 
 ### 1.2 端子と仕様
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="crossflight-ce-p7-f1-unit" data-translation-unit="crossflight-ce-p7-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p7-f1.jpeg" width={1578} height={1066} figureId="crossflight-ce-p7-f1" alt={"CrossFlight-CE 原典物理7頁の図1"} caption={"CrossFlight-CE 原典物理7頁の図1"} />
+
 <span id="crossflight-ce-p7-f2-unit" data-translation-unit="crossflight-ce-p7-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p7-f2.jpeg" width={929} height={1002} figureId="crossflight-ce-p7-f2" alt={"CrossFlight-CE 原典物理7頁の図2"} caption={"CrossFlight-CE 原典物理7頁の図2"} />
 
 <span id="crossflight-ce-p8-body" data-translation-unit="crossflight-ce-p8-body"></span>
 
 #### 仕様
 
+| 分類 | 項目 | 仕様 |
+| --- | --- | --- |
+| 質量・寸法 | 寸法 | 39.7 × 39.7 × 13 mm（1.56 × 1.56 × 0.52インチ） |
+| 質量・寸法 | 質量 | 16.5 g（0.58 oz）、全接続ケーブル込みで54 g（1.9 oz） |
+| ハードウェア | プロセッサー | HC32F4A0PITB |
+| センサー | ジャイロ・加速度計 | QMI8658A |
+| センサー | コンパス | VCM5883L |
+| センサー | 気圧計 | SPA06-003 |
+| センサー | OSDチップ | AT7456E |
+| ハードウェア | FRAM | なし。内蔵フラッシュにパラメーターを保存。ウェイポイント数はマルチコプター2617、飛行機／車／ボート2623。 |
+| ハードウェア | ブザー | 1 |
+| ハードウェア | セーフティースイッチ | なし |
+| 端子 | 種類 | JST GH 1.25コネクター |
+| 端子 | PWM出力 | 10系統 |
+| 端子 | MAVLink用UART | 2（CTS／RTSなし） |
+| 端子 | USB | 1（Type-C） |
+| 端子 | GPS UART／I2C端子 | 1 |
+| 端子 | 信号入力 | PPM／SBUS／CRSF |
+| 端子 | RSSI出力 | 対応 |
+| 端子 | OSDモジュール | 内蔵 |
+| 端子 | ESCプロトコル | PWM、DShot、OneShot |
+| 端子 | RTK | 対応 |
+| 電源モジュール | 質量 | 16.5 g（0.58 oz）、ケーブルを除く |
+| 電源モジュール | 入力電圧 | 2〜12S |
+| 電源モジュール | 最大検出電流 | 90 A |
+
 <span id="crossflight-ce-p9-body" data-translation-unit="crossflight-ce-p9-body"></span>
 
 #### 仕様（続き）
 
+| 分類 | 項目 | 仕様 |
+| --- | --- | --- |
+| 電源モジュール | BEC出力電圧 | 5.3 V ± 0.2 V |
+| 電源モジュール | BEC出力電流 | 2 A |
+| 電源モジュール | ESC 1基当たりの最大検出電流 | 22.5 A |
+| 対応模型 | 種類 | 飛行機／2〜8ローターのコプター／ヘリコプター／車／ボート／潜水艇／レーダートラッカー／ロボット |
+| 動作条件 | USB電圧 | 5 V ± 0.3 V |
+| 動作条件 | サーボ電圧 | 該当なし |
+| 動作条件 | 動作温度 | −30〜85 °C |
+
 ### 1.3 使用の進め方
+
+初めてCrossFlight-CEを使用する場合は、次の手順を推奨します。
+
+1. Mission Plannerとドライバーをインストールし、メニューの構成を確認します。Mission Plannerの最新版は https://www.radiolink.com.cn/crossflightce_missionplanner から、ドライバーとして案内されている.NET Framework 4.6.2は https://www.microsoft.com/net/download/dotnet-framework-runtime/net462 から入手します。
+2. 接続に使用する通信方法・チャンネルを先に選び、ハードウェアとWindowsのデバイスドライバーを設定します。PCとオートパイロットはUSBケーブル、テレメトリー用無線機、Bluetooth、IP接続などを使って接続できます。
+3. 必要に応じてUSBケーブルでファームウェアを更新します。
+4. Mission Plannerをオートパイロットに接続し、次に受信機をオートパイロットに接続して、送信機、加速度計、コンパスを校正します。
+5. RC送信機で飛行モードを設定します。
+6. 機体を組み立て、飛行前チェックリストを完了します。
+7. PIDを使用します。
+8. 詳細設定を行います。
 
 ## 2. Mission Planner
 
 ### 2.1 Mission Plannerのインストール
 
+Mission Plannerより先に.NET Framework 4.6.2をインストールする必要があります。原典のダウンロード案内を参照してください。
+
 <span id="crossflight-ce-p10-body" data-translation-unit="crossflight-ce-p10-body"></span>
 
 ### 2.1 Mission Plannerのインストール（続き）
 
+CrossFlight-CE用のMission PlannerをRadioLink公式サイト https://www.radiolink.com.cn/crossflightce_missionplanner からダウンロードします。Microsoftインストーラーファイルを開き、「Run」を選択してインストーラーを実行します。
+
 ### 2.2 Mission Plannerの概要
+
+インストール後、システム上のアイコンをクリックしてMission Plannerを起動します。Mission Plannerとドライバーのインストール後に初めて起動すると複数のポップアップが表示されます。最初だけ「Yes」をクリックし、残りは「NO」をクリックします。
+
+メインメニューには6つのボタンがあります。
+
+- FLIGHTDATA：飛行姿勢とデータをリアルタイムで表示します。
 
 <span id="crossflight-ce-p10-f1-unit" data-translation-unit="crossflight-ce-p10-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p10-f1.jpeg" width={998} height={428} figureId="crossflight-ce-p10-f1" alt={"CrossFlight-CE 原典物理10頁の図1"} caption={"CrossFlight-CE 原典物理10頁の図1"} />
+
 <span id="crossflight-ce-p10-f2-unit" data-translation-unit="crossflight-ce-p10-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p10-f2.jpeg" width={503} height={391} figureId="crossflight-ce-p10-f2" alt={"CrossFlight-CE 原典物理10頁の図2"} caption={"CrossFlight-CE 原典物理10頁の図2"} />
 
 <span id="crossflight-ce-p11-body" data-translation-unit="crossflight-ce-p11-body"></span>
 
 ### 2.2 Mission Plannerの概要（続き）
 
+- FLIGHTPLAN：飛行ミッションを計画します。
+- INTIAL SETUP（原典表記）：ファームウェアのインストールと更新、必須ハードウェアおよびオプションハードウェアを設定します。
+- CONFIG/TUNING：PIDの詳細設定やパラメーターを変更します。
+- SIMULATION：専用のシミュレーション用ファームウェアに更新すると、CrossFlight-CEをシミュレーターとして使用できます。
+- HELP：Mission Plannerについて不明なことがあるときに参照できます。
+
 ## 3. 初期設定
+
+- CrossFlight-CEの更新にはRadioLinkのファームウェアのみ使用できます。
+- パラメーターの設定にはRadioLink Mission Planner、ArduPilot Mission Planner、QGC Mission Planner（原典表記）を使用できます。
+- ファームウェアの更新にはRadioLink Mission PlannerまたはArduPilot Mission Plannerを使用できます。カスタムファームウェアを読み込む方法に限られます。
+
+ダウンロード先：www.radiolink.com.cn/crossflightce_firmware
+
+CrossFlight-CEには初期状態でクアッドコプター用ファームウェアが入っています。他のフレーム構成で使用する場合は、該当するファームウェアをインストールしてください。
 
 ### 3.1 ファームウェアのダウンロードとインストール
 
+Mission Plannerを開き、「SETUP」→「Install Firmware」をクリックします。CrossFlight-CEをType-CケーブルでPCに接続します。左下に「Found board」と表示されれば、フライトコントローラーが認識されています。図に従って右下の「Load custom firmware」をクリックし、RadioLink公式サイトからダウンロードしたファームウェアを選択します。画面の指示に従い、インストールの完了を待ちます。
+
 <span id="crossflight-ce-p11-f1-unit" data-translation-unit="crossflight-ce-p11-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p11-f1.jpeg" width={1584} height={835} figureId="crossflight-ce-p11-f1" alt={"CrossFlight-CE 原典物理11頁の図1"} caption={"CrossFlight-CE 原典物理11頁の図1"} />
 
 <span id="crossflight-ce-p12-body" data-translation-unit="crossflight-ce-p12-body"></span>
 
 ### 3.1 ファームウェアのダウンロードとインストール（続き）
 
+注意
+
+1. 新しいファームウェアをアップロードする前に「CONNECT」をクリックしないでください。すでに接続している場合は「DISCONNECT」をクリックしてください。接続したままではアップロードに失敗します。
+2. 無線データ伝送ではリセット信号が失われるため、新しいファームウェアのアップロードには使用しないでください。
+
+場合によっては基板を取り外し、「OK」をクリックしてから接続し直すよう画面に表示されます（下図）。USBケーブルを取り外し、「OK」をクリックしたらすぐに接続し直します。
+
+注意：COMポート名が複数ある場合、接続に失敗することがあります。先にほかの機器を外してください。
+
+ステータスLEDの赤色表示はCrossFlight-CEがファームウェアを読み込んでいることを示します。
+
+ファームウェア3.1以降に更新すると、ディスアーム後にモーターがアイドル回転するというポップアップ警告が表示されます（原典記載）。
+
+「Upload Done」が表示されたら、右上の「CONNECT」をクリックしてCrossFlight-CEをMission Plannerに接続し、設定できます。
+
 <span id="crossflight-ce-p12-f1-unit" data-translation-unit="crossflight-ce-p12-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p12-f1.jpeg" width={1599} height={442} figureId="crossflight-ce-p12-f1" alt={"CrossFlight-CE 原典物理12頁の図1"} caption={"CrossFlight-CE 原典物理12頁の図1"} />
 
 <span id="crossflight-ce-p12-f2-unit" data-translation-unit="crossflight-ce-p12-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p12-f2.jpeg" width={1594} height={424} figureId="crossflight-ce-p12-f2" alt={"CrossFlight-CE 原典物理12頁の図2"} caption={"CrossFlight-CE 原典物理12頁の図2"} />
+
 <span id="crossflight-ce-p12-f3-unit" data-translation-unit="crossflight-ce-p12-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p12-f3.jpeg" width={418} height={165} figureId="crossflight-ce-p12-f3" alt={"CrossFlight-CE 原典物理12頁の図3"} caption={"CrossFlight-CE 原典物理12頁の図3"} />
 
 <span id="crossflight-ce-p13-body" data-translation-unit="crossflight-ce-p13-body"></span>
 
 ### 3.1 ファームウェアのダウンロードとインストール（続き）
 
+注意
+
+1. パラメーターの読み込みに長時間かかる。
+2. Mission Plannerに「Load custom firmware」が表示されない。
+3. 「INITIAL SETUP」に「Full Parameter List」が表示されない。
+
+Mission Plannerの設定時に上記のいずれかが発生した場合は、「CONFIG/TUNING」でLayoutを「Basic」から「Advanced」に変更してください。
+
 ### 3.2 フレームタイプ
+
+1. 「INITIAL SETUP」を選択します。
+2. 「Mandatory Hardware」→「Frame Type」を選択します。
+3. 用途に応じて「Quad」「Hexa」などのフレームタイプを選択します。
 
 <span id="crossflight-ce-p13-f1-unit" data-translation-unit="crossflight-ce-p13-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p13-f1.jpeg" width={1023} height={596} figureId="crossflight-ce-p13-f1" alt={"CrossFlight-CE 原典物理13頁の図1"} caption={"CrossFlight-CE 原典物理13頁の図1"} />
+
 <span id="crossflight-ce-p13-f2-unit" data-translation-unit="crossflight-ce-p13-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p13-f2.jpeg" width={1595} height={649} figureId="crossflight-ce-p13-f2" alt={"CrossFlight-CE 原典物理13頁の図2"} caption={"CrossFlight-CE 原典物理13頁の図2"} />
 
 <span id="crossflight-ce-p14-body" data-translation-unit="crossflight-ce-p14-body"></span>
 
 ### 3.3 加速度計の校正
 
+加速度計の校正時にはCrossFlight-CEを水平に保つようにしてください。
+
+1. 機体を水平に置き、任意のキーを押して設定を保存します。
+2. 機体の左側面を下にして置き、任意のキーを押して設定を保存します。
+
 <span id="crossflight-ce-p14-f1-unit" data-translation-unit="crossflight-ce-p14-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p14-f1.jpeg" width={800} height={800} figureId="crossflight-ce-p14-f1" alt={"CrossFlight-CE 原典物理14頁の図1"} caption={"CrossFlight-CE 原典物理14頁の図1"} />
 
 <span id="crossflight-ce-p14-f2-unit" data-translation-unit="crossflight-ce-p14-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p14-f2.jpeg" width={800} height={800} figureId="crossflight-ce-p14-f2" alt={"CrossFlight-CE 原典物理14頁の図2"} caption={"CrossFlight-CE 原典物理14頁の図2"} />
+
 <span id="crossflight-ce-p14-f3-unit" data-translation-unit="crossflight-ce-p14-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p14-f3.jpeg" width={1595} height={517} figureId="crossflight-ce-p14-f3" alt={"CrossFlight-CE 原典物理14頁の図3"} caption={"CrossFlight-CE 原典物理14頁の図3"} />
 
 <span id="crossflight-ce-p15-body" data-translation-unit="crossflight-ce-p15-body"></span>
 
 ### 3.3 加速度計の校正（続き）
 
+3. 機体の右側面を下にして置き、任意のキーを押して設定を保存します。
+4. 機体を下向き（DOWN）に置き、任意のキーを押して設定を保存します。
+5. 機体を上向き（UP）に置き、任意のキーを押して設定を保存します。
+
 <span id="crossflight-ce-p15-f1-unit" data-translation-unit="crossflight-ce-p15-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p15-f1.jpeg" width={800} height={800} figureId="crossflight-ce-p15-f1" alt={"CrossFlight-CE 原典物理15頁の図1"} caption={"CrossFlight-CE 原典物理15頁の図1"} />
 
 <span id="crossflight-ce-p15-f2-unit" data-translation-unit="crossflight-ce-p15-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p15-f2.jpeg" width={800} height={800} figureId="crossflight-ce-p15-f2" alt={"CrossFlight-CE 原典物理15頁の図2"} caption={"CrossFlight-CE 原典物理15頁の図2"} />
+
 <span id="crossflight-ce-p15-f3-unit" data-translation-unit="crossflight-ce-p15-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p15-f3.jpeg" width={800} height={800} figureId="crossflight-ce-p15-f3" alt={"CrossFlight-CE 原典物理15頁の図3"} caption={"CrossFlight-CE 原典物理15頁の図3"} />
 
 <span id="crossflight-ce-p16-body" data-translation-unit="crossflight-ce-p16-body"></span>
 
 ### 3.3 加速度計の校正（続き）
 
+6. 機体の背面を下にして置き、任意のキーを押して設定を保存します。
+
 ### 3.4 送信機の校正
+
+ここではMission Plannerで無線操縦を校正する方法を説明します。
+
+RC送信機は機体の動きと姿勢を制御します。コプターと飛行機では少なくともスロットル、ピッチ、ロール、ヨーを操作します。Roverではスロットルとロールを操作します（原典記載）。各操作信号を送信機のスティックやスイッチに割り当て、接続した受信機を経由してオートパイロットのチャンネルに対応付けます。
+
+有効な各操作部（スティックまたはスイッチ）を可動範囲の端まで動かし、最大位置と最小位置を記録します。
+
+| モード | 左スティック | 右スティック |
+| --- | --- | --- |
+| Mode 1 | ピッチ、ヨー | スロットル、ロール |
+| Mode 2 | スロットル、ヨー | ピッチ、ロール |
+
+Copterの初期チャンネル割り当て
+
+| チャンネル | 割り当て |
+| --- | --- |
+| 1 | ロール |
+| 2 | ピッチ |
+| 3 | スロットル |
+| 4 | ヨー |
+| 5 | 飛行モード |
+| 6 | 任意。飛行中の調整またはカメラマウント（送信機の調整つまみに割り当て） |
+
+未使用チャンネルを追加周辺機器の操作に割り当てられます。
 
 <span id="crossflight-ce-p16-safety" data-translation-unit="crossflight-ce-p16-safety"></span>
 
@@ -268,21 +431,38 @@ RadioLinkフライトコントローラーCrossFlight-CEをお買い上げいた
 
 <span id="crossflight-ce-p16-continued" data-translation-unit="crossflight-ce-p16-continued"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+校正前に送信機と受信機をバインドします。CrossFlight-CEをUSBケーブルでPCに接続し、次に送信機の電源を入れます。RC受信機をCrossFlight-CEのRC端子に接続します。本書ではAT9S Proを例に送信機側の設定を説明します。
 
 <span id="crossflight-ce-p16-f1-unit" data-translation-unit="crossflight-ce-p16-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p16-f1.jpeg" width={800} height={800} figureId="crossflight-ce-p16-f1" alt={"CrossFlight-CE 原典物理16頁の図1"} caption={"CrossFlight-CE 原典物理16頁の図1"} />
 
 <span id="crossflight-ce-p17-body" data-translation-unit="crossflight-ce-p17-body"></span>
 
 ### 3.4 送信機の校正（続き）
 
+1. Modeボタンを押して「MODEL MENU」→「MODE TYPE」を開き、「MULTIROTOR」を選択します。
+2. 「REVERSE」メニューでCH3（THRO）をREVに設定します。Modeボタンを押して「MODEL MENU」→「REVERSE」を選び、スロットルチャンネルをREVに設定します。
+
+送信機の校正
+
+1. Mission Plannerを起動します。
+2. 正しいCOMポートとボーレートを選択します。
+3. 「CONNECT」をクリックします。
+4. 「INITAIL SETUP」（原典表記）→「Mandatory Hardware」→「Radio Calibration」を選択します。
+5. 「Calibrate Radio」をクリックします。
+
 <span id="crossflight-ce-p17-f1-unit" data-translation-unit="crossflight-ce-p17-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p17-f1.jpeg" width={318} height={238} figureId="crossflight-ce-p17-f1" alt={"CrossFlight-CE 原典物理17頁の図1"} caption={"CrossFlight-CE 原典物理17頁の図1"} />
 
 <span id="crossflight-ce-p17-f2-unit" data-translation-unit="crossflight-ce-p17-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p17-f2.jpeg" width={318} height={240} figureId="crossflight-ce-p17-f2" alt={"CrossFlight-CE 原典物理17頁の図2"} caption={"CrossFlight-CE 原典物理17頁の図2"} />
+
 <span id="crossflight-ce-p17-f3-unit" data-translation-unit="crossflight-ce-p17-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p17-f3.jpeg" width={1595} height={548} figureId="crossflight-ce-p17-f3" alt={"CrossFlight-CE 原典物理17頁の図3"} caption={"CrossFlight-CE 原典物理17頁の図3"} />
 
 <span id="crossflight-ce-p18-body" data-translation-unit="crossflight-ce-p18-body"></span>
 
@@ -296,59 +476,137 @@ RadioLinkフライトコントローラーCrossFlight-CEをお買い上げいた
 
 <span id="crossflight-ce-p18-continued" data-translation-unit="crossflight-ce-p18-continued"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+次に「OK」をクリックし、すべてのRCスティックとスイッチを可動範囲の端まで動かして、赤いバーを限界位置まで移動させます。
+
+スティックを動かしても赤いバーが変化しない場合は、受信機が正しく接続されているか、SBUS信号を出力しているか確認してください。原典ではR9DSを例とし、青色LEDがSBUS出力を示すとしています。各チャンネルに対応する赤いバーの動きは次のとおりです。
+
+| チャンネル | 低い位置 | 高い位置 |
+| --- | --- | --- |
+| CH1 | ロール（左） | ロール（右） |
+| CH2 | ピッチ（前） | ピッチ（後ろ） |
+| CH3 | 減速 | 加速 |
+| CH4 | ヨー（左） | ヨー（右） |
 
 <span id="crossflight-ce-p18-f1-unit" data-translation-unit="crossflight-ce-p18-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p18-f1.jpeg" width={571} height={159} figureId="crossflight-ce-p18-f1" alt={"CrossFlight-CE 原典物理18頁の図1"} caption={"CrossFlight-CE 原典物理18頁の図1"} />
+
 <span id="crossflight-ce-p18-f2-unit" data-translation-unit="crossflight-ce-p18-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p18-f2.jpeg" width={471} height={165} figureId="crossflight-ce-p18-f2" alt={"CrossFlight-CE 原典物理18頁の図2"} caption={"CrossFlight-CE 原典物理18頁の図2"} />
+
 <span id="crossflight-ce-p18-f3-unit" data-translation-unit="crossflight-ce-p18-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p18-f3.jpeg" width={1597} height={550} figureId="crossflight-ce-p18-f3" alt={"CrossFlight-CE 原典物理18頁の図3"} caption={"CrossFlight-CE 原典物理18頁の図3"} />
 
 <span id="crossflight-ce-p19-body" data-translation-unit="crossflight-ce-p19-body"></span>
 
 ### 3.4 送信機の校正（続き）
 
+「OK」をクリックして送信機の校正データを保存します。
+
 ### 3.5 コンパスの校正
+
+コンパスの校正には二つのケースがあります。
+
+1. 外部GPSがある場合：外部コンパスと内蔵コンパスを同時に使用します。
+2. 外部GPSがない場合：内蔵コンパスを使用します。
+
+コンパス校正の動画は https://www.youtube.com/watch?v=XR_4e18F5W0 を参照してください。
+
+外部GPSを使用すると、コンパス校正画面は下図のようになります。「Compass 1」と「Compass 2」を選択します。CrossFlight-CEとGPSを固定し、「Start」をクリックして、Mag 1とMag 2の進捗バーが端に達するまでCrossFlight-CEとGPSを回転させます。
 
 <span id="crossflight-ce-p19-f1-unit" data-translation-unit="crossflight-ce-p19-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p19-f1.jpeg" width={488} height={381} figureId="crossflight-ce-p19-f1" alt={"CrossFlight-CE 原典物理19頁の図1"} caption={"CrossFlight-CE 原典物理19頁の図1"} />
+
 <span id="crossflight-ce-p19-f2-unit" data-translation-unit="crossflight-ce-p19-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p19-f2.jpeg" width={1593} height={526} figureId="crossflight-ce-p19-f2" alt={"CrossFlight-CE 原典物理19頁の図2"} caption={"CrossFlight-CE 原典物理19頁の図2"} />
 
 <span id="crossflight-ce-p20-body" data-translation-unit="crossflight-ce-p20-body"></span>
 
 ### 3.5 コンパスの校正（続き）
 
+二つのコンパスのうち一方はフライトコントローラーの内蔵コンパス、もう一方は外部コンパス（GPS上のコンパス）です。外部コンパスでは「External」が選択されます。
+
+GPSをフライトコントローラーと同じ向きに取り付けた場合は、Mission PlannerでGPSの向きを設定する必要はありません。図では両者の向きが同じです。
+
+外部GPSとCrossFlight-CEの取り付け方向が異なる場合は、「Full Parameter List」でCOMPASS_ORIENTを検索してGPSの向きを設定します。
+
 <span id="crossflight-ce-p20-f1-unit" data-translation-unit="crossflight-ce-p20-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p20-f1.jpeg" width={1595} height={604} figureId="crossflight-ce-p20-f1" alt={"CrossFlight-CE 原典物理20頁の図1"} caption={"CrossFlight-CE 原典物理20頁の図1"} />
 
 <span id="crossflight-ce-p20-f2-unit" data-translation-unit="crossflight-ce-p20-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p20-f2.jpeg" width={954} height={838} figureId="crossflight-ce-p20-f2" alt={"CrossFlight-CE 原典物理20頁の図2"} caption={"CrossFlight-CE 原典物理20頁の図2"} />
+
 <span id="crossflight-ce-p20-f3-unit" data-translation-unit="crossflight-ce-p20-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p20-f3.jpeg" width={1596} height={425} figureId="crossflight-ce-p20-f3" alt={"CrossFlight-CE 原典物理20頁の図3"} caption={"CrossFlight-CE 原典物理20頁の図3"} />
 
 <span id="crossflight-ce-p21-body" data-translation-unit="crossflight-ce-p21-body"></span>
 
 ### 3.5 コンパスの校正（続き）
 
+2. 外部GPSを使用すると、コンパスの校正画面は下図のようになります（原典記載）。
+
+フライトコントローラーを空中に保持してゆっくり回し、前・後・左・右・上・下の各面を順に数秒ずつ地面に向けてコンパスを校正します。
+
 <span id="crossflight-ce-p21-f1-unit" data-translation-unit="crossflight-ce-p21-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p21-f1.jpeg" width={700} height={1000} figureId="crossflight-ce-p21-f1" alt={"CrossFlight-CE 原典物理21頁の図1"} caption={"CrossFlight-CE 原典物理21頁の図1"} />
+
 <span id="crossflight-ce-p21-f2-unit" data-translation-unit="crossflight-ce-p21-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p21-f2.jpeg" width={1598} height={565} figureId="crossflight-ce-p21-f2" alt={"CrossFlight-CE 原典物理21頁の図2"} caption={"CrossFlight-CE 原典物理21頁の図2"} />
 
 <span id="crossflight-ce-p22-body" data-translation-unit="crossflight-ce-p22-body"></span>
 
 ### 3.5 コンパスの校正（続き）
 
+校正中、Mission Plannerはコンパスセンサーが収集したデータを記録し、進捗バーと百分率の表示が変化します。百分率が変わらない場合は、コンパスが正常に接続されているか確認してください。
+
+校正が完了すると、Mission Plannerはオートパイロットを再起動するよう通知します。「OK」をクリックしてCrossFlight-CEをPCに再接続します。再起動後に校正は完了します。
+
+注意：進捗バーが100まで進んだあとに0へ戻る場合は、校正時の動かし方が正しくないか、干渉がある可能性があります。成功するまで再試行するか、Fitnessを「Relaxed」に設定して再校正します。
+
 ### 3.6 飛行モードの設定
+
+CrossFlight-CEには複数の飛行モードがあり、通常はそのうち6種類を使用します。各モードは異なる水準・種類の姿勢安定化、高度なオートパイロット、追従機能などを提供します。飛行モードは、送信機スイッチ、ミッションコマンド、地上局（GCS）またはコンパニオンコンピューターからのコマンドで制御できます。一度に6モードを設定でき、補助チャンネル（CH7、CH8）を併用すると最大8モードを設定できます。
 
 <span id="crossflight-ce-p22-f1-unit" data-translation-unit="crossflight-ce-p22-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p22-f1.jpeg" width={1597} height={630} figureId="crossflight-ce-p22-f1" alt={"CrossFlight-CE 原典物理22頁の図1"} caption={"CrossFlight-CE 原典物理22頁の図1"} />
+
 <span id="crossflight-ce-p22-f2-unit" data-translation-unit="crossflight-ce-p22-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p22-f2.jpeg" width={663} height={302} figureId="crossflight-ce-p22-f2" alt={"CrossFlight-CE 原典物理22頁の図2"} caption={"CrossFlight-CE 原典物理22頁の図2"} />
 
 <span id="crossflight-ce-p23-body" data-translation-unit="crossflight-ce-p23-body"></span>
 
 ### 3.6 飛行モードの設定（続き）
 
+飛行モードの設定手順
+
+1. CrossFlight-CEと受信機を接続します。CrossFlight-CEのRC端子を使い、受信機がSBUS信号を出力することを確認します。
+2. 送信機と受信機のバインドが完了していることを確認します。
+3. CrossFlight-CEとMission Plannerが正常に接続されていることを確認し、「INITIAL SETUP」→「Mandatory Hardware」→「Flight modes」を開きます。このメニューで使用する飛行モードを設定できます。
+
+飛行モード画面には各飛行モードと設定した6モードのPWM値の区間が表示され、Simpleモード／Super Simpleモードの有効・無効を選べます。原典では、Flight Mode 1にStabilizeを割り当てる利用者が多く、残り5モードは飛行スタイルに合わせて設定すると説明しています。
+
+まず送信機側で飛行モードを設定します。
+
+1. 送信機の電源を入れます。
+2. Modeボタンを2回押して「ADVANCE MENU」に入り、Pushボタンで「ATTITUDE」設定を開きます。姿勢制御チャンネルの初期設定はCH5です。3ポジションスイッチと2ポジションスイッチを一つずつ選び、姿勢制御に割り当てます。CH7とCH8の飛行モードは、Mission Plannerの設定／デバッグ、拡張パラメーター、Channel 7 opt／Channel 8 optで設定し、送信機で各チャンネルに操作スイッチを割り当てます。
+3. Mission Plannerと送信機の両方でFlight Mode 1をStabilizeに設定します。「-swt-」がONであることを確認します（各スイッチでON／OFFを切り替えます）。その後、初期設定の数値区間に合わせてPWM値を設定します。ダイヤルを回して値を変更し、適切な値でPushボタンを押します。
+4. Mode 4では2ポジションスイッチを使用します。対応する位置に切り替え、手順3と同様に設定します。
+5. SimpleモードとSuper Simpleモードの説明を確認し、必要なら該当モードで有効にします。
+
 <span id="crossflight-ce-p23-f1-unit" data-translation-unit="crossflight-ce-p23-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p23-f1.jpeg" width={550} height={312} figureId="crossflight-ce-p23-f1" alt={"CrossFlight-CE 原典物理23頁の図1"} caption={"CrossFlight-CE 原典物理23頁の図1"} />
 
 <span id="crossflight-ce-p24-body" data-translation-unit="crossflight-ce-p24-body"></span>
 
@@ -356,105 +614,344 @@ RadioLinkフライトコントローラーCrossFlight-CEをお買い上げいた
 
 #### 3.7.1 Stabilizeモード
 
+機体を手動で飛行させながら、ロール軸とピッチ軸を自動で水平に戻します。飛行を学習中の場合は、Stabilizeの代わりにAlt HoldまたはLoiterを試してください。一度に多くの操作へ集中する必要がなくなり、墜落を減らせます。
+
+1. ロールとピッチの入力で機体の傾き角を操作します。スティックを離すと機体は自動的に水平になります。
+2. 風に流されるため、位置を維持するにはロールとピッチを継続的に操作します。
+3. ヨー入力で機首方向の変化率を操作します。ヨースティックを離すと現在の機首方向を保ちます。
+4. スロットル入力はモーターの平均回転数を制御するため、高度維持にはスロットルの継続調整が必要です。スロットルを最下位置まで下げるとモーターは最低回転数（MOT_SPIN_ARMED）となり、飛行中は姿勢を維持できず機体が転落します。
+5. 機体の傾きに応じてモーターへのスロットル出力が自動調整されます。傾きが大きいほど出力を増やし、操縦者が姿勢変化に合わせて行う補正を減らします。
+
+オートパイロットが機体を制御できなくなった場合は、必ずStabilizeなどの手動モードに切り替えてください。コプターの制御を維持する責任は操縦者にあります。
+
 #### 3.7.2 Acroモード（FPV）
 
+Acroモード（Rateモード）はRCスティックでコプターの角速度を制御します。スティックを離しても現在の姿勢を保ち、水平には戻りません。フリップやロールなどの曲技飛行や、滑らかで素早い操縦が必要なFPVに適しています。
+
 <span id="crossflight-ce-p24-f1-unit" data-translation-unit="crossflight-ce-p24-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p24-f1.jpeg" width={1596} height={608} figureId="crossflight-ce-p24-f1" alt={"CrossFlight-CE 原典物理24頁の図1"} caption={"CrossFlight-CE 原典物理24頁の図1"} />
 
 <span id="crossflight-ce-p25-body" data-translation-unit="crossflight-ce-p25-body"></span>
 
 #### 3.7.2 Acroモード（FPV）（続き）
 
+ACROモードのトレーナー機能：ACRO_TRAINER
+
+- 0：無効。パイロットは角速度を全面的に操作し、オートパイロットによる自動水平化や角度制限は働きません。
+- 1：自動水平化。スティックを離すと機体が水平に戻ります。復帰の速さはACRO_BAL_ROLLとACRO_BAL_PITCHで設定します。初期値1.0では最大30 °/sで水平に戻り、値が高いほど速くなります。
+- 2：自動水平化と傾き角制限（初期設定）。オプション1の自動水平化に加え、機体は45°を超えて傾きません。この角度はANGLE_MAXで設定できます。
+
+トレーナー機能の有効・無効はCH7／CH8スイッチで切り替えられます。3ポジションスイッチでは、オフ位置（PWMが1200未満）で無効、中央位置でオプション1（自動水平化）、上位置（PWMが1800超）でオプション2（自動水平化と傾き角制限）になります。2ポジションスイッチでは、オプション0（無効）と2だけを選べます。
+
+パラメーター設定
+
+- ACRO_RP_RATE：ロール軸・ピッチ軸の回転速度。初期値360は360 °/sを表します。値を増やすと回転速度が上がり、減らすと下がります。
+- ACRO_Y_RATE：ヨー軸の回転速度。初期値202.5は202.5 °/sを表します。
+- ACRO_RP_EXPO：ロール・ピッチのExpo。スティックが端に近づくと素早く回転できるようにします。
+- ACRO_Y_EXPO：ヨーのExpo。スティックが端に近づくと素早く回転できるようにします。
+
 #### 3.7.3 Altitude Holdモード
 
+Altitude Holdモードでは、コプターの高度を一定に保ちながら、ロール、ピッチ、ヨーを通常どおり操作できます。ここではAltHoldの使用と調整に必要な情報を説明します。
+
 <span id="crossflight-ce-p25-f1-unit" data-translation-unit="crossflight-ce-p25-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p25-f1.jpeg" width={1587} height={802} figureId="crossflight-ce-p25-f1" alt={"CrossFlight-CE 原典物理25頁の図1"} caption={"CrossFlight-CE 原典物理25頁の図1"} />
 
 <span id="crossflight-ce-p26-body" data-translation-unit="crossflight-ce-p26-body"></span>
 
 #### 3.7.3 Altitude Holdモード（続き）
 
+自動高度維持はLoiter、Sportなど、多くの飛行モードでも使われるため、以下の説明はそれらにも当てはまります。
+
+注記：フライトコントローラーは主に気圧計で気圧を測定し、高度（気圧高度）を求めます。極端な気象条件でその場所の気圧が変化すると、実際の高度ではなく気圧の変化に従います。下向きのLiDARやSONARなどの測距センサーを取り付けて有効にすると、センサーの測定限界内で高度をより正確に維持できます。
+
+操作
+
+スロットルスティックで上昇率・降下率を制御します。中央付近（40〜60%）では現在の高度を維持します。40%未満または60%超では、その偏差に応じて降下または上昇します。最下位置で2.5 m/sで降下し、最上位置で2.5 m/sで上昇します。PILOT_SPEED_UPとPILOT_SPEED_DNで速度を調整できます。
+
+不感帯の幅はTHR_DZで調整できます（AC3.2以降のみ）。値の範囲は0〜400で、0は不感帯なしです。100では中央から上下10%、つまりスティック位置40〜60%が不感帯になります。
+
+AC3.1以降ではAltHoldモードでアームとディスアームができます。ディスアームする前に、着陸判定機能が着陸を検知できるよう、着陸姿勢のまま数秒待つ必要がある場合があります。
+
 #### 3.7.4 Autoモード
 
+Autoモードでは、オートパイロットに保存したミッションのスクリプトに従って飛行します。ミッションはウェイポイントなどの航法コマンドと、カメラのシャッター操作など位置に影響しない「do」コマンドで構成されます。CrossFlight-CEのマルチローター用ファームウェアは、ウェイポイント、コマンド、イベントを一度に最大2617件保存できます。
+
 <span id="crossflight-ce-p26-f1-unit" data-translation-unit="crossflight-ce-p26-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p26-f1.jpeg" width={800} height={600} figureId="crossflight-ce-p26-f1" alt={"CrossFlight-CE 原典物理26頁の図1"} caption={"CrossFlight-CE 原典物理26頁の図1"} />
 
 <span id="crossflight-ce-p27-body" data-translation-unit="crossflight-ce-p27-body"></span>
 
 #### 3.7.4 Autoモード（続き）
 
+AUTOモードはAltHoldの高度制御とLoiterの位置制御を組み合わせています。これらのモードで安定して飛行できるようになるまでは、AUTOを試さないでください。振動やコンパスへの干渉が許容範囲であること、GPSが正常に機能してHDOPが2.0を下回っていることなど、同じ条件が適用されます。
+
+飛行モードスイッチの一つにAUTOを割り当てます。まず、GPSが測位済みであることを確認します。原典では、CrossFlight-CEのLEDは緑、GPSとコンパスを備えたモジュールのLEDは点滅と記載しています。
+
+地上からミッションを始めるときは、スロットルを下げてからAutoに切り替え、スロットルを上げます。スロットルがゼロを上回ると、ミッションが始まります。空中では、飛行モードスイッチをAutoに切り替えた時点で最初のコマンドから始まります。最初が離陸コマンドで、すでに指定された離陸高度を超えていれば離陸済みと扱い、次のウェイポイントに進みます。
+
+飛行モードをStabilizeやLoiterなどに戻すと、いつでも手動操縦へ戻せます。その後AUTOへ切り替えると、ミッションは最初のコマンドから再開します。
+
+ミッション中はロール、ピッチ、スロットルの入力が反映されませんが、ヨースティックで機首方向を変更できます。たとえば機首に固定したカメラの向きを合わせるために使用できます。次のウェイポイントを通過すると、オートパイロットはヨー制御を再開しようとします。
+
+ミッションの終了
+
+通常はミッション完了後に機体が帰還するよう、最後のコマンドにRTLを指定します。別の場所で着陸するLANDを最後に指定する方法もあります。最後にRTLまたはLANDを指定しなかった場合の挙動は次頁に続きます。
+
 <span id="crossflight-ce-p27-f1-unit" data-translation-unit="crossflight-ce-p27-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p27-f1.jpeg" width={800} height={600} figureId="crossflight-ce-p27-f1" alt={"CrossFlight-CE 原典物理27頁の図1"} caption={"CrossFlight-CE 原典物理27頁の図1"} />
 
 <span id="crossflight-ce-p28-body" data-translation-unit="crossflight-ce-p28-body"></span>
 
 #### 3.7.4 Autoモード（続き）
 
+最後にRTLまたはLANDがないと機体は最後のウェイポイントで停止し、操縦者は送信機で制御を取り戻す必要があります。
+
+RTLを使うと、機体はアームした位置であるホームへ戻ります。ミッション終了時に機体が接地したらスロットルをゼロにします。オートパイロットも着陸済みと判定するとモーターがディスアームします。
+
 #### 3.7.5 PosHoldモード
 
+PosHold（旧称「Hybrid」）はAC3.2で導入された飛行モードです。一定の位置、方位、高度を維持する点はLoiterと似ていますが、スティック入力が直接機体の傾きを制御するため、より自然に感じられ、好んで使われる傾向があります。
+
+PosHoldへ切り替えると、自動で現在位置、方位、高度の維持を試みます。良好なGPS測位、コンパスへの磁気干渉の少なさ、振動の少なさが重要です。
+
+操作
+
+ロールとピッチのスティックで水平方向の位置を操作します。最大傾き角の初期値は45°で、ANGLE_MAXで変更できます。スティックを離すと、機体は後ろへ傾いて停止します。高度はAltHoldと同様にスロットルで、方位はヨーのスティックで操作します。
+
+PosHoldでアームできるのはGPSが3D測位し、HDOPが2.0以下になった後です。Mission Plannerの「Quick」画面をダブルクリックし、チェックボックス一覧から「gpshdop」を選ぶとHDOPを見やすく表示できます。
+
+制動時の最大傾き角はPHLD_BRAKE_ANGLEで設定できます。例として3000では最大30°まで後傾します。PHLD_BRAKE_RATEは最大角度に至るまでの回転速度で、例として8では毎秒8°で後傾します。
+
 #### 3.7.6 RTLモード
+
+原典には、このモードはLoiter制御を使って速やかに機体を停止し、起動後は操縦者の入力を受け付けず、GPSを必要とすると記載されています。
+
+RTL（Return to Launch、離陸地点への帰還）は、コプターを現在位置からホーム上空へ戻してホバリングさせます。RTLの挙動は複数のパラメーターで調整できます。RTLを選ぶと、まずRTL_ALTまで上昇してからホームへ戻ります。現在高度がRTL_ALTより高ければ、その高度を維持します。RTL_ALTの初期値は15 mです。
 
 <span id="crossflight-ce-p29-body" data-translation-unit="crossflight-ce-p29-body"></span>
 
 #### 3.7.6 RTLモード（続き）
 
+RTLはGPSに依存するため、使用を試みる前にGPSの位置が確定していることが必要です。アーム前にAPMの青色LEDが点滅せず点灯していることを確認します。コンパスを搭載しないGPSは測位確定時に青色LEDが点灯します。GPSとコンパス一体型のモジュールは測位確定時に青色LEDが点滅します。
+
+RTLはホーム、つまりアームした位置へ機体を戻します。ホームは障害物がなく人から離れた、コプターの実際のGPS離陸位置とします。GPS測位後にコプターをアームした位置がホームになり、RTLを実行するとその場所へ戻ります。
+
+RTLでは、フライトコントローラーは主に気圧計が測定した気圧で高度（気圧高度）を求めます。飛行区域の気圧が変化すると、機体は実高度ではなく気圧変化に従います。ただし、地表から20フィート以内でSONARを取り付けて有効にしている場合を除きます。
+
+調整可能なパラメーター
+
+1. RTL_ALT：帰還前に上昇する最低高度。0で現在の高度のまま帰還します。帰還高度は1〜8000 cmで設定でき、初期値は15 m（1500）です。
+2. RTL_ALT_FINAL：RTLの最終段階、またはミッション完了後に移動する高度。0で自動着陸します。最終帰還高度は0〜1000 cmです。
+3. RTL_LOIT_TIME：降下開始前にホーム上空でホバリングして待機する時間。範囲は0〜60,000 msです。
+4. WP_YAW_BEHAVIOR：ミッション中やRTL中のヨー制御。0は機首方向を変えません。1は次のウェイポイントを向き、RTL中はホームを向きます。
+
 <span id="crossflight-ce-p29-f1-unit" data-translation-unit="crossflight-ce-p29-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p29-f1.jpeg" width={800} height={600} figureId="crossflight-ce-p29-f1" alt={"CrossFlight-CE 原典物理29頁の図1"} caption={"CrossFlight-CE 原典物理29頁の図1"} />
 
 <span id="crossflight-ce-p30-body" data-translation-unit="crossflight-ce-p30-body"></span>
 
 #### 3.7.6 RTLモード（続き）
 
+4. WP_YAW_BEHAVIORの2は、RTL時を除いて次のウェイポイントへ機首を向けます。RTL中は最後の機首方向を保ちます。
+5. LAND_SPEED：着陸の最終段階の降下速度。20〜200 cm/sで設定できます。
+6. RTL_CLIMB_MIN：RTLの最初の段階で上昇する最低量（m）。初期値0。Copter-3.3以降のみ対応します。
+7. RTL_SPEED：ホームへ戻る水平速度（cm/s）。初期値0はWPNAV_SPEEDを使用します。Copter-3.4以降のみ対応します。
+8. RTL_CONE_SLOPE：ホーム上空の逆円すいの傾きを定義し、ホーム近くからRTLを開始する場合の上昇量を制限します。値が小さいほど円すいは広くなり、上昇量は減ります。値が大きいほど上昇量は増えます。Copter-3.4以降で対応します。
+
+注記
+
+1. WPNAV_ACCEL、WPNAV_SPEED_DN、WPNAV_SPEED_UPなど、ほかの航法設定もRTLに影響します。
+2. ホームまたは離陸位置を設定するため、RTLを使うにはアームと離陸の前にGPSを測位させます。原典はGPSとAPMの青色LEDの点灯（点滅なし）を条件として記載しています。
+3. 着陸して再アームするとホームが再設定され、飛行場などで便利です。
+4. 飛行中に初めてGPSが測位すると、その位置がホームに設定されます。
+5. RTL_ALTを0以外に設定すると、その高度に移動し、帰還中はその高度を維持します。
+6. RTLはWPNAV_SPEEDで移動速度を決めます。
+7. 機体はホームへ到着するとRTL_LOIT_TIMEのミリ秒数だけ待機し、時間が経過するとAUTO_LANDで着陸します。
+
 #### 3.7.7 SimpleモードとSuper Simpleモード
+
+機首がどの方向を向いていても、操縦者から見た方向を基準に機体を移動させられます。機首方向に応じてロールやピッチを調整する操作に慣れていない操縦者や、離れていて機首方向が分かりにくい場合に役立ちます。
+
+1. AcroとDriftを除く、ほぼすべての飛行モードと組み合わせられます。AcroとDriftでは設定が無視されます。
+2. Simpleは離陸時の機首方向を基準に操縦します。コンパスで良好な方位を取得できることが必要です。
+3. Super Simpleはホーム（アームした位置）から機体を見た方向を基準に操縦します。良好なGPS測位が必要です。
+4. どちらのモードも飛行モードスイッチの特定の位置に割り当てるか、CH7／CH8スイッチで有効・無効を切り替えられます。
 
 <span id="crossflight-ce-p31-body" data-translation-unit="crossflight-ce-p31-body"></span>
 
 #### 3.7.7 SimpleモードとSuper Simpleモード（続き）
 
+通常モード
+
+SimpleもSuper Simpleも無効の場合、送信機のスティック入力はコプター自身の機首方向を基準に反映されます。たとえば図で操縦者が右ロール（赤）を入力すると、機体は機体から見た右へロールします。
+
+コプターが操縦者と同じ方向を向いていると比較的操作しやすく、機首が操縦者を向いていると、初心者には操作がすべて逆に感じられます。たとえば右ロールを入れると、操縦者から見て機体は左へ移動します。
+
+Simpleモード
+
+ほかのシステムでいう「care free」モードに類似しています。現在どちらを向いていても、アーム時の向きを基準にコプターを操縦できます。ピッチスティックを前に倒すと機体が遠ざかり、後ろに引くとホームの方向へ戻ります。ヨーを入力してどの方向へ機首を回しても、位置の移動方向は離陸時のスティック入力と同じ対応になります（次頁に続きます）。
+
 <span id="crossflight-ce-p31-f1-unit" data-translation-unit="crossflight-ce-p31-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p31-f1.jpeg" width={1074} height={722} figureId="crossflight-ce-p31-f1" alt={"CrossFlight-CE 原典物理31頁の図1"} caption={"CrossFlight-CE 原典物理31頁の図1"} />
+
 <span id="crossflight-ce-p31-f2-unit" data-translation-unit="crossflight-ce-p31-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p31-f2.jpeg" width={1281} height={959} figureId="crossflight-ce-p31-f2" alt={"CrossFlight-CE 原典物理31頁の図2"} caption={"CrossFlight-CE 原典物理31頁の図2"} />
 
 <span id="crossflight-ce-p32-body" data-translation-unit="crossflight-ce-p32-body"></span>
 
 #### 3.7.7 SimpleモードとSuper Simpleモード（続き）
 
+Simpleモードでは、ヨーで機首を回しても、機体の移動方向とスティック入力との対応は離陸時と同じです。
+
+通常、アーム時には機体の後方に立ち、機首を操縦者からまっすぐ遠ざかる方向に向けます。操縦者の後ろへ飛ぶとすべての操作が逆に感じられるため、離陸位置の前方での飛行を心がけてください。
+
+Simpleモードは、機体が遠く離れて機首方向を判断しにくい緊急時にも役立ちます。
+
+Super Simpleモード
+
+Simpleモードと似ていますが、アーム時の機首方向ではなく、ホームから見た機体の位置を基準にします。機体がどこにあり、どの方向を向いていても、ピッチを後ろに引くとホームへ向かいます。
+
+Simpleに比べ、機体が操縦者やホームの後方を飛んでも、操縦者から見た方向に沿って操作できるのが利点です。右ロールを最大まで入れ続けると、機体は操縦者の周囲を時計回りに旋回します。ただし応答の遅れにより、旋回ごとに半径がわずかに広がることがあります。
+
+GPS測位が必要なので離陸前に確認してください。ホームから10 m以内では基準方向が更新されないため、ホーム付近をかすめる飛行を避けてください。
+
+離陸直後から正しく操作できるよう、Simpleの場合と同じく、操縦者は機体の後ろに立ち、操縦者と機体が同じ方向を向いた状態でアームします。
+
 #### 3.7.8 その他の飛行モード
 
+Guidedモード：テレメトリー用無線モジュールと地上局アプリを使い、コプターを無線で目標位置へ動的に誘導します。原典はGuidedモードの使い方を説明する資料を案内しています。
+
 <span id="crossflight-ce-p32-f1-unit" data-translation-unit="crossflight-ce-p32-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p32-f1.jpeg" width={1281} height={959} figureId="crossflight-ce-p32-f1" alt={"CrossFlight-CE 原典物理32頁の図1"} caption={"CrossFlight-CE 原典物理32頁の図1"} />
 
 <span id="crossflight-ce-p33-body" data-translation-unit="crossflight-ce-p33-body"></span>
 
 #### 3.7.8 その他の飛行モード（続き）
 
+- Loiter：現在の位置、機首方向、高度を自動的に保とうとします。手動飛行モードに近い操作ができ、スティックを離すと機体は減速して停止し、その位置を保ちます。
+- Circle：機体の前方CIRCLE_RADIUS cmの点を中心に、その中心へ機首を向けたまま旋回します。
+- Drift：原典はDriftモードでの飛行とコプターの調整方法を案内しています。
+- Sport：「角速度制御のStabilize」とAltitude Holdを組み合わせたモードです。
+- Flip：ロール・ピッチスティックの位置に応じて、機体がロール軸またはピッチ軸まわりに反転します。1秒上昇した後、素早く反転します。スイッチを低位置へ戻して再び高位置にするまでは、次の反転は行われません。最初に試す場合は少なくとも10 mの高度を確保するよう原典は注意しています。
+- AutoTune：Stabilize P、Rate P・D、最大回転加速度を自動調整し、大きな行き過ぎを生じさせずに応答を高めます。ロール軸・ピッチ軸まわりに機体を小刻みに動かすため、使用前に少なくともAltHoldで飛行できることが必要です。
+- Land：機体を真下に降下させようとします。
+- Break（原典表記）：Loiter制御で機体をできるだけ速く停止させます。起動後は操縦者の入力を受け付けません。GPSが必要です。
+- Throw：機体を空中へ投げるか落とすことでモーターを始動させる、危険性を伴う飛行モードです。機体が空中に入ると操縦者の入力を受け付けません。GPSが必要です。
+- Avoid_ADSB：ADS-Bに基づき有人機を回避します。操縦者が選択する飛行モードとして割り当てないでください。
+- Guided_NoGPS：開発者用です。
+
+その他の飛行モードの詳細は、原典が案内する http://ardupilot.org/copter/docs/flight-modes.html および http://www.ncnynl.com/archives/201608/417.htmlk を参照してください。
+
 ## 4. F/S（フェイルセーフ）の設定
 
 ### 4.1 送受信機のフェイルセーフ設定
+
+操縦者のRC送信機とフライトコントローラー側の受信機の通信が途切れたとき、CrossFlight-CEはRTLに対応します。ここではフェイルセーフの設定とテスト方法を説明します。一部の受信機はスロットルチャンネルで信号途絶を知らせるため、無線フェイルセーフは以前「スロットルフェイルセーフ」と呼ばれていました。
+
+送信機での設定：トリムスイッチでスロットルトリムを−120に設定します。Modeボタンを1秒押して「BASIC MENU」に入り、「F/S」を選びます。スロットルスティックを最下位置にして「3: THRO 3%」を設定し、設定が完了したらスロットルトリムを0へ戻します。
 
 <span id="crossflight-ce-p34-body" data-translation-unit="crossflight-ce-p34-body"></span>
 
 ### 4.1 送受信機のフェイルセーフ設定（続き）
 
+受信機とフライトコントローラーCrossFlight-CEの設定
+
+購入直後の受信機では、初期設定で送信機との通信が途絶えると全チャンネルが最後の位置を保持します。その場合、フライトコントローラーは操縦者が機体の制御を失ったと判断できません。受信機から通信途絶を通知するよう設定する必要があります。原典では受信機によって二つの方式があると記載しています。
+
+「Low-Throttle」方式：受信機がスロットルチャンネル（通常CH3）を通常範囲の下限未満（通常975未満）へ下げます。
+
+LiPoバッテリーを取り外した状態で行います。
+
+1. フライトコントローラーをMission Plannerに接続して「Initial Setup」→「Mandatory Hardware」→「Failsafe」を選びます。
+2. Failsafe Optionsを次のいずれかに設定します。
+   - 「Enabled always RTL」：AUTOのミッション中を含め、常にRTLを実行します。
+   - 「Enabled Continue with Mission in AUTO」：RCの通信範囲外へ出てもAUTOミッションを継続します（原典は非推奨）。それ以外の場合はRTLを実行します。
+   - 「Enable always LAND」：RC通信が途絶えた場合、直ちに着陸します。
+3. 「FS PWM」を、スロットルスティックを最下位置にしたときのCH3のPWM値に対して次の条件をすべて満たすように設定します。
+   - 送信機の電源がオフのときの値より10以上高くする。
+   - 送信機の電源がオンのときの値より10以上低くする。
+   - 910を超える値にする。
+
 <span id="crossflight-ce-p34-f1-unit" data-translation-unit="crossflight-ce-p34-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p34-f1.jpeg" width={320} height={238} figureId="crossflight-ce-p34-f1" alt={"CrossFlight-CE 原典物理34頁の図1"} caption={"CrossFlight-CE 原典物理34頁の図1"} />
+
 <span id="crossflight-ce-p34-f2-unit" data-translation-unit="crossflight-ce-p34-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p34-f2.jpeg" width={1593} height={542} figureId="crossflight-ce-p34-f2" alt={"CrossFlight-CE 原典物理34頁の図2"} caption={"CrossFlight-CE 原典物理34頁の図2"} />
 
 <span id="crossflight-ce-p35-body" data-translation-unit="crossflight-ce-p35-body"></span>
 
 ### 4.1 送受信機のフェイルセーフ設定（続き）
 
+「OK」をクリックしてフェイルセーフ設定メニューに入ります。送信機の電源を切ると、CH3のPWMが975未満になるかで設定を確認できます。
+
+正しく設定して有効にした場合、次の条件で無線フェイルセーフが作動します。
+
+1. 操縦者がRC送信機の電源を切った場合。
+2. 機体がRCの通信範囲外へ出た場合。
+3. 受信機への給電が途絶えた場合（まれ）。
+4. 受信機とフライトコントローラー間の配線が断線した場合（まれ）。
+
+1. バッテリーフェイルセーフを設定します。機体の消費電力、バッテリー電圧、飛行距離に応じて低電圧値を設定します。電圧が設定値を下回った時点で機体の帰還に必要な電圧を残します。原典の例では、遠距離で1セル3.8 V、電圧値は3.8 V × セル数で、3Sは11.4 Vです。近距離では1セル3.6 Vに設定できるとされています。動作はRTLに設定します。
+2. 無線フェイルセーフ（スロットルフェイルセーフ）を設定します。動作をRTLにし、フェイルセーフPWMを設定します（通常は変更不要）。しきい値を975未満としたため、送信機でスロットルのフェイルセーフ値を設定します。送信機のスロットルトリムボタンを押し、フェイルセーフ時のCH3入力値を「10未満または975超」にするよう原典は記載しています。AT9S Proの例では、Modeボタンで「BASIC MENU」→「FAIL SAFE」に入り、Pushボタンで「Channel 3: Throttle」を選択します。ダイヤルでF/Sを選び、Pushボタンを押します。値が表示されたら設定完了です。トリムを元に戻します。
+
+無線フェイルセーフ作動時の挙動
+
+- すでにディスアームしていれば、何も起こりません。
+- 着陸済みの場合、またはStabilize／Acroでスロットルがゼロの場合は、ただちにモーターをディスアームします。
+- GPSが測位済みでホームから2 mを超えていればRTLを実行します。
+- GPSが未測位、ホームから2 m以内、またはFS_THR_ENABLEが「Enabled Always Land」の場合はLANDを実行します。
+- 自動モードでフェイルセーフのオプションが「Enabled_continue_in_auto_mode」の場合はミッションを継続します。
+
 <span id="crossflight-ce-p35-f1-unit" data-translation-unit="crossflight-ce-p35-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p35-f1.jpeg" width={1597} height={556} figureId="crossflight-ce-p35-f1" alt={"CrossFlight-CE 原典物理35頁の図1"} caption={"CrossFlight-CE 原典物理35頁の図1"} />
 
 <span id="crossflight-ce-p36-body" data-translation-unit="crossflight-ce-p36-body"></span>
 
 ### 4.1 送受信機のフェイルセーフ設定（続き）
 
+- フェイルセーフが解除された場合（スロットルが975を超えた場合）も、機体は設定したフェイルセーフに対応する飛行モードで飛び続けます。通常飛行時のモードへは自動で戻りません。
+
+例：RTLを設定し、Stabilizeで通常飛行していた機体が通信途絶でフェイルセーフに入ると、自動でRTLへ切り替わります。帰還中に送受信の信号が復旧してフェイルセーフが解除されても、RTLを継続します。Stabilizeに戻すには飛行モードスイッチを別位置へ動かし、次にStabilizeの位置へ戻します。
+
+3. 送信機で姿勢（Attitude）のフェイルセーフを設定します。飛行モード設定にフェイルセーフ用のモードがあることが条件です。AT9S Proの例では送信機をオンにし、設定用スイッチをRTLなど設定したいフェイルセーフの飛行モードへ切り替えます。Modeを押して「MODEL MENU」→「FAIL SAFE」に入り、Pushで「5: Attitude」を選びます。F/Sに切り替えてPushを長押しすると、下に表示される数値が変わります。Mission Plannerで確認します。送信機をオフにし、Mission PlannerでRTLと表示されることを確認します。
+
 ### 4.2 EKFフェイルセーフ
+
+- FS_EKF_ACTION。上級者向け。EKFフェイルセーフ作動時の動作です。原典は初期値1で信号喪失時に着陸し、2に変更すると信号喪失時にAltHoldへ移行すると記載しています。
+- FS_EKF_THRESH。上級者向け。コンパスと速度の分散について最大許容値を設定します。
 
 ## 5. ハードウェア設定
 
+機体を準備します。例はXフレームのクアッドコプターです。機体組立て後、次に従いCrossFlight-CEを取り付けます。
+
+1. 機体の中央にCrossFlight-CEを水平に取り付けます。
+
 <span id="crossflight-ce-p36-f1-unit" data-translation-unit="crossflight-ce-p36-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p36-f1.jpeg" width={259} height={178} figureId="crossflight-ce-p36-f1" alt={"CrossFlight-CE 原典物理36頁の図1"} caption={"CrossFlight-CE 原典物理36頁の図1"} />
+
 <span id="crossflight-ce-p36-f2-unit" data-translation-unit="crossflight-ce-p36-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p36-f2.jpeg" width={232} height={70} figureId="crossflight-ce-p36-f2" alt={"CrossFlight-CE 原典物理36頁の図2"} caption={"CrossFlight-CE 原典物理36頁の図2"} />
 
 <span id="crossflight-ce-p37-body" data-translation-unit="crossflight-ce-p37-body"></span>
 
 ## 5. ハードウェア設定（続き）
+
+2. ファームウェアをダウンロードした後、Mission Plannerに接続します。前述の手順に従って校正し、パラメーターを設定します。
+3. アームします。原典は「アームできた場合はプロペラを取り付けて飛行します。アームできた場合は設定または校正の原因を探して解決します」と同じ条件を重ねて記載しています。
 
 <span id="crossflight-ce-p37-safety" data-translation-unit="crossflight-ce-p37-safety"></span>
 
@@ -466,13 +963,17 @@ RadioLinkフライトコントローラーCrossFlight-CEをお買い上げいた
 
 ### 5.1 機体へのCrossFlight-CEの取り付け
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+機体の重心位置に取り付け、CrossFlight-CEの矢印を機首方向に向けます。GPSと併用する場合は、CrossFlight-CEと同じ向きにGPSを取り付けます。
+
+標準の向きで取り付けられない場合は、取り付け向きに応じてパラメーターを設定します。コントローラーと機体の向きの差に応じて回転方向と角度を決め、対応する値を入力して保存します。再起動し、Mission Plannerのホーム画面で動きが正しいか確認します。
 
 <span id="crossflight-ce-p37-f1-unit" data-translation-unit="crossflight-ce-p37-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p37-f1.jpeg" width={286} height={274} figureId="crossflight-ce-p37-f1" alt={"CrossFlight-CE 原典物理37頁の図1"} caption={"CrossFlight-CE 原典物理37頁の図1"} />
+
 <span id="crossflight-ce-p37-f2-unit" data-translation-unit="crossflight-ce-p37-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p37-f2.jpeg" width={666} height={220} figureId="crossflight-ce-p37-f2" alt={"CrossFlight-CE 原典物理37頁の図2"} caption={"CrossFlight-CE 原典物理37頁の図2"} />
 
 <span id="crossflight-ce-p38-body" data-translation-unit="crossflight-ce-p38-body"></span>
 
@@ -480,51 +981,114 @@ RadioLinkフライトコントローラーCrossFlight-CEをお買い上げいた
 
 #### 5.2.1 モーター順序と回転方向の選択
 
+モーター順序図の凡例：緑はCW（時計回り）、青はCCW（反時計回り）です。
+
+クアッドコプター／ヘキサコプター
+
 <span id="crossflight-ce-p38-f1-unit" data-translation-unit="crossflight-ce-p38-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p38-f1.jpeg" width={649} height={97} figureId="crossflight-ce-p38-f1" alt={"CrossFlight-CE 原典物理38頁の図1"} caption={"CrossFlight-CE 原典物理38頁の図1"} />
 
 <span id="crossflight-ce-p38-f2-unit" data-translation-unit="crossflight-ce-p38-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p38-f2.jpeg" width={527} height={601} figureId="crossflight-ce-p38-f2" alt={"CrossFlight-CE 原典物理38頁の図2"} caption={"CrossFlight-CE 原典物理38頁の図2"} />
+
 <span id="crossflight-ce-p38-f3-unit" data-translation-unit="crossflight-ce-p38-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p38-f3.jpeg" width={470} height={512} figureId="crossflight-ce-p38-f3" alt={"CrossFlight-CE 原典物理38頁の図3"} caption={"CrossFlight-CE 原典物理38頁の図3"} />
 
 <span id="crossflight-ce-p38-f4-unit" data-translation-unit="crossflight-ce-p38-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p38-f4.jpeg" width={487} height={575} figureId="crossflight-ce-p38-f4" alt={"CrossFlight-CE 原典物理38頁の図4"} caption={"CrossFlight-CE 原典物理38頁の図4"} />
+
 <span id="crossflight-ce-p38-f5-unit" data-translation-unit="crossflight-ce-p38-f5-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p38-f5.jpeg" width={504} height={582} figureId="crossflight-ce-p38-f5" alt={"CrossFlight-CE 原典物理38頁の図5"} caption={"CrossFlight-CE 原典物理38頁の図5"} />
+
 <span id="crossflight-ce-p38-f6-unit" data-translation-unit="crossflight-ce-p38-f6-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p38-f6.jpeg" width={526} height={562} figureId="crossflight-ce-p38-f6" alt={"CrossFlight-CE 原典物理38頁の図6"} caption={"CrossFlight-CE 原典物理38頁の図6"} />
 
 <span id="crossflight-ce-p39-body" data-translation-unit="crossflight-ce-p39-body"></span>
 
 #### 5.2.1 モーター順序と回転方向の選択（続き）
 
+オクトコプター／Y6／X8
+
 <span id="crossflight-ce-p39-f1-unit" data-translation-unit="crossflight-ce-p39-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p39-f1.jpeg" width={533} height={600} figureId="crossflight-ce-p39-f1" alt={"CrossFlight-CE 原典物理39頁の図1"} caption={"CrossFlight-CE 原典物理39頁の図1"} />
 
 <span id="crossflight-ce-p39-f2-unit" data-translation-unit="crossflight-ce-p39-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p39-f2.jpeg" width={515} height={591} figureId="crossflight-ce-p39-f2" alt={"CrossFlight-CE 原典物理39頁の図2"} caption={"CrossFlight-CE 原典物理39頁の図2"} />
+
 <span id="crossflight-ce-p39-f3-unit" data-translation-unit="crossflight-ce-p39-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p39-f3.jpeg" width={703} height={564} figureId="crossflight-ce-p39-f3" alt={"CrossFlight-CE 原典物理39頁の図3"} caption={"CrossFlight-CE 原典物理39頁の図3"} />
 
 <span id="crossflight-ce-p39-f4-unit" data-translation-unit="crossflight-ce-p39-f4-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p39-f4.jpeg" width={708} height={567} figureId="crossflight-ce-p39-f4" alt={"CrossFlight-CE 原典物理39頁の図4"} caption={"CrossFlight-CE 原典物理39頁の図4"} />
+
 <span id="crossflight-ce-p39-f5-unit" data-translation-unit="crossflight-ce-p39-f5-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p39-f5.jpeg" width={489} height={300} figureId="crossflight-ce-p39-f5" alt={"CrossFlight-CE 原典物理39頁の図5"} caption={"CrossFlight-CE 原典物理39頁の図5"} />
 
 <span id="crossflight-ce-p40-body" data-translation-unit="crossflight-ce-p40-body"></span>
 
 #### 5.2.1 モーター順序と回転方向の選択（続き）
 
+トライコプター
+
+注記：フライトコントローラーから電圧が出力されないため、このフレームのサーボに給電するには別途BECモジュールを接続する必要があります。
+
 #### 5.2.2 時計回り・反時計回りプロペラの見分け方
+
+プロペラには時計回りと反時計回りがあります。プロペラの高い側が回転方向を向きます。時計回りに回転するものはCWプロペラ、反時計回りに回転するものはCCWプロペラです。
+
+図：CCW（反時計回り）プロペラ／CW（時計回り）プロペラ。
 
 <span id="crossflight-ce-p40-f1-unit" data-translation-unit="crossflight-ce-p40-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p40-f1.jpeg" width={1000} height={350} figureId="crossflight-ce-p40-f1" alt={"CrossFlight-CE 原典物理40頁の図1"} caption={"CrossFlight-CE 原典物理40頁の図1"} />
+
 <span id="crossflight-ce-p40-f2-unit" data-translation-unit="crossflight-ce-p40-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p40-f2.jpeg" width={1000} height={350} figureId="crossflight-ce-p40-f2" alt={"CrossFlight-CE 原典物理40頁の図2"} caption={"CrossFlight-CE 原典物理40頁の図2"} />
 
 <span id="crossflight-ce-p40-f3-unit" data-translation-unit="crossflight-ce-p40-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p40-f3.jpeg" width={359} height={409} figureId="crossflight-ce-p40-f3" alt={"CrossFlight-CE 原典物理40頁の図3"} caption={"CrossFlight-CE 原典物理40頁の図3"} />
+
 <span id="crossflight-ce-p40-f4-unit" data-translation-unit="crossflight-ce-p40-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p40-f4.jpeg" width={364} height={477} figureId="crossflight-ce-p40-f4" alt={"CrossFlight-CE 原典物理40頁の図4"} caption={"CrossFlight-CE 原典物理40頁の図4"} />
 
 <span id="crossflight-ce-p41-body" data-translation-unit="crossflight-ce-p41-body"></span>
 
 #### 5.2.3 付属部品の接続
 
+- 受信機モジュールとブザー：付属の5ピンGHケーブルでフライトコントローラーのRC IN／BUZZER端子に接続します。
+- 電源モジュール：6ピンGHケーブルでCrossFlight-CEのPOWER端子に接続します。
+- GPSとコンパス：6ピンGHケーブルでGPS（原典の例はTS100）をCrossFlight-CEのGPS／I2C端子に接続します。GPSとCrossFlight-CEを同じ方向に向けます。
+
+バッテリーモニターの設定
+
+Mission Plannerの「SETUP」→「Optional Hardware」→「Battery Monitor」画面で、モジュールが測定できる項目、モジュールの種類、フライトコントローラーの種類、バッテリー容量を入力します。
+
+- Monitor：「Voltage and Current」（電圧と電流）または「Battery Volts」（バッテリー電圧）。
+- Sensor：対応する電源モジュールまたは「Other」。
+- APM ver：フライトコントローラー（例：Pixhawk）。
+- Battery Capacity：バッテリー容量（mAh）。
+
+設定を有効にしたらフライトコントローラーを切り離して電源を入れ直し、画面を開いてバッテリーの実測電圧を入力します。「2 battery voltage (calculated)」欄の表示が入力した実測値と一致して変動しなくなれば、設定は正常です。
+
+注記：設定が不正確な場合、アームできないか、アーム後にブザーが速い間隔で鳴ることがあります。原典は「電源が誤って設定されていないことを示す」と記載したあと、正しく設定し直すよう指示しています。フェイルセーフが続く場合は、バッテリー低電圧フェイルセーフが有効で、バッテリーの測定値が不正確な可能性があります。
+
 <span id="crossflight-ce-p41-f1-unit" data-translation-unit="crossflight-ce-p41-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p41-f1.jpeg" width={1596} height={574} figureId="crossflight-ce-p41-f1" alt={"CrossFlight-CE 原典物理41頁の図1"} caption={"CrossFlight-CE 原典物理41頁の図1"} />
 
 <span id="crossflight-ce-p42-body" data-translation-unit="crossflight-ce-p42-body"></span>
 
@@ -532,35 +1096,142 @@ RadioLinkフライトコントローラーCrossFlight-CEをお買い上げいた
 
 #### 5.3.1 LED表示
 
+| 表示 | 意味 |
+| --- | --- |
+| 青と赤の点滅 | 初期化中 |
+| 黄が2回点滅 | エラー、アーム拒否 |
+| 青が点滅 | Stabilize。アーム可能。RTLまたはPosHoldに切り替えられない。 |
+| 緑が点滅 | GPS測位済み。アーム・離陸・RTLが可能。 |
+| 緑が点灯し、長いビープ音が1回 | アーム済み、離陸準備完了 |
+| 黄が点滅 | 送信機フェイルセーフ作動 |
+| 黄の点滅と繰り返し音 | バッテリーフェイルセーフ作動 |
+| 黄の点滅と高音・高音・低音 | GPSデータエラー、またはGPSフェイルセーフ作動 |
+
 #### 5.3.2 アームとディスアーム
 
+LEDが青または緑の場合はアームできます。原典は、黄の場合もアーム操作を行って異常原因を確認できると記載しています。
+
+アーム操作
+
+1. 左スティックを図どおりに操作します（図はMode 2）。
+2. 5秒間保持します。
+3. ブザーが長く鳴り、フライトコントローラーのLEDが点灯し続けるとアーム完了です。
+
+注記：送信機がMode 2でない場合は、チャンネル3を最小、チャンネル4を最大にしてアーム操作を行います。動作はMission Plannerで確認できます。
+
 <span id="crossflight-ce-p42-f1-unit" data-translation-unit="crossflight-ce-p42-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p42-f1.jpeg" width={92} height={102} figureId="crossflight-ce-p42-f1" alt={"CrossFlight-CE 原典物理42頁の図1"} caption={"CrossFlight-CE 原典物理42頁の図1"} />
 
 <span id="crossflight-ce-p43-body" data-translation-unit="crossflight-ce-p43-body"></span>
 
 #### 5.3.2 アームとディスアーム（続き）
 
+上図ではチャンネル3が最小、チャンネル4が最大です。
+
+2. アーム操作時にブザーが鳴ってアームに失敗した場合は、フライトコントローラーをMission Plannerへ接続し、ディスアームの通知を確認します。次節の異常説明に沿って対処します。
+
+ディスアーム操作
+
+図に示す操作位置に左スティックを5秒間保持します（図はMode 2。原典本文はこの箇所を「arm action」と記載）。フライトコントローラーのLEDが点滅し、プロペラが停止したらディスアーム完了です。
+
+1. 送信機がMode 2でない場合は、チャンネル3、4ともに最小にしてディスアームします。
+2. Alt-Hold、PosHold、Loiterなど、原典がGPS補助と分類しているモードでは、プロペラが停止してからディスアームの操作を行います。そうしないと機体が転倒するおそれがあります。
+
 #### 5.3.3 アーム時の回転を停止する設定
+
+バッテリーを接続してアームすると、スロットルがゼロでもモーターが回転し始めます。CrossFlight-CEが作動中であることを示すため、安全に注意してください。安全上重要な機能ですが、必要に応じてオフにできます。オフにするには図のように「Spin when Armed」を0.100から0.000へ変更します。
 
 <span id="crossflight-ce-p43-f1-unit" data-translation-unit="crossflight-ce-p43-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p43-f1.jpeg" width={1598} height={583} figureId="crossflight-ce-p43-f1" alt={"CrossFlight-CE 原典物理43頁の図1"} caption={"CrossFlight-CE 原典物理43頁の図1"} />
+
 <span id="crossflight-ce-p43-f2-unit" data-translation-unit="crossflight-ce-p43-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p43-f2.jpeg" width={91} height={115} figureId="crossflight-ce-p43-f2" alt={"CrossFlight-CE 原典物理43頁の図2"} caption={"CrossFlight-CE 原典物理43頁の図2"} />
 
 <span id="crossflight-ce-p44-body" data-translation-unit="crossflight-ce-p44-body"></span>
 
 #### 5.3.4 アームできない場合の問題解決
 
+アーム前の安全確認
+
+1. 送信機の校正
+2. 加速度計の校正
+3. コンパスの正常性
+4. コンパスのオフセット
+5. コンパスの校正
+6. コンパスが測定する磁界強度
+7. 気圧計の正常性
+8. ジオフェンスとGPS測位
+9. 基板の電圧
+
+詳細は https://ardupilot.org/copter/docs/common-prearm-safety-checks.html を参照してください。
+
+アームできない場合はフライトコントローラーのLEDが黄色に点滅します。アーム操作を行うとブザーが鳴ります。フライトコントローラーをMission Plannerに接続し、異常の通知を次の画面で確認してください。
+
 <span id="crossflight-ce-p44-f1-unit" data-translation-unit="crossflight-ce-p44-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p44-f1.jpeg" width={1593} height={509} figureId="crossflight-ce-p44-f1" alt={"CrossFlight-CE 原典物理44頁の図1"} caption={"CrossFlight-CE 原典物理44頁の図1"} />
+
 <span id="crossflight-ce-p44-f2-unit" data-translation-unit="crossflight-ce-p44-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p44-f2.jpeg" width={1581} height={818} figureId="crossflight-ce-p44-f2" alt={"CrossFlight-CE 原典物理44頁の図2"} caption={"CrossFlight-CE 原典物理44頁の図2"} />
 
 <span id="crossflight-ce-p45-body" data-translation-unit="crossflight-ce-p45-body"></span>
 
 #### 5.3.4 アームできない場合の問題解決（続き）
 
+「PreArm」で始まる赤字の通知は、その時点の異常原因を示します。以下の対照説明で確認してください。赤字が表示されない場合は、アーム操作を行って表示させるか、メッセージ欄の最上行を確認します。
+
+異常を解消してフライトコントローラーの電源を入れ直します。正常起動後、ステータスLEDが青色で点滅するとアーム可能です。
+
+主な異常メッセージ
+
+- safe switch：セーフティースイッチが閉じていません。全パラメーターのBRD_SAFETYENABLEを確認し、1なら0に変更するよう原典に記載されています。
+- RC not calibrated：送信機が校正されていません。RC3_MINとRC3_MAXは初期値1100と1900から変更し、チャンネル1〜4でMINが1300以下、MAXが1700以上である必要があります。
+
+気圧計の異常
+
+- Baro not healthy：気圧計が異常を報告しています。通常はハードウェア故障の兆候です。
+- Alt disparity：気圧計の高度と、気圧計および加速度計を使った慣性航法の高度推定が2 m超ずれています。接続直後または落下などの強い衝撃時、一時的に表示されることがあります。解消しない場合は加速度計の校正が必要か、気圧計にハードウェアの問題があります。
+
+コンパスの異常
+
+- Compass not healthy：コンパスセンサーが異常を報告しており、ハードウェア故障の兆候です。
+- Compass not calibrated：コンパスが校正されていません。COMPASS_OFS_X、Y、Zがゼロか、前回の校正時から接続コンパスの数または種類が変わっています。
+- Compass offsets too high：主コンパスのオフセットの大きさ（√(x²+y²+z²)）が500を超えています。近くの金属が原因の場合があります。内蔵コンパスのみを使用する場合（原典は非推奨）、基板の金属が原因で実際には問題がないこともあり、原典はコンパス確認の無効化が選択肢になると記載しています。
+- Check mag field：その場所の磁界が想定値より35%高いか低い状態です。原典の想定値は530で、しきい値を874超または185未満と記載しています。磁界強度は地域で異なりますが、この広い範囲を外れる場合は校正で適切なオフセットを算出できていない可能性が高く、再校正します。
+- Compasses inconsistent：内蔵と外部コンパスの方位が異なります（差が45°超）。通常、外部コンパスの向き（COMPASS_ORIENT）が誤っています。
+
+GPSの異常
+
+- GPS Glitch：GPSで一時的な異常が発生しており、GPSを必要とする飛行モード（Loiter、PosHoldなど）を使用しているか、円形フェンスが有効、またはその両方です。
+- Need 3D Fix：GPSが3D測位しておらず、GPSを必要とする飛行モードを使用しているか、円形フェンスが有効、またはその両方です。
+
 <span id="crossflight-ce-p46-body" data-translation-unit="crossflight-ce-p46-body"></span>
 
 #### 5.3.4 アームできない場合の問題解決（続き）
+
+GPSの異常（続き）
+
+- Bad Velocity：慣性航法で求めた機体速度が50 cm/sを超えています。機体が実際に動いているか落下した、加速度計の校正が不正確、GPS更新が想定の5 Hzを下回る場合などに発生します。
+- High GPS HDOP：GPSの測位精度を示すHDOPが2.0を超え、GPSを使用する飛行モードまたは円形フェンスが有効です。数分待つ、空の見通しがよい場所に移動する、FPV機器などのGPS干渉源を遠ざけると解消する場合があります。原典は、GPS_HDOP_GOODを2.2または2.5に上げて判定を緩和する方法も記載しています。最終手段としてフェンスを無効にし、GPSが不要なStabilizeやAltHoldで離陸してアーム後にLoiterへ切り替える方法を挙げていますが、推奨していません。
+
+GPS HDOPはMission Plannerの「Quick」タブで確認できます（原典の図参照）。
+
+INS（加速度計・ジャイロ）の確認
+
+- INS not calibrated：一部またはすべての加速度計オフセットがゼロです。加速度計を校正します。
+- Accels not healthy：加速度計の一つが異常を報告しています。ハードウェア不良の可能性があります。ファームウェア更新直後、基板を再起動する前にも発生することがあります。
+- Accels inconsistent：加速度計の測定値の差が1 m/s²以上です。再校正が必要か、ハードウェアに問題があります。
+- Gyros not healthy：ジャイロの一つが異常を報告しています。ハードウェア不良の可能性が高く、ファームウェア更新直後の再起動前にも発生します。
+- Gyro cal failed：ジャイロ校正でオフセットを取得できませんでした。多くは赤と青のLEDが点滅する校正中に機体を動かしたことが原因で、機体を揺らさないようにバッテリーを抜き差しすると解消する場合があります。センサーのハードウェア障害（スパイク等）でも発生します。
+- Gyros inconsistent：二つのジャイロが報告する機体回転速度の差が20 °/sを超えています。ハードウェア故障または校正不良の可能性が高い状態です。
+
+基板電圧の確認
+
+- Check Board Voltage：基板内部の電圧が4.3 V未満、または5.8 V超です。USBケーブル給電（作業台など）の場合はPCが十分な電流を供給できていないことがあるため、USBケーブルの交換を試してください。
 
 <span id="crossflight-ce-p46-safety" data-translation-unit="crossflight-ce-p46-safety"></span>
 
@@ -570,67 +1241,203 @@ RadioLinkフライトコントローラーCrossFlight-CEをお買い上げいた
 
 <span id="crossflight-ce-p46-continued" data-translation-unit="crossflight-ce-p46-continued"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+パラメーターの確認
+
+- Ch7&amp;Ch8 Opt cannot be same：補助機能スイッチの設定が同じです。混乱を招くため同じ設定は許可されません。
+- Check FS_THR_VALUE：無線フェイルセーフ用PWM値がスロットルチャンネル（CH3）の最小値に近すぎます。
+- Check ANGLE_MAX：最大傾き角を制御するANGLE_MAXが10°（1000）未満か80°（8000）超です。
+- ACRO_BAL_ROLL/PITCH：ACRO_BAL_ROLLがStabilize Roll Pより大きいか、ACRO_BAL_PITCHがStabilize Pitch Pより大きい状態です。Acro Trainerの安定化が操縦入力に勝り、ACROモードで傾き角を制御できないおそれがあります。
 
 <span id="crossflight-ce-p47-body" data-translation-unit="crossflight-ce-p47-body"></span>
 
 ### 5.4 ESCの校正
 
+ESCの校正はメーカーごとに異なります。通知音などの詳細は使用するESCのメーカー資料を必ず参照してください。「All at once」（一括校正）は多くのESCで利用できるため、原典ではこれを先に試し、失敗した場合に「Manual ESC-by-ESC」（ESCごとの手動校正）を試すよう案内しています。
+
+まず機体が正しく接続され、校正が完了してアームできることを確認してから、機体のプロペラを取り外します。
+
+1. 送信機のスロットルチャンネルを最上位置にします。機体の電源を入れ、LEDが複数色で点滅したら電源を切ります。
+2. 再び電源を入れます。ビープ音が鳴るまでは送信機を操作しません。
+3. スロットルチャンネルを最下位置へ動かします。ビープ音のあと、スロットルをわずかに上げます。モーターが回転すれば校正完了です。回転しない場合は上記の手順を繰り返してください。
+
 ### 5.5 水平校正
+
+図のように機体を水平に置いてもMission Plannerで水平と表示されない場合は、次頁の設定を行います。
 
 <span id="crossflight-ce-p47-f1-unit" data-translation-unit="crossflight-ce-p47-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p47-f1.jpeg" width={1596} height={521} figureId="crossflight-ce-p47-f1" alt={"CrossFlight-CE 原典物理47頁の図1"} caption={"CrossFlight-CE 原典物理47頁の図1"} />
+
 <span id="crossflight-ce-p47-f2-unit" data-translation-unit="crossflight-ce-p47-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p47-f2.jpeg" width={1594} height={643} figureId="crossflight-ce-p47-f2" alt={"CrossFlight-CE 原典物理47頁の図2"} caption={"CrossFlight-CE 原典物理47頁の図2"} />
 
 <span id="crossflight-ce-p48-body" data-translation-unit="crossflight-ce-p48-body"></span>
 
 ### 5.5 水平校正（続き）
 
+「Initial Setup」→「Mandatory Hardware」で左側メニューから「Accel Calibration」を選び、「Calibrate Level」をクリックして校正を始めます。
+
 ### 5.6 ジオフェンス
+
+設定範囲から機体が出ないようにする安全保護機能です。オンにするとGPSが測位しているか確認し、未測位の場合は有効にできません。
+
+1. 「Full Parameter List」を開きます。
+2. FENCE_ENABLEを検索し、値を1に変更して「Save Params」で保存します。
+
+ジオフェンスの各項目は「Full Parameter List」で検索して設定します。
+
+FENCE_TYPE（ジオフェンスの種類）
+
+- Altitude：高度制限。設定高度を超えると保護動作が働きます。
+- Circle：円形制限。離陸地点を中心とする円の半径を設定し、範囲外で保護動作が働きます。
+- Altitude and Circle：円柱状の制限。離陸地点を中心として半径と高さを設定し、範囲外で保護動作が働きます。
 
 <span id="crossflight-ce-p48-f1-unit" data-translation-unit="crossflight-ce-p48-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p48-f1.jpeg" width={1596} height={519} figureId="crossflight-ce-p48-f1" alt={"CrossFlight-CE 原典物理48頁の図1"} caption={"CrossFlight-CE 原典物理48頁の図1"} />
+
 <span id="crossflight-ce-p48-f2-unit" data-translation-unit="crossflight-ce-p48-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p48-f2.jpeg" width={1592} height={578} figureId="crossflight-ce-p48-f2" alt={"CrossFlight-CE 原典物理48頁の図2"} caption={"CrossFlight-CE 原典物理48頁の図2"} />
 
 <span id="crossflight-ce-p49-body" data-translation-unit="crossflight-ce-p49-body"></span>
 
 ### 5.6 ジオフェンス（続き）
 
+FENCE_TYPE（続き）
+
+- Polygon：多角形制限。飛行計画の地図上で最大84点の多角形を描画し、その範囲外で保護動作が働きます。
+- Altitude and Polygon：多角形の制限に高度制限を加えます。
+- Circle and Polygon：多角形の制限に円形制限を加えます。制限範囲は緑色の領域で、この領域の外で保護動作が働きます。
+
+FENCE_ACTION
+
+- All：上記3種類の保護が適用されます（原典の項目位置）。
+- Report Only：制限範囲を超えるとMission Plannerにメッセージを表示します。他の動作は行いません。
+- RTL or Land：帰還または着陸します。
+
+| 項目 | 意味 | 設定範囲 |
+| --- | --- | --- |
+| FENCE_ALT_MAX | 最大飛行高度 | 10〜1000 m |
+| FENCE_RADIUS | 最大飛行半径 | 30〜10,000 m |
+| FENCE_ALT_MIN | 最低飛行高度 | −100〜100 m |
+
 <span id="crossflight-ce-p49-f1-unit" data-translation-unit="crossflight-ce-p49-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p49-f1.jpeg" width={1200} height={699} figureId="crossflight-ce-p49-f1" alt={"CrossFlight-CE 原典物理49頁の図1"} caption={"CrossFlight-CE 原典物理49頁の図1"} />
+
 <span id="crossflight-ce-p49-f2-unit" data-translation-unit="crossflight-ce-p49-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p49-f2.jpeg" width={441} height={295} figureId="crossflight-ce-p49-f2" alt={"CrossFlight-CE 原典物理49頁の図2"} caption={"CrossFlight-CE 原典物理49頁の図2"} />
 
 <span id="crossflight-ce-p50-body" data-translation-unit="crossflight-ce-p50-body"></span>
 
 ### 5.7 内蔵OSD
 
+OSDはOn Screen Displayの略で、文字、図形、画像を画面に表示する技術です。機体の状態を受信映像に表示できます。各モジュールのデータをOSDでまとめ、FPVゴーグルやモニターへ送信し、映像に重ねます。
+
+CrossFlight-CEはOSDチップを内蔵しています。外付けOSDモジュールは不要で、映像送信機とカメラの信号線をCrossFlight-CEの対応するOSD端子へ接続すると利用できます。
+
 #### 5.7.1 設定の概要
+
+| 項目 | 内容 |
+| --- | --- |
+| OSD_W_RESTVOLT | RESTVOLTの点滅警告しきい値。0〜100。 |
+| OSD_CELL_COUNT | 平均セル電圧の表示に使うセル数。−1は無効、0は十分に充電されたLiPo／リチウムイオン電池の接続時に自動検出、それ以外はセル数を手動設定。 |
+| OSD_CHAN | OSD画面切替に使う送信機チャンネル。0、5〜16。 |
+| OSD_SW_METHOD | 切替方法。0はチャンネル値が変化したとき次の画面へ進む。1は画面ごとのPWM範囲で選択。2は値が低から高へ変化したとき、および高い間は1秒ごとに次の画面へ進む。 |
+| OSD_OPTIONS | Decimal pack、Inverted Wind、Inverted AH Rollなどの表示オプション。 |
+| OSD_FONT | フォント。0から利用可能なフォント数までの整数。 |
+| OSD_V_OFFSET | 映像内のOSDの垂直位置オフセット。 |
+| OSD_H_OFFSET | 映像内のOSDの水平位置オフセット。 |
+| OSD_W_RSSI | RSSIの点滅警告しきい値。0〜99。 |
+| OSD_W_NSAT | NSATの点滅警告しきい値。0〜30。 |
+| OSD_W_BATVOLT | BAT_VOLTの点滅警告しきい値。0〜100 V。 |
+| OSD_UNITS | 表示単位。0はメートル法（m、km、m/s、km/h）、1はヤード・ポンド法（フィート、マイル、フィート毎秒、マイル毎時）、2はSI（m、km、m/s）、3は航空単位（フィート、海里、フィート毎分、ノット）。 |
+| OSD_MSG_TIME | メッセージ表示時間（秒）。 |
+| OSD_ARM_SCR | アーム時の画面。0で無効。 |
+| OSD_DSARM_SCR | ディスアーム時の画面。0で無効。 |
+| OSD_FS_SCR | フェイルセーフ時の画面。0で無効。 |
+| OSD_BTN_DELAY | スティック操作で設定項目を移動するときのチャタリング防止時間（ms）。 |
+| OSD_W_AVGCELLV | AVGCELLVの点滅警告しきい値。 |
+| OSD_TYPE | 1はOSDチップがMAX7456であることを示します。 |
 
 <span id="crossflight-ce-p51-body" data-translation-unit="crossflight-ce-p51-body"></span>
 
 #### 5.7.2 画面の概要
 
+Screenは利用者のディスプレイに表示される画面の構成や表示項目を設定する画面です。
+
+1. 画面の配置を示す領域です。項目をドラッグして配置を調整できます。
+2. 表示内容を選ぶ領域です。必要な項目を選択して画面に表示できます。
+3. 現在の画面の配置をコピーしたり、他の画面の配置を貼り付けたりできます。
+4. 現在のすべての設定を書き込みます。
+
 ## 6. AutoTune
+
+AutoTuneはStabilize P、Rate P・D、最大回転加速度を自動調整し、大幅な行き過ぎを生じさせずに応答を高めます。適用条件は次頁に続きます。
 
 <span id="crossflight-ce-p51-f1-unit" data-translation-unit="crossflight-ce-p51-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p51-f1.jpeg" width={1588} height={836} figureId="crossflight-ce-p51-f1" alt={"CrossFlight-CE 原典物理51頁の図1"} caption={"CrossFlight-CE 原典物理51頁の図1"} />
+
 <span id="crossflight-ce-p51-f2-unit" data-translation-unit="crossflight-ce-p51-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p51-f2.jpeg" width={1599} height={582} figureId="crossflight-ce-p51-f2" alt={"CrossFlight-CE 原典物理51頁の図2"} caption={"CrossFlight-CE 原典物理51頁の図2"} />
 
 <span id="crossflight-ce-p52-body" data-translation-unit="crossflight-ce-p52-body"></span>
 
 ## 6. AutoTune（続き）
 
+AutoTune中は機体をロール軸・ピッチ軸で小刻みに動かすため、使用前に少なくともAltHoldモードで飛行できることが必要です。AutoTune中の位置維持はCopter 3.5以降で利用できます。
+
+飛行前の設定
+
+1. 飛行モードスイッチの一つの位置をAltHoldにします。
+2. 補助機能スイッチにAutoTuneを割り当て、スイッチでオン・オフできるようにします。
+3. 飛行中に揺れるおそれのあるカメラジンバルなどの部品を取り外します。
+4. AUTOTUNE_AXESで調整対象の軸（ロール、ピッチ、ヨー）の組み合わせを選びます。
+5. AUTOTUNE_AGGRで調整の強さを設定します。0.1が強、0.075が中、0.050が弱です。通常は初期値0.1から始めます。
+6. プロペラ直径13インチまたは33 cm以上の大型コプターでは、ロールとピッチの角速度用フィルターを10 Hzに設定します。Copter-3.3ではRATE_RLL_FILT_HZとRATE_PIT_FILT_HZ、Copter-3.4ではATC_RAT_RLL_FILTとATC_RAT_PIT_FILTです。
+7. バッテリー電圧に応じたPIDゲイン補正を有効にすることを推奨します。
+
+AutoTuneの実行
+
+1. 穏やかな天候を待ち、広く開けた場所で行います。
+2. CH7またはCH8のスイッチがLOW位置にあることを確認します。
+3. 離陸し、十分な高度でAltHoldモードに入れます。
+4. 機体が小刻みに動く方向を風向きに対して90°にします。たとえば最初にロールを調整する場合、機首を風上に向けます。
+5. CH7／CH8スイッチをHIGH位置にしてAutoTuneを開始します。
+   - 数分間、機体が左右に約20°ずつ小刻みに動き、その後前後の動きを繰り返します。
+   - 機体が流れたら、いつでもロールとピッチで位置を修正できます。位置修正中と試験の間は元のPIDゲインを使います。スティックを離すと中断箇所から再開します。
+   - CH7／CH8スイッチをLOWにすれば、いつでもAutoTuneを中止して元のPIDゲインへ戻せます。
+
 <span id="crossflight-ce-p52-f1-unit" data-translation-unit="crossflight-ce-p52-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p52-f1.jpeg" width={1596} height={728} figureId="crossflight-ce-p52-f1" alt={"CrossFlight-CE 原典物理52頁の図1"} caption={"CrossFlight-CE 原典物理52頁の図1"} />
 
 <span id="crossflight-ce-p53-body" data-translation-unit="crossflight-ce-p53-body"></span>
 
 ## 6. AutoTune（続き）
 
+5. 送信機のトリムが入っていないことを確認してください。トリムがあるとAutoTuneがスティック中央を認識できないことがあります。
+6. 調整が完了すると、コプターは元のPIDゲインに戻ります。
+7. CH7／CH8スイッチをLOWにしてからHIGHに戻すと、調整後のPIDゲインを試せます。
+8. LOWにすると元のPIDゲインで飛行します。
+9. 調整後のゲインで問題がなければ、スイッチをHIGHのまま着陸し、ディスアームするとPIDが保存されます。
+
+調整後のゲインを採用しない場合はLOWにして元のPIDへ戻します。この状態でディスアームしても調整後のゲインは保存されません。
+
+AutoTune後、Loiter、RTL、Autoなどでは問題がないものの、Stabilize、AltHold、PosHoldで応答が過敏な場合、RC_FEELを0.25に下げると操縦入力が滑らかになります。あるいはAUTOTUNE_AGGRを下げて再実行します。範囲は0.05〜0.10です。
+
+逆に応答が鈍い場合は、AUTOTUNE_AGGRを最大0.10まで上げて再実行します。
+
 ## 7. パラメーター設定
 
 ### 7.1 パラメーター画面の概要
+
+CrossFlight-CEのすべてのパラメーターはMission Plannerで設定できます。
 
 <span id="crossflight-ce-p53-safety" data-translation-unit="crossflight-ce-p53-safety"></span>
 
@@ -640,27 +1447,70 @@ RadioLinkフライトコントローラーCrossFlight-CEをお買い上げいた
 
 <span id="crossflight-ce-p53-continued" data-translation-unit="crossflight-ce-p53-continued"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+左側の項目
+
+- GeoFence：5.6節を参照。
+- Basic Tuning：ロール・ピッチの感度。
+- Extended Tuning：PIDとCH7・CH8の機能を調整。
+- Standard Params：ログ、追加機能、チャンネル機能などの基本設定。
+- Advanced Params：PIDなどの詳細設定。
+- Onboard OSD：5.7節を参照。
+- MAVFtp：ファームウェア4.1以降の内蔵FTP。SDカード（搭載されている場合）や内蔵フラッシュのファイルシステムへアクセスできます。原典はログのダウンロードには推奨せず、より速い第8章の方法を案内しています。
 
 <span id="crossflight-ce-p53-f1-unit" data-translation-unit="crossflight-ce-p53-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p53-f1.jpeg" width={1599} height={587} figureId="crossflight-ce-p53-f1" alt={"CrossFlight-CE 原典物理53頁の図1"} caption={"CrossFlight-CE 原典物理53頁の図1"} />
 
 <span id="crossflight-ce-p54-body" data-translation-unit="crossflight-ce-p54-body"></span>
 
 ### 7.1 パラメーター画面の概要（続き）
 
+左側の項目（続き）
+
+- User Params：送信機の補助チャンネル機能を素早く設定。
+- All parameter trees：関連機能のパラメーターをまとめ、機能を展開すると関連項目を表示。
+- Planner：Mission Plannerの設定。
+
+右側の項目
+
+| 項目 | 内容 |
+| --- | --- |
+| Load from file | 設定済みパラメーターファイルを読み込む。 |
+| Save to file | パラメーターファイルをPCに保存する。 |
+| Write Params | 変更した値をCrossFlight-CEに書き込む。 |
+| Refresh Params | 変更後の最新パラメーターをMission Plannerに表示する。 |
+| Compare Params | 現在の値と以前の値を比較する。 |
+| Load Presaved | RadioLinkが210〜250フレームのレース用機体向けに用意した設定をCrossFlight-CEに読み込む。 |
+| Reset to default | 全パラメーターを初期設定に戻す。リセット後は再校正し、すべてのパラメーターを再設定する。 |
+| Search | 設定したいパラメーター名を入力して検索する。ショートカットと同様の機能。 |
+
 ### 7.2 パラメーターの調整
+
+フライトコントローラーの各設定を設定・調整できます。「Full Parameter List」で変更するパラメーターを検索して値を変更し、右側の「Write Params」をクリックして書き込みます。
 
 ### 7.3 パラメーターの手動調整
 
+初期設定のパラメーターが機体に適さず、手動調整が必要な場合があります。原典の「PIDパラメーター調整チュートリアル」を参照し、必要に応じて微調整してください。良好な飛行を願っています。
+
 ## 8. DataFlashログのダウンロード
 
+飛行データの記録方法は二通りあります。一部の例外を除き、二つの方法は非常によく似たデータを異なる方法で記録します。
+
 <span id="crossflight-ce-p54-f1-unit" data-translation-unit="crossflight-ce-p54-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p54-f1.jpeg" width={1598} height={531} figureId="crossflight-ce-p54-f1" alt={"CrossFlight-CE 原典物理54頁の図1"} caption={"CrossFlight-CE 原典物理54頁の図1"} />
 
 <span id="crossflight-ce-p55-body" data-translation-unit="crossflight-ce-p55-body"></span>
 
 ## 8. DataFlashログのダウンロード（続き）
+
+DataFlashログはCrossFlight-CE内蔵のDataFlashメモリーに記録し、飛行後にダウンロードできます。Copterでは最初に機体をアームするとDataFlashログが作成されます。
+
+テレメトリーログ（tlog）は、テレメトリーリンクでArduPilotをPCに接続するとMission Plannerなどの地上局が記録します。
+
+ログファイルに詳しくない場合は、まず入門ページで保存場所とダウンロード・閲覧方法を確認してください。
+
+注記：ログのダウンロード処理はフライトコントローラーの主処理をブロックするため、ダウンロード後に内部エラーが報告されます。
 
 <span id="crossflight-ce-p55-safety" data-translation-unit="crossflight-ce-p55-safety"></span>
 
@@ -670,14 +1520,20 @@ RadioLinkフライトコントローラーCrossFlight-CEをお買い上げいた
 
 <span id="crossflight-ce-p55-f1-unit" data-translation-unit="crossflight-ce-p55-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p55-f1.jpeg" width={1597} height={693} figureId="crossflight-ce-p55-f1" alt={"CrossFlight-CE 原典物理55頁の図1"} caption={"CrossFlight-CE 原典物理55頁の図1"} />
 
 <span id="crossflight-ce-p55-f2-unit" data-translation-unit="crossflight-ce-p55-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p55-f2.jpeg" width={783} height={441} figureId="crossflight-ce-p55-f2" alt={"CrossFlight-CE 原典物理55頁の図2"} caption={"CrossFlight-CE 原典物理55頁の図2"} />
 
 <span id="crossflight-ce-p56-body" data-translation-unit="crossflight-ce-p56-body"></span>
 
 ## 8. DataFlashログのダウンロード（続き）
 
+図に示す手順でログファイルを開きます。
+
+参照資料：http://ardupilot.org/copter/index.html
+
 <span id="crossflight-ce-p56-f1-unit" data-translation-unit="crossflight-ce-p56-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/crossflight-ce/web-ja-v1/crossflight-ce-p56-f1.jpeg" width={1590} height={610} figureId="crossflight-ce-p56-f1" alt={"CrossFlight-CE 原典物理56頁の図1"} caption={"CrossFlight-CE 原典物理56頁の図1"} />

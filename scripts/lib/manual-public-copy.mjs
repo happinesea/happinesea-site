@@ -217,6 +217,17 @@ export function readerManualCopy(text) {
   return publicCopy.get(text) ?? text;
 }
 
+export function readerManualVideoLabel(text, href) {
+  const editorialSuffix = '（原典の関連動画。動画内容の検証は未実施）';
+  if (
+    typeof href === 'string' &&
+    /^https:\/\/www\.youtube\.com\/embed\/[A-Za-z0-9_-]+$/.test(href) &&
+    text.endsWith(editorialSuffix)
+  )
+    return text.slice(0, -editorialSuffix.length);
+  return text;
+}
+
 function withheldTableCell(node, ctx) {
   if (node.value === '"確認待ち"' && ctx.parent(node)?.name === 'td')
     ctx.replaceNode(node, textNode('—'));
@@ -233,6 +244,20 @@ export function manualPublicCopy() {
       mdxTextExpression: fidelityPreview ? undefined : withheldTableCell,
       mdxFlowExpression: fidelityPreview ? undefined : withheldTableCell,
       element: [
+        {
+          filter: ['a'],
+          visit(node, ctx) {
+            if (!node.children.every((child) => child.type === 'text')) return;
+            const original = normalizedText(node, ctx);
+            const text = readerManualVideoLabel(
+              original,
+              node.properties?.href,
+            );
+            if (text === original) return;
+            for (const child of node.children) ctx.removeNode(child);
+            ctx.appendChild(node, textNode(text));
+          },
+        },
         {
           filter: ['h1'],
           visit(node, ctx) {
@@ -300,7 +325,7 @@ export function manualPublicCopy() {
 }
 
 const internalLabel =
-  /\b(?:REVIEW_REQUIRED|WEB_HOLD|SECTION_HOLD|QA_REQUIRED|PASS_RENDERED_SCOPE|BLOCKED_EXTERNAL)\b|文書版・発行日不明|発行日・改訂日は確認できていません|発行日は不明です|発行日は原典に記載されていません|版不明のまま保持|版の記載なし|versionはnull|原典確認待ち|確認待ちの手順について|QA待ち|独立レビュー待ち|内部監査|制作メモ|実機未確認|適合確認まで図版を保留|別項目su04-ri08|原典確認中|項目名・単位の対応を確認中|暫定訳|推測で画面名を変更していません|推測で番号やUI表記を修正していません|旧記事の記載を保持しています|記載の根拠は未確認です/;
+  /\b(?:REVIEW_REQUIRED|WEB_HOLD|SECTION_HOLD|QA_REQUIRED|PASS_RENDERED_SCOPE|BLOCKED_EXTERNAL)\b|文書版・発行日不明|発行日・改訂日は確認できていません|発行日は不明です|発行日は原典に記載されていません|版不明のまま保持|版の記載なし|versionはnull|原典確認待ち|確認待ちの手順について|QA待ち|独立レビュー待ち|内部監査|制作メモ|実機未確認|適合確認まで図版を保留|別項目su04-ri08|原典確認中|項目名・単位の対応を確認中|暫定訳|原典の関連動画。動画内容の検証は未実施|推測で画面名を変更していません|推測で番号やUI表記を修正していません|旧記事の記載を保持しています|記載の根拠は未確認です/;
 
 export function assertPublicManualCopy(html, name) {
   const text = sanitizeHtml(html, { allowedTags: [], allowedAttributes: {} });

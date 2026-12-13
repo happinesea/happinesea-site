@@ -13,6 +13,8 @@ import bymedb from '../data/manuals/bymedb-web.json' with { type: 'json' };
 
 import remaining from '../data/manuals/remaining-web.json' with { type: 'json' };
 
+import continuation from '../data/manuals/continuation-web.json' with { type: 'json' };
+
 const manuals = [
   ...pilot.manuals,
   ...batch2.manuals,
@@ -22,6 +24,7 @@ const manuals = [
   ...batch6.manuals,
   ...bymedb.manuals,
   ...remaining.manuals,
+  ...continuation.manuals,
 ];
 if (new Set(manuals.map((m) => m.product_id)).size !== manuals.length)
   throw new Error('Duplicate receiver manual scope');

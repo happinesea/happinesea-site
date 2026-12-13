@@ -35,7 +35,7 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="elrs915receiver-p1-f2-unit" data-translation-unit="elrs915receiver-p1-f2-unit"></span>
 
-<ManualFigure src="/assets/radiolink/elrs-915mhz/web-ja-v1/elrs915receiver-p1-f2.png" width={696} height={642} figureId="elrs915receiver-p1-f2" alt={"T字型ダイポールアンテナ付きELRS 915MHz受信機の外観"} caption={"T字型ダイポールアンテナ付きELRS 915MHz受信機の外観"} />
+<ManualFigure src="/assets/radiolink/elrs-915mhz/web-ja-v1/elrs915receiver-p1-f2.jpeg" width={696} height={642} figureId="elrs915receiver-p1-f2" alt={"T字型ダイポールアンテナ付きELRS 915MHz受信機の外観"} caption={"T字型ダイポールアンテナ付きELRS 915MHz受信機の外観"} />
 
 <span id="elrs915receiver-p1-u02" data-translation-unit="elrs915receiver-p1-u02"></span>
 
@@ -74,10 +74,6 @@ ExpressLRS 915MHzモジュールおよび送信機に対応します。
 LoRa変調技術を採用し、高い受信感度、強い耐干渉性能、長い制御距離を特徴とします。
 
 <span id="elrs915receiver-p3-u05" data-translation-unit="elrs915receiver-p3-u05"></span>
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
 
 <span id="elrs915receiver-p3-f1-unit" data-translation-unit="elrs915receiver-p3-f1-unit"></span>
 
@@ -185,15 +181,11 @@ LoRa変調技術を採用し、高い受信感度、強い耐干渉性能、長�
 
 <span id="elrs915receiver-p4-u05" data-translation-unit="elrs915receiver-p4-u05"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+既定Firmware：BETAFPV 900 RX。
 
 <span id="elrs915receiver-p4-u06" data-translation-unit="elrs915receiver-p4-u06"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+対応送信機：原典記載では、915 MHz FCC／868 MHz EUのExpressLRS高周波モジュールに対応するすべての送信機。
 
 <span id="elrs915receiver-p4-u07" data-translation-unit="elrs915receiver-p4-u07"></span>
 
@@ -297,33 +289,23 @@ LoRa変調技術を採用し、高い受信感度、強い耐干渉性能、長�
 
 <span id="elrs915receiver-p6-u03" data-translation-unit="elrs915receiver-p6-u03"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+この例では、公式公開Firmwareをダウンロードし、ELRSを使ってFirmwareをコンパイルする方法を示します。
 
 <span id="elrs915receiver-p6-u04" data-translation-unit="elrs915receiver-p6-u04"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+(1) 公式ELRS Firmwareをダウンロードします。最新版または以前の版を使用できます。送信機と受信機のバージョンを同じにすることを推奨します。異なると不具合が起きる場合があります。ダウンロード先：https://github.com/ExpressLRS/ExpressLRS/releases
 
 <span id="elrs915receiver-p6-f1-unit" data-translation-unit="elrs915receiver-p6-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/elrs-915mhz/web-ja-v1/elrs915receiver-p6-f1.jpeg" width={1643} height={857} figureId="elrs915receiver-p6-f1" alt={"ExpressLRSのGitHub Releasesページ。Firmwareバージョンの一覧を表示"} caption={"ExpressLRSのGitHub Releasesページ。Firmwareバージョンの一覧を表示"} />
 
 <span id="elrs915receiver-p6-u05" data-translation-unit="elrs915receiver-p6-u05"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+(2) ExpressLRS Configuratorツールをダウンロードします。使用するパソコンのシステムに合ったツールを選びます。ダウンロード先：https://github.com/ExpressLRS/ExpressLRS-Configurator/releases
 
 <span id="elrs915receiver-p6-f2-unit" data-translation-unit="elrs915receiver-p6-f2-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/elrs-915mhz/web-ja-v1/elrs915receiver-p6-f2.jpeg" width={1596} height={969} figureId="elrs915receiver-p6-f2" alt={"ExpressLRS ConfiguratorのGitHub Releasesページ"} caption={"ExpressLRS ConfiguratorのGitHub Releasesページ"} />
 
 <span id="elrs915receiver-p6-u06" data-translation-unit="elrs915receiver-p6-u06"></span>
 
@@ -331,63 +313,23 @@ LoRa変調技術を採用し、高い受信感度、強い耐干渉性能、長�
 
 <span id="elrs915receiver-p7-u01" data-translation-unit="elrs915receiver-p7-u01"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrs915receiver-p7-u02" data-translation-unit="elrs915receiver-p7-u02"></span>
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
 
 <span id="elrs915receiver-p7-f1-unit" data-translation-unit="elrs915receiver-p7-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrs915receiver-p7-u03" data-translation-unit="elrs915receiver-p7-u03"></span>
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
 
 <span id="elrs915receiver-p7-f2-unit" data-translation-unit="elrs915receiver-p7-f2-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrs915receiver-p7-u04" data-translation-unit="elrs915receiver-p7-u04"></span>
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
 
 <span id="elrs915receiver-p7-f3-unit" data-translation-unit="elrs915receiver-p7-f3-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrs915receiver-p7-u05" data-translation-unit="elrs915receiver-p7-u05"></span>
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
 
 <span id="elrs915receiver-p7-f4-unit" data-translation-unit="elrs915receiver-p7-f4-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrs915receiver-p7-u06" data-translation-unit="elrs915receiver-p7-u06"></span>
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
 
 <span id="elrs915receiver-p7-u07" data-translation-unit="elrs915receiver-p7-u07"></span>
 
@@ -395,51 +337,19 @@ LoRa変調技術を採用し、高い受信感度、強い耐干渉性能、長�
 
 <span id="elrs915receiver-p8-f1-unit" data-translation-unit="elrs915receiver-p8-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrs915receiver-p8-u01" data-translation-unit="elrs915receiver-p8-u01"></span>
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
 
 <span id="elrs915receiver-p8-u02" data-translation-unit="elrs915receiver-p8-u02"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrs915receiver-p8-f2-unit" data-translation-unit="elrs915receiver-p8-f2-unit"></span>
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
 
 <span id="elrs915receiver-p8-u03" data-translation-unit="elrs915receiver-p8-u03"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrs915receiver-p8-f3-unit" data-translation-unit="elrs915receiver-p8-f3-unit"></span>
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
 
 <span id="elrs915receiver-p8-u04" data-translation-unit="elrs915receiver-p8-u04"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrs915receiver-p8-f4-unit" data-translation-unit="elrs915receiver-p8-f4-unit"></span>
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
 
 <span id="elrs915receiver-p8-u05" data-translation-unit="elrs915receiver-p8-u05"></span>
 
@@ -447,21 +357,9 @@ LoRa変調技術を採用し、高い受信感度、強い耐干渉性能、長�
 
 <span id="elrs915receiver-p9-u01" data-translation-unit="elrs915receiver-p9-u01"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrs915receiver-p9-f1-unit" data-translation-unit="elrs915receiver-p9-f1-unit"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="elrs915receiver-p9-f2-unit" data-translation-unit="elrs915receiver-p9-f2-unit"></span>
-
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
 
 <span id="elrs915receiver-p9-u02" data-translation-unit="elrs915receiver-p9-u02"></span>
 
@@ -473,7 +371,7 @@ RadioLink RLに連絡
 
 <span id="elrs915receiver-p9-f3-unit" data-translation-unit="elrs915receiver-p9-f3-unit"></span>
 
-<ManualFigure src="/assets/radiolink/elrs-915mhz/web-ja-v1/elrs915receiver-p9-f3.png" width={920} height={911} figureId="elrs915receiver-p9-f3" alt={"Facebook Messengerのサポートアイコン"} caption={"Facebook Messengerのサポートアイコン"} />
+<ManualFigure src="/assets/radiolink/elrs-915mhz/web-ja-v1/elrs915receiver-p9-f3.jpeg" width={920} height={911} figureId="elrs915receiver-p9-f3" alt={"Facebook Messengerのサポートアイコン"} caption={"Facebook Messengerのサポートアイコン"} />
 
 <span id="elrs915receiver-p9-f4-unit" data-translation-unit="elrs915receiver-p9-f4-unit"></span>
 

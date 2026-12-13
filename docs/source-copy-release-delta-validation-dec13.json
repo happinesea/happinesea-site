@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-13",
+  "source_commit": "35bdba547abcfd2aa539ee0221f5fe0392e88f86",
+  "publication": "DRAFT_PR_ONLY_NO_DEPLOY",
+  "unit_tests": {
+    "passed": 237,
+    "failed": 0,
+    "skipped": 0
+  },
+  "astro_check": {
+    "files": 301,
+    "errors": 0,
+    "warnings": 0,
+    "hints": 0
+  },
+  "lint": "PASS",
+  "production_build": "PASS_PUBLICATION_MODE_PRODUCTION",
+  "production_dist_tests": {
+    "passed": 43,
+    "failed": 0,
+    "skipped": 0
+  },
+  "sitemap_urls": 347,
+  "initial_release_memberships": 57,
+  "independent_web_qa": "docs/reviews/independent-source-copy-web-qa-dec13.json",
+  "independent_web_qa_sha256": "ba9c78b0b153285b001cc73505706293ec44292dddb971d206717e9b9dc77901",
+  "changed_routes": [
+    "/manuals/ld-b20/",
+    "/manuals/am32-70a/",
+    "/manuals/bds200/",
+    "/manuals/vds200/"
+  ],
+  "new_reader_boilerplate": 0,
+  "existing_image_bytes_edited_or_deleted": 0,
+  "public_routes_canonicals_permissions": "UNCHANGED",
+  "ci": "PENDING_LATEST_HEAD_PUSH"
+}

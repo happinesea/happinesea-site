@@ -23,12 +23,6 @@ import { withBase } from '../../../../lib/urls';
 
 この日本語版はhappinesea hobbyによる翻訳です。メーカー公式の日本語版ではありません。
 
-:::caution[確認待ちの手順について]
-保留表示を含む一連の操作・接続手順は実行しないでください。手順番号を飛ばして進めず、確認が取れるまで参照用として扱ってください。
-:::
-
-挿図は英語原図のまま掲載しています。
-
 適用資料：Radiolink R16SM 公式英語取扱説明書（文書版・発行日不明、12頁）。製品・Firmwareの適用範囲は原典記載によります。
 
 <span id="r16sm-w001" data-translation-unit="r16sm-w001"></span>
@@ -170,21 +164,19 @@ RadioLink R16SMは、操縦距離3000 mの小型16チャンネル受信機です
 
 <span id="r16sm-w030" data-translation-unit="r16sm-w030"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+R16SMをT16D/T12Dと組み合わせる場合は、送信機で受信機プロトコルを選択してください。送信機設定の「RF SETTING」を開きます（RC8Xでは基本メニューの受信機設定を開いてプロトコルを選択します）。内部モジュールを選択し、次にプロトコルを選択します（右図参照）。R16SMはFHSS V1、FHSS V2、FHSS V2.1に対応し、FHSS V2.1の選択を推奨します。プロトコルの違いは次の表を参照してください。
 
 <span id="r16sm-w031" data-translation-unit="r16sm-w031"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/r16sm/web-ja-v1/r16sm-p4-f2.jpeg" width={639} height={477} figureId="r16sm-p4-f2" alt={"送信機のRF SETTING画面。内部モジュール、プロトコル、サーボ速度、サブIDの設定例。"} caption={"送信機のRF SETTING画面。内部モジュール、プロトコル、サーボ速度、サブIDの設定例。"} />
 
 <span id="r16sm-w032" data-translation-unit="r16sm-w032"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+|プロトコル|PWM出力分解能|サーボ速度|チャンネル数|対応受信機|
+|---|---:|---|---:|---|
+|FHSS V1|2048|14 ms|8|T16D/T12Dに対応するすべての受信機|
+|FHSS V2|4096|3 ms／4 ms／14 msから選択|8|R16SM、R16F、R12F、R8FGH、R8FG V2.1、R4FGM V2.1、製造日が2023/4/26以降のR8FGおよびR4FGM|
+|FHSS V2.1|4096|3 ms／4 ms／14 msから選択|16|R16SM、R16F、R12F|
 
 <span id="r16sm-w033" data-translation-unit="r16sm-w033"></span>
 
@@ -193,9 +185,7 @@ RadioLink R16SMは、操縦距離3000 mの小型16チャンネル受信機です
 
 <span id="r16sm-w034" data-translation-unit="r16sm-w034"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+2. FHSS V2とFHSS V2.1は8チャンネルに対応します。R16SMでFHSS V1またはFHSS V2を選択した場合、受信機で使用できるのは8チャンネルのみです。
 
 <span id="r16sm-w035" data-translation-unit="r16sm-w035"></span>
 
@@ -223,33 +213,23 @@ RadioLink R16SMは、操縦距離3000 mの小型16チャンネル受信機です
 
 <span id="r16sm-w041" data-translation-unit="r16sm-w041"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+(1) T16D/T12D/RC8X送信機を使用する場合は、送信機で受信機プロトコルを選択します（第2章「受信機プロトコルの選択」参照）。注：RC6GS/RC4GS/T8S/T8FBなど、16D/T12D/RC8X以外の送信機を使用する場合は、手順(2)に進んでください。
 
 <span id="r16sm-w042" data-translation-unit="r16sm-w042"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+(2) 送信機とR16SM受信機を30 cmより離して配置します。
 
 <span id="r16sm-w043" data-translation-unit="r16sm-w043"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+(3) 送信機とR16SMの電源を入れます。
 
 <span id="r16sm-w044" data-translation-unit="r16sm-w044"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+(4) 受信機側面のバインドボタンを1秒より長く押すと、受信機のLEDが点滅し、バインド処理の開始を示します。
 
 <span id="r16sm-w045" data-translation-unit="r16sm-w045"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+(5) LEDの点滅が止まるとバインド完了です。LEDがゆっくり点滅し続ける場合はバインド失敗です。上記の手順に従い、再度バインドしてください。
 
 <span id="r16sm-w046" data-translation-unit="r16sm-w046"></span>
 
@@ -295,39 +275,28 @@ R16SMが伝送できるテレメトリー情報は、SBUS信号出力時とCRSF�
 
 ### a. CRSF信号動作モード（青色LED）
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="r16sm-w057" data-translation-unit="r16sm-w057"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+下図のように、R16SMのTXをTELEM2のRXに、RXをTELEM2のTXに接続します。
 
 <span id="r16sm-w058" data-translation-unit="r16sm-w058"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/r16sm/web-ja-v1/r16sm-p6-f1.jpeg" width={800} height={600} figureId="r16sm-p6-f1" alt={"CRSFモードのR16SMとCrossFlight TELEM2の接続図。TXとRXの対応、5VとGNDの配線。"} caption={"CRSFモードのR16SMとCrossFlight TELEM2の接続図。TXとRXの対応、5VとGNDの配線。"} />
 
 <span id="r16sm-w059" data-translation-unit="r16sm-w059"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+Mission Plannerで次の6つのパラメータを設定してください。
+- SERIAL2_BAUD：115
+- SERIAL2_OPTIONS：0
+- SERIAL2_PROTOCOL：23
 
 <span id="r16sm-w060" data-translation-unit="r16sm-w060"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+T16D/T12Dのテレメトリー情報メニューで「RX CRSF」を選択してください。
 
 <span id="r16sm-w061" data-translation-unit="r16sm-w061"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/r16sm/web-ja-v1/r16sm-p6-f2.jpeg" width={640} height={481} figureId="r16sm-p6-f2" alt={"T16D/T12Dの情報メニューでRX CRSFを選択する画面。"} caption={"T16D/T12Dの情報メニューでRX CRSFを選択する画面。"} />
 
 <span id="r16sm-w062" data-translation-unit="r16sm-w062"></span>
 
@@ -337,39 +306,28 @@ R16SMが伝送できるテレメトリー情報は、SBUS信号出力時とCRSF�
 
 ### b. 非反転SBUS信号動作モード（赤色LED）
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="r16sm-w064" data-translation-unit="r16sm-w064"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+下図のように、R16SMのMTXをTELEM1のRXに、MRXをTELEM1のTXに接続し、R16SMのTXをフライトコントローラーのRC INに接続します。R16SMのMTXとMRXをフライトコントローラーに接続しない場合、テレメトリー情報は得られません。
 
 <span id="r16sm-w065" data-translation-unit="r16sm-w065"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/r16sm/web-ja-v1/r16sm-p7-f1.jpeg" width={800} height={600} figureId="r16sm-p7-f1" alt={"非反転SBUSモードのR16SMとCrossFlightの接続図。MTX／MRXとTELEM1、TXとRCINの対応。"} caption={"非反転SBUSモードのR16SMとCrossFlightの接続図。MTX／MRXとTELEM1、TXとRCINの対応。"} />
 
 <span id="r16sm-w066" data-translation-unit="r16sm-w066"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+Mission Plannerで次の6つのパラメータを設定してください。
+- SERIAL1_BAUD：57
+- SERIAL1_OPTIONS：0
+- SERIAL1_PROTOCOL：2
 
 <span id="r16sm-w067" data-translation-unit="r16sm-w067"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+T16D/T12Dのテレメトリー情報メニューで「CC2500」を選択してください。
 
 <span id="r16sm-w068" data-translation-unit="r16sm-w068"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/r16sm/web-ja-v1/r16sm-p7-f2.jpeg" width={636} height={480} figureId="r16sm-p7-f2" alt={"T16D/T12Dの情報メニューでCC2500を選択する画面。"} caption={"T16D/T12Dの情報メニューでCC2500を選択する画面。"} />
 
 <span id="r16sm-w069" data-translation-unit="r16sm-w069"></span>
 
@@ -383,65 +341,41 @@ R16SMが伝送できるテレメトリー情報は、SBUS信号出力時とCRSF�
 
 ### a. CRSF信号動作モード（青色LED）。接続は下図のとおりです。
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="r16sm-w072" data-translation-unit="r16sm-w072"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/r16sm/web-ja-v1/r16sm-p8-f1.jpeg" width={677} height={1843} figureId="r16sm-p8-f1" alt={"CRSFモードのR16SMとF405の配線図。"} caption={"CRSFモードのR16SMとF405の配線図。"} />
 
 <span id="r16sm-w073" data-translation-unit="r16sm-w073"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+Mission PlannerでSERIAL1_PROTOCOLを2に設定してください（使用するシリアルポートに応じます）。
 
 <span id="r16sm-w074" data-translation-unit="r16sm-w074"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+T16D/T12Dのテレメトリー情報メニューで「RX CRSF」を選択してください。
 
 <span id="r16sm-w075" data-translation-unit="r16sm-w075"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/r16sm/web-ja-v1/r16sm-p8-f2.jpeg" width={640} height={481} figureId="r16sm-p8-f2" alt={"F405のCRSF接続時にRX CRSFを選択する画面。"} caption={"F405のCRSF接続時にRX CRSFを選択する画面。"} />
 
 <span id="r16sm-w076" data-translation-unit="r16sm-w076"></span>
 
 ### b. 非反転SBUS信号動作モード（赤色LED）。接続は下図のとおりです。
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
-
 <span id="r16sm-w077" data-translation-unit="r16sm-w077"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/r16sm/web-ja-v1/r16sm-p8-f3.jpeg" width={677} height={1843} figureId="r16sm-p8-f3" alt={"非反転SBUSモードのR16SMとF405の配線図。"} caption={"非反転SBUSモードのR16SMとF405の配線図。"} />
 
 <span id="r16sm-w078" data-translation-unit="r16sm-w078"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+Mission PlannerでSERIAL1_PROTOCOLを2に設定してください（使用するシリアルポートに応じます）。
 
 <span id="r16sm-w079" data-translation-unit="r16sm-w079"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+T16D/T12Dのテレメトリー情報メニューで「CC2500」を選択してください。
 
 <span id="r16sm-w080" data-translation-unit="r16sm-w080"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/r16sm/web-ja-v1/r16sm-p8-f4.jpeg" width={636} height={480} figureId="r16sm-p8-f4" alt={"F405の非反転SBUS接続時にCC2500を選択する画面。"} caption={"F405の非反転SBUS接続時にCC2500を選択する画面。"} />
 
 <span id="r16sm-w081" data-translation-unit="r16sm-w081"></span>
 
@@ -458,10 +392,6 @@ R16SMをF722と使用する場合は、CRSF信号のみを使用でき、LEDは�
 <span id="r16sm-w084" data-translation-unit="r16sm-w084"></span>
 
 <ManualFigure src="/assets/radiolink/r16sm/web-ja-v1/r16sm-p9-f1.jpeg" width={2102} height={683} figureId="r16sm-p9-f1" alt={"CRSFモードのR16SMとF722の配線図。T2、R2、4V5、GNDの原図表示を保持。"} caption={"CRSFモードのR16SMとF722の配線図。T2、R2、4V5、GNDの原図表示を保持。"} />
-
-:::note[原典について]
-F722接続図の未接続側に「RTX」のラベルがありますが、製品写真は「MTX」と記載しています。この未使用ラベルを推測で修正せず、実際に線が引かれたT2/R2/4V5/GNDとRX/TX/VCC/GNDの対応とは区別します。
-:::
 
 <span id="r16sm-w085" data-translation-unit="r16sm-w085"></span>
 
@@ -572,9 +502,7 @@ https://www.radiolink.com/newsinfo/886600.html
 
 <span id="r16sm-w108" data-translation-unit="r16sm-w108"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+<ManualFigure src="/assets/radiolink/r16sm/web-ja-v1/r16sm-p11-f1.jpeg" width={319} height={241} figureId="r16sm-p11-f1" alt={"送信機ホーム画面のRSSI表示例。"} caption={"送信機ホーム画面のRSSI表示例。"} />
 
 <span id="r16sm-w109" data-translation-unit="r16sm-w109"></span>
 

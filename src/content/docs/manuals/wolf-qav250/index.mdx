@@ -27,9 +27,9 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="qav250-p1-body" data-translation-unit="qav250-p1-body"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+# Wolf QAV250 取扱説明書
+
+本書は定期的に更新されます。最新版はRadioLink公式サイトで入手できます。原典記載のURLは https://www.radiolink.com/qav250_manaul です。
 
 <span id="qav250-p1-f1-unit" data-translation-unit="qav250-p1-f1-unit"></span>
 
@@ -37,7 +37,7 @@ import { withBase } from '../../../../lib/urls';
 
 <span id="qav250-p1-f2-unit" data-translation-unit="qav250-p1-f2-unit"></span>
 
-<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p1-f2.png" width={600} height={180} figureId="qav250-p1-f2" alt={"Wolf QAV250の表紙原図2"} caption={"Wolf QAV250の表紙原図2"} />
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p1-f2.jpeg" width={600} height={180} figureId="qav250-p1-f2" alt={"Wolf QAV250の表紙原図2"} caption={"Wolf QAV250の表紙原図2"} />
 
 <span id="qav250-p1-f3-unit" data-translation-unit="qav250-p1-f3-unit"></span>
 
@@ -106,9 +106,7 @@ RadioLink Wolf QAV250をお買い上げいただき、ありがとうござい�
 
 <span id="qav250-p3-body-battery" data-translation-unit="qav250-p3-body-battery"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+原典は続いて「プロペラが止まるまでバッテリーを取り外してください」と記載しています。
 
 <span id="qav250-p3-body-continued" data-translation-unit="qav250-p3-body-continued"></span>
 
@@ -119,81 +117,271 @@ RadioLink Wolf QAV250をお買い上げいただき、ありがとうござい�
 
 <span id="qav250-p4-body" data-translation-unit="qav250-p4-body"></span>
 
+14. 飛行開始時はスロットルをゆっくり上げます。高度維持モードでは、中央より少し上に動かすとWolf QAV250が緩やかに離陸し、そのまま上げ続けると上昇します。一定の高さに達してスロットルを上げるのをやめるとホバリングします。ロール、ピッチ、ヨーで方向を変えられます。
+15. 初回飛行には経験者の立ち会いを推奨します。
+
 ## 第1章 はじめに
 
 ### 1.1 主な特長
 
+Wolf QAV250はCrossRace Proフライトコントローラーを搭載し、原典ではAPM（ArduPilot）の高精度な位置維持飛行とBetaflightの手動操縦性能を組み合わせ、位置維持モードでも180 km/hに達すると説明しています。高速のマニュアルモードでもすぐに制動して停止できると記載されています。
+
+レース向けの構成で、CrossRace ProはOSDを内蔵し、機体の飛行方向や位置などを外部OSDなしでリアルタイム表示できます。コネクターとはんだ付けパッドを備え、DJI O3およびCADDX Walksnail Avatar HD Pro Kitの高精細デジタル映像伝送装置に対応すると説明しています。
+
+RadioLink製の高精度GPSを搭載し、動力用バッテリーが設定電圧に達したときや信号を失ったときに自動帰還できると記載されています。ジオフェンスを現地のドローン管理規則に合わせて設定できます。マニュアルモードでどのような姿勢であっても、位置維持へ切り替えるとすぐにホバリングすると原典は説明しています。位置維持、高度維持、スタビライズ、マニュアルの順に練習すれば、半日でFPVを始められるとしています。
+
 ### 1.2 Wolf QAV250について
+
+モーター、プロペラ、バッテリー、ESCは異なる場合があります。購入前に販売店へ詳細を確認してください。同梱品とセット内容は販売時の表示に従います。
 
 #### Wolf QAV250の同梱品
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+| 構成品 | HD PNP | HD RTF モニター | HD RTF ゴーグル | アナログ PNP | アナログ RTF モニター | アナログ RTF ゴーグル |
+|---|---:|---:|---:|---:|---:|---:|
+| カーボンファイバー製Wolf QAV250フレーム | 1 | 1 | 1 | 1 | 1 | 1 |
+| RadioLink AT9S Pro送信機 | | 1 | 1 | | 1 | 1 |
+| RadioLink R12DSM受信機 | | 1 | 1 | | 1 | 1 |
+| RadioLink CrossRace Proフライトコントローラー | 1 | 1 | 1 | 1 | 1 | 1 |
+| RadioLink TS100 GPS | 1 | 1 | 1 | 1 | 1 | 1 |
+| 1950KVブラシレスモーター | 4 | 4 | 4 | 4 | 4 | 4 |
+| 55 A ESC | 4 | 4 | 4 | 4 | 4 | 4 |
+| 5インチプロペラ | 4 | 4 | 4 | 4 | 4 | 4 |
 
 <span id="qav250-p5-body" data-translation-unit="qav250-p5-body"></span>
 
 #### 同梱品（続き）
 
+| 構成品 | HD PNP | HD RTF モニター | HD RTF ゴーグル | アナログ PNP | アナログ RTF モニター | アナログ RTF ゴーグル |
+|---|---:|---:|---:|---:|---:|---:|
+| 6S XT60バッテリー | 1 | 1 | 1 | 1 | 1 | 1 |
+| Walksnail Avatar V2モジュール | 1 | 1 | 1 | | | |
+| Walksnail Avatar FPV VRX | | 1 | | | | |
+| ZENCHANSI 600 mWアナログ映像伝送装置 | | | | 1 | 1 | 1 |
+| Walksnail Avatar HD Proカメラ | 1 | 1 | 1 | | | |
+| Walksnail Caddx Sableカメラ | | | | 1 | 1 | 1 |
+| Walksnail Avatar HD Proゴーグル | | | 1 | | | |
+| LONGSITE 3インチFPVゴーグル | | | | | | 1 |
+| 5インチIPS FPVモニター | | 1 | | | | |
+| Hawkeye 一体型4.3インチFPVモニター | | | | | 1 | |
+| HOTA T6充電器 | | 1 | 1 | | 1 | 1 |
+| ドライバー型ソケットレンチ | 1 | 1 | 1 | 1 | 1 | 1 |
+| 六角レンチ（2.0 mmおよび1.5 mm） | 2 | 2 | 2 | 2 | 2 | 2 |
+| FlyingFishバッテリーストラップ | 2 | 2 | 2 | 2 | 2 | 2 |
+| 携帯用バッグ | 1 | 1 | 1 | 1 | 1 | 1 |
+
 ### 1.3 仕様
+
+| 機体 | 原典記載 |
+|---|---|
+| 機体重量（バッテリーなし） | 390 g |
+| 搭載物なしの離陸重量 | 615.5 g |
+| フレーム寸法 | 222 × 204 × 39 mm |
+| 対角寸法 | 250 mm |
+| フレーム材質 | FlyFishRC製、カーボンファイバー |
+| 飛行時間 | 搭載物なしで15分 |
+| 飛行速度 | 180 km/h（位置維持モード） |
+| 最大離陸標高 | 4,000 m |
+| 最大傾斜角 | 30°／35° |
+| 動作温度 | −30 ℃〜85 ℃ |
+| 飛行距離 | 4,000 m。障害物や干渉のない場所で測定 |
+| 海面からの最大運用高度 | 原典では飛行距離と同じ値と記載し、Mission PlannerのGeoFenceで飛行距離と高度を設定可能と説明 |
+| 耐風性能 | 中程度の風（Moderate breeze） |
 
 <span id="qav250-p6-body" data-translation-unit="qav250-p6-body"></span>
 
+**機体仕様（続き）**　既定の飛行モードはスタビライズ、高度維持、位置維持、RTLです。Mission Plannerでは自動、ガイド、ウェイポイント飛行など13種類を設定できます。測位精度は最大50 cm。フライトコントローラーはOSD内蔵のRadioLink CrossRace Proです。GPSはTS100（BD1＋GPS/L1＋Galileo/E1＋GLonass/G1）で、4つの衛星測位システムを同時に使用できます。
+
+**動力系**　1950KVモーター、55 AブラシレスESC、6S XT60バッテリー、5インチプロペラ。
+
+**送受信システム**　12チャンネルAT9S Pro送信機、R12DSM受信機。周波数帯は2.4 GHz ISM（2,400〜2,483.5 MHz）。送信出力は100 mW未満（原典併記20 dBm）。動作温度は−30〜85 ℃（原典併記−4〜185 ℉）。操縦距離は4,000 mで、障害物と干渉のない場所で測定しています。
+
+**充電器**　HOTA T6。入力はDC 10〜30 V、PD 3.0／QC 20 V。充電電流はDC 15 AまたはPD 5 A。対応バッテリーはLiHV／LiPo／LiFe／Li-ion／Lixxが1〜6S、NiZn／NiCd／NiMHが1〜14S、スマートバッテリーが1〜6S、鉛蓄電池（Pb）が1〜12S（2〜24 V）、eneloopが1〜14S。出力欄は300 W時0.1〜15 A、PD 90 W。電源出力は5〜29 Vで0.1〜15 A、バランス電流は600 mAです。
+
+**HDデジタル映像伝送装置**　Avatar V2モジュール。周波数は5.725〜5.850 GHz。送信EIRPはFCC 30 dBm未満、CE 14 dBm未満、SRRC 20 dBm未満、MIC 25 dBm未満。入出力はJST1.0 4ピン（電源）、JST0.8 6ピン（USB）。録画1080P／720P、平均遅延22 ms、平均利得1.9 dBi、伝送距離4 km超、8チャンネル、入力6〜25.2 V（2S〜6S）、記憶容量8G／32Gです。
+
 <span id="qav250-p7-body" data-translation-unit="qav250-p7-body"></span>
+
+**カメラ**　Avatar HD Pro。1/1.8インチSony STARVIS 2センサー。1080P/60 fps、720P/100 fps、720P/60 fps。画面比4:3／16:9。原典のレンズ欄は8 MP、画角160°、絞りF1.6、ローリングシャッター。最低照度0.0001 lux、同軸ケーブル140 mm。
+
+**ゴーグル（選択可）**　Avatar HD Goggles X。5.725〜5.850 GHz。送信EIRPはFCC 30 dBm未満、CE 14 dBm未満、SRRC 20 dBm未満、MIC 25 dBm未満。端子はHDMI出力・入力、5ピン3.5 mm音声、DC 5.5×2.1 mm、microSDスロット。伝送解像度は1080p 100/60 fps、720p 100/60 fps。最大50 Mbps。遅延は原典記載で平均22 ms。平均利得2 dBi、左旋円偏波（LHCP）、伝送距離4 km超、8チャンネル。OLED画面は1,920×1,080／100 Hz、瞳孔間距離57〜72 mm、視度＋2.0〜−6.0 D、画角50°、入力7〜26 V（2S〜6S）、SDカード256G対応。
+
+**FPVモニター（選択可）**　5インチIPS。123×79 mm、800×480、NTSC比50%、輝度300 cd/m²。mini HDMI×1、micro USB×1。映像受信機は内蔵していないため、Walksnail AVATAR FPV VRXを組み合わせます。
+
+**アナログ映像伝送装置**　ZENCHANSI BROWN BEAR 008。周波数5.725〜5.850 GHz。出力0／25／200／600 mW。
 
 <span id="qav250-p8-body" data-translation-unit="qav250-p8-body"></span>
 
+**アナログ映像伝送装置（続き）**　12 V時の電流は25 mWで170 mA、200 mWで230 mA、600 mWで470 mA。入力DC 7〜24 V、MMCXアンテナ。寸法27 × 27 × 4.8 mm（1.06 × 1.06 × 0.19インチ）。
+
+**カメラ**　Caddx Sable。1/2.8インチのスターライトセンサー、1200 TVL。画角130°（4:3）／165°（16:9）、画面比は4:3と16:9を切り替え可能。最低照度0.001 lux、入力4.5〜36 V、動作温度−20〜＋60 ℃。重量5.9 g、寸法19 × 19 × 20 mm。
+
+**ゴーグル（選択可）**　Mini FPV Goggles。通信周波数5.725〜5.850 GHz。480 × 320、16:9、輝度350 cd/m²、映像遅延20 ms未満。電源アダプターはDC 5 V／1 A（USB）、消費電流360〜400 mA。内蔵バッテリー3.7 V／1,200 mAh、満充電で約2.5時間使用可能。
+
+**FPVモニター（選択可）**　Hawkeye一体型4.3インチFPVモニター。解像度480 × 3（RGB）× 272、LEDバックライト、輝度500 cd/m²、16:9、応答時間10 ms。映像方式PAL／NTSC、動作時間は原典表記で「約2 5時間」。入力は映像（PAL／NTSC）、出力は映像。アンテナ端子RP-SMA、感度−94 dB。
+
 ### 1.4 Wolf QAV250の準備
+
+Wolf QAV250は工場で組み立て済みです。飛行前に手順に従ってプロペラを取り付けます。長期間使用しない場合は、付属工具でプロペラを取り外し、バッテリーを保管に適した状態まで充放電するよう強く推奨されています。
 
 <span id="qav250-p9-body" data-translation-unit="qav250-p9-body"></span>
 
+バッテリーの保管電圧は1セルあたり3.8 Vです。予期しない損傷の防止と寿命の延長を目的としています。
+
 ### 1.5 送信機の準備
+
+Wolf QAV250のPNP版には送信機が付属しません。AT9S ProなどのRadioLink送信機を別途購入できます。RadioLink送信機が付属しない場合は、機体に受信機を取り付け、使用する送信機と受信機をバインドします。送信機の設定とMission Plannerでの校正方法は機種によって異なるため、本書では詳しく説明しません。
+
+AT9S Proの例では、飛行前に先に送信機の電源を入れ、正常に動作することを確認します。AT9S Proは2S〜4Sのリチウムバッテリーまたは単3形電池8本で動作します。過放電を防ぐには、電池の接続後に低電圧警報を設定します。「MODE」で「BASIC MENU」を開き、「PARAMETER」で使用する電池に合うよう「TX-ALARM」を設定します。原典の例では2Sの満充電電圧は4.2 V × 2 = 8.4 V、低電圧警報は通常3.7 V × 2 = 7.4 Vです。
 
 ## 第2章 機体のセットアップ
 
+Wolf QAV250はフライトコントローラー、送受信、GPS、電源、映像伝送の各システムで構成されます。本章では各部と機能を説明します。
+
 ### 2.1 RTF版とFPV版のセットアップ
+
+Wolf QAV250には6種類の構成があります（1.2参照）。RadioLink送信機付きの構成では、原典は送信機と機体の電源を入れ、機体をアームして飛行すると説明しています。
 
 #### 2.1.1 送信機の基本操作
 
+機体は送信機で操作するため、基本操作の理解が重要です。操縦者が持つ送信機と機体上の受信機を組み合わせて制御します。原典が示す基本4チャンネルは次のとおりです。
+
+| チャンネル | 動き |
+|---|---|
+| CH1 | ロール（水平に左右へ移動） |
+| CH2 | ピッチ（前進・後退） |
+| CH3 | スロットル（垂直に上昇・下降） |
+| CH4 | ラダー（時計回り・反時計回りに旋回） |
+
+基本4チャンネルは2本のスティックで操作します。飛行モードの切り替えやPTZ機器、カメラの制御に使うスイッチなどは補助チャンネルです。送信機から機体の受信機へ無線信号で指令が送られます。次頁の図はAT9S ProのMode 2（左スロットル）の例です。
+
 <span id="qav250-p10-body" data-translation-unit="qav250-p10-body"></span>
+
+AT9S Pro付きのWolf QAV250では、補助チャンネルが設定済みと原典に記載されています。
+
+| 補助チャンネル | 機能 | 操作部 | 作動条件 |
+|---|---|---|---|
+| CH5 | 飛行モード切り替え | SWC | 上／下 |
+| CH6 | アーム／ディスアーム | SWA | 上／下 |
+| CH7 | マニュアルモード | SWB | 上／下 |
+| CH8 | RTLモード | SWD | 上 |
+| CH10 | RSSI | なし | なし |
+
+AT9S Proの詳細は https://www.radiolink.com/at9spro_manual を参照してください。
 
 #### 2.1.2 Wolf QAV250のアームとディスアーム
 
+**アーム**　既定では送信機のCH6がモーターロックを制御します。RadioLink送信機が付属しない場合は、CH6に2位置スイッチを割り当てます。AT9S Proを使う場合の操作は次頁に続きます。
+
 <span id="qav250-p10-f1-unit" data-translation-unit="qav250-p10-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p10-f1.jpeg" width={1100} height={480} figureId="qav250-p10-f1" alt={"物理10頁のAT9S Pro 操作図1"} caption={"物理10頁のAT9S Pro 操作図1"} />
 
 <span id="qav250-p10-f2-unit" data-translation-unit="qav250-p10-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p10-f2.jpeg" width={1000} height={643} figureId="qav250-p10-f2" alt={"物理10頁のAT9S Pro 操作図2"} caption={"物理10頁のAT9S Pro 操作図2"} />
+
 <span id="qav250-p11-body" data-translation-unit="qav250-p11-body"></span>
+
+AT9S ProではSWAでモーターのロックを切り替えます。SWAを上に倒し、フライトコントローラーの表示灯が青または緑に連続点灯し、モーターとプロペラがゆっくり回転し始めるとロックが解除されています。青の連続点灯はアーム済み・GPS未測位、緑の連続点灯はアーム済み・GPS測位済みです。
+
+注意：
+
+1. 原典ではSWDを下位置にしておきます。上位置では自動でRTLとなり、アームできません。
+2. GPS未測位で、位置維持やLoiterなどGPS測位に依存するモードではアームできません。
+3. 原典指定は6S LiPoバッテリーです。それ以外ではフライトコントローラーが低電圧警報を出し、アームできないと説明しています。
+4. 自己診断が完了する前にSWAを上に倒すと、原典では「機体はアンロックされないが、モーターロックは解除される」と記載されています。このとき表示灯は青く点滅します。SWAを下に倒してから再び上にするとモーターをアンロックできると説明しています。
+5. SWAを上に倒して黄色が点滅した場合はアーム時のエラーです。Mission Plannerに接続し、エラー表示に従って修正します。詳細はCrossRace Pro取扱説明書（https://www.radiolink.com/crossracepro_manual）を参照してください。
+
+**ディスアーム**　SWAを下に倒すとモーターとプロペラが直ちに停止し、表示灯が黄色に点滅してモーターのロックを示します。緊急時にはSWAを下に倒してモーターを強制停止できます。空中でこの機能を使用するときは、財産の損傷を避けるため十分注意してください。
 
 #### 2.1.3 飛行モードの概要
 
+既定のモードはスタビライズ、高度維持、位置維持、マニュアル、RTLの5種類です。補助チャンネルの用途の一つは飛行モードの切り替えです。
+
+AT9S Proでは、右側の3位置スイッチSWCは既定で上がスタビライズ、中央が高度維持、下が位置維持です。SWBを下から上に倒すとマニュアル、SWDを下から上に倒すとRTLになります。他の飛行モードの詳細はCrossRace Pro取扱説明書を参照してください。
+
+原典によると、機体は最後に選んだ飛行モードを維持します。先にSWBを上げてからSWDを上げるとRTL、先にSWDを上げてからSWBを上げるとマニュアルモードになります。
+
 <span id="qav250-p12-body" data-translation-unit="qav250-p12-body"></span>
+
+**RTLの有効化**
+
+AT9S ProのSWDで手動で切り替えるほか、原典によると信号喪失時と低電圧時に自動でRTLが作動します。付属する動力用バッテリーは6Sリチウムバッテリーで、既定では21 V未満でRTLが有効になります。原典では用途や飛行計画に合わせてしきい値を変更できると記載されています。
+
+飛行中に21 Vを下回ると機体が所定の高さ（既定15 m）まで上昇し、離陸地点に戻って着陸します。この間は送信機のスティックを操作しても機体は動かないと説明されています。着陸後について、原典は「機体をアームし、バッテリーを外して充電する」と記載しています。RTL中に操縦する場合は、別の飛行モードへ切り替え、元のモードに戻せばRTLを終了すると説明しています。
+
+離陸地点に戻ると機体は着陸し、その時点では操縦者が機体の位置を微調整して適切な場所に着陸させられると記載されています。
 
 #### 2.1.4 Wolf QAV250のマニュアルモード
 
+SWBを上げるとマニュアルモードになります。原典によるとコントローラーの角度・速度の制限が解除され、飛行姿勢はすべて手動で制御します。スティックを中央に戻しても機体は自動で中央に戻りません。
+
+**注意**　マニュアルモードでの飛行経験がない操縦者は、このモードを使用しないことを推奨します。原典には最高速度180 km/h超に達する場合があると記載されており、飛行の安全に注意してください。
+
 ### 2.2 PNP版のセットアップ
 
+機体パラメーターは工場で設定済みです。PNP版には送信機が付属しないため、操縦者が設定します。Mission Plannerをインストールしてフライトコントローラーを設定できるようにし、送信機と受信機をバインドして設定し、プロペラを取り付けます。
+
+他社製送信機と受信機を使う場合、原典では受信機がSBUS、PPMまたはCRSFに対応していることを条件としています。CRSF受信機はCrossRace ProのTELEM1またはTELEM2へ接続すると記載されています。詳細はCrossRace Pro取扱説明書の5.2.3（https://www.radiolink.com/crossracepro_manual）を参照してください。
+
 <span id="qav250-p12-f1-unit" data-translation-unit="qav250-p12-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p12-f1.jpeg" width={1000} height={576} figureId="qav250-p12-f1" alt={"物理12頁の設定図1"} caption={"物理12頁の設定図1"} />
 
 <span id="qav250-p13-body" data-translation-unit="qav250-p13-body"></span>
 
 #### 2.2.1 送信機とWolf QAV250のバインディング
 
+送信機には固有IDがあります。使用前に機体の受信機とバインドしてください。IDは受信機に保存されるので、再度バインドする必要はありません。PNP版で送信機と受信機がバインド済みの場合は、受信機をCrossRace Proフライトコントローラーに接続します。図はRadioLink R12DSMとCrossRace Proの接続です。バインドが済んでいなければ、機体は離陸できません。
+
+1. 送信機と受信機を50 cm以内に近づけます。
+2. 送信機と受信機の電源を入れます。原典では受信機は最も近い送信機にバインドするとしています。
+3. 受信機側面のID SET（バインドボタン）を1秒より長く押します。LEDが点滅するとバインディングが始まります。
+4. LEDの点滅が止まると完了です。AT9S Proのホーム画面上部にアンテナ表示が出れば成功です。表示されない場合は手順を繰り返します。
+
+原典では、完了後に受信機がSBUS／PPMを出力することを確認し、通常はSBUSを使用すると説明しています。LEDの青／紫はSBUS、赤はPWMまたはPPMです。バインドボタンの短押しで出力を切り替えられると記載されています。詳細は使用する受信機の取扱説明書（R12DSMは www.radiolink.com/r12dsm_manual）を参照してください。他社製受信機では該当機器の説明書を参照します。
+
 #### 2.2.2 Mission Plannerのインストール
 
+飛行パラメーターを設定する前に、CrossRace Pro用のMission Plannerをインストールします。原典ではMicrosoft .NET Framework（https://www.microsoft.com/net/download/thank-you/net462）が必要と説明しています。CrossRace Pro用の入手先は https://www.radiolink.com/crossracepro_missionplanner です。原典はMini Pixを例にした動画の13:00以降を案内し、CrossRace Proも同様と記載しています。https://www.youtube.com/watch?v=twW9CaRlj-U
+
 <span id="qav250-p13-f1-unit" data-translation-unit="qav250-p13-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p13-f1.jpeg" width={1000} height={720} figureId="qav250-p13-f1" alt={"物理13頁の設定図1"} caption={"物理13頁の設定図1"} />
 
 <span id="qav250-p14-body" data-translation-unit="qav250-p14-body"></span>
 
 #### 2.2.3 送信機の設定
 
+機体のフライトコントローラーは必要な設定を済ませています。PNP版では送信機の校正、飛行モード、フェイルセーフを設定します。
+
+##### 2.2.3.1 送信機の校正
+
+Mission Plannerで校正する前に、送信機のモデルタイプがマルチローターであることを確認します。以下はRadioLink AT9S Proの例です。他社製送信機の校正は該当機器の取扱説明書を参照してください。
+
+「MODE」を1秒より長く押して「BASIC MENU」を開き、「MODEL TYPE」を選択します。ダイヤルで「MULTIROTOR」を選び、「PUSH」で保存し、「END」で終了します。
+
+原典ではRadioLink送信機のスロットル方向をREVに設定し、AT9S Proは既定でREVと記載しています。「MODE」を1秒押して「BASIC MENU」を開き、「STEERING REVERSE」の「3: THROTTLE」を選択します。「PUSH」を押し、ダイヤルで「REV」を選び、「PUSH」で確定し、「END」で終了します。
+
+送信機と受信機がバインド済みであることを確認し、CrossRace ProをUSBでパソコンに接続します。原典記載の通信速度はUSB接続が115200、データ伝送による接続が57600です。続いて送信機の電源を入れます。
+
+Mission Plannerを開き、通信速度とポートを選択して接続します。ポートはパソコンによって異なります。複数のポートを使用していると接続できない場合があります。他の接続を解除するか、デバイスマネージャーでCrossRace Proのポートを確認してください。
+
 <span id="qav250-p14-f1-unit" data-translation-unit="qav250-p14-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p14-f1.jpeg" width={492} height={558} figureId="qav250-p14-f1" alt={"物理14頁の設定図1"} caption={"物理14頁の設定図1"} />
 
 <span id="qav250-p14-f2-unit" data-translation-unit="qav250-p14-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p14-f2.jpeg" width={607} height={455} figureId="qav250-p14-f2" alt={"物理14頁の設定図2"} caption={"物理14頁の設定図2"} />
+
 <span id="qav250-p14-f3-unit" data-translation-unit="qav250-p14-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p14-f3.jpeg" width={609} height={457} figureId="qav250-p14-f3" alt={"物理14頁の設定図3"} caption={"物理14頁の設定図3"} />
+
 <span id="qav250-p15-body" data-translation-unit="qav250-p15-body"></span>
+
+「INITIAL SETUP」→「MANDATORY HARDWARE」→「RADIO CALIBRATION」→「CALIBRATE RADIO」を選択します。「OK」を選ぶと確認画面が2つ表示されます。送信機と受信機が通電・接続済みであること、
 
 <span id="qav250-p15-body-warning" data-translation-unit="qav250-p15-body-warning"></span>
 
@@ -203,43 +391,158 @@ RadioLink Wolf QAV250をお買い上げいただき、ありがとうござい�
 
 <span id="qav250-p15-body-continued" data-translation-unit="qav250-p15-body-continued"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+「OK」を選び、すべての送信機スティックとスイッチを可動範囲の端まで動かし、赤いバーを限界に到達させます。左右のスティック（CH1〜CH4）を上下左右の端まで動かして校正します。
+
+バーが変化しない場合は、受信機の接続とSBUS出力を確認します。原典は、R9DSを例に、青色LEDがSBUS出力を示すと説明しています。各チャンネルのバーの対応を確認します。
+
+| チャンネル | 低い位置 | 高い位置 |
+|---|---|---|
+| CH1 | 左ロール | 右ロール |
+| CH2 | 前方ピッチ | 後方ピッチ |
 
 <span id="qav250-p15-f1-unit" data-translation-unit="qav250-p15-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p15-f1.jpeg" width={1595} height={548} figureId="qav250-p15-f1" alt={"物理15頁の設定図1"} caption={"物理15頁の設定図1"} />
+
 <span id="qav250-p15-f2-unit" data-translation-unit="qav250-p15-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p15-f2.jpeg" width={571} height={159} figureId="qav250-p15-f2" alt={"物理15頁の設定図2"} caption={"物理15頁の設定図2"} />
 
 <span id="qav250-p15-f3-unit" data-translation-unit="qav250-p15-f3-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p15-f3.jpeg" width={471} height={165} figureId="qav250-p15-f3" alt={"物理15頁の設定図3"} caption={"物理15頁の設定図3"} />
+
 <span id="qav250-p15-f4-unit" data-translation-unit="qav250-p15-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p15-f4.jpeg" width={887} height={336} figureId="qav250-p15-f4" alt={"物理15頁の設定図4"} caption={"物理15頁の設定図4"} />
 
 <span id="qav250-p16-body" data-translation-unit="qav250-p16-body"></span>
 
+| チャンネル（続き） | 低い位置 | 高い位置 |
+|---|---|---|
+| CH3 | 減速 | 加速 |
+| CH4 | 左ヨー | 右ヨー |
+
+##### 2.2.3.2 飛行モードの設定
+
+以下はRadioLink送信機の設定です。他社製送信機ではCH5で飛行モードを選び、受信機をSBUS出力にするよう原典は説明しています。Mission Plannerでのコントローラー設定は以下と同じです。原典には、QAV250はCH6とCH7も特別なモード選択に使用すると記載されています。詳細はチャンネル割り当て表を参照してください。
+
+CrossRace Proでは通常6種類のモードを選び、CH7とCH8を追加して最大8種類を使用できます。Wolf QAV250の工場設定はスタビライズ、高度維持、位置維持、マニュアル、RTLの5種類です。他のモードが不要であれば、送信機とフライトコントローラーのモード割り当てを合わせます。
+
+**設定例（AT9S Pro）**
+
+1. CrossRace ProのRC端子に受信機を接続し、受信機がSBUSで動作していることを確認します。
+2. 送信機と受信機が正常にバインド済みであることを確認します。
+
 <span id="qav250-p16-f1-unit" data-translation-unit="qav250-p16-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p16-f1.jpeg" width={1597} height={550} figureId="qav250-p16-f1" alt={"物理16頁の設定図1"} caption={"物理16頁の設定図1"} />
 
 <span id="qav250-p16-f2-unit" data-translation-unit="qav250-p16-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p16-f2.jpeg" width={1000} height={576} figureId="qav250-p16-f2" alt={"物理16頁の設定図2"} caption={"物理16頁の設定図2"} />
+
 <span id="qav250-p17-body" data-translation-unit="qav250-p17-body"></span>
+
+3. CrossRace ProがMission Plannerに接続されていることを確認し、「INITIAL SETUP」→「Mandatory Hardware」→「Flight modes」を開きます。ここで使用するモードを設定できます。
+
+画面では6つの飛行モードとそれぞれのPWM範囲、Simple ModeまたはSuper Simple Modeの使用有無を確認できます。原典では一般的にモード1をスタビライズにし、残りの5モードは用途に合わせて設定すると説明しています。
+
+**送信機側の飛行モード設定例（AT9S Pro）**
+
+1. 送信機の電源を入れます。
+2. 「Mode」を2回押して「ADVANCE MENU」を開き、「Push」で「ATTITUDE」に入ります。既定の制御チャンネルはCH5で、3位置スイッチと2位置スイッチを割り当てます。CH7とCH8を使う場合は、Mission Plannerの「configuration/debugging」→「extended parameters」→「Channel 7 opt／Channel 8 opt」を設定し、送信機で各チャンネルにスイッチを割り当てます。原図はAT9S Proの設定画面です。
+3. Mission Plannerと送信機の両方でモード1をスタビライズにします。3位置または2位置スイッチで「SWT」をONにし、既定範囲に入るようダイヤルでPWM値を調整して「Push」で確定します。
+4. モード4には2位置スイッチが必要です。対応する位置に切り替えて手順3と同様に設定します。
+5. 他社製送信機の場合は、2位置スイッチと3位置スイッチをCH5にミキシングし、原典は以下の範囲を使うと説明しています。
+
+| 飛行モード | 原典の範囲（µs） |
+|---|---|
+| 1 | 0〜1230 |
+| 2 | 1231〜1360 |
+| 3 | 1361〜1490 |
+| 4 | 1491〜1620 |
+| 5 | 1621〜1749 |
+| 6 | 1749+ |
 
 <span id="qav250-p17-f1-unit" data-translation-unit="qav250-p17-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p17-f1.jpeg" width={1000} height={750} figureId="qav250-p17-f1" alt={"物理17頁の設定画面1"} caption={"物理17頁の設定画面1"} />
+
 <span id="qav250-p18-body" data-translation-unit="qav250-p18-body"></span>
+
+原典の例では工場設定の3モードを、CH5に割り当てた3位置スイッチで切り替えます。スタビライズは987 µs（0〜1230、モード1）、高度維持は1500 µs（1491〜1620、モード4）、位置維持は2000 µs（モード6）です。マニュアルとRTLは別々のスイッチで有効化します。チャンネル割り当て表を参照してください。飛行モードの順序は用途に合わせて変えられます。
+
+##### 2.2.3.3 フェイルセーフの設定
+
+送信機と受信機の通信が途絶えると、CrossRace Proは離陸位置への帰還（RTL）に対応します。「Radio failsafe」は、一部の受信機が信号喪失をスロットルチャンネルで通知するため、従来「Throttle failsafe」と呼ばれていました。送信機と受信機が接続され、受信機がSBUSに対応していることを確認します。
+
+**受信機とCrossRace Proの設定**　新しい受信機が通信喪失時に全チャンネルの最後の値を保持する設定になっている場合、コントローラーは信号喪失を検出できません。原典では受信機ごとに2つの通知方法があると記載されています。ここで説明する低スロットル方式では、受信機がスロットルチャンネル（通常CH3）を通常範囲の下限未満（通常975未満）にします。
+
+LiPoバッテリーを外した状態でコントローラーをMission Plannerに接続し、「Initial Setup」→「Mandatory Hardware」→「Failsafe」を選びます。「Failsafe Options」の原典記載は次のとおりです。
+
+1. 「Enabled always RTL」：AUTOでミッション中でも必ずRTLを実行します。
+2. 「Enabled Continue with Mission in AUTO」：AUTOでは無線範囲外でもミッションを続けます（原典は非推奨）。その他の場合はRTLになります。
+3. 「Enable always LAND」：送信機との通信が途絶えたときに直ちに着陸します。
+
+「FS PWM」は、送信機がオフかつスロットルが最下位置のときのCH3の値より少なくとも10高く、送信機がオンかつスロットルが最下位置のときのCH3の値より少なくとも10低く、かつ910より大きい値にします。
+
+| 原典の設定例 | 値（µs） |
+|---|---:|
+| スタビライズ | 987 |
+| 高度維持 | 1500 |
+| 位置維持 | 2000 |
 
 <span id="qav250-p19-body" data-translation-unit="qav250-p19-body"></span>
 
+「OK」を選んで設定メニューを開きます。送信機の電源を切り、CH3のPWM値が975未満になるか確認するよう原典は説明しています。フェイルセーフを正しく有効化した場合、送信機の電源を切ったとき、無線範囲を外れたとき、受信機の電源が失われたとき（まれ）、受信機とコントローラーをつなぐ配線が断線したとき（まれ）に作動します。
+
+**1. バッテリーフェイルセーフの設定**
+
+機体の消費電力、バッテリー電圧、飛行距離に応じ、帰還に必要な電力が残るよう低電圧値を設定します。原典は長距離で1セル3.8 V（6Sでは22.8 V）、短距離で1セル3.6 Vを例示し、動作をRTLに設定すると説明しています。既定では21 Vを下回るとRTLが有効になると記載されています。しきい値は用途に応じて変更できるとしています。
+
+バッテリーモニターは工場で校正済みです。測定が正確でない場合は、原図に示す手順で再校正します。
+
 <span id="qav250-p19-f1-unit" data-translation-unit="qav250-p19-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p19-f1.jpeg" width={1593} height={542} figureId="qav250-p19-f1" alt={"物理19頁の設定画面1"} caption={"物理19頁の設定画面1"} />
 
 <span id="qav250-p19-f2-unit" data-translation-unit="qav250-p19-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p19-f2.jpeg" width={1597} height={556} figureId="qav250-p19-f2" alt={"物理19頁の設定画面2"} caption={"物理19頁の設定画面2"} />
+
 <span id="qav250-p20-body" data-translation-unit="qav250-p20-body"></span>
 
+**2. 無線フェイルセーフ（スロットルフェイルセーフ）の設定**
+
+動作をRTLに設定し、フェイルセーフPWMを設定します。原典では通常PWM値を変える必要はないと説明しています。スロットルが975未満で作動する設定に対応させるため、送信機側も設定します。送信機のスロットルトリムを操作し、フェイルセーフ時のCH3入力を確認するよう記載されています。原典は値を「10未満または975超」と記載しています。AT9S Proの例では「Mode」で基本メニューから「FAIL SAFE」を開き、「Push」で「Channel 3: Throttle」を選択します。ダイヤルで「F/S」を選んで「Push」を押し、値が出れば設定完了です。最後にトリムを元に戻します。
+
+原典では無線フェイルセーフが作動すると、次のいずれかになります。
+
+- 機体がすでにディスアーム済みの場合は何も起こりません。
+- 着陸済みの場合、またはスタビライズ／アクロモードでスロットルがゼロの場合はモーターを直ちにディスアームします。
+- GPS測位済みでホーム地点から2 mより遠い場合はRTLになります。
+- GPS未測位、ホームから2 m以内、または「FS_THR_ENABLE」が「Enabled Always Land」の場合は着陸します。
+- 自動モードでフェイルセーフの設定が「Enabled_continue_in_auto_mode」の場合はタスクを続行します。
+- スロットルが975を超えて解除されても、フェイルセーフで選ばれたモードのまま飛行し、通常飛行のモードには自動で戻りません。
+
+例として、スタビライズで飛行中に通信が切れると、設定済みのRTLへ移行します。帰還中に通信が戻ってもRTLを続けます。スタビライズに戻す際は、飛行モードスイッチを別の位置に動かしてからスタビライズ位置へ戻すと説明しています。
+
+**3. 送信機の姿勢チャンネルのフェイルセーフ設定**
+
+飛行モード設定にフェイルセーフ用モードが必要です。AT9S Proの例では送信機の電源を入れ、割り当てたスイッチをRTLまたは使用するフェイルセーフモードにします。「Mode」で基本メニューを開いてフェイルセーフを選び、「Push」で「5: Attitude」を選びます。「F/S」に切り替えて「Push」を長押しすると下の数値が変わります。Mission Plannerを開き、送信機の電源を切った場合にRTLになるか確認します。
+
 <span id="qav250-p20-f1-unit" data-translation-unit="qav250-p20-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p20-f1.jpeg" width={1596} height={574} figureId="qav250-p20-f1" alt={"物理20頁の設定画面1"} caption={"物理20頁の設定画面1"} />
 
 <span id="qav250-p21-body" data-translation-unit="qav250-p21-body"></span>
 
 #### 2.2.4 プロペラの取り付け
+
+PNP版は梱包の都合でプロペラが取り付けられていません。機体設定とESC校正を終え、電源投入後にアームできることを確認してから取り付けます。正転・逆転用を正しく取り付けないと離陸できない場合があります。
+
+原図はカメラ側を前方にした向きで、モーター2・3を反時計回り、モーター1・4を時計回りと示しています。
 
 <span id="qav250-p21-body-warning" data-translation-unit="qav250-p21-body-warning"></span>
 
@@ -249,49 +552,140 @@ RadioLink Wolf QAV250をお買い上げいただき、ありがとうござい�
 
 <span id="qav250-p21-body-continued" data-translation-unit="qav250-p21-body-continued"></span>
 
+**
+
+出荷時にRadioLink MINI GPS TS100を搭載しています。位置維持モードやRTLを使う場合は、開けた場所で衛星捕捉を待ちます。TS100の緑色表示灯の点滅は衛星捕捉を示すと原典に記載されています。初回の目安は約1分半〜2分で、曇天時は時間がかかる場合があります。原典は18基以上の衛星を捕捉すると位置維持・RTLの精度が確保できると説明しています。
+
 ### 2.3 充電器
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+Wolf QAV250にはHOTA T6スマート充電器を組み合わせられます。
+
+| 項目 | 原典記載 |
+|---|---|
+| 入力電圧 | DC 10〜30 V、PD 3.0／QC 20 V |
+| 充電電流 | DC 15 A／PD 5 A |
+| 充電出力 | 0.1〜15 A（300 W） |
+| 電源出力 | 0.1〜15 A（5〜29 V）、PD 90 W |
+| 放電電流 | 600 mA |
 
 <span id="qav250-p21-f1-unit" data-translation-unit="qav250-p21-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p21-f1.jpeg" width={1300} height={1200} figureId="qav250-p21-f1" alt={"物理21頁の原図1"} caption={"物理21頁の原図1"} />
+
 <span id="qav250-p22-body" data-translation-unit="qav250-p22-body"></span>
+
+| 項目（続き） | 原典記載 |
+|---|---|
+| 放電出力 | 内部放電30 W（バランス端子10 W）、外部放電700 W |
+| 保管温度 | −20〜60 ℃ |
+| 動作温度 | 0〜40 ℃ |
+| 対応バッテリー | LiHV／LiPo／LiFe／Li-ion／Lixx：1〜6S。NiZn／NiCd／NiMH：1〜14S。スマートバッテリー：1〜6S。鉛蓄電池（Pb）：1〜12S（2〜24 V）。eneloop：1〜14S |
+| 画面 | 2.4インチIPS、320 × 240、26万色 |
+| 寸法 | 70.5 × 49.5 × 30.5 mm |
+| 本体重量 | 93 g |
+| 保護機能 | 温度、時間、容量、入力逆接、出力、短絡、出力過電流、出力過電圧、過充電の各保護 |
 
 #### 各部の説明
 
 #### 警告と安全上の注意
 
+1. 充電器の使用中はその場を離れないでください。異常があれば使用を中止し、取扱説明書を参照してください。
+2. ほこり、湿気、雨、高温、直射日光、強い振動を避けてください。
+3. 原典の注意文では入力電圧をDC 6.5〜30 Vとしています。使用前に電源電圧が充電器の動作範囲と一致することを確認してください。
+4. 耐熱性、不燃性、絶縁性のある台に置いて使用してください。車の座席やカーペットなどの上では使用しないでください。可燃物や爆発物を使用場所に近づけないでください。
+5. 使用中は側面の放熱口をふさがず、冷却ファンから熱が排出されることを確認してください。
+6. バッテリーの仕様と充放電特性を理解し、適切な設定値を入力してください。誤設定は充電器やバッテリーの損傷、火災、爆発を招くおそれがあります。
+
 <span id="qav250-p22-f1-unit" data-translation-unit="qav250-p22-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p22-f1.jpeg" width={457} height={373} figureId="qav250-p22-f1" alt={"物理22頁の原図1"} caption={"物理22頁の原図1"} />
 
 <span id="qav250-p22-f2-unit" data-translation-unit="qav250-p22-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p22-f2.jpeg" width={447} height={391} figureId="qav250-p22-f2" alt={"物理22頁の原図2"} caption={"物理22頁の原図2"} />
+
 <span id="qav250-p23-body" data-translation-unit="qav250-p23-body"></span>
+
+7. 充電・放電が終わったらOキーで処理を終了し、待機画面になってからバッテリーを取り外してください。
 
 #### 推奨される接続順序
 
+1. 電源を接続して自己診断を待ちます。
+2. 待機画面でバッテリーを接続します。
+3. 画面とタッチキーでバッテリーに適した処理条件を設定します。
+4. 使用を開始します。
+
 #### 操作方法
+
+1. PD端子またはDC端子に電源を接続し、自己診断を待ちます。待機画面でバッテリーを接続します。OKキーを短押しして「Task Settings」を開き、上下キーで処理と設定値を選び、OKを短押しして開始します。
+2. 処理中にOKを短押しすると「Adjust Task」が開き、電流調整または処理停止ができます。長押しで現在の処理をすぐに終了します。
+3. 待機画面でOKを長押しすると「Charger Settings」を開きます。
 
 #### 充電器の設定
 
+待機画面でOキーを長押しして「Charger Settings」を開くと、次の項目が表示されます。残りの項目は次頁に続きます。
+
+| メニュー | 内容 |
+|---|---|
+| Task Parameters | 安全タイマー、最大容量、終了電流などを調整 |
+| System Parameters | 言語、回生放電、入力電力、音量などを調整 |
+| Calibrations | データを校正 |
+
 <span id="qav250-p23-f1-unit" data-translation-unit="qav250-p23-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p23-f1.jpeg" width={518} height={444} figureId="qav250-p23-f1" alt={"物理23頁の原図1"} caption={"物理23頁の原図1"} />
 
 <span id="qav250-p23-f2-unit" data-translation-unit="qav250-p23-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p23-f2.jpeg" width={523} height={588} figureId="qav250-p23-f2" alt={"物理23頁の原図2"} caption={"物理23頁の原図2"} />
+
 <span id="qav250-p24-body" data-translation-unit="qav250-p24-body"></span>
+
+| 充電器の設定（続き） | 内容 |
+|---|---|
+| System Self-checking | 充電器の自己診断を開始 |
+| Factory Settings | 全パラメーターを出荷時の値に戻し、ユーザーの校正データを消去 |
+| System Info | システム情報とシリアル番号を表示 |
+| Back | 設定メニューを終了 |
+
+HOTA T6の詳しい操作は https://www.radiolink.com/manuals_download を参照してください。
 
 ## 第3章 飛行
 
 ### 3.1 目視飛行
 
+まずは目視で前進、後退、左・右への移動、ホバリングなどの基本動作を練習することを推奨します。初心者の例として、原典はスタビライズモードでスティックを使い機体を同じ位置に保つ練習をし、次に水平の8の字飛行へ進むと説明しています。
+
 ### 3.2 FPV飛行
+
+FPVはゴーグルやモニターを使う一人称視点の飛行です。原典は、画面で旋回や前進のタイミングを判断しやすいため、理論上は目視より簡単だと説明しています。FPV版の映像伝送装置、ゴーグル、モニターは工場で接続済みで、再接続は不要と記載されています。以下は同梱映像機器の使用ガイドです。
 
 #### 3.2.1 Walksnail AVATAR HD Pro Kit
 
+HDデジタル映像伝送のFPV RTF版にはWalksnail AVATAR HD Pro Kitが付属すると記載されています（原典当該行の機体名は「Wolf WAV250」）。
+
+**各部の説明**
+
 <span id="qav250-p24-f1-unit" data-translation-unit="qav250-p24-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p24-f1.jpeg" width={741} height={435} figureId="qav250-p24-f1" alt={"物理24頁の原図1"} caption={"物理24頁の原図1"} />
+
 <span id="qav250-p25-body" data-translation-unit="qav250-p25-body"></span>
+
+**接続（原図）**
+
+**リンク設定**
+
+1. VTXとゴーグルに電源を接続します。
+2. 図のように両機器のリンクボタンを短く押します。VTXがペアリング状態になると表示灯が赤くなり、ゴーグルが「DI…DI…DI…」と鳴ります。
+3. リンクするとVTXの表示灯が緑に連続点灯し、音が止まって映像が表示されます。
+
+**ファームウェア更新**
+
+公式サイトからVTX用の `Avatar_Sky_X.X.X.img` を取得します。VTXを通電し、ファイル名を変えずにVTXのUSBドライブへコピーします。
+
+1. 更新ファイルをドライブのルートにコピーし、電源を接続して起動を待ちます。旧ファームウェアファイルがある場合は削除します。
+2. リンクボタンを8秒長押しし、表示灯が消えたら離します。VTXが再起動して更新状態に入り、表示灯は赤点滅、赤連続点灯、消灯と変わります。更新は約20秒です。
 
 <span id="qav250-p25-body-warning" data-translation-unit="qav250-p25-body-warning"></span>
 
@@ -301,15 +695,40 @@ VTXの更新中は電源を切らないでください。
 
 <span id="qav250-p25-body-continued" data-translation-unit="qav250-p25-body-continued"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+赤のままならファイル未検出か不適合のため、ファイルを確認します。
+3. 成功するとVTXの表示灯が緑色で点滅します。
 
 <span id="qav250-p25-f1-unit" data-translation-unit="qav250-p25-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p25-f1.jpeg" width={768} height={433} figureId="qav250-p25-f1" alt={"物理25頁のWalksnail機器の原図1"} caption={"物理25頁のWalksnail機器の原図1"} />
+
 <span id="qav250-p25-f2-unit" data-translation-unit="qav250-p25-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p25-f2.jpeg" width={775} height={219} figureId="qav250-p25-f2" alt={"物理25頁のWalksnail機器の原図2"} caption={"物理25頁のWalksnail機器の原図2"} />
+
 <span id="qav250-p26-body" data-translation-unit="qav250-p26-body"></span>
+
+**状態表示**
+
+| ゴーグルの状態 | ブザー（原典記載） |
+|---|---|
+| リンク状態 | DI.…DI.…DI.… |
+| ファームウェア更新 | D｜……D｜……DI……DI—— |
+| 更新失敗 | DI..DI..DI.. |
+
+| VTXの状態 | 表示灯 |
+|---|---|
+| リンク状態 | 赤の連続点灯 |
+| ファームウェア更新 | 赤の高速点滅 |
+| 無線接続・映像出力正常 | 緑の連続点灯 |
+| 無線未接続 | 緑の高速点滅 |
+| 無線正常・映像異常 | 緑の低速点滅 |
+
+**運用チャンネル**
+
+使用前に現地の法令・規則を確認し、遵守してください。FCCの適用地域では、チャンネル1、2、6、7がアマチュア無線帯のため免許を要する場合があります。原典は、改変・クラック版を用いた運用や無免許での運用に罰則が適用される場合があると記載しています。
+
+**注意事項**
 
 <span id="qav250-p26-body-warning" data-translation-unit="qav250-p26-body-warning"></span>
 
@@ -319,23 +738,90 @@ VTXの部品を損傷しないよう、電源投入前にすべてのアンテ�
 
 <span id="qav250-p26-body-continued" data-translation-unit="qav250-p26-body-continued"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+2. 待機モードでは出力が10 mWに制限されます。離陸前にフライトコントローラーをアンロックするか、待機モードを解除すると説明されています。
+3. 他の5.8 GHz機器と同時使用する場合は異なるチャンネルを選びます。
+4. カメラのGyroflowを使用する場合は、手ぶれ補正のため固定台に防振を施します。
+
+**VTX仕様**　Avatar V2モジュール。通信周波数5.725〜5.850 GHz。EIRPはFCC 30 dBm未満、CE 14 dBm未満、SRRC 20 dBm未満、MIC 25 dBm未満。入出力はJST1.0 4ピン（電源）およびJST0.8 6ピン（USB）。取り付け穴ピッチは25.5 × 25.5 mmまたは20 × 20 mm。
 
 <span id="qav250-p26-f1-unit" data-translation-unit="qav250-p26-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p26-f1.jpeg" width={1028} height={252} figureId="qav250-p26-f1" alt={"物理26頁のWalksnail機器の原図1"} caption={"物理26頁のWalksnail機器の原図1"} />
+
 <span id="qav250-p27-body" data-translation-unit="qav250-p27-body"></span>
+
+**VTX仕様（続き）**　33 × 33 × 10.5 mm、記憶容量8G／32G、録画1080p／720p、重量17.6 g、動作温度−20〜40 ℃、8チャンネル、入力6〜25.2 V。対応コントローラー系統はBetaflight、Inav、Fettec、Kiss、ArduPilot。OSDはCanvasモード、平均遅延22 ms、アンテナ1本（IPEX）。
+
+| カメラ仕様 | 内容 |
+|---|---|
+| 機種 | Avatar HD Pro |
+| センサー | 1/1.8インチSony STARVIS 2 |
+| 解像度 | 1080P/60 fps、720P/100 fps、720P/60 fps |
+| 画面比 | 4:3／16:9 |
+| レンズ欄 | 8 MP |
+| 画角 | 160° |
+| 絞り | F1.6 |
+| シャッター | ローリングシャッター |
+| 重量 | 9.5 g |
+| 寸法 | 19 × 19 × 24 mm |
+| 最低照度 | 0.0001 lux |
+| 同軸ケーブル | 140 mm |
+
+**VTXアンテナ**　Avatar V2アンテナ。左旋円偏波（LHCP）、5,600〜6,000 MHz、平均利得1.9 dBi、VSWR 1.5未満、IPEX-1、ケーブルを除く寸法R15 × 45 mm、重量2 g。
 
 <span id="qav250-p28-body" data-translation-unit="qav250-p28-body"></span>
 
 #### 3.2.2 Walksnail AVATAR HDゴーグル
 
+**各部の説明**
+
+1. アンテナ。
+2. リンクボタン。短押しでリンク状態、8秒長押しで更新状態になります。
+3. 録画ボタン。録画を開始・停止します。
+4. 戻るボタン。前のメニューに戻るか現在のモードを終了します。3秒長押しするたびにCVBSとHDMI入力モードを順に切り替えます。
+5. 5Dボタン。倒してメニューを移動し、押して確定します。
+6. 近接センサー。装着の有無を検知して画面を自動で点灯・消灯します。
+7. AV-IN（5ピン3.5 mm音声端子）。
+8. HDMI入力。
+9. microSDカードスロット。
+10. HDMI出力。
+11. 瞳孔間距離・視度の調整部。
+12. 電源端子。7〜26 V、DC 5.5 × 2.1 mm。
+
 <span id="qav250-p28-f1-unit" data-translation-unit="qav250-p28-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p28-f1.jpeg" width={606} height={441} figureId="qav250-p28-f1" alt={"物理28頁のWalksnail機器の原図1"} caption={"物理28頁のWalksnail機器の原図1"} />
 
 <span id="qav250-p28-f2-unit" data-translation-unit="qav250-p28-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p28-f2.jpeg" width={652} height={421} figureId="qav250-p28-f2" alt={"物理28頁のWalksnail機器の原図2"} caption={"物理28頁のWalksnail機器の原図2"} />
+
 <span id="qav250-p29-body" data-translation-unit="qav250-p29-body"></span>
+
+**AV-IN端子のピン定義**
+
+1. GND。
+2. VCC（ゴーグル用バッテリー電圧）。
+3. RX。
+4. TX。
+5. CVBS（アナログ受信機の映像信号）。
+
+AV-INを使う場合、先にケーブルを接続してからゴーグルの電源を入れます。
+
+**リンク設定**
+
+原典ではFPV版のVTXとゴーグルは出荷時にリンク済みです。リンクできない場合の手順は以下です。
+
+1. VTXとゴーグルに電源を接続します。
+2. 両方のリンクボタンを押すと、VTXの表示灯が赤になり、ゴーグルが「DI…DI…DI…」と鳴ります。
+3. 成功するとVTXが緑に連続点灯し、ブザーが止まって映像が表示されます。
+
+**ファームウェア更新**
+
+公式サイトからゴーグル用の `AvatarX_Gnd_X.X.X.img` を取得し、ファイル名を変えずにSDカードへコピーします。
+
+1. ファイルをSDカードのルートにコピーし、電源を接続して起動を待ちます。旧ファームウェアファイルがあれば先に削除します。
+2. ゴーグルのリンクボタンを8秒長押しします。機器が自動再起動してブザーが鳴ります。更新は約6分です。
 
 <span id="qav250-p29-body-warning" data-translation-unit="qav250-p29-body-warning"></span>
 
@@ -345,37 +831,131 @@ VTXの部品を損傷しないよう、電源投入前にすべてのアンテ�
 
 <span id="qav250-p29-body-continued" data-translation-unit="qav250-p29-body-continued"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+3. 成功すると、ゴーグルが5秒間鳴った後で音が止まります。
+
+| 状態 | ブザー（原典記載） |
+|---|---|
+| リンク状態 | DI.... DI.... DI.... DI.... |
+| ファームウェア更新 | DI...... DI...... DI...... DI—— |
+| 更新失敗（SDカードまたはファームウェア未検出） | DI.. DI.. DI.. DI.. |
+| 起動失敗（再起動または再更新） | DI.. DI...... DI.. DI...... |
+
+**運用チャンネル**（次頁に続く）
 
 <span id="qav250-p29-f1-unit" data-translation-unit="qav250-p29-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p29-f1.jpeg" width={687} height={228} figureId="qav250-p29-f1" alt={"物理29頁のWalksnail機器の原図1"} caption={"物理29頁のWalksnail機器の原図1"} />
+
 <span id="qav250-p29-f2-unit" data-translation-unit="qav250-p29-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p29-f2.jpeg" width={1175} height={289} figureId="qav250-p29-f2" alt={"物理29頁のWalksnail機器の原図2"} caption={"物理29頁のWalksnail機器の原図2"} />
 
 <span id="qav250-p30-body" data-translation-unit="qav250-p30-body"></span>
 
+製品を使う前に現地の法令を十分に確認し、遵守してください。FCCの適用地域では、チャンネル1、2、6、7がアマチュア無線帯のため、免許が必要な場合があります。改変・クラック版を用いた運用や無免許での運用には罰則が適用されることがあります。
+
+**ソフトウェア画面 — メイン画面1**
+
+1. VTX入力電圧：2S・3S・4S・6SのLiPoを判別して電圧を表示します。1セルが3.5 V未満で警報を出し、電圧が低すぎる場合は赤文字で表示します。
+2. ゴーグル入力電圧：2S・3S・4S・6Sを判別し、1セルが3.5 V未満で警報を出します。電圧が低すぎると赤文字とブザーで知らせます。
+3. 実効ビットレート：リアルタイム伝送速度を表示します。25.0 Mbpsと50.0 Mbpsの2モードがあります。
+4. 遅延：VTXカメラの撮影から地上側の受信までの合計遅延を表示します。
+5. 測距モード：無線伝送の遅延からゴーグルとVTXの距離を算出します。信号干渉により誤差が大きくなる場合があります。
+6. 状態表示：現在の状態で注意すべき内容を文字で表示します。
+7. 現在のチャンネル：設定中のチャンネルを表示します。信号表示は4本、3本、2本、1本、空欄の5段階です。
+8. ゴーグルのSDカード：状態と空き容量を表示します。録画中は赤い丸が点滅し、カード未検出は「NO SD」、容量がいっぱいの場合は「-」と表示します。
+9. VTXストレージ：状態と空き容量を表示します。録画中は赤い丸が点滅し、未検出は「NO SD」、容量がいっぱいの場合は「-」と表示します。
+
 <span id="qav250-p30-f1-unit" data-translation-unit="qav250-p30-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p30-f1.jpeg" width={1026} height={606} figureId="qav250-p30-f1" alt={"物理30頁のWalksnail機器の原図1"} caption={"物理30頁のWalksnail機器の原図1"} />
 
 <span id="qav250-p31-body" data-translation-unit="qav250-p31-body"></span>
 
+**チャンネルメニュー2**
+
+1. 各チャンネルの干渉状況を表示します。信号表示は4本、3本、2本、1本、空欄です。空欄は使用中で選べないと記載されています。白い枠が選択欄で、中央ボタンを押すと現在のチャンネルを確定し強調表示します。
+2. 標準・高ビットレートを切り替えると現在のチャンネルがCHPになります。チャンネルを選び直してください。CHPは共通チャンネルで干渉を受けやすく、飛行には推奨されません。「Auto」は全チャンネルの干渉状況を自動更新、「Refresh」は手動更新です。
+3. 原典の地域別表示はFCCが8チャンネル（CH1〜7とP）、CE／SRRCが4チャンネル（CH1〜3とP）、MICが3チャンネル（CH1、2、P）です。原典では高ビットレートはFCCモードのみ有効になり、CH1、CH2、CH3、CHPの4チャンネルになります。
+
+**設定メニュー3**（次頁に続く）
+
 <span id="qav250-p31-f1-unit" data-translation-unit="qav250-p31-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p31-f1.jpeg" width={1006} height={570} figureId="qav250-p31-f1" alt={"物理31頁のWalksnail機器の原図1"} caption={"物理31頁のWalksnail機器の原図1"} />
 
 <span id="qav250-p31-f2-unit" data-translation-unit="qav250-p31-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p31-f2.jpeg" width={1011} height={574} figureId="qav250-p31-f2" alt={"物理31頁のWalksnail機器の原図2"} caption={"物理31頁のWalksnail機器の原図2"} />
+
 <span id="qav250-p32-body" data-translation-unit="qav250-p32-body"></span>
+
+1. **カメラ**：シーンプリセット、露出補正（EV）、彩度、シャープネス、ホワイトバランス、回転、画面比、3D DNR、シャッター、最大ISOを設定します。
+2. **表示**：縮小、輝度、焦点モード、カスタムOSD、OSD位置、フォント更新、カスタムフォント、ファインダーとその編集を設定します。
+3. **録画設定**：VTX録画解像度、録画機器、離陸時録画、ループ録画、SDカード／VTXのフォーマット、内蔵EIS、録画時間・形式、色、彩度、シャープネスを設定します。
+4. **機器**：ブザー音量、測距、弱信号、全設定リセット、機器情報、説明、モード切り替えを設定します。
+5. **送信出力**：原典の選択値は25／200／500／700 mWです。
+6. **解像度**：720Pと1080Pを選べます。
+7. **ビットレート**：画質に応じて標準と高を選びます。原典では高ビットレートはFCCモードでのみ有効です。
+8. **フレームレート**：標準と高を選べます。
+9. **待機モード**：VTXとゴーグルの送信出力は待機中10 dBmで、待機終了・機能のオフ後に設定値へ戻ります。使用には機体側ユニットのシリアル端子をフライトコントローラーに正しく接続する必要があります。ゴーグルが機体のアンロック信号を受けると自動で待機を終了します。対応しないコントローラーでは無効化できます。
+10. **言語**：英語／中国語を切り替えます。
+11. **低電圧**：ゴーグルは2S・3S・4S・6SのLiPoを判別し、1セルが3.5 V未満で警報を出します。電圧が低すぎると赤文字とブザーで知らせます。
+12. **ゴーグルアイコン**：メインメニューでアイコンを表示・非表示にできます。
+13. **ブロードキャスト**：有効にすると他のAvatar機器で映像を受信できます。括弧内の6文字はVTX固有の識別番号です。
 
 <span id="qav250-p33-body" data-translation-unit="qav250-p33-body"></span>
 
+**再生メニュー4**
+
+1. OSDをオンにすると、存在する場合はフライトコントローラーのOSDとメイン画面の飛行情報が再生映像に重なります。動画一覧でVRXの確定キーを長押しすると複数選択になり、削除・すべて選択・キャンセルが表示されます。戻るキーで複数選択を終了します。
+2. 再生画面で中央ボタンを押すと一時停止・再生、左右キーで巻き戻し・早送りができます。
+
+**注意事項**
+
+1. 安全かつ責任を持って操作してください。けがや製品・財産の損傷につながるおそれがあります。注意と常識に基づく操作と、基本的な機械知識が必要です。
+2. 部品を損傷しないよう、電源投入前にすべてのアンテナを取り付けてください。
+3. HDMI出力を使う場合、モニターが設定された解像度とフレームレートに対応していることを確認してください。非対応の場合は正常に表示されません。
+4. 待機モードではVTXとゴーグルの送信出力は10 mWです。
+5. ゴーグルは地域により最大8チャンネル（原典ではFCC 8、CE／SRRC 4、MIC 3）。各チャンネルの帯域幅は20 MHz。共通チャンネルは8で、電源投入時の既定値です。干渉がある場合は手動で変更できます。
+6. 初回使用前にVTXとゴーグルを最新版へ更新するよう推奨されています。
+
+**仕様**　Avatar HD Goggles X。5.725〜5.850 GHz。EIRPはFCC 30 dBm未満、CE 14 dBm未満、SRRC 20 dBm未満、MIC 25 dBm未満。HDMI出力・入力、5ピン3.5 mm音声端子、DC 5.5 × 2.1 mm端子、microSDスロット。解像度1080p 100/60 fpsおよび720p 100/60 fps、最大50 Mbps、原典の最低遅延欄は平均22 msです。
+
 <span id="qav250-p33-f1-unit" data-translation-unit="qav250-p33-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p33-f1.jpeg" width={1008} height={570} figureId="qav250-p33-f1" alt={"物理33頁のWalksnail機器の原図1"} caption={"物理33頁のWalksnail機器の原図1"} />
 
 <span id="qav250-p34-body" data-translation-unit="qav250-p34-body"></span>
 
+**ゴーグル仕様（続き）**　平均利得2 dBi、左旋円偏波（LHCP）、伝送距離4 km超、8チャンネル。画面はOLED、1,920 × 1,080／100 Hz。瞳孔間距離54〜74 mm、視度＋2.0〜−6.0 D、画角48°。入力7〜26 V（2S〜6S）。SDカード256G対応、Avatar HDシステム。
+
+**Wi-Fi**　IEEE 802.11b/g/n/ax、2.4 GHz、送信EIRP 20 dBm未満。**Bluetooth**　BLE 5.2、送信EIRP 8 dBm未満。
+
 #### 3.2.3 Walksnail AVATAR FPV VRX
+
+Wolf QAV250にはWalksnail AVATAR FPV VRXを組み合わせられます。
+
+**各部の説明**
 
 <span id="qav250-p34-f1-unit" data-translation-unit="qav250-p34-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p34-f1.jpeg" width={810} height={462} figureId="qav250-p34-f1" alt={"物理34頁のWalksnail機器の原図1"} caption={"物理34頁のWalksnail機器の原図1"} />
+
 <span id="qav250-p35-body" data-translation-unit="qav250-p35-body"></span>
+
+**リンク設定（続き）**
+
+4. VTXとVRXに電源を接続します。
+5. 原典の表記では「VTXとVTX」のリンクボタンを押します。VTXの表示灯が赤くなり、VRXが「DI…DI…DI…」と鳴ります。
+6. 成功するとVTXが緑に連続点灯し、VRXのブザーが止まって映像が表示されます。
+
+**ファームウェア更新**
+
+Walksnail公式サイトからVRX用の `AvatarSE_Gnd_X.X.X.img` を取得します。ファイル名を変えずにSDカードへコピーしてください。
+
+1. 更新ファイルをカードのルートにコピーし、電源を接続して起動を待ちます。旧ファームウェアファイルがあれば先に削除します。
+2. VRXのリンクボタンを8秒長押しします。原典ではこの後「ゴーグル」が自動で再起動し、ブザーが鳴り、更新時間は約6分と記載されています。
 
 <span id="qav250-p35-body-warning" data-translation-unit="qav250-p35-body-warning"></span>
 
@@ -385,13 +965,26 @@ VRXの更新中は電源を切らないでください。
 
 <span id="qav250-p35-body-continued" data-translation-unit="qav250-p35-body-continued"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+3. 成功するとVRXが5秒間鳴った後で音が止まります。
+
+| VRXの状態 | ブザー（原典記載） |
+|---|---|
+| リンク状態 | DI....DI....DI.... |
+| ファームウェア更新 | DI......DI.....DI.....DI—— |
+| 更新失敗（SDカードまたはファームウェア未検出） | DI..DI..DI.. |
+| 起動失敗（再起動または再更新） | DI..DI....DI..DI.... |
+
+**運用チャンネル**　製品を使用する前に現地の法令・規則を確認し、遵守してください。FCC適用地域では、チャンネル1、2、6、7がアマチュア無線帯のため免許が必要な場合があります。原典は改変・クラック版を使用した運用や無免許での運用に罰則が適用される場合があると記載しています。
 
 <span id="qav250-p35-f1-unit" data-translation-unit="qav250-p35-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p35-f1.jpeg" width={1161} height={286} figureId="qav250-p35-f1" alt={"物理35頁の映像機器・仕様の原図1"} caption={"物理35頁の映像機器・仕様の原図1"} />
+
 <span id="qav250-p36-body" data-translation-unit="qav250-p36-body"></span>
+
+**ボタン操作**（原図参照）
+
+**注意事項**
 
 <span id="qav250-p36-body-warning" data-translation-unit="qav250-p36-body-warning"></span>
 
@@ -401,25 +994,43 @@ VRXの部品を損傷しないよう、電源投入前にすべてのアンテ�
 
 <span id="qav250-p36-body-continued" data-translation-unit="qav250-p36-body-continued"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+2. モニターが設定された解像度とフレームレートに対応することを確認してください。非対応の場合は表示が異常になることがあります。
+3. 待機モードが有効な間、VTXとVRXの送信出力は10 mWです。
+4. 他の5.8 GHz機器と同時に使う場合は異なるチャンネルを選びます。
+
+**仕様**（原図参照）
 
 <span id="qav250-p36-f1-unit" data-translation-unit="qav250-p36-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p36-f1.jpeg" width={773} height={424} figureId="qav250-p36-f1" alt={"物理36頁の映像機器・仕様の原図1"} caption={"物理36頁の映像機器・仕様の原図1"} />
+
 <span id="qav250-p36-f2-unit" data-translation-unit="qav250-p36-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p36-f2.jpeg" width={805} height={610} figureId="qav250-p36-f2" alt={"物理36頁の映像機器・仕様の原図2"} caption={"物理36頁の映像機器・仕様の原図2"} />
+
 <span id="qav250-p36-f3-unit" data-translation-unit="qav250-p36-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p36-f3.jpeg" width={788} height={253} figureId="qav250-p36-f3" alt={"物理36頁の映像機器・仕様の原図3"} caption={"物理36頁の映像機器・仕様の原図3"} />
 
 <span id="qav250-p37-body" data-translation-unit="qav250-p37-body"></span>
 
 #### 3.2.4 携帯型モニター
 
+Wolf QAV250には5.0インチの携帯型モニターを組み合わせられます。
+
+**端子と機能**（原図参照）
+
 <span id="qav250-p37-f1-unit" data-translation-unit="qav250-p37-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p37-f1.jpeg" width={877} height={414} figureId="qav250-p37-f1" alt={"物理37頁の映像機器・仕様の原図1"} caption={"物理37頁の映像機器・仕様の原図1"} />
 
 <span id="qav250-p37-f2-unit" data-translation-unit="qav250-p37-f2-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p37-f2.jpeg" width={885} height={422} figureId="qav250-p37-f2" alt={"物理37頁の映像機器・仕様の原図2"} caption={"物理37頁の映像機器・仕様の原図2"} />
+
 <span id="qav250-p37-f3-unit" data-translation-unit="qav250-p37-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p37-f3.jpeg" width={1194} height={559} figureId="qav250-p37-f3" alt={"物理37頁の映像機器・仕様の原図3"} caption={"物理37頁の映像機器・仕様の原図3"} />
 
 <span id="qav250-p38-body" data-translation-unit="qav250-p38-body"></span>
 
@@ -439,27 +1050,76 @@ VRXの部品を損傷しないよう、電源投入前にすべてのアンテ�
 
 <span id="qav250-p38-body-parameters" data-translation-unit="qav250-p38-body-parameters"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+**仕様**（5.0インチシリーズの原図参照）
 
 <span id="qav250-p38-f1-unit" data-translation-unit="qav250-p38-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p38-f1.jpeg" width={1192} height={209} figureId="qav250-p38-f1" alt={"物理38頁の映像機器・仕様の原図1"} caption={"物理38頁の映像機器・仕様の原図1"} />
+
 <span id="qav250-p38-f2-unit" data-translation-unit="qav250-p38-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p38-f2.jpeg" width={1045} height={621} figureId="qav250-p38-f2" alt={"物理38頁の映像機器・仕様の原図2"} caption={"物理38頁の映像機器・仕様の原図2"} />
 
 <span id="qav250-p39-body" data-translation-unit="qav250-p39-body"></span>
 
+原典によるとQAV250のFPV版に付属するモニターはP50Cです。詳しい説明書はRadioLink公式サイト（https://www.radiolink.com/manuals_download）から入手できます。
+
 #### 3.2.5 ZENCHANSI 600 mWアナログ映像伝送装置
+
+アナログ映像伝送のFPV RTF版にはZENCHANSI 600 mW映像伝送装置とCADDXカメラが付属すると記載されています。原典当該行の機体名は「Wolf WAV250」、カメラ名は「CADDX stable」です。
+
+**各部の説明**
+
+**LED表示**
+
+1. 赤色LEDは動作モード、またはVTX設定項目を示します。1回の点滅はチャンネル、2回はバンド、3回は出力レベルです。
+2. 青色LEDはPitmodeまたは項目の値です。3回点滅なら、選択中の項目に応じてチャンネル3、バンドC、または600 mWを表します。
+
+電源投入後、赤・青のLEDがチャンネル、バンド、出力レベルを順に示します。赤の点滅回数が項目、青の回数が値です。その後は動作モードを表示します。通常は赤・青が点灯し、Pitmodeでは両方が点滅します。
+
+**キーによる設定**
+
+1. チャンネル、バンド、出力の設定。電源投入後、赤と青の点滅回数が項目と値をそれぞれ示します。
 
 <span id="qav250-p39-f1-unit" data-translation-unit="qav250-p39-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p39-f1.jpeg" width={865} height={415} figureId="qav250-p39-f1" alt={"物理39頁の映像機器・仕様の原図1"} caption={"物理39頁の映像機器・仕様の原図1"} />
+
 <span id="qav250-p40-body" data-translation-unit="qav250-p40-body"></span>
+
+- 赤色LEDが1回点滅するまでボタンを長押しするとチャンネル選択に入ります。ボタンを押すとチャンネルを選べます。青色LEDの点滅回数は1〜8に対応します。
+- 再度長押しすると赤色LEDが2回点滅し、バンド選択に入ります。ボタンを押してバンドを選びます。青色LEDの点滅回数が原典表記のバンドA〜Rに対応します。
+- 再度長押しすると赤色LEDが3回点滅し、出力レベル選択に入ります。ボタンを押して出力を選びます。青色LEDの回数は出力レベルを示します。
+- 最後に長押ししてVTXの設定を保存・終了します。原典では保存に必要と記載されています。
+
+2. **Pitmodeの設定**　ボタンを2回押すとPitmodeをオン／オフできます。
+
+**ZENCHANSI 600 mWアナログ映像伝送装置の周波数**（原図参照）
+
+**注意**
+
+1. 機体に取り付けるときは、風が通る空間を十分に確保してください。過熱保護が働くと出力が低下し、停止する場合があります。
+2. 機器の寿命を延ばすため、電源を入れる前にアンテナを取り付けてください。
+
+**仕様**　Brown Bear 008。5.8 GHz、48チャンネル。送信出力25／200／600 mW／オフ（Pitmode）。電源DC 7〜24 V。12 V時の電流は25 mWで170 mA、200 mWで230 mA、600 mWで470 mA。重量3.3 g、寸法27 × 27 × 4.8 mm。
 
 #### 3.2.6 LONGSITE 3インチFPVゴーグル
 
+Wolf QAV250にはLONGSITE 3インチFPVゴーグルを組み合わせられます。
+
 <span id="qav250-p40-f1-unit" data-translation-unit="qav250-p40-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p40-f1.jpeg" width={942} height={490} figureId="qav250-p40-f1" alt={"物理40頁の映像機器・周波数の原図1"} caption={"物理40頁の映像機器・周波数の原図1"} />
+
 <span id="qav250-p41-body" data-translation-unit="qav250-p41-body"></span>
+
+**各部の説明**
+
+1. キー1：短押しでメニュー、3秒を超える長押しで電源を入／切します。
+2. キー2：短押しで最も強いチャンネルを自動検索します。
+3. キー3：短押しでバンドをA→B→E→F→Rの順に切り替えます。
+4. キー4：短押しでチャンネルを1〜8の順に切り替えます。
+5. アイリング：目の周囲を保護し、装着感を高めます。
 
 <span id="qav250-p41-body-warning" data-translation-unit="qav250-p41-body-warning"></span>
 
@@ -469,18 +1129,71 @@ LONGSITE 3インチFPVゴーグルのMicro USB充電端子はDC 5 V専用です�
 
 <span id="qav250-p41-body-continued" data-translation-unit="qav250-p41-body-continued"></span>
 
-:::caution[原典確認待ち]
-この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
-:::
+7. アンテナ端子A：RP-SMAオス。
+8. 充電表示灯：充電中は赤色に点灯し、満充電で消灯します。
+9. アンテナ端子B：RP-SMAオス。
+10. AV端子：RF受信モードではAV信号を出力でき、AVモードでは映像信号を入力できます。
+11. ヘッドバンド：長さを調整できます。
+
+**メニュー操作**
+
+通常モードではキー1でメニューを開きます。メニュー内ではキー1で項目を選択、キー2で通常モードへ戻り、キー3で値を減らし、キー4で値を増やします。
+
+**LONGSITE FPVゴーグルの周波数表（MHz）**
+
+| バンド | CH1 | CH2 | CH3 | CH4 | CH5 | CH6 | CH7 | CH8 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| A | 5865 | 5845 | 5825 | 5805 | 5785 | 5765 | 5745 | 5725 |
+| B | 5733 | 5752 | 5771 | 5790 | 5809 | 5828 | 5847 | 5866 |
+| E | 5705 | 5685 | 5665 | 5645 | 5885 | 5905 | 5925 | 5945 |
+| F | 5740 | 5760 | 5780 | 5800 | 5820 | 5840 | 5860 | 5880 |
+| R | 5658 | 5695 | 5732 | 5769 | 5806 | 5843 | 5880 | 5917 |
 
 <span id="qav250-p41-f1-unit" data-translation-unit="qav250-p41-f1-unit"></span>
 
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p41-f1.jpeg" width={1148} height={813} figureId="qav250-p41-f1" alt={"物理41頁の映像機器・周波数の原図1"} caption={"物理41頁の映像機器・周波数の原図1"} />
+
 <span id="qav250-p42-body" data-translation-unit="qav250-p42-body"></span>
+
+**LONGSITEゴーグル仕様**　Mini FPV Goggles。LCD 3.0インチ、480 × 320、16:9。視野方向6時、高輝度LEDバックライト350 cd/m²、映像遅延20 ms未満。4倍フレネルレンズ、透過率92%、光のゆがみなしと記載されています。RP-SMAオスアンテナ2本、言語は英語・中国語、アダプターDC 5 V／1 A（USB）。バッテリー3.7 V／1,200 mAh、満充電で約2.5時間動作します。
 
 #### 3.2.7 Little Pilot（SCHOOL）4.3インチFPVモニター
 
+Wolf QAV250にはLittle Pilot（SCHOOL）4.3インチFPVモニターを組み合わせられます。
+
+| ボタン・端子 | 機能 |
+|---|---|
+| 1. 調整ボタン（＋） | 値を増やします。長押しで自動検索、短押しで周波数グループA／B／C／D／R／Fを選びます。 |
+| 2. 電源／メニュー | 短押しで設定メニュー、長押しで電源を入／切します。 |
+| 3. 調整ボタン（−） | 値を減らします。短押しで1〜8の周波数を選びます。 |
+| 4. Micro USB充電端子 | 充電に使います。 |
+| 5. リセット | リセットします。 |
+
 <span id="qav250-p42-f1-unit" data-translation-unit="qav250-p42-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p42-f1.jpeg" width={1188} height={792} figureId="qav250-p42-f1" alt={"物理42頁の映像機器・周波数の原図1"} caption={"物理42頁の映像機器・周波数の原図1"} />
 
 <span id="qav250-p43-body" data-translation-unit="qav250-p43-body"></span>
 
+**Little Pilotモニターの周波数グループ選択**（原図参照）
+
+| 仕様 | 内容 |
+|---|---|
+| LED画面 | 480 × 3（RGB）× 272 |
+| バックライト | LED |
+| 輝度 | 250 cd/m² |
+| 画面比 | 16:9 |
+| 応答時間 | 10 ms |
+| 映像方式 | PAL／NTSC |
+| バッテリー動作時間 | 1時間40分 |
+| 入力 | 映像（PAL／NTSC） |
+| 出力 | 映像（PAL／NTSC） |
+| 寸法 | 113.5 × 79 × 14 mm |
+| 総重量 | 130 g |
+| 5.8 GHz感度 | −94 dB |
+
+RadioLink製品をお選びいただき、ありがとうございます。
+
 <span id="qav250-p43-f1-unit" data-translation-unit="qav250-p43-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/wolf-qav250/web-ja-v1/qav250-p43-f1.jpeg" width={1114} height={487} figureId="qav250-p43-f1" alt={"物理43頁の映像機器・周波数の原図1"} caption={"物理43頁の映像機器・周波数の原図1"} />

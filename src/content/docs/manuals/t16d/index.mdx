@@ -42,6 +42,8 @@ import { withBase } from '../../../../lib/urls';
 
 ## 1 T16D送受信機
 
+<span id="t16d-ch1-title" data-translation-unit="t16d-ch1-title"></span>
+
 <span id="section-1-1"></span>
 
 ### 1.1 安全上の注意
@@ -80,31 +82,41 @@ import { withBase } from '../../../../lib/urls';
 
 ### 1.2 T16Dの概要
 
+<span id="t16d-ch1-intro" data-translation-unit="t16d-ch1-intro"></span>
+
 <span id="section-1-2-1"></span>
 
 #### 1.2.1 仕様
 
+<span id="t16d-r16f-standard" data-translation-unit="t16d-r16f-standard"></span>
+
 標準対応受信機：R16F。
 
-<table><tbody><tr><th colSpan={2}>T16D送信機</th></tr><tr><td>寸法</td><td>174.3 × 206.9 × 106.9 mm（6.86 × 8.15 × 4.21 インチ）</td></tr><tr><td>バッテリー収納部の寸法</td><td>114.4 × 35.4 × 32 mm（4.5 × 1.39 × 1.26 インチ）</td></tr><tr><td>アンテナ長</td><td>90 mm（3.54 インチ）</td></tr><tr><td>質量</td><td>558 g（19.68 oz）</td></tr><tr><td>チャンネル数</td><td>16チャンネル（全チャンネルがフルプロポーショナルでプログラム可能）</td></tr><tr><td>送信周波数</td><td>2.4 GHz ISM帯（2400～2483.5 MHz）</td></tr><tr><td>スペクトラム拡散</td><td>FHSS方式（67チャンネルの疑似ランダム周波数ホッピング）</td></tr><tr><td>信号出力</td><td>PWM／SBUS／PPM／CRSF</td></tr><tr><td>OS</td><td>freeRTOS＋LVGL GUI</td></tr><tr><td>長距離モジュールのスクリプト</td><td>LUA</td></tr><tr><td>長距離モジュール</td><td>ELRSやTBS Crossfireなどに対応</td></tr></tbody></table>
+<table><tbody><tr><th colSpan={2}>T16D送信機</th></tr><tr id="t16d-tx-dimensions" data-translation-unit="t16d-tx-dimensions"><td>寸法</td><td>174.3 × 206.9 × 106.9 mm（6.86 × 8.15 × 4.21 インチ）</td></tr><tr id="t16d-tx-battery-case" data-translation-unit="t16d-tx-battery-case"><td>バッテリー収納部の寸法</td><td>114.4 × 35.4 × 32 mm（4.5 × 1.39 × 1.26 インチ）</td></tr><tr id="t16d-tx-antenna" data-translation-unit="t16d-tx-antenna"><td>アンテナ長</td><td>90 mm（3.54 インチ）</td></tr><tr id="t16d-tx-mass" data-translation-unit="t16d-tx-mass"><td>質量</td><td>558 g（19.68 oz）</td></tr><tr id="t16d-tx-channels" data-translation-unit="t16d-tx-channels"><td>チャンネル数</td><td>16チャンネル（全チャンネルがフルプロポーショナルでプログラム可能）</td></tr><tr id="t16d-tx-frequency" data-translation-unit="t16d-tx-frequency"><td>送信周波数</td><td>2.4 GHz ISM帯（2400～2483.5 MHz）</td></tr><tr id="t16d-tx-hopping" data-translation-unit="t16d-tx-hopping"><td>スペクトラム拡散</td><td>FHSS方式（67チャンネルの疑似ランダム周波数ホッピング）</td></tr><tr id="t16d-tx-output" data-translation-unit="t16d-tx-output"><td>信号出力</td><td>PWM／SBUS／PPM／CRSF</td></tr><tr id="t16d-tx-os" data-translation-unit="t16d-tx-os"><td>OS</td><td>freeRTOS＋LVGL GUI</td></tr><tr id="t16d-tx-script" data-translation-unit="t16d-tx-script"><td>長距離モジュールのスクリプト</td><td>LUA</td></tr><tr id="t16d-tx-modules" data-translation-unit="t16d-tx-modules"><td>長距離モジュール</td><td>ELRSやTBS Crossfireなどに対応</td></tr></tbody></table>
 
-<table><tbody><tr><td>音声案内</td><td>音声案内をカスタマイズ可能</td></tr><tr><td>応答遅延</td><td>3／4／14 msから選択可能</td></tr><tr><td>チャンネル分解能</td><td>チャンネル分解能は4096、通常のジッターは0.25 µsです。</td></tr><tr><td>変調方式</td><td>GFSK</td></tr><tr><td>チャンネル帯域幅</td><td>400 kHz</td></tr><tr><td>チャンネル間隔</td><td>1200 kHz</td></tr><tr><td>伝送速度</td><td>38 kbps</td></tr><tr><td>フレーム周期</td><td>1フレームあたり15 ms</td></tr><tr><td>動作電圧</td><td>動作電圧：7.4～18.0 V（単3形電池8本、2S～4S LiPoバッテリー、または18650リチウム電池）。外部モジュールを接続する場合は、電源電圧がモジュールの動作電圧を超えないことを確認してください。</td></tr><tr><td>Type-Cポートの電圧と電流</td><td>Type-Cポート：入力電圧5 V（Type-CケーブルでコンピューターまたはモバイルバッテリーからT16Dへ給電することもできます）、入力電流500 mA。出力電圧4.6～5.0 V、出力電流最大1 A。</td></tr><tr><td>動作電流</td><td>DC 8.4 V時に200 mA（±10 mA）</td></tr><tr><td>操縦距離</td><td>内蔵RF：空中4000 m（障害物および電波干渉のない場所で最大距離を試験）。外部RF：長距離モジュールの受信機によります。</td></tr><tr><td>対応模型</td><td>対応模型：回転翼機／固定翼機／グライダー／マルチコプター／車／船／ロボット</td></tr><tr><td>低電圧アラーム</td><td>送信機電圧低下、受信機電圧低下、模型のバッテリー電圧低下、RSSI低下の各アラームをカスタマイズできます。</td></tr><tr><td>モデルメモリー数</td><td>100</td></tr><tr><td>サブID数</td><td>16</td></tr><tr><td>270°サーボ</td><td>270°サーボに対応します。「Receiver Setting」→「RF SETTING」→「PROTOCOL」で270°サーボ機能を有効にします。</td></tr></tbody></table>
+<table><tbody><tr id="t16d-tx-voice" data-translation-unit="t16d-tx-voice"><td>音声案内</td><td>音声案内をカスタマイズ可能</td></tr><tr id="t16d-tx-latency" data-translation-unit="t16d-tx-latency"><td>応答遅延</td><td>3／4／14 msから選択可能</td></tr><tr id="t16d-ch1-spec-resolution" data-translation-unit="t16d-ch1-spec-resolution"><td>チャンネル分解能</td><td>チャンネル分解能は4096、通常のジッターは0.25 µsです。</td></tr><tr id="t16d-tx-modulation" data-translation-unit="t16d-tx-modulation"><td>変調方式</td><td>GFSK</td></tr><tr id="t16d-tx-bandwidth" data-translation-unit="t16d-tx-bandwidth"><td>チャンネル帯域幅</td><td>400 kHz</td></tr><tr id="t16d-tx-spacing" data-translation-unit="t16d-tx-spacing"><td>チャンネル間隔</td><td>1200 kHz</td></tr><tr id="t16d-ch1-spec-power" data-translation-unit="t16d-ch1-spec-power"><td>送信出力</td><td>送信出力：&lt;100 mW（20 dBM）</td></tr><tr id="t16d-ch1-spec-rejection" data-translation-unit="t16d-ch1-spec-rejection"><td>隣接チャンネル除去</td><td>隣接チャンネル除去：>36 dBM</td></tr><tr id="t16d-tx-rate" data-translation-unit="t16d-tx-rate"><td>伝送速度</td><td>38 kbps</td></tr><tr id="t16d-ch1-spec-sensitivity" data-translation-unit="t16d-ch1-spec-sensitivity"><td>受信感度</td><td>受信感度：-104 dBM</td></tr><tr id="t16d-ch1-spec-pwm-range" data-translation-unit="t16d-ch1-spec-pwm-range"><td>PWM出力範囲</td><td>PWM出力範囲：875～2125</td></tr><tr id="t16d-tx-frame" data-translation-unit="t16d-tx-frame"><td>フレーム周期</td><td>1フレームあたり15 ms</td></tr><tr id="t16d-ch1-spec-voltage" data-translation-unit="t16d-ch1-spec-voltage"><td>動作電圧</td><td>動作電圧：7.4～18.0 V（単3形電池8本、2S～4S LiPoバッテリー、または18650リチウム電池）。外部モジュールを接続する場合は、電源電圧がモジュールの動作電圧を超えないことを確認してください。</td></tr><tr id="t16d-ch1-spec-type-c" data-translation-unit="t16d-ch1-spec-type-c"><td>Type-Cポートの電圧と電流</td><td>Type-Cポート：入力電圧5 V（Type-CケーブルでコンピューターまたはモバイルバッテリーからT16Dへ給電することもできます）、入力電流500 mA。出力電圧4.6～5.0 V、出力電流最大1 A。</td></tr><tr id="t16d-tx-current" data-translation-unit="t16d-tx-current"><td>動作電流</td><td>DC 8.4 V時に200 mA（±10 mA）</td></tr><tr id="t16d-ch1-spec-range" data-translation-unit="t16d-ch1-spec-range"><td>操縦距離</td><td>内蔵RF：空中4000 m（障害物および電波干渉のない場所で最大距離を試験）。外部RF：長距離モジュールの受信機によります。</td></tr><tr id="t16d-ch1-spec-types" data-translation-unit="t16d-ch1-spec-types"><td>対応模型</td><td>対応模型：回転翼機／固定翼機／グライダー／マルチコプター／車／船／ロボット</td></tr><tr id="t16d-ch1-spec-alarms" data-translation-unit="t16d-ch1-spec-alarms"><td>低電圧アラーム</td><td>送信機電圧低下、受信機電圧低下、模型のバッテリー電圧低下、RSSI低下の各アラームをカスタマイズできます。</td></tr><tr id="t16d-tx-models" data-translation-unit="t16d-tx-models"><td>モデルメモリー数</td><td>100</td></tr><tr id="t16d-tx-sub-id" data-translation-unit="t16d-tx-sub-id"><td>サブID数</td><td>16</td></tr><tr id="t16d-ch1-spec-270" data-translation-unit="t16d-ch1-spec-270"><td>270°サーボ</td><td>270°サーボに対応します。「Receiver Setting」→「RF SETTING」→「PROTOCOL」で270°サーボ機能を有効にします。</td></tr></tbody></table>
 
-<table><tbody><tr><td>シミュレーター機能</td><td>Phoenixなどの従来のシミュレーターに加え、内蔵シミュレーター機能に対応します（ファームウェアをV1.7.1へ更新する必要があります）。外部ドングルを使わずType-Cケーブルでコンピューターへ接続し、TRYP FPV、AeroFly、Uncrashed、Liftoff、FPV LOGIC、Velocidroneなどのオープンソースシミュレーターに対応します。macOSとWindowsで使用できます。</td></tr><tr><td>トレーナー機能</td><td>対応</td></tr><tr><td>対応受信機</td><td>対応受信機：R16F（標準）、R16SM、R12F、R8EF、R8FM、R8SM、R8XM、R8FGH、R8FG、R7FG、R6FG、R6F、R4FGM</td></tr><tr><td>動作温度</td><td>−30～85 °C</td></tr><tr><td>対応制御基板</td><td>対応制御基板：Ardupilot、pix4、beta、Arduino、Raspberry Pi。SBUS信号で接続できます。</td></tr></tbody></table>
+<table><tbody><tr id="t16d-ch1-spec-sim" data-translation-unit="t16d-ch1-spec-sim"><td>シミュレーター機能</td><td>Phoenixなどの従来のシミュレーターに加え、内蔵シミュレーター機能に対応します（ファームウェアをV1.7.1へ更新する必要があります）。外部ドングルを使わずType-Cケーブルでコンピューターへ接続し、TRYP FPV、AeroFly、Uncrashed、Liftoff、FPV LOGIC、Velocidroneなどのオープンソースシミュレーターに対応します。macOSとWindowsで使用できます。</td></tr><tr id="t16d-tx-trainer" data-translation-unit="t16d-tx-trainer"><td>トレーナー機能</td><td>対応</td></tr><tr id="t16d-ch1-spec-screen" data-translation-unit="t16d-ch1-spec-screen"><td>画面</td><td>画面：2.8インチ、16 colorful screens、320 × 240ピクセル</td></tr><tr id="t16d-ch1-spec-receivers" data-translation-unit="t16d-ch1-spec-receivers"><td>対応受信機</td><td>対応受信機：R16F（標準）、R16SM、R12F、R8EF、R8FM、R8SM、R8XM、R8FGH、R8FG、R7FG、R6FG、R6F、R4FGM</td></tr><tr id="t16d-tx-temp" data-translation-unit="t16d-tx-temp"><td>動作温度</td><td>−30～85 °C</td></tr><tr id="t16d-ch1-spec-boards" data-translation-unit="t16d-ch1-spec-boards"><td>対応制御基板</td><td>対応制御基板：Ardupilot、pix4、beta、Arduino、Raspberry Pi。SBUS信号で接続できます。</td></tr></tbody></table>
 
-<table><tbody><tr></tr><tr><td>寸法</td><td>45 × 32 × 15 mm（1.77 × 1.26 × 0.59 インチ）</td></tr><tr><td>質量</td><td>17 g（0.6 oz）</td></tr><tr><td>チャンネル数</td><td>16チャンネル</td></tr><tr><td>動作電圧</td><td>3～12 V</td></tr><tr><td>動作電流</td><td>5 V時に50±10 mA</td></tr><tr><td>アンテナ長</td><td>205 mm（8.07 インチ）</td></tr><tr><td>信号出力</td><td>SBUS／CRSF／PWM</td></tr><tr><td>R16F周波数</td><td>R16F周波数：2.4 GHz ISM帯（2400～2483.5 MHz）</td></tr><tr><td>R16Fスペクトラム拡散</td><td>R16Fスペクトラム拡散：FHSS方式、67チャンネルの疑似ランダム周波数ホッピング</td></tr><tr><td>R16F対応模型</td><td>R16F対応模型：回転翼機／固定翼機／グライダー／マルチコプター／車／船／ロボット</td></tr><tr><td>R16F操縦距離</td><td>R16F操縦距離：空中4000 m（障害物および電波干渉のない場所で最大距離を試験）</td></tr><tr><td>テレメトリー</td><td>模型のバッテリー電圧、RSSI、受信機電圧をリアルタイムで返すテレメトリー機能を内蔵しています。フライトコントローラーと接続すると、内蔵データ通信機能により緯度・経度、距離、衛星数などの情報をリアルタイムで送信できます。</td></tr></tbody></table>
+<table><tbody><tr></tr><tr id="r16f-rx-dimensions" data-translation-unit="r16f-rx-dimensions"><td>寸法</td><td>45 × 32 × 15 mm（1.77 × 1.26 × 0.59 インチ）</td></tr><tr id="r16f-rx-mass" data-translation-unit="r16f-rx-mass"><td>質量</td><td>17 g（0.6 oz）</td></tr><tr id="r16f-rx-channels" data-translation-unit="r16f-rx-channels"><td>チャンネル数</td><td>16チャンネル</td></tr><tr id="r16f-rx-supply" data-translation-unit="r16f-rx-supply"><td>動作電圧</td><td>3～12 V</td></tr><tr id="r16f-rx-current" data-translation-unit="r16f-rx-current"><td>動作電流</td><td>5 V時に50±10 mA</td></tr><tr id="r16f-rx-antenna" data-translation-unit="r16f-rx-antenna"><td>アンテナ長</td><td>205 mm（8.07 インチ）</td></tr><tr id="r16f-rx-output" data-translation-unit="r16f-rx-output"><td>信号出力</td><td>SBUS／CRSF／PWM</td></tr><tr id="t16d-ch1-spec-rx-frequency" data-translation-unit="t16d-ch1-spec-rx-frequency"><td>R16F周波数</td><td>R16F周波数：2.4 GHz ISM帯（2400～2483.5 MHz）</td></tr><tr id="t16d-ch1-spec-rx-hopping" data-translation-unit="t16d-ch1-spec-rx-hopping"><td>R16Fスペクトラム拡散</td><td>R16Fスペクトラム拡散：FHSS方式、67チャンネルの疑似ランダム周波数ホッピング</td></tr><tr id="t16d-ch1-spec-rx-types" data-translation-unit="t16d-ch1-spec-rx-types"><td>R16F対応模型</td><td>R16F対応模型：回転翼機／固定翼機／グライダー／マルチコプター／車／船／ロボット</td></tr><tr id="t16d-ch1-spec-rx-range" data-translation-unit="t16d-ch1-spec-rx-range"><td>R16F操縦距離</td><td>R16F操縦距離：空中4000 m（障害物および電波干渉のない場所で最大距離を試験）</td></tr><tr id="t16d-ch1-spec-rx-telem" data-translation-unit="t16d-ch1-spec-rx-telem"><td>テレメトリー</td><td>模型のバッテリー電圧、RSSI、受信機電圧をリアルタイムで返すテレメトリー機能を内蔵しています。フライトコントローラーと接続すると、内蔵データ通信機能により緯度・経度、距離、衛星数などの情報をリアルタイムで送信できます。</td></tr></tbody></table>
 
-<table><tbody><tr><td>オンライン更新</td><td>データ転送用Type-CケーブルでR16Fをコンピューターに接続すると、追加機器なしで最新機能を追加できます。</td></tr><tr><td>EXTバッテリー入力</td><td>EXTバッテリー入力：1S～14S（3.0～60 V）</td></tr><tr><td>応答遅延</td><td>3／4／14 msから選択可能</td></tr><tr><td>R16Fシミュレーター機能</td><td>PC Game Joystick通信プログラムを内蔵しています（ファームウェアをV1.7へ更新する必要があります）。Type-Cポートでコンピューターへ直接接続し、TRYP FPV、AeroFly、Uncrashed、liftoff、FPV LOGIC、Velocidrone（Black Sheep Simulator）などのオープンソースシミュレーターに対応します。受信機への追加給電は不要です。AppleおよびWindowsのコンピューターで使用できます。</td></tr><tr><td>動作温度</td><td>−30～85 °C</td></tr><tr><td>対応送信機</td><td>対応送信機：T16D／T12D／T8FB／T8S／RC8X／RC8P／RC6GS V3／RC4GS V3／RC6GS V2／RC4GS V2／RC6GS／RC4GS</td></tr></tbody></table>
+<table><tbody><tr id="t16d-ch1-spec-rx-upgrade" data-translation-unit="t16d-ch1-spec-rx-upgrade"><td>オンライン更新</td><td>データ転送用Type-CケーブルでR16Fをコンピューターに接続すると、追加機器なしで最新機能を追加できます。</td></tr><tr id="t16d-ch1-spec-rx-ext" data-translation-unit="t16d-ch1-spec-rx-ext"><td>EXTバッテリー入力</td><td>EXTバッテリー入力：1S～14S（3.0～60 V）</td></tr><tr id="r16f-rx-latency" data-translation-unit="r16f-rx-latency"><td>応答遅延</td><td>3／4／14 msから選択可能</td></tr><tr id="t16d-ch1-spec-rx-sim" data-translation-unit="t16d-ch1-spec-rx-sim"><td>R16Fシミュレーター機能</td><td>PC Game Joystick通信プログラムを内蔵しています（ファームウェアをV1.7へ更新する必要があります）。Type-Cポートでコンピューターへ直接接続し、TRYP FPV、AeroFly、Uncrashed、liftoff、FPV LOGIC、Velocidrone（Black Sheep Simulator）などのオープンソースシミュレーターに対応します。受信機への追加給電は不要です。AppleおよびWindowsのコンピューターで使用できます。</td></tr><tr id="r16f-rx-temp" data-translation-unit="r16f-rx-temp"><td>動作温度</td><td>−30～85 °C</td></tr><tr id="t16d-ch1-spec-rx-tx" data-translation-unit="t16d-ch1-spec-rx-tx"><td>対応送信機</td><td>対応送信機：T16D／T12D／T8FB／T8S／RC8X／RC8P／RC6GS V3／RC4GS V3／RC6GS V2／RC4GS V2／RC6GS／RC4GS</td></tr></tbody></table>
 
 <span id="section-1-2-2"></span>
 
 #### 1.2.2 同梱品
 
+<span id="t16d-ch1-1-2-2" data-translation-unit="t16d-ch1-1-2-2"></span>
+
 T16D送信機 ×1、R16F受信機 ×1、TFカード（4G、T16Dに装着済み）×1、Type-Cケーブル ×1、バッテリー接続延長線 ×1、ストラップ ×1、フックおよびスプリング ×1、マニュアル ×1、梱包箱 ×1、エンジン電圧テレメトリーケーブル ×1、R16FのMavlinkポートとCrossFlightのTELEM1を接続するケーブル ×1、R16FのCH14およびCH15とCrossFlightのTELEM2を接続するケーブル ×1、R16FのCH6とCrossFlightのRC INを接続するケーブル ×1。
 
 <ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-7-12.png" width={2000} height={2000} figureId="t16d-figure-7-12" alt="T16D取扱説明書の図" caption="英語原典 物理7頁の図" />
 
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-7-2.png" width={500} height={500} figureId="t16d-figure-7-2" alt="T16D取扱説明書の図" caption="英語原典 物理7頁の図" />
+
 <ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-7-1.png" width={156} height={156} figureId="t16d-figure-7-1" alt="T16D取扱説明書の図" caption="英語原典 物理7頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-7-9.png" width={600} height={600} figureId="t16d-figure-7-9" alt="T16D取扱説明書の図" caption="英語原典 物理7頁の図" />
 
 <ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-7-5.png" width={1000} height={1000} figureId="t16d-figure-7-5" alt="T16D取扱説明書の図" caption="英語原典 物理7頁の図" />
 
@@ -128,7 +140,19 @@ T16D送信機 ×1、R16F受信機 ×1、TFカード（4G、T16Dに装着済み�
 
 #### 1.2.3 T16D各部の名称
 
+<span id="t16d-ch1-1-2-3" data-translation-unit="t16d-ch1-1-2-3"></span>
+
+Mode 2を例に説明します。
+
+図の名称：アンテナ、VRAノブ、VRBノブ、VRCノブ、VRDノブ、SWA（2位置スイッチ）、SWB（2位置スイッチ）、SWC（3位置スイッチ）、SWD（2位置スイッチ）、SWE（3位置スイッチ）、SWF（2位置スイッチ）、SWG（3位置スイッチ）、SWH（トレーナースイッチ）、電源LED、RF LED、ラダー／スロットルスティック、エルロン／エレベータースティック、スロットルトリムレバー、ラダートリムレバー、エレベータートリムレバー、エルロントリムレバー、電源ボタン、Modeボタン、Endボタン、Pushボタン、ダイヤル、LCDパネル、フック、SDカードスロット、折りたたみ式ハンドル、JRモジュールベイ、バッテリーボックス、バッテリートレイ（18650電池2本に対応）。外部モジュール接続時は、電源電圧がモジュールの動作電圧を超えないことを確認してください。Type-Cポート：ファームウェア更新、モデルデータのコピー、一時的な給電、ワイヤレストレーナー機能に使用します。シミュレーター／トレーナーポート。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-8-0.png" width={1020} height={616} figureId="t16d-figure-8-0" alt="T16D取扱説明書の図" caption="英語原典 物理8頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-8-1.png" width={985} height={604} figureId="t16d-figure-8-1" alt="T16D取扱説明書の図" caption="英語原典 物理8頁の図" />
+
 <ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-9-0.png" width={1021} height={451} figureId="t16d-figure-9-0" alt="T16D取扱説明書の図" caption="英語原典 物理9頁の図" />
+
+注意：1. 受信機設定の「RF SETTINGS」で外部モジュールを選択すると、緑色のRF LEDは消灯します。2. Type-Cポートはファームウェア更新、モデルデータのコピー、T16Dへの一時給電に使用できます。電池が消耗した場合は、モバイルバッテリーやコンピューターなどをUSB Type-Cポートへ接続して5 Vを供給し、homeボタンを長押ししてT16Dの電源を入れます。Type-Cポートの最大入力電圧は5 Vです。3. Type-Cポートから一時給電する場合は、先にバッテリー収納部から電池を取り外してください。
 
 <span id="section-1-2-4"></span>
 
@@ -194,6 +218,8 @@ T16Dの電源ボタンを長押しすると電源が入り、図の画面が表�
 
 メニューは中国語、英語、ドイツ語、フランス語、ロシア語、日本語、スペイン語、韓国語、タイ語、ポーランド語などに対応しています。初期設定は英語です。希望する言語を選択できます。T16Dの電源を入れ、Modeボタンを短押しし、「MAIN MENU」→「Transmitter Settings」→「SYSTEM SETTING」→「LANGUAGE」で言語を選択します。
 
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-11-5.png" width={330} height={249} figureId="t16d-figure-11-5" alt="T16D取扱説明書の図" caption="英語原典 物理11頁の図" />
+
 <ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-11-3.png" width={332} height={249} figureId="t16d-figure-11-3" alt="T16D取扱説明書の図" caption="英語原典 物理11頁の図" />
 
 <ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-11-4.png" width={334} height={250} figureId="t16d-figure-11-4" alt="T16D取扱説明書の図" caption="英語原典 物理11頁の図" />
@@ -210,9 +236,43 @@ T16Dの電源ボタンを長押しすると電源が入り、図の画面が表�
 
 #### 1.2.8 フライトコントローラーのテレメトリー
 
+<span id="t16d-ch1-1-2-8" data-translation-unit="t16d-ch1-1-2-8"></span>
+
+フライトコントローラーのテレメトリー：T16Dの電源投入後、ホーム画面でEndボタンを1回押すと「MONITOR」、2回押すとフライトコントローラーのテレメトリーを表示します。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-11-1.png" width={327} height={246} figureId="t16d-figure-11-1" alt="T16D取扱説明書の図" caption="英語原典 物理11頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-11-0.png" width={325} height={244} figureId="t16d-figure-11-0" alt="T16D取扱説明書の図" caption="英語原典 物理11頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-11-2.png" width={326} height={244} figureId="t16d-figure-11-2" alt="T16D取扱説明書の図" caption="英語原典 物理11頁の図" />
+
+情報を受信する前に、次の条件に応じて正しいソースを選択してください。①「CC2500」：R16FのMavlinkポートでフライトコントローラーと通信する場合。②「External」：T16Dに外部モジュールを接続する場合。③「RX CRSF」：T16Dで「FHSS V2.1」を選択し、R16FをCRSF動作モード（緑色LED）にしてフライトコントローラーのTELEMポートへ接続する場合。
+
+③は①と異なり、R16FのMavlinkポートの接続は不要です。ただしMavlinkポートをフライトコントローラーのTELEMポートへ接続すると、T16D画面にアーム前チェックの失敗メッセージを表示でき、ベイトボート機能でコマンドを送信することもできます。これらの機能が必要な場合は、「RX CRSF」を選択していてもMavlinkポートをフライトコントローラーへ接続できます。
+
+解説動画：https://www.youtube.com/watch?v=WRdfBEp7-RE
+
+①CC2500：フライトコントローラーとGPSを使用する場合は、R16FのMavlinkポートをフライトコントローラーのTELEMポートへ接続します。TELEM1を例とし、R16F付属の図示のケーブルを使用します。Mission Plannerで「SERIAL1_BAUD」を57、「SERIAL1_OPTIONS」を0、「SERIAL1_PROTOCOL」を2に設定します。屋外でGPS信号を正常に捕捉すると、T16D画面にテレメトリー情報が表示されます。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-12-0.png" width={691} height={314} figureId="t16d-figure-12-0" alt="T16D取扱説明書の図" caption="英語原典 物理12頁の図" />
+
+<span id="t16d-ch1-diagram-labels" data-translation-unit="t16d-ch1-diagram-labels"></span>
+
+Mavlinkポート（フライトコントローラー情報のテレメトリー用）、受信機、フライトコントローラー、ラダーサーボ、エルロンサーボ、エレベーターサーボ、ESC、モーター、ブザー、パワーモジュール、バッテリー、バインドボタン、信号LED、模型バッテリー電圧テレメトリーポート、Type-Cポート（ファームウェア更新用）、同軸ケーブル、アンテナ、バッテリー電圧テレメトリーケーブル。PWM単独出力：CH1～CH16。PWM＋SBUS出力：SBUSはCH16、PWMはCH1～CH15。PWM＋CRSF＋SBUS出力：SBUSはCH16、CRSFはCH14～CH15、PWMはCH1～CH13。PWM＋CRSF出力：CH16はPWM、CH14～CH15はCRSF、CH1～CH13はPWM。
+
+②External：外部モジュールを取り付けた場合、Mission Plannerのパラメーター設定は不要で、T16D画面にフライトコントローラー情報を表示できます。外部モジュールの詳細は5.1「RF SETTING」を参照してください。
+
+③RX CRSF：R16FをCRSF動作モードに切り替え、CrossFlightへ接続します。TELEM1を例とします。受信機の動作モードは1.3.4を参照してください。Mission Plannerで「SERIAL2_BAUD」を115、「SERIAL2_OPTIONS」を0、「SERIAL2_PROTOCOL」を23に設定します。屋外でGPS信号を正常に捕捉すると、T16D画面にテレメトリー情報が表示されます。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-13-0.png" width={983} height={545} figureId="t16d-figure-13-0" alt="T16D取扱説明書の図" caption="英語原典 物理13頁の図" />
+
 <span id="section-1-3"></span>
 
 ### 1.3 R16F受信機の概要
+
+<span id="t16d-ch1-r16f-intro" data-translation-unit="t16d-ch1-r16f-intro"></span>
+
+<span id="t16d-r16f-heading" data-translation-unit="t16d-r16f-heading"></span>
 
 <span id="section-1-3-1"></span>
 
@@ -229,6 +289,8 @@ R16Fの特長：T16Dには、模型の電圧テレメトリーに対応する16�
 模型を操作する前に、次の安全点検を実施してください。
 
 <ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-14-0.png" width={578} height={515} figureId="t16d-figure-14-0" alt="T16D取扱説明書の図" caption="英語原典 物理14頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-14-1.png" width={856} height={225} figureId="t16d-figure-14-1" alt="T16D取扱説明書の図" caption="英語原典 物理14頁の図" />
 
 (1) RSSI（受信信号強度）試験：方法は1.3.7を参照してください。
 
@@ -276,6 +338,8 @@ T16DとR16Fは初期状態でバインド（リンク）済みです。両方の
 
 注意：(1) R16Fの全16チャンネルには逆接続保護回路があり、主要部品を保護します。ただしR16F付属のバッテリー接続用JSTコネクターは逆接続しないでください。逆接続するとテレメトリー電圧値が誤った値になります。(2) Extポートは模型の電圧テレメトリー専用です。受信機への給電には使用できません。
 
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-16-0.png" width={736} height={533} figureId="t16d-figure-16-0" alt="T16D取扱説明書の図" caption="英語原典 物理16頁の図" />
+
 <span id="section-1-3-4"></span>
 
 #### 1.3.4 受信機の動作モード
@@ -292,9 +356,13 @@ CRSFのON/OFF：2秒以内にバインドボタンを2回短押しします。�
 
 <ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-17-1.png" width={508} height={416} figureId="t16d-figure-17-1" alt="T16D取扱説明書の図" caption="英語原典 物理17頁の図" />
 
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-17-0.png" width={808} height={523} figureId="t16d-figure-17-0" alt="T16D取扱説明書の図" caption="英語原典 物理17頁の図" />
+
 2. PWM＋SBUSモード：赤色と青色のLEDが点灯します。CH1～CH15はPWM、CH16はSBUSを出力します。
 
 <ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-17-2.png" width={485} height={410} figureId="t16d-figure-17-2" alt="T16D取扱説明書の図" caption="英語原典 物理17頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-18-0.png" width={876} height={494} figureId="t16d-figure-18-0" alt="T16D取扱説明書の図" caption="英語原典 物理18頁の図" />
 
 3. PWM＋CRSF＋SBUSモード：赤色、緑色、青色のLEDが点灯します。CH1～CH13はPWMを出力し、CH14はRXを受信、CH15はTXを出力、CH16はSBUSを出力します。
 
@@ -302,7 +370,11 @@ CRSFのON/OFF：2秒以内にバインドボタンを2回短押しします。�
 
 <ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-18-2.png" width={421} height={369} figureId="t16d-figure-18-2" alt="T16D取扱説明書の図" caption="英語原典 物理18頁の図" />
 
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-18-1.png" width={900} height={498} figureId="t16d-figure-18-1" alt="T16D取扱説明書の図" caption="英語原典 物理18頁の図" />
+
 <ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-19-1.png" width={389} height={340} figureId="t16d-figure-19-1" alt="T16D取扱説明書の図" caption="英語原典 物理19頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-19-0.png" width={873} height={484} figureId="t16d-figure-19-0" alt="T16D取扱説明書の図" caption="英語原典 物理19頁の図" />
 
 <span id="section-1-3-5"></span>
 
@@ -313,6 +385,8 @@ CRSFのON/OFF：2秒以内にバインドボタンを2回短押しします。�
 R16Fはファームウェア更新に対応します。
 
 (1) Type-CケーブルをR16FのType-Cポートへ差し込みます。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-19-2.png" width={347} height={251} figureId="t16d-figure-19-2" alt="T16D取扱説明書の図" caption="英語原典 物理19頁の図" />
 
 (2) R16Fのバインドボタンを押したままにします。
 
@@ -367,6 +441,8 @@ R16Fはファームウェア更新に対応します。
 (1) 送信機と受信機の電源を入れて接続します。接続しない場合は再バインドが必要です。送信機画面に電波塔アイコンが表示されると、バインド成功を示します。ホーム画面のRSSI値は送受信機間の距離に応じて変化します。
 
 (2) 送信機と受信機のアンテナを平行にします。送受信機を約60 cm離し、両方のアンテナをまっすぐにします。RSSI値が0～-30 dBmの範囲なら正常です。0に近いほど信号が強くなります。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-21-2.png" width={532} height={371} figureId="t16d-figure-21-2" alt="T16D取扱説明書の図" caption="英語原典 物理21頁の図" />
 
 解説動画：https://www.youtube.com/watch?v=pXPmR9yGsus
 
@@ -452,6 +528,14 @@ CH5～CH16の操作に使うスイッチやつまみを割り当てます。SWA�
 
 ### 2.7 プログラムミキシング（PROG.MIX）
 
+<span id="t16d-basic-2-7" data-translation-unit="t16d-basic-2-7"></span>
+
+最大32組のミキシングを設定できます。ミキシングにより、1つのスイッチで2つのチャンネルを同時に制御できます。PROG.MIX 1/2：SWITCHにはSWA～SWHを割り当てられ、NULLではミキシングが既定で有効です。STATEのINHは無効、ON/OFFはオン／オフを示します。TYPEはEXP、VTR、CRVです。NORはスレーブチャンネルの右側のエンドポイント比率、REVは左側の比率を調整します。原典のNORの例では、50に設定するとマスター操作時の右側の動作量が50%になります。REVの例にも原典では設定名がNORと記載され、左側が50%になると説明されています（設定名は要照会）。NORとREVの範囲は−100～100で、正の値ではマスターとスレーブが同方向、負の値では逆方向に動きます。RATEはスレーブのEXP・VTR・CRVのカーブレートを−100～＋100で設定します。OFFSETはスレーブの中心位置を設定します。PROG.MIX 2/2：MASTERはスレーブを制御するチャンネル、SLAVEはマスターに制御されるチャンネルです。LINKをオンにするとマスター側の機能が両チャンネルに働きます。TRIMをオンにするとマスター側のトリムが両チャンネルに働きます。画面例は原典の物理23～24頁を参照してください。原典の動画：https://www.youtube.com/watch?v=6Mb0TP4BiNk
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-23-1.png" width={341} height={257} figureId="t16d-figure-23-1" alt="T16D取扱説明書の図" caption="英語原典 物理23頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-24-0.png" width={342} height={257} figureId="t16d-figure-24-0" alt="T16D取扱説明書の図" caption="英語原典 物理24頁の図" />
+
 <span id="section-2-8"></span>
 
 ### 2.8 スイッチ音声（SWITCH AUDIO）
@@ -465,6 +549,8 @@ SWA～SWHの音声案内を設定します。機能を割り当てたスイッ�
 <span id="section-2-9"></span>
 
 ### 2.9 センサー音声通知（SENSOR BROADCAST）
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-24-2.png" width={341} height={254} figureId="t16d-figure-24-2" alt="T16D取扱説明書の図" caption="英語原典 物理24頁の図" />
 
 <span id="t16d-basic-2-9" data-translation-unit="t16d-basic-2-9"></span>
 
@@ -496,6 +582,20 @@ SWA～SWHの音声案内を設定します。機能を割り当てたスイッ�
 
 ### 3.2 フライトモード（FLIGHT MODE）
 
+<span id="t16d-ch3-2-full" data-translation-unit="t16d-ch3-2-full"></span>
+
+NORMAL、ATTI、GPS、HOVER、F/S、AUX、ARCO、AUTO、CIRCLE、DRIFT、GUIDED、P.HOLD、RTL、SIMPLE、SPORT、STABL.、LANDなどのフライトモードを設定し、切り替えます。この機能はフライトコントローラーと組み合わせて使用します。主に、モデルをフライトコントローラーへ接続した後に、そのフライトモードを切り替えるための機能です。モード切替時の誤操作による物損やけがを防ぐため、送信機のモード名とフライトコントローラーで設定したフライトモードを一致させてください。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-26-0.png" width={341} height={256} figureId="t16d-figure-26-0" alt="T16D取扱説明書の図" caption="英語原典 物理26頁の図" />
+
+フライトモード1/2：SW1とSW2はいずれもフライトモード切替用スイッチです。SWA、SWB、SWC、SWD、SWE、SWF、SWG、SWHから選択できます。各スイッチは、送信機設定のSwitches Settingsメニューで2ポジションまたは3ポジションに設定できます。スイッチを1個だけ、または2個同時に設定できます。1個の場合は2つのフライトモードのみ、2個の場合は最大9つのフライトモードを切り替えられます。フライトモード名へカーソルを移動し、PUSHボタンを押してから回し、モードを選択します。モード用スイッチを設定した後は、スイッチを操作できます。フライトモード名の後ろの小さな赤い三角形は、現在のスイッチ位置のフライトモードを示します。
+
+フライトモード2/2：CHANNELはフライトモードの制御チャンネルで、CH5～CH16から選択します。出力チャンネルを設定した後、スイッチを操作すると、この画面でチャンネル出力値を確認できます。RATEは各モードに対応する比率で、そのモードへ切り替えた際のモード選択チャンネルの出力値を決定します。設定範囲は-100～+100です。比率へカーソルを移動し、PUSHを短押ししてから回して設定します。フライトコントローラーがモードを正確に識別できるよう、各モードの比率を近すぎる値にしないでください。設定後にスイッチを操作すると、比率の後ろの小さな赤い三角形が、現在のスイッチのフライトモードに対応する比率を示します。
+
+原文のモード列挙はARCO、図の表示はARCOです。スイッチ1個の場合は2モードという本文記載を保持しています。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-26-1.png" width={342} height={257} figureId="t16d-figure-26-1" alt="T16D取扱説明書の図" caption="英語原典 物理26頁の図" />
+
 <span id="section-3-3"></span>
 
 ### 3.3 コンディション（CONDITION）
@@ -506,6 +606,8 @@ SWA～SWHの音声案内を設定します。機能を割り当てたスイッ�
 
 CONDITION 1/2：1つのモデルに最大3つのコンディションを設定でき、最大3つのスイッチで切り替えられます。CONDITION 1／CONDITION 2／CONDITION 3の切替にはSWA～SWHを選択できます。複数のスイッチを使用でき、優先順位は3＞2＞1です。
 
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-26-3.png" width={344} height={259} figureId="t16d-figure-26-3" alt="T16D取扱説明書の図" caption="英語原典 物理26頁の図" />
+
 CONDITION 2/2：コンディション用スイッチで有効／無効を切り替えられる機能は、END POINTS、CHANNEL SPEED、RATE/CURVE、THROTTLE CURVE、GYRO SENSE、V-TAIL、DELTA-WING MIX、PITCH CURVE、TRACK MIX、RF SETTINGSです。これらの機能をコンディション用スイッチで制御する場合は、この画面で該当機能をオンにしてください。オフのままではコンディション用スイッチは機能しません。
 
 例として、1つのスイッチで3つのスロットルカーブを切り替える手順を示します。(1) CONDITION 1／2／3のスイッチを、それぞれSWC_UP／SWC_MID／SWC_DOWNに設定します。(2) CONDITION 2/2画面でTHROTTLE CURVEをオンにします。(3) 高度設定メニューのスロットルカーブ設定画面を開きます。SWCを上（コンディション1）にして1つ目のカーブ、中（コンディション2）にして2つ目、下（コンディション3）にして3つ目のカーブを設定します。SWCでカーブを切り替えられます。SWCの位置に応じて、画面上部のタスクバーにも対応するコンディション番号が表示されます（原図参照）。チュートリアル：https://www.youtube.com/watch?v=I9FWLX-rsRo
@@ -515,6 +617,22 @@ CONDITION 2/2：コンディション用スイッチで有効／無効を切り�
 <span id="section-3-4"></span>
 
 ### 3.4 レート／カーブ（RATE/CURVE）
+
+<span id="t16d-ch3-4-full" data-translation-unit="t16d-ch3-4-full"></span>
+
+左右のサーボ応答感度を調整し、動作を直線的または非直線的に変化させます。CHANNELはCH1、CH2、CH4、TYPEはEXP、VTR、CRVから選択します。
+
+EXP：RATEはスティックの元の値に対する実出力値の比率です。例えば50にすると、スティックを左右の端まで操作したときの実出力は50%です。設定範囲は-100～+100で、正負はサーボの逆方向を表します。EXPはスティックのニュートラル付近と両端の感度を調整します。負の値では、負の値が大きいほどニュートラル付近の感度が低く、両端の感度が高くなります。正の値では、値が大きいほどニュートラル付近の感度が高くなり、両端の感度が低くなります。設定範囲は-100～+100です。
+
+VTR：RATEはスティックの元の値に対する実出力値の比率です。例えば50にすると、左右の端での実出力が50%になります。設定範囲は-100～+100で、正負はサーボの逆方向を表します。VTRはストローク前半の出力範囲を設定値とし、後半の出力範囲を100または-100から設定値を引いた値にします。カーブの設定範囲は-100～+100で、正負はサーボの逆方向を表します。POINTはVTRカーブの変化点で、0～100に設定できます。例えばVTRを30、POINTを70にすると、スティック操作量の最初の70%で、元のスティック値の30%を出力します。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-27-0.png" width={339} height={254} figureId="t16d-figure-27-0" alt="T16D取扱説明書の図" caption="英語原典 物理27頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-28-0.png" width={332} height={249} figureId="t16d-figure-28-0" alt="T16D取扱説明書の図" caption="英語原典 物理28頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-28-1.png" width={338} height={256} figureId="t16d-figure-28-1" alt="T16D取扱説明書の図" caption="英語原典 物理28頁の図" />
+
+CRV：チャンネルの最下点から最上点までを9ポイントのカーブで設定します。例えばポイント1が-100ならポイント1の動作量は-100、ポイント2が-75ならポイント2の動作量は-75です。各ポイントの開始量は、直前のポイントで指定した位置になります。
 
 <span id="section-3-5"></span>
 
@@ -535,6 +653,8 @@ CRV：スロットルの最下点から最上点までを9ポイントのカー�
 <span id="section-3-6"></span>
 
 ### 3.6 スロットルホールド（THROTTLE HOLD）
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-29-1.png" width={342} height={256} figureId="t16d-figure-29-1" alt="T16D取扱説明書の図" caption="英語原典 物理29頁の図" />
 
 <span id="t16d-ch3-6-full" data-translation-unit="t16d-ch3-6-full"></span>
 
@@ -562,9 +682,19 @@ Vテール付き固定翼機など、特定の機体用の機能です。2つの
 
 ### 3.8 スロットルオフ（THROTTLE OFF、固定翼）
 
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-29-2.png" width={344} height={258} figureId="t16d-figure-29-2" alt="T16D取扱説明書の図" caption="英語原典 物理29頁の図" />
+
+<span id="t16d-ch3-8-full" data-translation-unit="t16d-ch3-8-full"></span>
+
+固定翼機のスロットルをアイドリングに保ちます。STATEでオン／オフを切り替えます。SWITCHで操作スイッチを設定できます。この機能を有効にすると、スロットルスティックを最下位置にしたときにアイドリングを維持します。Idle valueはスロットルのアイドリング値です。
+
+原典表記差（表示名照合待ち）：本文見出しはTHROTTLE OFF、図の画面見出しはTHR CUTです。
+
 <span id="section-3-9"></span>
 
 ### 3.9 トリムグループ（TRIMS GROUP、固定翼）
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-30-3.png" width={340} height={256} figureId="t16d-figure-30-3" alt="T16D取扱説明書の図" caption="英語原典 物理30頁の図" />
 
 <span id="t16d-ch3-9-full" data-translation-unit="t16d-ch3-9-full"></span>
 
@@ -584,15 +714,25 @@ Vテール付き固定翼機など、特定の機体用の機能です。2つの
 
 ### 3.11 ジャイロ（GYROSCOPE）
 
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-30-2.png" width={344} height={258} figureId="t16d-figure-30-2" alt="T16D取扱説明書の図" caption="英語原典 物理30頁の図" />
+
 <span id="t16d-ch3-11-full" data-translation-unit="t16d-ch3-11-full"></span>
 
 ジャイロ感度を調整します。調整前に、受信機にジャイロが内蔵され、受信機側のジャイロ機能がオンになっていることを確認してください。STATEではVRA、VRBノブを感度調整に使用できます。NULLを選択した場合は感度を手動で設定します。GYRO SENSEの設定範囲は1～100%で、100%が最大感度です。オフに設定するとジャイロがオフになります。
 
 注意：GYRO機能はFHSS V2プロトコルの受信機にのみ対応します。対象はR8FGH、R8FG V2.1以降、R4FGM V2.1以降、および製造日が2023年4月26日以降のR8FGとR4FGMです。FHSS V1の受信機（R7FG、R6FGなど）では、まずCH8の両側のエンドポイントを120に設定し、CH8へノブスイッチを割り当てて感度を調整してください。
 
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-30-1.png" width={343} height={259} figureId="t16d-figure-30-1" alt="T16D取扱説明書の図" caption="英語原典 物理30頁の図" />
+
 <span id="section-3-12"></span>
 
 ### 3.12 ピッチカーブ（PITCH CURVE、ヘリコプター）
+
+<span id="t16d-ch3-12-full" data-translation-unit="t16d-ch3-12-full"></span>
+
+ヘリコプターのピッチ動作カーブを調整してスロットル出力に合わせ、最適な飛行状態にします。OUTPUT CHANNELはピッチカーブの出力チャンネルで、CH5～CH16から選択できます。NULLにすると機能は有効になりません。POINTはピッチカーブの設定点です。全9ポイントを設定でき、各値の範囲は-100～+100です。
+
+原典表記差（表示名照合待ち）：本文はOUTPUT CHANNEL、図の表示はIPUT CHANです。
 
 <span id="section-3-13"></span>
 
@@ -614,13 +754,53 @@ Vテール付き固定翼機など、特定の機体用の機能です。2つの
 
 ### 3.14 ベイトボート（Bait Boat、ボート）
 
+<span id="t16d-ch3-14-full" data-translation-unit="t16d-ch3-14-full"></span>
+
+カー／ボートのモデルを選択すると、ベイトボート機能を設定できます。T16DをフライトコントローラーおよびGPSと組み合わせると自動航行が可能です。R16F付属のMavlinkケーブルでRadiolink CrossFlightのTELEM1ポートへ接続すると、ボートの各種情報を送信機へ返し、T16Dで動作モードを切り替えられます。動作モードはMission Plannerで事前設定が必要です。接続と設定の詳細は1.2.8「フライトコントローラーのテレメトリー」を参照してください。
+
+テレメトリー1/2：Ship distanceはボートと出発点の距離です（出発点を先に設定します）。Satellite numberはGPSが認識した衛星数で、多いほど測位精度が高くなります。Ship voltageはボート用バッテリーの電圧、Longitude／Latitudeは現在の経度／緯度です。下の地図はボートの方位角を示します。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-31-2.png" width={328} height={248} figureId="t16d-figure-31-2" alt="T16D取扱説明書の図" caption="英語原典 物理31頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-31-3.png" width={328} height={248} figureId="t16d-figure-31-3" alt="T16D取扱説明書の図" caption="英語原典 物理31頁の図" />
+
+航行と設定2/2：キーボードをクリックして、現在の釣りポイントの名前を変更します。Flight Ctrl ModeにはMANUAL、ACRO、GUIDEDの3モードがあります。手動モードでは、送信機のステアリングとスロットルのスティックがボート（カー）のスロットルと操舵出力を直接制御します。クルーズモードでは、100%スロットルで一定速度を維持し、外力の影響を受けずに直進します（スティックで方向変更できます）。誘導モードでは、選択した釣りポイントへ自動航行します。3モードの切替は1.2.8を参照してください。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-32-0.png" width={303} height={228} figureId="t16d-figure-32-0" alt="T16D取扱説明書の図" caption="英語原典 物理32頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-32-1.png" width={302} height={228} figureId="t16d-figure-32-1" alt="T16D取扱説明書の図" caption="英語原典 物理32頁の図" />
+
+Home：航行前に出発位置（Home）を保存します。保存後、下のHome情報に経度と緯度が表示されます。Save Fishing Point：指定位置まで航行し、釣りポイント番号を選択してPUSHを短押しすると現在の経度と緯度を保存します。下の釣りポイント情報に表示されます。Fishing Point Select：釣りポイントを選択します。各ポイントは改名でき、最大100か所保存できます。Fishing point informationはポイントの経度と緯度、Home informationはHomeの経度と緯度です。送受信機のバインドに失敗した場合、ボートにフライトコントローラーがない場合、GPS接続に失敗した場合は、このメニューのテレメトリー情報を取得できず、画面に通知が出ることがあります（原図参照）。ENDを短押しすると終了します。
+
+設定手順：(1) 送信機の電源を入れます。(2) ボートの電源を入れ、送受信機の接続を待ちます。バインド成功後、受信機のランプが点灯し続けます。(3) スティックとスイッチの機能が対応しているか確認します。(4) 送信機のベイトボート設定メニューを開き、GPS衛星数を確認します。原文では、20基なら比較的正確、30基を超えると誤差はセンチメートル単位と説明しています（実際の位置は水流、障害物などの外的要因に関係します）。(5) 衛星数が20基を超えたら2ページ目を開きます。(6) 出発位置までボートを航行し、ダイヤルで「Home」を選び、PUSHを短押しして確定します。Homeは帰還に使用します。(7) MANUAL、CRUISE、GUIDEDから選択します。釣りポイント未設定時はGUIDEDを選択できません。(8) 指定の釣りポイントまで航行し、ダイヤルで「Fishing Point」を選ぶと、送信機に位置を保存できます。(9) 複数のポイントを保存する場合は、ダイヤルで「Fishing Spot Selection」を選択し、PUSHを短押しして確定します。次のポイントまで航行して「Save Fishing Spots」をクリックします。以後も繰り返します。(10) ポイント保存後は、出航前に出発点を設定し、誘導モードを選ぶだけで指定ポイントへ航行できます。1航行で複数のポイントを巡る場合は、到達後に次のポイントへ切り替えると自動航行します。途中で信号が失われると自動でHomeへ帰還します。SWDを操作して帰還機能を作動させることもできます。(11) モード設定時に「SET FAILED」が表示された場合は切替失敗です。受信機へのコマンド送信に失敗したためで、再送を試せます。
+
+原典の表記差（技術確認待ち）：モード一覧はACRO、後の説明と手順はCRUISEです。ポイント操作名もSave Fishing Point、Fishing Point、Fishing Point Select、Fishing Spot Selection、Save Fishing Spotsと混在しているため、統一せず保持しています。衛星数とセンチメートル精度の関係は原典の主張で、技術検証済みとは扱いません。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-32-2.png" width={303} height={228} figureId="t16d-figure-32-2" alt="T16D取扱説明書の図" caption="英語原典 物理32頁の図" />
+
 <span id="section-3-15"></span>
 
 ### 3.15 履帯ミキシング（TRACK MIX）
 
+<span id="t16d-ch3-15-full" data-translation-unit="t16d-ch3-15-full"></span>
+
+戦車やショベルカーなど、特定のモデル用の機能です。2つの履帯を同方向または逆方向に駆動できます。STATEでオン／オフを切り替えます。2つのモーターをそれぞれ接続した受信機チャンネルに応じて、CH1～CH16から選択します。既定はCH5とCH6です。FORWARD RATIOは、2つの履帯が前進するときの元のスロットル値に対するスロットル出力値の比率です。BACKWARD RATIOは後進時、LEFT RATIOは左旋回時、RIGHT RATIOは右旋回時の、元のチャンネル出力値に対するチャンネル出力値の比率です。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-33-2.png" width={345} height={258} figureId="t16d-figure-33-2" alt="T16D取扱説明書の図" caption="英語原典 物理33頁の図" />
+
+原典表記差（表示名照合待ち）：本文見出しはTRACK MIX、図の画面見出しはTANKE_MIXです。
+
 <span id="section-4"></span>
 
 ## 4 送信機設定
+
+<span id="t16d-transmitter-4" data-translation-unit="t16d-transmitter-4"></span>
+
+この章では、Advanced Settingsメニューの全機能、MODEL、SYSTEM SETTINGS、STICK MODE、TRAINER、TIMERS、SWITCHES SETTINGS、BOOT SETTING、THEME SETTING、ABOUTについて説明します。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-33-1.png" width={334} height={253} figureId="t16d-figure-33-1" alt="T16D取扱説明書の図" caption="英語原典 物理33頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-33-0.png" width={331} height={248} figureId="t16d-figure-33-0" alt="T16D取扱説明書の図" caption="英語原典 物理33頁の図" />
 
 <span id="section-4-1"></span>
 
@@ -694,6 +874,8 @@ LANGUAGE：メニュー表示言語は中国語、英語、ドイツ語、フラ
 
 SOUND：システムとアラームの音を設定します。アラームのみ、キー操作音のみ、キー操作音＋アラームを選択できます。
 
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-35-0.png" width={343} height={260} figureId="t16d-figure-35-0" alt="T16D取扱説明書の図" caption="英語原典 物理35頁の図" />
+
 VOLUME：音量を0%、25%、50%、75%、100%に設定できます。100%が最大です。
 
 VIBRATION：システムとアラームの振動を設定します。アラームのみ、キー操作時のみ、キー操作時＋アラームを選択できます。NULLでは振動しません。
@@ -727,6 +909,42 @@ AUTO SHUTDOWN：操作がないときに送信機の電源を自動的に切る�
 <span id="section-4-3"></span>
 
 ### 4.3 スティックモード（STICK MODE）
+
+<span id="t16d-transmitter-4-3" data-translation-unit="t16d-transmitter-4-3"></span>
+
+T16DにはMode 1、Mode 2、Mode 3、Mode 4、カスタムモードの5種類があり、操作の慣れに合わせて設定できます。初期設定はMode 2です。Mode 2／4とMode 1／3の間で変更する場合、スロットルスティックの変更が必要です。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-36-0.png" width={335} height={253} figureId="t16d-figure-36-0" alt="T16D取扱説明書の図" caption="英語原典 物理36頁の図" />
+
+注意：カスタムモードでは、CH1～CH4の操作をスティック以外のスイッチなど（SWA／VRAなど）へ変更できます。安全上の事故を避けるため、カスタムモードに設定する前に、必ず機体の電源を切ってください。
+
+カスタムモードの動画：https://www.youtube.com/watch?v=zaKR1PPKBFw
+
+スティックモード変更の動画：https://www.youtube.com/watch?v=diCzEsvhSdk
+
+スティック校正の動画：https://www.youtube.com/watch?v=8txnY0JfuB8
+
+送信機のサーボ表示に問題がある場合や、サーボの値が0に戻らない場合は、スティックの校正が必要なことがあります。以下の手順で校正します。
+
+1. カーソルをCALIBRATIONに合わせ、Pushボタンを押して確定します。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-37-0.png" width={323} height={244} figureId="t16d-figure-37-0" alt="T16D取扱説明書の図" caption="英語原典 物理37頁の図" />
+
+2. 左右のスティックとつまみを中央位置にし、Pushボタンを押して確定します。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-37-2.png" width={327} height={245} figureId="t16d-figure-37-2" alt="T16D取扱説明書の図" caption="英語原典 物理37頁の図" />
+
+3. スティック／つまみを最大／最小動作位置へ動かすように案内が表示されます。Pushボタンを押して確定します。左右のスティックを、それぞれ左下、右下、右上、左上の隅へ動かします。原典の図を参照してください。VRAとVRBのつまみを時計回りに最大位置まで回し、次に反時計回りに最小位置まで回します。原典の図を参照してください。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-37-3.png" width={325} height={243} figureId="t16d-figure-37-3" alt="T16D取扱説明書の図" caption="英語原典 物理37頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-37-1.png" width={626} height={287} figureId="t16d-figure-37-1" alt="T16D取扱説明書の図" caption="英語原典 物理37頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-38-0.png" width={612} height={192} figureId="t16d-figure-38-0" alt="T16D取扱説明書の図" caption="英語原典 物理38頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-38-1.png" width={648} height={204} figureId="t16d-figure-38-1" alt="T16D取扱説明書の図" caption="英語原典 物理38頁の図" />
+
+4. 続いてPushボタンを押して確定すると、校正は完了です。
 
 <span id="section-4-4"></span>
 
@@ -800,6 +1018,8 @@ SWITCH SETTING 1/2
 
 SWITCH SETTING 2/2
 
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-40-3.png" width={334} height={251} figureId="t16d-figure-40-3" alt="T16D取扱説明書の図" caption="英語原典 物理40頁の図" />
+
 SELF CHECK：スイッチのセルフチェックをオン／オフします。白い点が左ならオフ、右ならオンです。スイッチ位置はUP／MIDDLE／DOWNに設定できます。送信機の電源を入れる際にSWA、SWB、SWC、SWD、SWE、SWF、SWG、SWHを指定位置（UP／MIDDLE／DOWNなど）にする必要がある場合、セルフチェックをオンにできます。初期設定はオフです。
 
 例：セルフチェックをオンにし、ここでSWAをDOWNに設定します。次回電源を入れたときにSWAが最下位置にないと、画面に「SWA is not at the set position. Press ↓」と表示されます。SWAを最下位置へ動かすと警告が解除されます。
@@ -826,9 +1046,29 @@ SELF CHECK：スイッチのセルフチェックをオン／オフします。�
 
 <ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-40-1.png" width={312} height={235} figureId="t16d-figure-40-1" alt="T16D取扱説明書の図" caption="英語原典 物理40頁の図" />
 
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-40-2.png" width={309} height={234} figureId="t16d-figure-40-2" alt="T16D取扱説明書の図" caption="英語原典 物理40頁の図" />
+
 <span id="section-4-9"></span>
 
 ### 4.9 本機の情報（ABOUT）
+
+<span id="t16d-transmitter-4-9" data-translation-unit="t16d-transmitter-4-9"></span>
+
+RadioLinkのウェブサイト、ハードウェアバージョン、ソフトウェアバージョン、デバイス名を確認できます。
+
+
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-41-2.png" width={300} height={226} figureId="t16d-figure-41-2" alt="T16D取扱説明書の図" caption="英語原典 物理41頁の図" />
+
+
+
+Factory Reset（工場出荷時設定へのリセット）：システム設定パラメーターとすべてのモデルデータを含む、送信機のすべてのパラメーターをリセットできます。
+
+注意：現在のモデルのパラメーターだけを消去する場合は、Transmitter SettingsのMODELメニューで現在のモデルをリセットしてください。ここでFactory Resetを行うと、すべてのモデルデータが消去されます。消去したモデルデータは復元できないため、この機能は慎重に使用してください！
+
+「Factory Reset」をクリックすると、工場出荷時設定に戻すかを確認する案内が表示されます。「Yes」を選択し、約1分待つとすべての設定がリセットされます。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-41-1.png" width={309} height={232} figureId="t16d-figure-41-1" alt="T16D取扱説明書の図" caption="英語原典 物理41頁の図" />
 
 <span id="section-5"></span>
 
@@ -848,6 +1088,8 @@ SELF CHECK：スイッチのセルフチェックをオン／オフします。�
 
 内蔵RF：外部モジュールを接続していない場合は「Internal」を選択します。
 
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-42-0.png" width={332} height={250} figureId="t16d-figure-42-0" alt="T16D取扱説明書の図" caption="英語原典 物理42頁の図" />
+
 <span id="t16d-r16f-rebind" data-translation-unit="t16d-r16f-rebind"></span>
 
 プロトコル変更：プロトコルを変更した後は送信機と受信機を再度バインドします。
@@ -856,13 +1098,23 @@ SELF CHECK：スイッチのセルフチェックをオン／オフします。�
 
 内蔵RFの設定：MODULE SELECTIONではInternalまたはExternalを選択します。外部モジュールを接続しない場合はInternalを選択します。上部タスクバーの電波マークの横にINが表示されます。PROTOCOLは受信機のプロトコルで、FHSS V1、FHSS V2、FHSS V2.1を選択できます。270°は270度サーボ用です。FHSS V2.1を選択し、270度サーボを使用する場合に有効にできます。SERVO SPEEDはサーボの応答速度です。アナログサーボは14ms、デジタルサーボは4msまたは3msを選択します。使用する受信機がデジタルサーボに対応していることを確認してください。
 
+<span id="t16d-ch567-3" data-translation-unit="t16d-ch567-3"></span>
+
+プロトコル比較表：FHSS V1：PWM出力分解能2048、サーボ出力14ms、8チャンネル、T16D対応の全受信機。FHSS V2：分解能4096、3ms／4ms／14ms、8チャンネル。対応はR16F、R16SM、R12F、R8FGH、R8FG V2.1以降、R4FGM V2.1以降、および製造日2023年4月26日以降のR8FG・R4FGM。FHSS V2.1：分解能4096、3ms／4ms／14ms、16チャンネル。対応はR16F、R16SM、R12F。これは本書の比較表の記載です。R16F別冊の注記に異なる記載があるため、V2.1のチャンネル数の適用判断は保留しています。
+
 <span id="t16d-ch567-4" data-translation-unit="t16d-ch567-4"></span>
 
 プロトコルの注意事項：1. FHSS V2とV2.1のPWM出力分解能は4096で、より細かい操作ができます。2. FHSS V1とV2は8チャンネルに対応します。R16F、R16SM、R12Fを使用しても、V1またはV2を選択すると受信機で使用できるのは8チャンネルです。3. プロトコルを変更した後は、受信機と送信機を再度バインドしてください。
 
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-43-0.png" width={329} height={249} figureId="t16d-figure-43-0" alt="T16D取扱説明書の図" caption="英語原典 物理43頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-43-2.png" width={334} height={252} figureId="t16d-figure-43-2" alt="T16D取扱説明書の図" caption="英語原典 物理43頁の図" />
+
 <span id="t16d-r16f-external" data-translation-unit="t16d-r16f-external"></span>
 
 外部RF：「External」を選択すると、RadioLink受信機はT16Dとバインドできません。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-43-1.png" width={313} height={235} figureId="t16d-figure-43-1" alt="T16D取扱説明書の図" caption="英語原典 物理43頁の図" />
 
 <span id="t16d-ch567-5" data-translation-unit="t16d-ch567-5"></span>
 
@@ -872,9 +1124,17 @@ SELF CHECK：スイッチのセルフチェックをオン／オフします。�
 
 ELRSの接続・設定（1～4）：1. T16Dに外部モジュールを取り付け、T16Dと受信機の電源を入れます。受信機はフライトコントローラーのTELEMポートに接続し、フライトコントローラーへの給電によって電源を入れることもできます。2. Receiver Settings→RF SETTINGSでMODULE SELECTIONをExternalにします。3. モジュールの仕様に合わせてPROTOCOLとBAUD RATEを設定し、Parameterに入ります。詳細はモジュールの説明書を参照してください。4. 送信機がモジュールのパラメーターを読み取るまで待ちます。モジュール未接続や接続失敗の場合は読み取り画面のままになります。Endボタンを長押しすると終了できます。動画：https://www.youtube.com/watch?v=64idhfqYJLA
 
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-44-0.png" width={321} height={241} figureId="t16d-figure-44-0" alt="T16D取扱説明書の図" caption="英語原典 物理44頁の図" />
+
 <span id="t16d-ch567-7" data-translation-unit="t16d-ch567-7"></span>
 
 ELRSの接続・設定（5～8）：パラメーターの読み取りに成功すると設定画面が表示されます。モジュールと受信機が未バインドの場合は、右上に「-」が表示されます。5. 受信機の電源を続けて3回入れ直し、バインドモードにします。受信機のLEDは2回ずつ点滅します。6. 送信機の画面でBindを選択して押し、バインドを開始します。7. 成功すると右上の「-」が「C」に変わります。戻ると上部に電波マークが表示され、ELRS受信機のLEDが点灯します。8. 失敗した場合は手順5と6を繰り返します。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-44-2.png" width={323} height={242} figureId="t16d-figure-44-2" alt="T16D取扱説明書の図" caption="英語原典 物理44頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-44-1.png" width={291} height={219} figureId="t16d-figure-44-1" alt="T16D取扱説明書の図" caption="英語原典 物理44頁の図" />
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-44-3.png" width={295} height={221} figureId="t16d-figure-44-3" alt="T16D取扱説明書の図" caption="英語原典 物理44頁の図" />
 
 <span id="section-5-2"></span>
 
@@ -883,6 +1143,8 @@ ELRSの接続・設定（5～8）：パラメーターの読み取りに成功�
 <span id="t16d-ch567-8" data-translation-unit="t16d-ch567-8"></span>
 
 サブIDの動作：T16Dは複数の受信機とバインドできます。バインド済みの機器をすべて同時に起動した場合、サブID機能がオフなら複数の機器を同時に操作できます。オンなら選択したIDに対応する機器だけを操作できます。サブIDは16組で、各IDが1台の受信機に対応します。あらかじめサブIDを設定しておけば、全機器の電源が入っていても1台を操作し、ほかを待機させられます。原典の例では、トラックと車をバインドして両方の電源を入れ、車をトラックの荷台まで走らせた後、トラックの受信機IDに切り替えて目的地へ運びます。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-45-0.png" width={348} height={261} figureId="t16d-figure-45-0" alt="T16D取扱説明書の図" caption="英語原典 物理45頁の図" />
 
 <span id="t16d-ch567-9" data-translation-unit="t16d-ch567-9"></span>
 
@@ -896,6 +1158,12 @@ ELRSの接続・設定（5～8）：パラメーターの読み取りに成功�
 
 センサーの警報設定：RSSI、受信機電圧、外部バッテリー電圧の警報と電圧校正を設定します。SENSOR 1/2のAlarm intervalは警報間隔で、各値が設定した警報値に達すると送信機が警報を出します。間隔は2秒、5秒、10秒です。RSSI ALARM、RX VOLTAGE ALARM、EXT VOLTAGE ALARMは各警報のオン／オフです。白い点が左ならオフ、右ならオンです。
 
+<span id="t16d-ch567-11" data-translation-unit="t16d-ch567-11"></span>
+
+RSSI・受信機電圧のしきい値：RSSI ALARM VALUEは、受信機のRSSIが設定値に達したときに警報を出します。原典では「最大値を−125dBmに設定できる」と記載され、初期値は−80dBmです。必要な操作距離に応じて設定します。「最大値」という表現の妥当性は要確認です。RX VOLTAGE VALUEは受信機電圧の警報値で、3～12V、初期値4.2Vです。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-45-1.png" width={348} height={261} figureId="t16d-figure-45-1" alt="T16D取扱説明書の図" caption="英語原典 物理45頁の図" />
+
 <span id="t16d-ch567-12" data-translation-unit="t16d-ch567-12"></span>
 
 外部電圧のしきい値：EXT BATTERY VOLTAGE ALARM VALUEは外部バッテリー電圧の警報値で、3～60V、初期値6.6Vです。警報機能を使う場合はSystem Settingsで警報音または振動をオンにしてください。
@@ -903,6 +1171,8 @@ ELRSの接続・設定（5～8）：パラメーターの読み取りに成功�
 <span id="t16d-ch567-13" data-translation-unit="t16d-ch567-13"></span>
 
 電圧校正：SENSOR 2/2のRX_Vは受信機電圧、EXT_Vは外部バッテリー電圧です。NULLは該当する電圧を受信していないことを示します。表示電圧と実際の電圧に差がある場合は、RX_V Calibrationで−5～＋5V、EXT_V Calibrationで−10～＋10Vの校正値を設定し、表示を一致させます。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-46-1.png" width={353} height={266} figureId="t16d-figure-46-1" alt="T16D取扱説明書の図" caption="英語原典 物理46頁の図" />
 
 <span id="section-5-4"></span>
 
@@ -963,6 +1233,8 @@ ELRSの接続・設定（5～8）：パラメーターの読み取りに成功�
 <span id="t16d-ch567-19" data-translation-unit="t16d-ch567-19"></span>
 
 スイッチ用音声の作成（1）：T16Dはスイッチ用の独自音声に対応します。音声合成ソフトなどでファイルを作成し、送信機へコピーして利用できます。動画：https://www.youtube.com/watch?v=w-6v8xznyGc 。1. 録音した音声ファイルをWAV形式、サンプリング周波数16kHzまたは32kHz、モノラル、16ビットに変換します。原典ではAdobe Auditionの例として、ファイルを読み込み、File→Save Asを選択しています。制作方法は、主に以下の3工程です。
+
+<ManualFigure src="/assets/radiolink/t16d/web-ja-v1/t16d-figure-49-1.png" width={356} height={286} figureId="t16d-figure-49-1" alt="T16D取扱説明書の図" caption="英語原典 物理49頁の図" />
 
 <span id="t16d-ch567-20" data-translation-unit="t16d-ch567-20"></span>
 

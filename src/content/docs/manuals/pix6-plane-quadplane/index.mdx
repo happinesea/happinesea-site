@@ -1,0 +1,2612 @@
+---
+title: PIX6 固定翼・QuadPlane版 日本語取扱説明書
+description: Radiolink PIX6 固定翼・QuadPlane版 の公式英語取扱説明書に対応する日本語版です。
+product: pix6-plane-quadplane
+slug: manuals/pix6-plane-quadplane
+status: draft
+tableOfContents:
+  maxHeadingLevel: 4
+source:
+  kind: publication_contract
+  url: https://www.radiolink.com/download/f5d53e1ede6a66359bd80616aee1f48f-13957
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, nofollow
+---
+
+import ManualFigure from '../../../../components/manuals/ManualFigure.astro';
+import { withBase } from '../../../../lib/urls';
+
+<a href={withBase("/radiolink/pix6/")}>製品ページへ戻る</a>
+
+この日本語版はhappinesea hobbyによる翻訳です。メーカー公式の日本語版ではありません。
+
+適用資料：Radiolink PIX6 固定翼・QuadPlane版 公式英語取扱説明書（固定翼・QuadPlane版、102頁）。製品・Firmwareの適用範囲は原典記載によります。
+
+<span id="pix6-plane-p1-body" data-translation-unit="pix6-plane-p1-body"></span>
+
+# PIX6 固定翼・QuadPlane用取扱説明書
+
+表紙の対応機体表記：固定翼機、2～8ローター機、ヘリコプター、VTOL、車、船、ロボット、芝刈り機。
+
+<span id="pix6-plane-p1-f1-unit" data-translation-unit="pix6-plane-p1-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p1-f1.jpeg" width={797} height={759} figureId="pix6-plane-p1-f1" alt={"PIX6固定翼・QuadPlane版物理1頁の図1"} caption={"PIX6固定翼・QuadPlane版物理1頁の図1"} />
+
+<span id="pix6-plane-p1-f2-unit" data-translation-unit="pix6-plane-p1-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p1-f2.jpeg" width={640} height={380} figureId="pix6-plane-p1-f2" alt={"PIX6固定翼・QuadPlane版物理1頁の図2"} caption={"PIX6固定翼・QuadPlane版物理1頁の図2"} />
+
+<span id="pix6-plane-p1-f3-unit" data-translation-unit="pix6-plane-p1-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p1-f3.jpeg" width={600} height={180} figureId="pix6-plane-p1-f3" alt={"PIX6固定翼・QuadPlane版物理1頁の図3"} caption={"PIX6固定翼・QuadPlane版物理1頁の図3"} />
+
+<span id="pix6-plane-p2-body" data-translation-unit="pix6-plane-p2-body"></span>
+
+## 安全上の注意
+
+- 悪天候時に模型を操作しないでください。視界不良により方向を見失い、模型の制御を失うおそれがあります。
+- 人が密集した場所や法令で禁止されている場所で使用しないでください。
+- 運転前に毎回、すべてのサーボとその接続を確認してください。
+- 電源を切るときは、必ず先に受信機、次に送信機の電源を切ってください。
+- 良好な無線通信を確保するため、高圧線、通信基地局、送信塔などによる干渉のない場所で飛行・走行させてください。
+
+### 警告
+
+本製品は玩具ではなく、18歳未満の子どもには適していません。大人は子どもの手の届かない場所に保管し、子どもが近くにいるときは操作に十分注意してください。
+
+アンテナやスティックの隙間から送信機内部に水や湿気が入り、機体の動きが不安定になったり、制御を失ったりするおそれがあります。原典では、競技などで雨天時の運用を避けられない場合は、送信機をビニール袋または防水布で覆うよう記載しています。
+
+### FCCに関する記載
+
+原典によると、この機器はFCC規則Part 15に基づくクラスBデジタル機器の制限に適合することが試験で確認されています。この制限は、住宅で使用するときの有害な干渉から合理的に保護するためのものです。この機器は高周波エネルギーを発生・使用し、放射することがあります。指示に従わず設置・使用した場合、無線通信に有害な干渉を生じるおそれがあります。特定の設置条件で干渉が起きないという保証はありません。本機器の電源を切ったり入れたりしてラジオやテレビの受信に有害な干渉を生じていることが分かった場合、原典は次の対策を挙げています。
+
+- 受信アンテナの向きまたは位置を変える。
+- 本機器と受信機の距離を広げる。
+- 受信機が接続されている回路とは別の回路のコンセントに本機器を接続する。
+- 販売店またはラジオ・テレビに詳しい技術者に相談する。
+
+この機器はFCC規則Part 15に適合し、次の2条件の下で動作すると原典に記載されています。（1）本機器は有害な干渉を生じてはなりません。（2）意図しない動作を引き起こす干渉を含め、受けたすべての干渉を受容しなければなりません。適合に責任を負う当事者が明示的に承認していない変更・改造により、ユーザーが本機器を操作する権限を失うことがあります。
+
+<span id="pix6-plane-p3-body" data-translation-unit="pix6-plane-p3-body"></span>
+
+## 目次（原典物理頁）
+
+- 1 PIX6の概要 — 6
+  - 1.1 付属品 — 6
+  - 1.2 コネクターと仕様 — 7
+- 2 Mission Planner — 10
+  - 2.1 Mission Plannerのインストール — 10
+    - 2.1.1 Windowsへのインストール — 11
+    - 2.1.2 Androidへのインストール — 12
+    - 2.1.3 Linuxへのインストール — 12
+  - 2.2 Mission Plannerの概要 — 12
+- 3 初期設定 — 13
+  - 3.1 ファームウェアのダウンロードとインストール — 13
+  - 3.2 加速度センサーのキャリブレーション — 14
+  - 3.3 送受信機のキャリブレーション — 17
+  - 3.4 コンパスのキャリブレーション — 19
+  - 3.5 フライトモードの設定 — 21
+  - 3.6 フライトモードの概要 — 22
+    - 3.6.1 Manualモード — 22
+    - 3.6.2 Stabilizeモード — 22
+    - 3.6.3 FBWAモード — 22
+    - 3.6.4 FBWBモード — 22
+    - 3.6.5 Cruiseモード — 23
+    - 3.6.6 AutoTuneモード — 23
+    - 3.6.7 RTLモード — 24
+    - 3.6.8 Loiterモード — 24
+    - 3.6.9 その他のフライトモード — 24
+- 4 F/S（フェイルセーフ）設定 — 25
+- 5 固定翼機の概要と接続 — 26
+  - 5.1 4チャンネルの固定翼機 — 26
+  - 5.2 エレボン搭載機 — 27
+
+<span id="pix6-plane-p4-body" data-translation-unit="pix6-plane-p4-body"></span>
+
+## 目次（続き）
+
+  - 5.3 Vテール機 — 28
+  - 5.4 固定翼機への接続 — 29
+  - 5.5 バッテリーモニターの設定 — 30
+  - 5.6 LED表示、アーム、トラブルシューティング — 31
+    - 5.6.1 LED表示 — 31
+    - 5.6.2 アームとディスアーム — 31
+    - 5.6.3 アームできないときの対処 — 33
+  - 5.7 ESCのキャリブレーション — 36
+  - 5.8 対気速度 — 36
+  - 5.9 水平キャリブレーション — 38
+  - 5.10 GeoFence — 39
+  - 5.11 内蔵OSD — 40
+    - 5.11.1 設定の概要 — 41
+    - 5.11.2 画面の概要 — 42
+- 6 QuadPlaneの設定と操作 — 43
+  - 6.1 概要 — 43
+    - 6.1.1 種類と構成 — 43
+  - 6.2 QuadPlaneの組み立て — 43
+    - 6.2.1 一般規則 — 43
+    - 6.2.2 QuadPlaneの対応範囲 — 43
+  - 6.3 QuadPlaneの飛行 — 44
+    - 6.3.1 VTOLと固定翼飛行の移行 — 44
+    - 6.3.2 支援付き固定翼飛行 — 46
+    - 6.3.3 離陸地点への帰還 — 48
+    - 6.3.4 VTOLと固定翼の水平トリム — 51
+  - 6.4 初回の設定 — 53
+    - 6.4.1 フレームの設定 — 53
+    - 6.4.2 ティルトローター機 — 56
+    - 6.4.3 テールシッター機 — 60
+    - 6.4.4 ESCのキャリブレーション — 68
+    - 6.4.5 QuadPlaneのパラメーター設定 — 70
+
+<span id="pix6-plane-p5-body" data-translation-unit="pix6-plane-p5-body"></span>
+
+## 目次（続き）
+
+    - 6.4.6 フライトモード — 73
+    - 6.4.7 QuadPlane設定のヒント — 82
+  - 6.5 初飛行とVTOLの調整 — 85
+    - 6.5.1 QuadPlaneのVTOL調整の概要 — 85
+    - 6.5.2 調整手順 — 86
+    - 6.5.3 ティルトによるヨーベクタリング構成のヨー調整 — 95
+    - 6.5.4 テールシッターのVTOL調整 — 95
+    - 6.5.5 VTOL QUICKTUNE — 97
+- 7 AutoTune — 98
+- 8 パラメーター設定 — 100
+  - 8.1 パラメーター画面の概要 — 100
+  - 8.2 パラメーターの調整 — 101
+  - 8.3 パラメーターの手動調整 — 101
+- 9 DataFlashログのダウンロード — 101
+
+<span id="pix6-plane-p6-body" data-translation-unit="pix6-plane-p6-body"></span>
+
+## 1. PIX6の概要
+
+### 1.1 付属品
+
+原典図：PIX6の付属品。
+
+<span id="pix6-plane-p6-f1-unit" data-translation-unit="pix6-plane-p6-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p6-f1.jpeg" width={1141} height={1567} figureId="pix6-plane-p6-f1" alt={"PIX6固定翼・QuadPlane版物理6頁の図1"} caption={"PIX6固定翼・QuadPlane版物理6頁の図1"} />
+
+<span id="pix6-plane-p7-body" data-translation-unit="pix6-plane-p7-body"></span>
+
+### 1.2 コネクターと仕様
+
+原典図：PIX6のコネクター。
+
+<span id="pix6-plane-p7-f1-unit" data-translation-unit="pix6-plane-p7-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p7-f1.jpeg" width={1265} height={1585} figureId="pix6-plane-p7-f1" alt={"PIX6固定翼・QuadPlane版物理7頁の図1"} caption={"PIX6固定翼・QuadPlane版物理7頁の図1"} />
+
+<span id="pix6-plane-p8-body" data-translation-unit="pix6-plane-p8-body"></span>
+
+**ピン配置**
+
+**PIX6の接続図**
+
+<span id="pix6-plane-p8-f1-unit" data-translation-unit="pix6-plane-p8-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p8-f1.jpeg" width={3783} height={3369} figureId="pix6-plane-p8-f1" alt={"PIX6固定翼・QuadPlane版物理8頁の図1"} caption={"PIX6固定翼・QuadPlane版物理8頁の図1"} />
+
+<span id="pix6-plane-p8-f2-unit" data-translation-unit="pix6-plane-p8-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p8-f2.jpeg" width={1544} height={787} figureId="pix6-plane-p8-f2" alt={"PIX6固定翼・QuadPlane版物理8頁の図2"} caption={"PIX6固定翼・QuadPlane版物理8頁の図2"} />
+
+<span id="pix6-plane-p9-body" data-translation-unit="pix6-plane-p9-body"></span>
+
+**仕様**
+
+| 分類 | 項目 | 内容 |
+|---|---|---|
+| ハードウェア | メインプロセッサー | STM32F765VIT6 |
+| ハードウェア | コプロセッサー | STM32F100 |
+| センサー | ジャイロ・加速度センサー | BMI088、ICM-42688 |
+| センサー | 電子コンパス | IST8310 |
+| センサー | 気圧センサー | SPA06-003 |
+| メモリー | RAM | 512 KB |
+| メモリー | フラッシュメモリー | 2 MB |
+| メモリー | FRAM | 32 KB、FM25V02A |
+| コネクター | チャンネル出力 | 16チャンネル（MAIN出力8、AUX出力8） |
+| コネクター | 端子 | POWER1／2：HY-6P、DSM RC：XH1.25-3P、デバッグ：1.0-8P、その他：GH1.25 |
+| コネクター | CAN端子 | 2 |
+| コネクター | DSM RC | 1 |
+| コネクター | MAVLink USART | 2（RTS／CTS付き） |
+| コネクター | ADC | 3.3 V ×1、6.6 V ×1 |
+| コネクター | OSD | 1 |
+| コネクター | GPS | 2（GPS1：USART、GPS2：UART） |
+| コネクター | ブザー | 1 |
+| コネクター | 安全スイッチ | 1 |
+| コネクター | I2C端子 | 1 |
+| コネクター | SPI端子 | 1 |
+| コネクター | USB端子 | 1 |
+| コネクター | POWER端子 | 2。POWER1：電圧・電流モニター入力（アナログ）。POWER2：SMBus／I2C電源モジュール入力（I2C）。 |
+| コネクター | Type-C端子 | 1 |
+| コネクター | SDカード端子 | 1 |
+| コネクター | FMUリセット | 1 |
+| コネクター | デバッグ端子 | 1 |
+
+<span id="pix6-plane-p10-body" data-translation-unit="pix6-plane-p10-body"></span>
+
+**仕様（続き）**
+
+| 項目 | 内容 |
+|---|---|
+| I/Oリセットボタン | 1 |
+| RC入力信号 | PPM／SBUS |
+| 映像伝送 | HDデジタルおよびアナログ映像伝送に対応 |
+| RSSI信号入力 | PWM／3.3 V |
+| RSSI信号出力 | 対応 |
+| OneShot／DShot | 対応 |
+| OSDモジュール | 対応、内蔵 |
+| ESCプロトコル | PWM／OneShot／DShot |
+| NeoPix LED接続（原典表記） | 対応 |
+| RTK | 対応 |
+| 電源モジュール重量 | 24.5 g（0.86 oz、配線を除く） |
+| 電源モジュール入力電圧 | 2～12S |
+| 電源モジュール最大検出電流 | 90 A |
+| 電源モジュール出力電圧（BEC） | 5.3 V ±0.2 V |
+| 電源モジュール出力電流（BEC） | 2 A |
+| ESC 1台あたりの最大検出電流 | 22.5 A |
+| 対応ファームウェア | ArduPilot |
+| 対応機体 | 固定翼機、2～8ローター機、ヘリコプター、車、船、VTOL、潜水艇、レーダートラッカー、ロボット、芝刈り機 |
+| 寸法 | 95.5 × 51.5 × 15 mm |
+| 重量 | 50 g（配線を除く） |
+| USB電圧 | 5 V ±0.3 V |
+| 動作温度 | −30～85 ℃ |
+
+## 2. Mission Planner
+### 2.1 Mission Plannerのインストール
+Mission Plannerは当初Windowsへのインストールを想定して設計されました。Linuxでも使用できますが、ときどき問題が発生することがあります。Android OS向けのベータ版も提供されています。
+
+<span id="pix6-plane-p11-body" data-translation-unit="pix6-plane-p11-body"></span>
+
+### 2.1.1 WindowsへのMission Plannerのインストール
+最新版のインストーラーを原典のリンクからダウンロードし、取得した .msi ファイルをダブルクリックします。画面の指示に従ってインストールを完了してください。必要なドライバーはインストーラーが自動的に導入します。DirectXのインストールエラーが出た場合は、WindowsダウンロードセンターからDirectXプラグインを更新してください。
+原図のような警告が表示された場合は、「このドライバーソフトウェアをインストールします」を選択します。
+通常は C:\Program Files (x86)\Mission Planner にインストールされます。インストール時の指定に応じて起動用ショートカットが作成されます。完了後、アイコンをクリックして起動します。
+
+<span id="pix6-plane-p11-f1-unit" data-translation-unit="pix6-plane-p11-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p11-f1.jpeg" width={496} height={389} figureId="pix6-plane-p11-f1" alt={"PIX6固定翼・QuadPlane版 原典物理11頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理11頁の図1"} />
+
+<span id="pix6-plane-p11-f2-unit" data-translation-unit="pix6-plane-p11-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p11-f2.jpeg" width={516} height={310} figureId="pix6-plane-p11-f2" alt={"PIX6固定翼・QuadPlane版 原典物理11頁の図2"} caption={"PIX6固定翼・QuadPlane版 原典物理11頁の図2"} />
+
+<span id="pix6-plane-p12-body" data-translation-unit="pix6-plane-p12-body"></span>
+
+### 2.1.2 AndroidへのMission Plannerのインストール
+Android版は原典では開発中とされ、Google Playストアから入手できます。原典のリンクからも最新版を入手でき、端末にダウンロードしてダブルクリックでインストールするよう案内されています。
+### 2.1.3 LinuxへのMission Plannerのインストール
+多くのLinuxディストリビューションではMONOを使用してWindows向けプログラムを実行できます。Mission PlannerもMONO上で動作しますが、問題が発生したりクラッシュしたりする場合があります。LinuxではQGCとMAVProxyが安定した代替手段です。Mission Plannerを使用する場合は、原典のリンクから最新版のMONOをダウンロードしてインストールし、Mission PlannerのZIPをダウンロードしてディレクトリへ展開します。そのディレクトリで mono MissionPlanner.exe を実行します。
+### 2.2 Mission Plannerの概要
+インストール完了後、システム上のアイコンをクリックして起動します。Mission Plannerとドライバーの導入後に初めて起動すると、複数のダイアログが表示されます。原典では、最初は「はい」、以降は「いいえ」を選ぶよう案内されています。
+メインメニューには6つのボタンがあります。
+- FLIGHTDATA：飛行姿勢とデータをリアルタイムで表示します。
+- FLIGHTPLAN：飛行ミッションを計画します。
+- INTIAL SETUP（原典表記）：ファームウェアのインストール・更新、必須およびオプションのハードウェア設定を行います。
+- CONFIG/TUNING：詳細なPID設定とパラメーター変更を行います。
+- SIMULATION：専用のシミュレーション用ファームウェアへの更新後、PIX6をシミュレーターとして動作させます。
+- HELP：Mission Plannerのヘルプを参照できます。
+
+<span id="pix6-plane-p12-f1-unit" data-translation-unit="pix6-plane-p12-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p12-f1.jpeg" width={1597} height={841} figureId="pix6-plane-p12-f1" alt={"PIX6固定翼・QuadPlane版 原典物理12頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理12頁の図1"} />
+
+<span id="pix6-plane-p13-body" data-translation-unit="pix6-plane-p13-body"></span>
+
+## 3 初期設定
+### 3.1 ファームウェアのダウンロードとインストール
+Radiolink PIX6には標準でクアッドコプター用ファームウェアが入っています。別の機体形式を使う場合は、該当するファームウェアをインストールします。
+インストール前にPIX6をUSBケーブルでパソコンへ接続します。PIX6のCOMポートが認識されたら、Mission Planner（以下、MP）を起動します。メイン画面右上のドロップダウンで該当COMポートを選び、通信速度を115200ボーに設定します。
+**注意**
+1. 新しいファームウェアの書き込み前にCONNECTをクリックしないでください。すでに接続している場合はDISCONNECTをクリックします。接続したままでは書き込みに失敗します。
+2. 無線データ伝送ではリセット信号が伝わらないため、新しいファームウェアを書き込まないでください。
+3. ファームウェアの版番号が表示されなければ、書き込みに失敗しています。ネットワークに問題がある可能性があります。版番号が表示されるまで更新し直してください。
+4. CANインターフェースを備えたF7またはH7プロセッサー搭載のオートパイロット用ファームウェアは、通常のMAVLink接続用と、設定・ファームウェア更新用のCANインターフェースへのSLCANシリアル接続用に、2つのUSBインターフェースを提供します。これは複合USBデバイスと呼ばれます。既定ではMAVLink側はSERIAL0、SLCAN側は基板で番号が最も大きいSERIALxです。Mission Plannerが現在インストールするWindowsドライバーではいずれかを選択できます。原典では、ArduPilotの既定設定で両方がMAVLINK用に設定されているため、どちらをCOMポートに選んでも動作すると説明しています。
+Radiolink公式サイトからファームウェアをダウンロードし、カスタムファームウェアの読み込みをクリックしてファイルを選ぶとインストールが始まります。
+フライトコントローラーに接続済みと表示されたまま画面が止まる場合があります。その間は書き込み中です。インストール後、アームが成功するとモーターがアイドル回転するという警告が表示される場合があります。
+書き込みが正常に完了し「Done」と表示されたら、右上の接続ボタンからフライトコントローラーへ接続し、設定と校正を行えます。
+
+<span id="pix6-plane-p13-f1-unit" data-translation-unit="pix6-plane-p13-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p13-f1.jpeg" width={1599} height={475} figureId="pix6-plane-p13-f1" alt={"PIX6固定翼・QuadPlane版 原典物理13頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理13頁の図1"} />
+
+<span id="pix6-plane-p14-body" data-translation-unit="pix6-plane-p14-body"></span>
+
+**注意**：Mission Plannerの導入中に次のいずれかが起こる場合は、CONFIG/TUNINGメニューのLayoutを「Basic」から「Advanced」に変更します。
+1. パラメーターの読み込みに時間がかかる。
+2. 「Load custom firmware」が表示されない。
+3. INITIAL SETUPにFull Parameter Listが表示されない。
+### 3.2 加速度センサーの校正
+加速度センサーの校正時はPIX6を水平に保持してください。
+1. 機体を水平に置き、任意のキーを押して設定を保存します。
+
+<span id="pix6-plane-p14-f1-unit" data-translation-unit="pix6-plane-p14-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p14-f1.jpeg" width={1281} height={641} figureId="pix6-plane-p14-f1" alt={"PIX6固定翼・QuadPlane版 原典物理14頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理14頁の図1"} />
+
+<span id="pix6-plane-p14-f2-unit" data-translation-unit="pix6-plane-p14-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p14-f2.jpeg" width={1597} height={472} figureId="pix6-plane-p14-f2" alt={"PIX6固定翼・QuadPlane版 原典物理14頁の図2"} caption={"PIX6固定翼・QuadPlane版 原典物理14頁の図2"} />
+
+<span id="pix6-plane-p15-body" data-translation-unit="pix6-plane-p15-body"></span>
+
+2. 機体を左側面を下にして置き、任意のキーを押して設定を保存します。
+3. 機体を右側面を下にして置き、任意のキーを押して設定を保存します。
+
+<span id="pix6-plane-p15-f1-unit" data-translation-unit="pix6-plane-p15-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p15-f1.jpeg" width={344} height={425} figureId="pix6-plane-p15-f1" alt={"PIX6固定翼・QuadPlane版 原典物理15頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理15頁の図1"} />
+
+<span id="pix6-plane-p15-f2-unit" data-translation-unit="pix6-plane-p15-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p15-f2.jpeg" width={328} height={505} figureId="pix6-plane-p15-f2" alt={"PIX6固定翼・QuadPlane版 原典物理15頁の図2"} caption={"PIX6固定翼・QuadPlane版 原典物理15頁の図2"} />
+
+<span id="pix6-plane-p15-f3-unit" data-translation-unit="pix6-plane-p15-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p15-f3.jpeg" width={348} height={511} figureId="pix6-plane-p15-f3" alt={"PIX6固定翼・QuadPlane版 原典物理15頁の図3"} caption={"PIX6固定翼・QuadPlane版 原典物理15頁の図3"} />
+
+<span id="pix6-plane-p16-body" data-translation-unit="pix6-plane-p16-body"></span>
+
+4. 機体を機首が下になるように置き、任意のキーを押して設定を保存します。
+5. 機体を機首が上になるように置き、任意のキーを押して設定を保存します。
+6. 機体を背面を下にして置き、任意のキーを押して設定を保存します。
+
+<span id="pix6-plane-p16-f1-unit" data-translation-unit="pix6-plane-p16-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p16-f1.jpeg" width={464} height={691} figureId="pix6-plane-p16-f1" alt={"PIX6固定翼・QuadPlane版 原典物理16頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理16頁の図1"} />
+
+<span id="pix6-plane-p16-f2-unit" data-translation-unit="pix6-plane-p16-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p16-f2.jpeg" width={314} height={383} figureId="pix6-plane-p16-f2" alt={"PIX6固定翼・QuadPlane版 原典物理16頁の図2"} caption={"PIX6固定翼・QuadPlane版 原典物理16頁の図2"} />
+
+<span id="pix6-plane-p16-f3-unit" data-translation-unit="pix6-plane-p16-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p16-f3.jpeg" width={320} height={416} figureId="pix6-plane-p16-f3" alt={"PIX6固定翼・QuadPlane版 原典物理16頁の図3"} caption={"PIX6固定翼・QuadPlane版 原典物理16頁の図3"} />
+
+<span id="pix6-plane-p17-body" data-translation-unit="pix6-plane-p17-body"></span>
+
+### 3.3 送信機の校正
+
+ここではMission Plannerで送信機の操作を校正する方法を説明します。
+
+RC送信機は機体の移動と姿勢を制御します。マルチローターと固定翼機では、少なくともスロットル、ピッチ、ロール、ヨーを制御します。ローバーではスロットルとロールのみを制御します。各制御信号は送信機のスティックやスイッチに割り当てられ、接続された受信機を介してオートパイロットのチャンネルに対応します。
+
+送信機の各操作子・チャンネルを校正するには、有効な各スティックとスイッチを可動範囲の端から端まで動かし、最大位置と最小位置を記録します。
+
+主な送信機の設定は次の2種類です。
+
+- モード1：左スティックでピッチとヨーを、右スティックでスロットルとロールを操作します。
+- モード2：左スティックでスロットルとヨーを、右スティックでピッチとロールを操作します。
+
+マルチローターの初期チャンネル割り当て：
+
+- CH1：ロール
+- CH2：ピッチ
+- CH3：スロットル
+- CH4：ヨー
+- CH5：フライトモード
+- CH6（任意）：飛行中の調整またはカメラマウント（送信機の調整ノブに割り当て）
+
+未使用のチャンネルは追加の周辺機器の制御に割り当てられます。
+
+**安全上の注意**：送信機の校正前に、バッテリーを取り外すか、プロペラを取り外すか、その両方を行ってください。
+
+校正前に送信機と受信機をバインドし、CrossFlight-CEをUSBケーブルでコンピューターに接続してから送信機の電源を入れます。RC受信機はCrossFlight-CEのRCポートに接続します。
+
+本書ではAT9S Proを例にします。送信機の設定は次のとおりです。
+
+1. Modeボタンを押してMODEL MENU → MODE TYPEを選び、グライダーモデルを選択します。
+2. REVERSEメニューでCH3のTHRO REVを設定します。Modeボタンを押してMODEL MENU → REVERSEを選び、スロットルチャンネルをREVに設定します。
+
+<span id="pix6-plane-p17-f1-unit" data-translation-unit="pix6-plane-p17-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p17-f1.jpeg" width={317} height={240} figureId="pix6-plane-p17-f1" alt={"PIX6固定翼・QuadPlane版 原典物理17頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理17頁の図1"} />
+
+<span id="pix6-plane-p18-body" data-translation-unit="pix6-plane-p18-body"></span>
+
+送信機の校正手順
+1. Mission Plannerを開きます。
+2. 対応するCOMポートとボーレートを選択します。
+3. 「CONNECT」をクリックします。
+4. 「SETUP」→「Mandatory Hardware」→「Radio Calibration」を選択します。
+5. 「Calibrate Radio」をクリックします。
+「OK」をクリックすると、ポップアップが2つ表示されます。そのうち1つでは、送信機と受信機の両方に電源が入り接続されていること、機体のモーターに電源が供給されていないこと、およびプロペラが取り外されていることを確認します。
+
+<span id="pix6-plane-p18-f1-unit" data-translation-unit="pix6-plane-p18-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p18-f1.jpeg" width={318} height={240} figureId="pix6-plane-p18-f1" alt={"PIX6固定翼・QuadPlane版 原典物理18頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理18頁の図1"} />
+
+<span id="pix6-plane-p18-f2-unit" data-translation-unit="pix6-plane-p18-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p18-f2.jpeg" width={1596} height={513} figureId="pix6-plane-p18-f2" alt={"PIX6固定翼・QuadPlane版 原典物理18頁の図2"} caption={"PIX6固定翼・QuadPlane版 原典物理18頁の図2"} />
+
+<span id="pix6-plane-p18-f3-unit" data-translation-unit="pix6-plane-p18-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p18-f3.jpeg" width={571} height={159} figureId="pix6-plane-p18-f3" alt={"PIX6固定翼・QuadPlane版 原典物理18頁の図3"} caption={"PIX6固定翼・QuadPlane版 原典物理18頁の図3"} />
+
+<span id="pix6-plane-p18-f4-unit" data-translation-unit="pix6-plane-p18-f4-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p18-f4.jpeg" width={471} height={165} figureId="pix6-plane-p18-f4" alt={"PIX6固定翼・QuadPlane版 原典物理18頁の図4"} caption={"PIX6固定翼・QuadPlane版 原典物理18頁の図4"} />
+
+<span id="pix6-plane-p19-body" data-translation-unit="pix6-plane-p19-body"></span>
+
+続いて「OK」をクリックし、赤いバーが両端に達するよう、送信機のすべてのスティックとスイッチを可動範囲の端まで動かします。
+スティックを動かしても赤いバーが変化しない場合は、受信機が接続されているかを確認し、受信機（R9DSなど）がSBUS信号を出力していることを確認します。R9DSは青色LEDがSBUS信号出力を示します。各チャンネルに対応する赤いバーが次のとおりに動くか確認できます。
+- CH1：下側＝左ロール、上側＝右ロール。
+- CH2：下側＝前進方向のピッチ、上側＝後退方向のピッチ。
+- CH3：下側＝減速、上側＝加速。
+- CH4：下側＝左ヨー、上側＝右ヨー。
+完了したらクリックして、送信機の校正データを保存します。
+### 3.4 コンパスの校正
+コンパスの校正には次の2つの場合があります。
+1. GPSを使用しない場合は内蔵コンパスを使用します。
+2. GPSを使用する場合は外付けコンパスと内蔵コンパスを使用します。
+コンパスの校正方法は動画でも確認できます。
+https://www.youtube.com/watch?v=XR_4e18F5W0
+コンパス校正画面を開くと、下図のような画面が表示されます。「Start」をクリックし、PIX6を回転させます。Mission Plannerはコンパスセンサーが取得したデータを記録し、校正中は進捗バーと割合が変化します。割合が変化しない場合は、コンパスが接続されているか確認してください。
+
+<span id="pix6-plane-p19-f1-unit" data-translation-unit="pix6-plane-p19-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p19-f1.jpeg" width={1595} height={576} figureId="pix6-plane-p19-f1" alt={"PIX6固定翼・QuadPlane版 原典物理19頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理19頁の図1"} />
+
+<span id="pix6-plane-p19-f2-unit" data-translation-unit="pix6-plane-p19-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p19-f2.jpeg" width={1595} height={509} figureId="pix6-plane-p19-f2" alt={"PIX6固定翼・QuadPlane版 原典物理19頁の図2"} caption={"PIX6固定翼・QuadPlane版 原典物理19頁の図2"} />
+
+<span id="pix6-plane-p20-body" data-translation-unit="pix6-plane-p20-body"></span>
+
+コンパスの校正に成功すると、Mission Plannerにオートパイロットの再起動を求める通知が表示されます。「OK」をクリックしてPIX6をコンピューターに接続し直します。PIX6を再起動するとコンパスの校正が完了します。
+GPSをフライトコントローラーと同じ向きに取り付けた場合、Mission PlannerでGPSの向きを設定する必要はありません。GPSをPIX6と異なる向きに取り付けた場合は、Mission Plannerで設定する必要があります。パラメーター「AHRS_ORIENTATION」を設定してください。
+コンパスを次の手順で校正します。
+機体を空中に保持し、前、後ろ、左、右、上、下の各面が順に地面を向くようにゆっくり回転させ、各向きを数秒間保ちます。
+
+<span id="pix6-plane-p20-f1-unit" data-translation-unit="pix6-plane-p20-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p20-f1.jpeg" width={700} height={1000} figureId="pix6-plane-p20-f1" alt={"PIX6固定翼・QuadPlane版 原典物理20頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理20頁の図1"} />
+
+<span id="pix6-plane-p20-f2-unit" data-translation-unit="pix6-plane-p20-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p20-f2.jpeg" width={1595} height={557} figureId="pix6-plane-p20-f2" alt={"PIX6固定翼・QuadPlane版 原典物理20頁の図2"} caption={"PIX6固定翼・QuadPlane版 原典物理20頁の図2"} />
+
+<span id="pix6-plane-p21-body" data-translation-unit="pix6-plane-p21-body"></span>
+
+**注意**
+進捗バーが100まで進んだ後に0から再開する場合は、校正時の動かし方が正しくなかったか、干渉を受けた可能性があります。コンパスの校正に成功するまでやり直すか、「Fitness」を「Relaxed」に設定して再校正してください。
+
+### 3.5 フライトモードの設定
+PIX6には複数のフライトモードがあり、そのうち6つがよく使われます。一度に6つのフライトモードを設定でき、AUX-CH（CH7とCH8）を組み合わせると最大8つまで設定できます。
+
+#### フライトモードの設定手順
+最初に送信機でフライトモードを設定します。手順は次のとおりです。
+1. 送信機の電源を入れます。
+2. 「Mode」ボタンを2回押して「ADVANCE MENU」を開き、「Push」ボタンを押して「ATTITUDE」設定メニューを開きます。「CH」を「CH8」に設定し、姿勢制御に使用する3ポジションスイッチと2ポジションスイッチを選びます。（注：固定翼機のフライトモード制御には、初期設定でCH8を使用します。チャンネルを変更するには、Mission Plannerのパラメーター「FLTMODE_CH」を設定してください。）
+
+<span id="pix6-plane-p21-f1-unit" data-translation-unit="pix6-plane-p21-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p21-f1.jpeg" width={431} height={245} figureId="pix6-plane-p21-f1" alt={"PIX6固定翼・QuadPlane版 原典物理21頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理21頁の図1"} />
+
+<span id="pix6-plane-p21-f2-unit" data-translation-unit="pix6-plane-p21-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p21-f2.jpeg" width={635} height={294} figureId="pix6-plane-p21-f2" alt={"PIX6固定翼・QuadPlane版 原典物理21頁の図2"} caption={"PIX6固定翼・QuadPlane版 原典物理21頁の図2"} />
+
+<span id="pix6-plane-p22-body" data-translation-unit="pix6-plane-p22-body"></span>
+
+3. Mission Plannerと送信機の両方で「Flight Mode 1」を「Stabilize」に設定します。
+3ポジションまたは2ポジションのスイッチを操作して「-swt-」が「ON」であることを確認すると、PWM値を設定できます。
+初期値の範囲に合わせてPWM値を設定します。ダイヤルを回して値を変更し、適切な値を選んだら「Push」ボタンを押します。
+
+### 3.6 フライトモードの説明
+
+#### 3.6.1 Manualモード
+送信機の入力で直接操縦します。スティックを中央に戻したときに、自動で水平に戻る動作はありません。通常のRC操縦で、姿勢安定化は行われません。すべてのRC入力は、それぞれの「SERVOx_FUNCTION」で設定されたサーボ出力にそのまま渡されます。
+
+#### 3.6.2 Stabilizeモード
+フライトコントローラーが簡易的な姿勢安定化を行い、操縦入力を解除すると機体は自動で水平に戻ります。ただし、機体を傾けたり機動させたりする操作は難しくなります。姿勢安定化には、このモードよりもFBWAモードの使用を推奨します。
+
+#### 3.6.3 FBWAモード
+Planeで最もよく使われる操縦支援モードで、経験の浅い操縦者に適しています。
+機体はスティックで指定されたロール角とピッチ角を維持します。たとえばエルロンスティックを右いっぱいに倒すと、機体はピッチを水平に保ち、「ROLL_LIMIT_DEG」で指定した角度（度）まで右に傾きます。「ROLL_LIMIT_DEG」で指定した上限を超えてロールすることはできず、ピッチも「PTCH_LIM_MIN_DEG」と「PTCH_LIM_MAX_DEG」の設定範囲を超えることはできません。
+FBWAモードではスロットルを手動で操作しますが、「THR_MIN」と「THR_MAX」の設定で制限されます。
+
+#### 3.6.4 FBWBモード
+FBWBモードはFBWAに似ていますが、高度をより安定して維持します。ロールはFBWAと同様に制御し、上昇・降下で高度を、スロットルで対気速度を制御します。
+高度はピッチのチャンネルで制御します。入力を中央に戻すと、機体は現在の高度を維持します。高度が変化する速さは「FBWB_CLIMB_RATE」で決まります。初期値は毎秒2メートルで、比較的ゆっくりと変化します。高度の変化を速くするには「FBWB_CLIMB_RATE」の値を大きくします。
+
+<span id="pix6-plane-p22-f1-unit" data-translation-unit="pix6-plane-p22-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p22-f1.jpeg" width={1593} height={445} figureId="pix6-plane-p22-f1" alt={"PIX6固定翼・QuadPlane版 原典物理22頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理22頁の図1"} />
+
+<span id="pix6-plane-p23-body" data-translation-unit="pix6-plane-p23-body"></span>
+
+「FBWB_ELEV_REV」では、スティックを前後に動かしたときの上昇・降下の方向を調整できます。初期設定はスティックを手前に引くと上昇する方式で、固定翼模型の一般的な操縦方法です。反転させるには「FBWB_ELEV_REV」を1に設定します。
+対気速度計を取り付けている場合は、「ARSPD_MIN」から「ARSPD_MAX」までの対気速度範囲を調整します。スロットルが最小のとき、機体は「ARSPD_MIN」で飛行しようとします。スロットルが最大のときは「ARSPD_MAX」で飛行しようとします。
+対気速度計を取り付けていない場合、スロットル出力は必要な高度を維持するように調整されます。計算値よりもスロットルを大きくすることを推奨します。そうすると飛行速度も上がります。ラダーはFBWAと同様に協調制御されます。
+
+#### 3.6.5 Cruiseモード
+CruiseモードはFBWBに似ていますが、進行方向を固定できるため、長距離のFPV飛行に適しています。機体を遠くの目標物に向けると、機体はその目標物を正確に追い、高度、対気速度、進行方向を自動で制御します。
+動作は次のとおりです。
+- エルロンを操作した場合のラダーの動作は、FBWBと同様です。エレベーターを操作しなければ高度を維持します。速度はスロットルで制御します。
+- スティックを0.5秒より長く離すと、その時点の位置を起点とし、現在の進行方向を1キロメートル先まで維持します。進行方向の固定はGPS測位が完了し、対地速度が毎秒3メートルを超えている場合に限り有効になります。
+- 飛行経路の目標点は継続的に更新され、常に現在位置から1キロメートル先にあります。エルロンまたはラダーを操作すると、現在の目標点から外れます。
+- エルロンや方位の操作を行わなければ、風の状態が変化し続けても、地上に対する針路を正確に維持できます。
+Cruiseモードの利点の一つはラダー制御です。方向を変えると、フライトコントローラーが主翼を水平に保ちながら、ラダーを使って機体を旋回させます。このとき「水平」に旋回し、機体を任意の地形上の目標へ向けることができます。ラダーを離すと、その方向に直進します。
+
+#### 3.6.6 Autotuneモード
+安定した正確な飛行には、機体のロール・ピッチの調整パラメーターが重要です。以下の自動パラメーター調整モードの使用を強く推奨します。
+Autotuneモードでの操縦はFBWAと同じですが、操縦者が機体の姿勢を変えたときの入力を使って、ロールとピッチの調整に必要な値を学習します。送信機のモードスイッチでAutotuneモードに切り替え、数分間飛行させます。この間は機体をできるだけ速く鋭く操作する必要があり、フライトコントローラーがパラメーターを自動で学習・調整します。
+「AUTOTUNE_LEVEL」で調整レベルを選べます。初期値は6で、初心者から中級者向けの中程度の調整です。レベルを上げると、より積極的で素早い機体の調整が可能になり、経験のある操縦者に適しています。
+自動パラメーター調整を行う飛行では、自動パラメーター調整モードまたは他のモードで離陸できます。ある程度の高度に達したら、自動パラメーター調整モードに切り替えます。
+Autotuneモードに入った後の動作は次のとおりです。
+- フライトコントローラーがロールとピッチのI値とD値を設定し、最大角速度には初期値を使用します。これらの値は調整レベルによって異なります。
+
+<span id="pix6-plane-p24-body" data-translation-unit="pix6-plane-p24-body"></span>
+
+- フライトコントローラーは、送信機の操作に応じて操縦者が要求したロールとピッチの角速度を自動で検出します。要求角速度が最大角速度の80%を超えると自動学習が始まり、必要な値に調整します。
+- 10秒ごとに、10秒前の調整パラメーターを保存します。調整によって機体が不安定になった場合は、別のモードに切り替えるまでに10秒の猶予があります。パラメーター調整モードを終了すると、最後に保存したパラメーターが保持されます。
+- 初期パラメーターでの飛行では機体の反応がかなり遅く感じられますが、微調整が進むにつれて改善します。また、ゆっくり旋回できるだけの飛行空間を確保してください。
+
+調整の要点は素早い入力です。ロールとピッチは一度に一方向だけを操作し、その方向の最大入力に素早く達するようにします。
+ロールでは、まずエルロンを左いっぱいに操作し、次に右いっぱいに操作します。機体が水平に戻るまで待つ必要はありません。各操作の後、反対方向に操作するまで2秒待ちます。急な反転操作1回で調整が5%進むため、このような調整が20回必要です。
+ピッチでは、ジェットコースターのように機体を急上昇、急降下させ、この動作を20回繰り返します。
+初期の調整値が低すぎると、その後の調整に対する感度が次第に上がり、機体が不安定になることがあります。その場合は、自動パラメーター調整モードを終了してください。
+早く切り上げすぎないようにしてください。20回は目安です。機体の飛行姿勢と操縦の感触に応じて、調整にかける時間を加減してください。
+
+#### 3.6.7 RTLモード
+RTL（離陸地点への帰還）モードでは、機体はホーム位置（GPS測位下でロックが解除された地点）に戻り、その後に指示が出るか、バッテリーがなくなるまで、その位置の上空を旋回します。
+RTLモードの目標高度は「RTL_ALTITUDE」でメートル単位で設定します。「RTL_ALTITUDE」を下回る高度でRTLを開始した場合、Planeは直ちに許容される最大上昇率でその高度まで上昇します。上回る高度で開始した場合は、ホームまでの距離に応じて直線的に降下し、ホーム上空の旋回地点で設定高度に達します。
+
+#### 3.6.8 Loiterモード
+Loiterモードでは、そのモードに入った時点の位置と高度で機体が旋回します。旋回半径は「WP_LOITER_RAD」の設定に基づきますが、「NAVL1_PERIOD」の調整も必要です。
+このモードでも良好なGPS測位が必要です。送信機による小さな操縦入力が可能です。
+
+#### 3.6.9 その他のフライトモード
+CIRCLE、TRAINING、ACRO、AUTO、GUIDEDなどがあります。
+詳細は次のページを参照してください。
+https://ardupilot.org/plane/docs/flight-modes.html
+
+<span id="pix6-plane-p25-body" data-translation-unit="pix6-plane-p25-body"></span>
+
+## 4. F/S（フェイルセーフ）の設定
+操縦者のRC送信機とフライトコントローラーの受信機との通信が途絶えた場合、PIX6はRTL（離陸地点への帰還）に対応しています。このページでは、フェイルセーフの設定と試験について説明します。一部の受信機は通信の途絶をスロットルチャンネルで通知するため、「無線フェイルセーフ」は以前「スロットルフェイルセーフ」と呼ばれていました。
+「OK」をクリックしてフェイルセーフの設定メニューを開きます。
+無線フェイルセーフが有効で適切に設定されていれば、次の場合に作動します。
+1. 操縦者がRC送信機の電源を切った場合。
+2. 機体がRCの通信範囲外に出た場合。
+3. 受信機への給電が途絶えた場合（通常は起きにくい事象です）。
+4. 受信機とフライトコントローラー間の配線が断線した場合（通常は起きにくい事象です）。
+
+1. バッテリーフェイルセーフを設定します。
+機体の消費電力、バッテリーの電圧、飛行距離に応じて設定します。バッテリー電圧がこの値を下回ったときにも、機体の帰還に必要な電圧が残っているようにします。低電圧のしきい値を設定します。この値はバッテリーの電圧に応じて決めます。長距離飛行では1セル当たり3.8 Vに設定します。電圧は3.8 V×セル数で、3Sバッテリーなら3.8×3＝11.4 Vです。近距離では1セル当たり3.6 Vに設定できます。作動時の動作は「RTL」（ホームへの帰還）に設定します。
+
+<span id="pix6-plane-p25-f1-unit" data-translation-unit="pix6-plane-p25-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p25-f1.jpeg" width={1597} height={582} figureId="pix6-plane-p25-f1" alt={"PIX6固定翼・QuadPlane版 原典物理25頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理25頁の図1"} />
+
+<span id="pix6-plane-p25-f2-unit" data-translation-unit="pix6-plane-p25-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p25-f2.jpeg" width={1596} height={508} figureId="pix6-plane-p25-f2" alt={"PIX6固定翼・QuadPlane版 原典物理25頁の図2"} caption={"PIX6固定翼・QuadPlane版 原典物理25頁の図2"} />
+
+<span id="pix6-plane-p26-body" data-translation-unit="pix6-plane-p26-body"></span>
+
+2. 無線フェイルセーフ（スロットルフェイルセーフ）を設定します。
+作動時の動作を「RTL」に設定し、フェイルセーフのPWM値を設定します（通常は変更不要です）。スロットルが975を下回るとフェイルセーフが作動するように設定しているため、送信機でもスロットルのフェイルセーフ値を設定する必要があります。送信機のスロットルトリムボタンを操作し、フェイルセーフ時の送信機のCH3入力値が10未満または975超となるか確認します。Radiolink AT9S Proを例とします。「Mode」ボタンを押して基本メニューを開き、「FAIL SAFE」を選びます。「Push」を押して「Channel 3: Throttle」を選びます。ダイヤルを回して「F/S」を選び、「Push」ボタンを押します。値が表示されれば設定は完了です。トリムボタンを操作し、元に戻してください。
+無線フェイルセーフが作動すると、以下のいずれかの動作になります。
+- 機体がすでにディスアームされている場合は、何も起こりません。
+- 機体が着陸済みの場合、またはStabilizeもしくはAcroモードで操縦者のスロットルがゼロの場合、モーターは直ちにディスアームされます。
+- GPS測位が完了し、機体がホーム位置から2 mより遠い場合は、RTL（離陸地点への帰還）を実行します。
+- GPS測位ができていない、機体がホーム位置から2 m以内にいる、または「FS_THR_ENABLE」が「Enabled Always Land」に設定されている場合は、「LAND」を実行します。
+- 自動モードでフェイルセーフの選択肢が「Enabled_continue_in_auto_mode」の場合、実行中のタスクを続けます。
+- フェイルセーフが解除された場合（スロットルが975を超えた場合）、機体は事前に設定したフェイルセーフに対応するフライトモードで飛行を続け、通常の飛行に使っていた直前のモードには自動で戻りません。
+たとえば、フェイルセーフをRTLに設定し、機体がStabilizeモードで通常飛行しているとします。信号断でフェイルセーフが作動すると、機体はStabilizeモードから設定済みのRTLモードへ自動的に切り替わります。帰還中に送信機と受信機の通信が復旧してフェイルセーフが解除されても、機体はRTLモードでの飛行を続けます。再びStabilizeモードで飛行するには、フライトモードスイッチをいったん別の位置に切り替え、その後Stabilizeの位置に戻します。
+3. 送信機の姿勢フェイルセーフを設定します。
+フライトモードの設定にフェイルセーフ用のモードがあることが前提です。Radiolink AT9S Proを例とします。送信機の電源を入れ、設定するスイッチをRTLモード、またはフェイルセーフに使う任意のモードに切り替えます。「Mode」を押して基本メニューを開き、フェイルセーフを選びます。「Push」を押して「5: Attitude」を選び、「F/S」に切り替えて「Push」を長押しすると、下の数値が変わります。Mission Plannerを開いて確認します。送信機の電源を切り、Mission Plannerで「RTL」と表示されることを確認してください。
+
+## 5. 固定翼機の概要と接続
+
+### 5.1 4チャンネル固定翼機
+4つの出力チャンネルを使い、ロール、ピッチ、ヨー、スロットルを個別に制御します。
+
+#### RC送信機の入力を確認する
+FBWAモードで機体を水平に保ち、送信機のスティックを動かして、次の入力を行います。
+
+| 入力 | 動作 |
+| --- | --- |
+| 右ロール | 右エルロンが上がり、左エルロンが下がる |
+| 左ロール | 左エルロンが上がり、右エルロンが下がる |
+
+<span id="pix6-plane-p27-body" data-translation-unit="pix6-plane-p27-body"></span>
+
+| 入力 | 動作 |
+| --- | --- |
+| 機首上げ | エレベーターが上がる |
+| 機首下げ | エレベーターが下がる |
+| 右ヨー | ラダーが右へ動く |
+| 左ヨー | ラダーが左へ動く |
+
+舵面が正しく反応しない場合は、パラメーター「RCn_reversed」の値を0から1、または1から0に変更します。送信機で出力を反転させないでください。必ずオートパイロット側で変更してください。
+同じ入力をMANUALモードでも再確認します。すべてが正しく設定されていれば、機体はほぼ飛行できる状態です。
+MANUALモードで舵面の動きがスティック操作に対して逆になる場合は、対応するRC入力を反転します。Mission Plannerの「SETUP」→「Mandatory Hardware」→「Radio Calibration」画面で「RCn_REVERSED」を設定できます。各入力バーの横に「Reverse」チェックボックスがあり、選択すると該当するパラメーターを反転できます。ただし、送信機の校正を正しく行っていれば、RC入力を反転し直す必要はありません。
+
+#### サーボトリム
+サーボトリムを調整するには、MANUALモードに切り替えます。サーボトリムは「SERVOn_TRIM」パラメーターで設定します。
+送信機のスティックが中央にあるときにサーボが中立になるよう、トリム値を調整します。トリム値がPWMの1450〜1550に収まらない場合は、機械的なトリム調整を推奨します。
+
+### 5.2 エレボン機
+エレボン機はデルタ翼機とも呼ばれ、構造が簡単で頑丈なことから広く使われています。一般的なエレボン機には、サーボ出力が2つとスロットル出力が1つあります。
+
+#### 機体の設定
+エレボン機のAPM:Plane推奨設定は、次のとおりです。
+
+| パラメーター | 値 | 意味 |
+| --- | --- | --- |
+| SERVO1_FUNCTION | 77 | 左エレボン |
+| SERVO2_FUNCTION | 78 | 右エレボン |
+| SERVO3_FUNCTION | 70 | スロットル |
+
+#### サーボ設定と反転
+次にサーボが正しい方向に動くようにします。プロペラを取り外した状態でバッテリーを接続し、RC送信機の電源を入れます。FBWAモードに切り替え、安全スイッチがある場合は押してサーボ出力を有効にします。
+この時点で、オートパイロットとRC送信機の両方からエレボンを制御できるはずです。正しい動きが得られるよう、2つのサーボそれぞれの反転設定と機能を調整します。
+RC送信機から操縦入力を行わない場合の、エレボン機の正しいFBWA（自動姿勢安定化）動作は次のとおりです。
+
+| 機体の動き | 動作 |
+| --- | --- |
+| 右ロール | 左エレボンが上がり、右エレボンが下がる |
+| 左ロール | 右エレボンが上がり、左エレボンが下がる |
+| 機首下げ | 両方のエレボンが上がる |
+| 機首上げ | 両方のエレボンが下がる |
+
+<span id="pix6-plane-p28-body" data-translation-unit="pix6-plane-p28-body"></span>
+
+正しい動きが得られない場合は、左右のサーボ出力の割り当てと、それぞれのエレボンの反転設定を調整します。
+調整するパラメーターは「SERVO1_REVERSED」、「SERVO2_REVERSED」、「SERVO1_FUNCTION」、「SERVO2_FUNCTION」です。
+- サーボ1の左エレボンがピッチ補正とロール補正の両方で逆向きに動く場合は、「SERVO1_REVERSED」を1に設定します。
+- サーボ1の左エレボンがピッチには正しく反応する一方、ロールには正しく反応しない場合は、「SERVO1_FUNCTION」を変更します。
+- 右エレボンについても、サーボの反転または機能の変更を行います。
+
+#### サーボトリム
+サーボトリムの調整中はMANUALモードを維持します。サーボトリムは「SERVOn_TRIM」パラメーターで設定します。
+送信機のスティックが中央にあるときにサーボが中立になるよう、トリム値を調整します。初期値1500からPWM値を50より大きく調整する必要がある場合は、代わりに機械的なトリム調整を推奨します。
+
+#### ミキシングゲイン
+「MIXING_GAIN」は、エレボン機にとって重要なパラメーターです。ロールとピッチの入力を組み合わせてエレボンを動かすときのゲインを指定します。
+たとえば「MIXING_GAIN」が0.5の場合は、次の出力を使用します。
+- 左エレボン＝（ロール＋ピッチ）×0.5
+- 右エレボン＝（ロール－ピッチ）×0.5
+
+### 5.3 Vテール機
+従来型のエレベーターとラダーに代わる一般的な構成が、VテールやAテール（上下を逆にしたVテール）です。
+Vテール機の機能は一般的な機体と同じですが、サーボ出力には専用の設定が必要です。送信機側ではVテールミキシングを使用しないでください。任意のチャンネルを選ぶこともできますが、一般的なVテール構成ではチャンネル2と4をサーボ出力に使用します。
+
+#### 構成と設定
+
+| パラメーター | 値 | 意味 |
+| --- | --- | --- |
+| SERVO1_FUNCTION | 4 | エルロン |
+| SERVO2_FUNCTION | 79 | 左Vテール |
+| SERVO3_FUNCTION | 70 | スロットル |
+| SERVO4_FUNCTION | 80 | 右Vテール |
+
+#### RC送信機の入力を確認する
+FBWAモードで機体を水平に保ち、次の入力を行います。
+
+| 入力 | 動作 |
+| --- | --- |
+| 右ロール | 右エルロンが上がり、左エルロンが下がる |
+| 左ロール | 左エルロンが上がり、右エルロンが下がる |
+| 機首上げ | 尾翼の両方の舵面が上がる |
+| 機首下げ | 尾翼の両方の舵面が下がる |
+| 右ヨー | 尾翼の両方の舵面が右へ動く |
+| 左ヨー | 尾翼の両方の舵面が左へ動く |
+
+<span id="pix6-plane-p29-body" data-translation-unit="pix6-plane-p29-body"></span>
+
+同じ入力をMANUALモードでも再確認します。すべてが正しく設定されていれば、機体はほぼ飛行できる状態です。
+エルロンが正しく反応しない場合は、対応する「SERVOn_REVERSED」の値を0から1、または1から0に変更して出力を反転します。
+
+#### Aテール機
+Aテール機（上下を逆にしたVテール）でも、舵面は上記と同じ方向に動く必要があります。サーボの反転設定または機能は、同様のVテール構成とは逆になる場合があります。
+
+#### サーボトリム
+サーボトリムを調整するには、MANUALモードへ戻します。サーボトリムは「SERVOn_TRIM」パラメーターで設定します。
+送信機のスティックが中央にあるときにサーボが中立になるよう、トリム値を調整します。トリム値がPWMの1450〜1550に収まらない場合は、機械的なトリム調整を推奨します。
+
+#### ミキシングゲイン
+「MIXING_GAIN」は、Vテール機にとって重要なパラメーターです。ヨー出力とピッチ出力を組み合わせてVテールを動かすときのゲインを指定します。たとえば「MIXING_GAIN」が0.5の場合は、次の出力を使用します。
+- 左Vテール＝（ヨー＋ピッチ）×0.5
+- 右Vテール＝（－ヨー＋ピッチ）×0.5
+
+### 5.4 固定翼機への接続
+
+<span id="pix6-plane-p29-f1-unit" data-translation-unit="pix6-plane-p29-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p29-f1.jpeg" width={3783} height={3369} figureId="pix6-plane-p29-f1" alt={"PIX6固定翼・QuadPlane版 原典物理29頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理29頁の図1"} />
+
+<span id="pix6-plane-p30-body" data-translation-unit="pix6-plane-p30-body"></span>
+
+### 5.5 バッテリーモニターの設定
+PIX6には6ピンの接続ケーブルに対応した、専用の電源監視ポートが2つあります。一方はアナログ電源モニター用（Power1）、もう一方はI2C電源モニター用（Power2）です。
+
+1. Power1を使用する場合は、次の設定で「Battery Monitor 1」を有効にします。
+   - 「Monitor」：「Analog Voltage and Current」
+\
+   次にフライトコントローラーを再起動して、以下を設定します。
+   - 「Sensor」：「0: Other」
+   - 「HW Ver」：「4: The Cube or Pixhawk」
+   - 「6. Amperes per volt」：22
+\
+   「Full Parameters List」で「BATT_CURR_PIN」を探して、5に変更します。
+2. Power2を使用する場合は、次の設定で「Battery Monitor 2」を有効にします。
+   - 「Monitor」：「INA2XX」
+\
+   フライトコントローラーを再起動して、「Full Parameters List」で次のパラメーターを探し、変更します。
+   - 「BATT2_I2C_BUS」：1
+   - 「BATT2_I2C_ADDR」：65
+
+すべての変更後、フライトコントローラーを切り離して電源を入れ直し、再度この画面を開きます。「1. measured battery voltage」に実測したバッテリー電圧を入力します。「2. Battery Voltage (calced)」の表示値が実測したバッテリー電圧と一致し、値が変動しなくなれば、設定は正常です。
+
+**注**：設定が正しくないと、アームできない、またはアーム後にブザーが速く鳴ることがあります。電源設定が正しくないため、設定し直してください。保護機能が繰り返し作動する場合、低バッテリー保護が有効になっているためにバッテリー監視が正確に行われていない可能性があります。
+
+バッテリーモニターを無効にするには、「Monitor」で「0: disable」を選択します。
+
+<span id="pix6-plane-p30-f1-unit" data-translation-unit="pix6-plane-p30-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p30-f1.jpeg" width={1593} height={520} figureId="pix6-plane-p30-f1" alt={"PIX6固定翼・QuadPlane版 原典物理30頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理30頁の図1"} />
+
+<span id="pix6-plane-p31-body" data-translation-unit="pix6-plane-p31-body"></span>
+
+## 5.6 LED表示、アーム、トラブルシューティング
+### 5.6.1 LED表示
+- 青と赤の点滅：初期化中
+- 黄が2回点滅：エラー。アームが拒否されました。
+- 青の点滅：Stabilize。アーム可能。RTLまたはPosHoldに失敗。
+- 緑の点滅：GPS測位済み。アームと離陸が可能。RTL。
+- 緑の点灯と長い「ピー」音：アーム済みで離陸可能。
+- 黄の点滅：送信機フェイルセーフ作動。
+- 黄の点滅と繰り返し音：バッテリーフェイルセーフ作動。
+- 黄と青の点滅と高・高・低の音：GPSデータエラーまたはGPSフェイルセーフ作動。
+
+### 5.6.2 アームとディスアーム
+アームする前に、次の事項を確認してください。
+
+- 固定翼機は、初期設定ではどのモードでも、アームする前にGPS測位が必要です。屋内で飛行させる場合やGPS信号がない場合は、Mission PlannerでGPSチェックを無効にできます。
+- GPSチェックを無効にするには、「All」「GPS lock」「GPS Configuration」のチェックを外し、その他の項目をすべて選択します。通常の飛行では「All」を選択します。変更後は「Write Parameters」をクリックして設定を保存してください。
+- メモリーカードを挿入していない場合は、「Logging Available」と「All」のチェックを外してください。
+- 「Full Parameter List」の「ARMING_CHECK」でもGPSチェックを無効にできます。
+
+<span id="pix6-plane-p31-f1-unit" data-translation-unit="pix6-plane-p31-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p31-f1.jpeg" width={1913} height={810} figureId="pix6-plane-p31-f1" alt={"PIX6固定翼・QuadPlane版 原典物理31頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理31頁の図1"} />
+
+<span id="pix6-plane-p32-body" data-translation-unit="pix6-plane-p32-body"></span>
+
+- 電源投入後はフライトコントローラーを動かしたり揺らしたりせず、ステータスLEDが青または緑で点滅するまで待ちます。
+- 固定翼モードでSDカードに地形データがない場合、Mission Plannerは「Bad or No terrain Data」と表示します。原典によれば通常の飛行に影響せず、無視できます。
+- 安全スイッチを長押しすると、すべてのチャンネルを操作したり、機体の飛行状態を確認したりできます。このとき、プロペラの近くに手を置かないよう注意してください。
+
+固定翼機のアームには、Mission Plannerを使用する方法と、送信機を使用する方法があります。送信機からのアーム操作は「ARMING_REQUIRE」と「ARMING_RUDDER」で制御されます。
+
+**ARMING_REQUIRE**
+- 0：送信機からのアーム操作を無効にします。安全スイッチを押すと機体がアーム状態になります。
+- 1：送信機でフライトコントローラーをアームし、スロットルが最小位置の場合、スロットルモーターチャンネルは送信機校正時に使用した最小チャンネル値（初期値）を出力します。
+- 2：送信機でフライトコントローラーをアームし、スロットルが最小位置の場合、スロットルモーターチャンネルから出力されません。この場合、ESCが警告音を発します。
+
+**ARMING_RUDDER**
+- 0：送信機からのアーム操作を無効にします。
+- 1：送信機のアーム操作でフライトコントローラーをアームできますが、送信機のアーム操作ではアームできません（初期値。着陸後は安全スイッチでディスアームすることを推奨）。
+- 2：送信機のアーム操作で、機器のアームとディスアームができます。
+
+**初期設定でのアーム手順**
+1. 赤いLEDが点灯し続けるまで安全スイッチを長押しします。
+2. 送信機でアーム操作を行います。
+
+**アーム操作**
+1. 赤いLEDが点灯し続けるまで安全スイッチを長押しします。
+2. 下図のように左スティックでアーム操作を行います（モード2）。
+3. 5秒間保持します。
+3. ブザーが長く鳴り、フライトコントローラーのLEDが点灯し続ければ、アーム成功です。
+
+<span id="pix6-plane-p32-f1-unit" data-translation-unit="pix6-plane-p32-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p32-f1.jpeg" width={92} height={102} figureId="pix6-plane-p32-f1" alt={"PIX6固定翼・QuadPlane版 原典物理32頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理32頁の図1"} />
+
+<span id="pix6-plane-p33-body" data-translation-unit="pix6-plane-p33-body"></span>
+
+**注記**
+1. 送信機のスティックモードがモード2以外の場合、CH3を最小、CH4を最大にしてアームします。動作はMission Plannerで確認できます。上図はCH3が最小、CH4が最大の状態です。
+2. アーム操作時にブザー音が鳴った場合、アームに失敗しています。フライトコントローラーをMission Plannerに接続し、エラーメッセージを確認して次節に従って問題を解消します。
+
+**初期設定でのディスアーム手順**
+赤いLEDが点滅するまで安全スイッチを長押しします。機体は送信機からの操作に反応しなくなります。
+
+**ディスアーム操作**
+下図のアーム操作を左スティックで行い、5秒間保持します（モード2）。フライトコントローラーのLEDが点滅し、プロペラの回転が止まれば、ディスアーム成功です。
+
+**注記** モード2以外の場合、CH3とCH4を最小にしてディスアームします。
+
+### 5.6.3 アーム失敗時のトラブルシューティング
+アーム前の安全チェック：
+1. 送信機の校正
+2. 加速度計の校正
+3. コンパスの正常性
+4. コンパスのオフセット
+5. コンパスの校正
+6. 磁場の強さ
+7. 気圧計の正常性
+8. ジオフェンスとGPS測位
+9. 基板電圧
+
+<span id="pix6-plane-p33-f1-unit" data-translation-unit="pix6-plane-p33-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p33-f1.jpeg" width={91} height={115} figureId="pix6-plane-p33-f1" alt={"PIX6固定翼・QuadPlane版 原典物理33頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理33頁の図1"} />
+
+<span id="pix6-plane-p33-f2-unit" data-translation-unit="pix6-plane-p33-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p33-f2.jpeg" width={1917} height={539} figureId="pix6-plane-p33-f2" alt={"PIX6固定翼・QuadPlane版 原典物理33頁の図2"} caption={"PIX6固定翼・QuadPlane版 原典物理33頁の図2"} />
+
+<span id="pix6-plane-p34-body" data-translation-unit="pix6-plane-p34-body"></span>
+
+アーム前の安全チェックの詳細は次のリンクを参照してください。
+https://ardupilot.org/copter/docs/common-prearm-safety-checks.html
+
+アームに失敗するとフライトコントローラーのLEDが黄色で点滅し、アーム操作時にブザーが鳴ります。Mission Plannerに接続し、下図の画面でエラーメッセージを確認します。
+
+赤字で「PreArm」から始まるメッセージは発生中の問題を示します。以下のメッセージと対処方法を参照してください。赤字が表示されない場合は、アーム操作を行って表示させるか、メッセージ欄の最上行を確認します。
+
+問題を解決した後、フライトコントローラーの電源を入れ直します。正常に起動するとステータスLEDが青で点滅し、アーム可能な状態になります。
+
+**エラーメッセージの例**
+- safe switch：安全スイッチが閉じていません。全パラメーター一覧で「BRD_SAFETYENABLE」の値を確認し、1の場合は0に変更します。
+- safe switch：安全スイッチが閉じていません。全パラメーター一覧で「BRD_SAFETYENABLE」の値を確認し、1の場合は0に変更します。
+- RC not calibrated：送信機が校正されていません。「RC3_MIN」と「RC3_MAX」を初期値の1100と1900から変更する必要があります。CH1〜CH4のMINは1300以下、MAXは1700以上とします。
+
+**気圧計のエラー**
+- Baro not healthy：気圧センサーが異常を報告しています。通常はハードウェア故障の兆候です。
+- Alt disparity：気圧計の高度が慣性航法（気圧計と加速度計）による推定高度と2 mを超えて異なります。通常は一時的なメッセージで、
+
+<span id="pix6-plane-p34-f1-unit" data-translation-unit="pix6-plane-p34-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p34-f1.jpeg" width={1597} height={839} figureId="pix6-plane-p34-f1" alt={"PIX6固定翼・QuadPlane版 原典物理34頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理34頁の図1"} />
+
+<span id="pix6-plane-p35-body" data-translation-unit="pix6-plane-p35-body"></span>
+
+フライトコントローラーを接続した直後、または急な落下などで強い衝撃を受けたときに発生します。解消しない場合は、加速度計の校正が必要か、気圧計のハードウェアに問題がある可能性があります。
+
+**コンパスのエラー**
+- Compass not healthy：コンパスセンサーが異常を報告しています。ハードウェア故障の兆候です。
+- Compass not calibrated：コンパスが校正されていません。「COMPASS_OFS_X、Y、Z」が0か、前回の校正後に接続したコンパスの数または種類が変わっています。
+- Compass offsets too high：主コンパスのオフセットの大きさ（√(x²+y²+z²)）が500を超えています。金属がコンパスに近すぎる場合に発生します。内蔵コンパスだけを使用している場合（非推奨）は、基板内の金属が原因でオフセットが大きいだけで、実際には問題がない可能性があり、その場合はコンパスチェックを無効にすることもできます。
+- Check mag field：検出した磁場が想定値より35%高いか低い状態です。想定値は530であり、原典では874超または185未満と記載されています。磁場の強さは場所によって異なりますが、範囲が広いため、コンパス校正でオフセットが適切に求められなかった可能性が高く、再校正が必要です。
+- Compasses inconsistent：内蔵と外付けのコンパスが指す方向に45度を超える差があります。通常は外付けコンパスの向き（「COMPASS_ORIENT」）の設定が原因です。
+
+**GPS関連のエラー**
+- GPS Glitch：GPSに異常があり、LoiterやPosHoldなどGPSが必要なフライトモードを使用しているか、円形フェンスが有効です。または、その両方です。
+- Need 3D Fix：GPSの3次元測位が未確立で、GPSが必要なフライトモードを使用しているか、円形フェンスが有効です。または、その両方です。
+- Bad Velocity：慣性航法システムによる機体の速度が50 cm/sを超えています。機体の移動や落下、加速度計の校正不良、GPSの更新レートが想定の5 Hzを下回っていることなどが原因になり得ます。
+- High GPS HDOP：GPSの位置精度を表すHDOPが2.0を超えており、GPSが必要なフライトモードを使用しているか、円形フェンスが有効です。または、その両方です。数分待つ、空が見通せる場所へ移す、FPV機器などの干渉源がGPSから離れているか確認することで解消する場合があります。「GPS_HDOP_GOOD」を2.2または2.5に上げ、チェックを緩和することもできます。最終手段としてフェンスを無効にし、StabilizeやAltHoldなどGPSを必要としないモードで離陸し、アーム後にLoiterへ切り替えることもできますが、非推奨です。
+- 注記：GPS HDOPはMission Plannerの「Quick」タブで確認できます（下図）。
+
+**INSチェック（加速度計とジャイロ）**
+- INS not calibrated：加速度計のオフセットの一部またはすべてが0です。加速度計の校正が必要です。
+- Accels not healthy：加速度計の一つが異常を報告しています。ハードウェアの問題のほか、ファームウェア更新直後で基板を再起動していない場合にも発生します。
+- Accels inconsistent：加速度計が報告する加速度に1 m/s²以上の差があります。加速度計を再校正する必要があるか、ハードウェアに問題があります。
+- Gyros not healthy：ジャイロの一つが異常を報告しており、ハードウェアの問題が考えられます。ファームウェア更新直後で基板を再起動していない場合にも発生します。
+
+<span id="pix6-plane-p36-body" data-translation-unit="pix6-plane-p36-body"></span>
+
+- Gyro cal failed：ジャイロ校正でオフセットを取得できませんでした。多くの場合、赤と青のLEDが点滅するジャイロ校正中に機体を動かしたことが原因です。機体を揺らさないようにしてバッテリーを抜き差しすると解消する可能性があります。スパイクなどセンサーのハードウェア故障も原因となります。
+- Gyros inconsistent：二つのジャイロが報告する機体の回転速度に20度/秒を超える差があります。ハードウェア故障やジャイロ校正不良が考えられます。
+
+**基板電圧のチェック**
+- Check Board Voltage：基板内部の電圧が4.3 V未満か5.8 V超です。
+- 作業台上などでUSBケーブルから給電している場合は、PCからフライトコントローラーへの供給電流が不足している可能性があります。USBケーブルを交換してみてください。
+- バッテリー給電時に発生した場合は重大な問題です。飛行前に電源モジュールやバッテリーなどの電源系統をよく確認してください。
+
+**パラメーターのチェック**
+- Ch7&amp;Ch8 Opt cannot be same：補助機能スイッチに同じオプションが設定されています。混乱の原因となるため、この設定は許可されません。
+- Check FS_THR_VALUE：無線フェイルセーフのPWM値が、スロットルチャンネル（CH3）の最小値に近すぎます。
+- Check ANGLE_MAX：機体の最大傾斜角を制御する「ANGLE_MAX」が10度（1000）未満か80度（8000）超に設定されています。
+
+### 5.7 ESCの校正
+まず、機体が正しく接続され、校正が完了して正常にアームできることを確認してから、プロペラを外してください。
+1. 送信機のスロットルを最大位置にし、機体の電源を入れます。LEDが複数の色で点滅したら電源を切ります。
+2. 再び電源を入れます。ビープ音が鳴るまで送信機を操作しないでください。
+3. スロットルを最小位置にします。ビープ音の後、スロットルをわずかに上げます。モーターが回転すれば校正完了です。回転しなければ手順を繰り返してください。
+
+### 5.8 対気速度
+対気速度センサーを正しく設定すると、AUTO、CRUISE、FBWBなど自動スロットルモードで機体が高度を維持する能力が向上し、自動着陸の性能も大きく改善します。失速のリスクも軽減できます。
+センサーをPIX6のI2Cポートに接続します。他のポートに接続する場合は https://ardupilot.org/plane/docs/airspeed.html を参照してください。フライトコントローラーをMission Plannerに接続し、「Air airspeed」から「PX4/Pixhawk EagleTree」または「MEAS I2C」を選択します。
+
+<span id="pix6-plane-p37-body" data-translation-unit="pix6-plane-p37-body"></span>
+
+**設定後の確認**
+対気速度センサーの吸入口に息を吹き込み、下図のMission Plannerで対気速度データが変化するか確認します。変化する場合、設定は適切です。
+
+**離陸時の校正**
+電源投入後、データが安定するまで1分以上待ってから、ゼロ点を校正します。
+1. 風が校正に影響しないよう、対気速度センサーの吸入口を軽くふさぎます。
+2. Mission Plannerに接続して下図の画面を開き、「PREFLIGHT_CALIBRATION」を選んで「Execute Action」をクリックし、処理が終わるまで数秒待ちます。
+
+この操作で気圧計と対気速度センサーが再校正され、高度がゼロに戻ります。
+
+<span id="pix6-plane-p37-f1-unit" data-translation-unit="pix6-plane-p37-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p37-f1.jpeg" width={1596} height={518} figureId="pix6-plane-p37-f1" alt={"PIX6固定翼・QuadPlane版 原典物理37頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理37頁の図1"} />
+
+<span id="pix6-plane-p37-f2-unit" data-translation-unit="pix6-plane-p37-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p37-f2.jpeg" width={395} height={289} figureId="pix6-plane-p37-f2" alt={"PIX6固定翼・QuadPlane版 原典物理37頁の図2"} caption={"PIX6固定翼・QuadPlane版 原典物理37頁の図2"} />
+
+<span id="pix6-plane-p38-body" data-translation-unit="pix6-plane-p38-body"></span>
+
+**対気速度センサーの自動校正**
+1. 「ARSPD_AUTOCAL」を1に設定します。
+2. 離陸して5分間旋回します。どのモードでも実施でき、自動飛行の調整が済んでいる場合は保持モードまたはRTLで5分間飛行できます。飛行中は2分ごとに校正値が更新・保存されます。二つの値の差が5%を超える場合にのみ変更・保存されます。
+3. 着陸後、「ARSPD_AUTOCAL」を0に変更します。
+4. 「ARSPD_RATIO」を確認します。通常は1.5〜3です。範囲外の場合は取り付け部から空気が漏れていないか点検します。
+
+**注意**
+1. 計算では高度による空気密度の変化を自動で補正します。
+2. 校正後は「ARSPD_AUTOCAL」を変更し、自動校正を無効にしてください。有効なままだと校正が繰り返され、風速の変化時に飛行に影響します。
+3. 精度を向上させるには、現在の気温を測定し、「GND_TEMP」に設定します。
+4. 完全に校正するまで対気速度センサーを使用しない場合は、「ARSPD_USE」を0に設定します。ただし、対気速度表示を有効にするには「ARSPD_ENABLE」を1に設定してください。
+
+### 5.9 水平校正
+下図のように機体を水平に置いてもMission Planner上で水平が示されない場合は、次の設定で修正できます。
+
+<span id="pix6-plane-p38-f1-unit" data-translation-unit="pix6-plane-p38-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p38-f1.jpeg" width={496} height={631} figureId="pix6-plane-p38-f1" alt={"PIX6固定翼・QuadPlane版 原典物理38頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理38頁の図1"} />
+
+<span id="pix6-plane-p39-body" data-translation-unit="pix6-plane-p39-body"></span>
+
+「Initial Setup」→「Mandatory Hardware」と進み、左側のメニューから「Accel Calibration」を選択して、「Calibrate Level」をクリックすると校正が始まります。
+
+### 5.10 ジオフェンス
+機体が設定した範囲から外れて飛行することを防ぐ安全機能です。有効化するとGPS測位の有無を検出します。測位していない場合は有効にできません。「Full Parameter List」で「FENCE_ENABLE」を0から1へ変更すると、有効になります。
+
+**設定パラメーター**
+「Full Parameter List」で次のパラメーターを検索して設定します。
+
+**FENCE_TYPE（ジオフェンスの種類）**
+- Altitude：高度による保護。設定高度を超えると保護動作を行います。
+- Circle：円形の保護。離陸点を中心とした円の半径を設定し、範囲を超えると保護動作を行います。
+- Altitude and Circle：円筒形の保護。離陸点を円の中心とし、半径と高度を設定します。円筒の範囲を超えると保護動作を行います。
+- Polygon：多角形の保護。フライトプランの地図で最大84点を使って多角形を描き、範囲を超えると保護動作を行います。
+- Altitude and Polygon：多角形による保護に高度の保護を追加します。
+- Circle and Polygon：多角形による保護に円による保護を追加します。緑色の領域が制限範囲となり、越えると保護動作を行います。
+
+<span id="pix6-plane-p39-f1-unit" data-translation-unit="pix6-plane-p39-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p39-f1.jpeg" width={1596} height={329} figureId="pix6-plane-p39-f1" alt={"PIX6固定翼・QuadPlane版 原典物理39頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理39頁の図1"} />
+
+<span id="pix6-plane-p39-f2-unit" data-translation-unit="pix6-plane-p39-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p39-f2.jpeg" width={1594} height={458} figureId="pix6-plane-p39-f2" alt={"PIX6固定翼・QuadPlane版 原典物理39頁の図2"} caption={"PIX6固定翼・QuadPlane版 原典物理39頁の図2"} />
+
+<span id="pix6-plane-p40-body" data-translation-unit="pix6-plane-p40-body"></span>
+
+**FENCE_ACTION**
+- All：上述の3種類の保護が関係します。
+- Report Only：制限範囲を超えた場合、Mission Plannerにメッセージのみが表示され、ほかの動作は行いません。
+- RTL or Land：帰還または着陸します。
+
+- FENCE_ALT_MAX（最高高度）：保護で制限する最高飛行高度（10〜1000 m）。
+- FENCE_RADIUS（最大半径）：保護で制限する最大飛行半径（30〜10000 m）。
+- FENCE_ALT_MIN（最低高度）：保護で制限する最低飛行高度（−100〜100 m）。
+
+### 5.11 内蔵OSD
+OSDは「On Screen Display」の略称で、文字、図形、画像を表示端末に表示する技術です。機体の状態を受信映像に表示できます。各モジュールのデータをOSDモジュールに統合し、監視データをFPVゴーグルやスクリーンなどの端末に送って、伝送映像に重ねて表示できます。PIX6フライトコントローラーにはOSDチップが内蔵されています。外付けOSDモジュールは不要で、映像伝送機器とカメラに対応する信号線をPIX6のOSDポートに接続するとOSDを利用できます。
+
+<span id="pix6-plane-p40-f2-unit" data-translation-unit="pix6-plane-p40-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p40-f2.jpeg" width={441} height={295} figureId="pix6-plane-p40-f2" alt={"PIX6固定翼・QuadPlane版 原典物理40頁の図2"} caption={"PIX6固定翼・QuadPlane版 原典物理40頁の図2"} />
+
+<span id="pix6-plane-p40-f1-unit" data-translation-unit="pix6-plane-p40-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p40-f1.jpeg" width={1200} height={699} figureId="pix6-plane-p40-f1" alt={"PIX6固定翼・QuadPlane版 原典物理40頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理40頁の図1"} />
+
+<span id="pix6-plane-p41-body" data-translation-unit="pix6-plane-p41-body"></span>
+
+#### 5.11.1 設定
+**OSDパラメーター**
+- OSD_W_RESTVOLT：RESTVOLTの警告レベル。RESTVOLT項目が点滅するレベルを0〜100の範囲で設定します。
+- OSD_CELL_COUNT：バッテリーのセル数。平均セル電圧の表示に用います。−1は無効、0は十分に充電されたLiPo／Li-ionバッテリーの接続時にセル数を自動検出し、それ以外の値ではセル数を手動指定します。
+- OSD_CHAN：画面を切り替える送信機チャンネル。値は0、または5〜16です。
+- OSD_SW_METHOD：OSD画面の切替方法。0はチャンネル値が変化すると次の画面へ切り替えます。1は画面ごとに指定されたPWM範囲で画面を選択します。2は値が低から高に変化したときと、高い状態が続く間は1秒ごとに次の画面へ切り替えます。
+- OSD_OPTIONS：表示オプション。Decimal pack、Inverted Wind、Inverted AH Rollなど表示を変更するオプションを設定します。
+- OSD_FONT：使用するOSDフォント。0から使用可能なフォント数までの整数です。
+- OSD_V_OFFSET：映像内のOSDの垂直オフセット。
+- OSD_H_OFFSET：映像内のOSDの水平オフセット。
+- OSD_W_RSSI：RSSI項目が点滅する警告レベル。範囲は0〜99です。
+- OSD_W_NSAT：NSAT項目が点滅する警告レベル。範囲は0〜30です。
+- OSD_W_BATVOLT：BAT_VOLT項目が点滅する警告レベル。範囲は0〜100 Vです。
+- OSD_UNITS：表示単位。0はメートル法（m、km、m/s、km/h）、1はヤード・ポンド法（フィート、マイル、フィート毎秒、マイル毎時）、2はArduPilot標準（m、km、m/s）、3は航空用（フィート、海里、フィート毎分、ノット）です。
+- OSD_MSG_TIME：メッセージの表示時間。秒単位で設定します。
+- OSD_ARM_SCR：アーム時に表示する画面。0で無効になります。
+- OSD_DSARM_SCR：ディスアーム時に表示する画面。0で無効になります。
+- OSD_FS_SCR：フェイルセーフ作動時に表示する画面。0で無効になります。
+- OSD_BTN_DELAY：スティック操作でパラメーターを移動する際のチャタリング防止時間（ミリ秒）。
+- OSD_W_TERR：地形警告レベル。この値を下回るとTER_HGT項目が点滅します。−1で無効になります。
+- OSD_W_AVGCELLV：AVGCELLV項目が点滅する警告レベル。
+- OSD_TYPE：1はOSDチップがMAX7456であることを示します。
+
+<span id="pix6-plane-p42-body" data-translation-unit="pix6-plane-p42-body"></span>
+
+#### 5.11.2 Screen画面
+「Screen」では、ユーザーの画面に表示するレイアウトや項目を設定できます。
+
+1. 画面のレイアウトです。各項目を自由にドラッグして配置を調整できます。
+2. 画面に表示する項目です。必要な項目にチェックを入れて画面に表示できます。
+3. 現在の画面のレイアウトをコピーしたり、別の画面のレイアウトを現在の画面に貼り付けたりできます。
+4. 現在のすべての設定を書き込みます。
+
+<span id="pix6-plane-p42-f1-unit" data-translation-unit="pix6-plane-p42-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p42-f1.jpeg" width={1593} height={827} figureId="pix6-plane-p42-f1" alt={"PIX6固定翼・QuadPlane版 原典物理42頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理42頁の図1"} />
+
+<span id="pix6-plane-p42-f2-unit" data-translation-unit="pix6-plane-p42-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p42-f2.jpeg" width={1593} height={825} figureId="pix6-plane-p42-f2" alt={"PIX6固定翼・QuadPlane版 原典物理42頁の図2"} caption={"PIX6固定翼・QuadPlane版 原典物理42頁の図2"} />
+
+<span id="pix6-plane-p43-body" data-translation-unit="pix6-plane-p43-body"></span>
+
+## 6. QuadPlaneの設定と操作
+### 6.1 概要
+QuadPlaneは固定翼機とマルチコプターを組み合わせた機体です。垂直離着陸が可能で、移動速度と航続距離を大幅に伸ばせるほか、到着地点でホバリングしてマルチコプターと同様の作業を行えます。
+
+QuadPlaneはPlaneをベースとし、1基以上のモーターにマルチコプターと同様の安定制御を追加したものです。構成によっては4基以上のモーターを追加します。追加のモードやコマンドにより、マルチコプターと同様の離着陸・飛行が可能で、自動モードおよびオートパイロット補助モードのいずれでも、固定翼モードとマルチコプター型のVTOLモード間を滑らかに移行できます。追加ローターは通常の固定翼モードでも揚力と安定性を補えます。
+
+**注記** Planeファームウェアをインストールすると、パラメーター一覧に「Q_ENABLE」が表示されます。初期値の0ではQuadPlaneのサポートが無効です。1にすると有効になります。パラメーター一覧を更新すると、残りのQuadPlane用オプションが表示されます。QuadPlane固有のパラメーターはすべて「Q_」で始まります。
+
+#### 6.1.1 機体の種類と構成
+さまざまな構成が可能です。モーターはチルト制御の有無を選べ、基数は1基から8基以上までさまざまです。VTOL時の姿勢には、通常の固定翼飛行と同様の水平姿勢と、テールシッターと呼ばれる垂直姿勢があります。
+
+### 6.2 QuadPlaneの製作
+#### 6.2.1 一般的な要件
+さまざまな固定翼機をVTOL対応に改造できます。このような機体をQuadPlaneと呼びますが、モーターの配置はクアッドコプターに限らず、クアッド、ヘキサ、トライ、オクタ、オクタクアッドなど、ほとんどのマルチコプターの配置を使用できます。モーターを傾けてVTOLと固定翼飛行の両方に使用することもできます。機首を垂直にしてVTOL動作を行う構成もあります。
+
+主な要点は次のとおりです。
+- 追加の揚力用モーター、電源系統、必要な積載物を支えられる固定翼機体。
+- 全機体重量に加え、水平姿勢のVTOL構成で翼にかかる下向きの力にも対応できる揚力用モーターの出力。
+- 揚力用モーターが十分な推力を発揮できるよう、ローターディスク全体の上下に障害物がないこと。
+- モーターが常に垂直に推力を発生できるよう、翼、機体、取り付け部のねじれやたわみを最小限にすること。
+- 揚力用モーターの取り付け部に十分な強度があること。
+- 揚力用モーターと機体の空気抵抗を最小限にすること。
+
+#### 6.2.2 QuadPlaneの航続距離
+QuadPlaneへの改造によって、機体の潜在的な航続距離が伸びる場合があります。改造により機体重量と空気抵抗の両方が増えるため、一見すると意外かもしれません。
+
+<span id="pix6-plane-p44-body" data-translation-unit="pix6-plane-p44-body"></span>
+
+航続距離が伸びる理由は、QuadPlaneの搭載能力にあります。多くの固定翼機では、確実に離陸させる必要があるため、積めるバッテリーの量が限られます。離陸時、特にカタパルトやバンジーを使う場合には、機体を急速に加速して失速速度を上回る必要があります。加速が間に合わなければ墜落します。QuadPlaneは垂直に離陸するためこの問題を回避でき、前進飛行に必要な速度まで時間をかけて加速できます。
+
+このため、同じ機体でもVTOLモーターがない場合より、QuadPlaneの方が多くのバッテリーを積めることがあります。追加容量により、VTOLモーターによる重量と空気抵抗の増加を補って余りある場合があります。この利点を最大限に生かすには、VTOLでの消費電力を抑えるため、垂直離着陸を短時間で行う必要があります。
+
+航続距離を伸ばせるもう一つの要因は、前進用モーターのプロペラと動力伝達系の選択に自由度があることです。通常の離陸が不要なため、離陸時の大きな推力に合わせて前進用モーターを最適化する必要がありません。そのため、前進巡航の効率が高い大径プロペラやギヤードモーターを使用できます。長距離を飛行させるには、前進用に内燃機関を使用する方法もあります。同じ燃料重量であれば、ガソリンエンジンは電動モーターよりも長時間運転できます。
+
+### 6.3 QuadPlaneの飛行
+#### 6.3.1 VTOLと固定翼飛行の間の移行
+QuadPlaneの移行とは、主にVTOL（マルチコプター型）で飛行する状態と、通常の固定翼機として飛行する状態との切替です。どちらの方向にも移行でき、操縦者の指示、対気速度・姿勢・高度（補助付き固定翼飛行）、ミッション中のフライトモード変更により、自動で開始することもあります。
+
+通常は送信機のフライトモードチャンネル、またはMission Plannerでモード変更を指示し、移行を開始します。移行中は機体の種類や「Q_OPTIONS」の設定に応じ、確実に移行するため、以下に示すように姿勢や上昇率などの操縦が変更または制限されることがあります。
+
+**VTOLから固定翼モードへの移行**
+MANUALまたはACROに移行すると、VTOLモーターは直ちに停止します。チルトローターではモーターも直ちに前進飛行方向へ向きます。
+
+**警告** 対気速度が不足していると、直ちに失速します。MANUALをとっさの退避操作に割り当てている場合、QuadPlaneではこの位置を変更したり、MANUALを外してQSTABLIZE（原文表記）やQLOITERを代わりに設定したりする利用者もいます。また、追い風方向に移行し、移行時間が短く、テールシッター以外で対気速度センサーを使用していない場合、VTOL補助が終わった時点で十分な対気速度に達しておらず、失速する可能性があります。
+
+その他の固定翼モードでは、対気速度が「AIRSPEED_MIN」（センサーがない場合は推定値）に達するまで、VTOLモーターが揚力と安定性を補います。この段階を「Transition airspeed wait」と呼びます。チルトしない構成では、前進用モーターの推力を、移行先の固定翼モードに準じてスロットルスティックで制御します。
+
+<span id="pix6-plane-p45-body" data-translation-unit="pix6-plane-p45-body"></span>
+
+- FBWB／CRUISEへの移行では、そのモードと同様に、対気速度センサーの有無に応じて、スロットルスティックで速度またはスロットル値として前進推力を制御します。移行中はプッシャーの最小スロットルが適用されます。「TKOFF_THR_MIN」が0以外ならその値、0なら「TRIM_THROTTLE」が最小スロットルになります。
+- FBWA／STABILIZEへの移行では前進用スロットルを直接制御します。スティックを下げると推力は最小またはゼロでホバリングし、上げると前進推力が増します。VTOLモーターはQHOVERに近い挙動で、移行中の高度を維持しようとします。
+- 移行中、「Q_OPTIONS」のビット0を設定していなければ、エレベーター入力はVTOLモーターへの上昇・下降指示となり、ロール入力はロール姿勢を変更します。
+
+チルトローターでは、スロットルが中立位置以上になると、前進対気速度を得るためモーターが「Q_TILT_MAX」まで傾きます。FBWA／STABILIZEへの移行中にスロットルが中立未満なら、前進推力成分を制御するため、VTOLモーターがその位置に応じて垂直側へ戻ります。構成を問わず、FBWB／CRUISEへの移行では完了までスロットルスティックは作用しません。モーター全体の推力はQHOVERに近い挙動を示し、移行中の高度を維持しようとします。「Q_OPTIONS」のビット0を設定していなければ、移行中のエレベーター入力はVTOLモーターへの上昇・下降指示となり、ロール入力はロール姿勢を変更します。
+
+**警告** 「Q_OPTIONS」のビット0を設定していなければ、対気速度が上がるまでの待機段階でエレベーターを引くと、機首が上がるだけでなく、上昇補助のためVTOLモーターの出力も増加します。設定している場合はピッチだけが変化し、高度は変化しません。チルトローターでは、移行が遅れたり、終わらなくなったりすることがあります。このビットを設定したチルトローターでは、移行が完了するまでピッチスティックを引かないでください。
+
+「AIRSPEED_MIN」に達すると、VTOL専用モーターの出力は「Q_TRANSITION_MS」ミリ秒（初期値5000、つまり5秒）をかけて徐々に下がり、その後停止します。チルトローターは徐々に完全な前進推力方向へ向きます。移行が終わると、現在の固定翼モードに応じた通常のスロットル・姿勢制御に戻ります。
+
+「Q_TRANS_FAIL」が0以外の場合、「AIRSPEED_MIN」に到達するまでに設定時間を超えると移行が中止され、機体は直ちに「Q_TRANS_FAIL_ACT」で指定した動作を実行します。初期値の0ではタイムアウトが無効です。
+
+**チルトローターのみの注記** 「Q_OPTIONS」のビット19を設定し、「Q_TRANS_FAIL」が0以外で、対地速度が「AIRSPEED_MIN」の半分を超える場合は、固定翼への移行が直ちに完了します。対気速度センサーがなく、向かい風への移行で旋回するまで正確な対気速度を推定できない場合に役立ちます。このタイムアウトと「Q_OPTION」（原文表記）を使わない場合、低い対地速度によって対気速度が「AIRSPEED_MIN」未満と報告され、移行がいつまでも終わらないことがあります。
+
+**注記** 移行中に使われた対気速度は、DataFlashログの「CTUN.As」で確認できます。この値には、対気速度センサーが有効であればその値、そうでなければ合成対気速度が使われます。
+
+<span id="pix6-plane-p46-body" data-translation-unit="pix6-plane-p46-body"></span>
+
+**固定翼モードからVTOLへの移行**
+固定翼モードからQuadPlaneのVTOLモードへ切り替えると、前進用モーターの推力は直ちに止まり、機体が減速する間は動翼で安定性を維持します。このため、高速飛行中でもQuadPlaneモードに移行できます。チルトローターは直ちにVTOL位置へ動きます。
+
+- 減速中は必要に応じてVTOLの姿勢制御が加わります。
+- 高度保持型のVTOLモードへ移行すると、固定翼の前進飛行から減速している間、必要に応じてVTOLモーターの出力を調整し、高度を維持します。
+- 高度を保持しないVTOLモードへ移行すると、スロットル指示どおりの垂直推力を発生します。
+- 位置保持モードへ移行すると、機体の減速度から停止位置を予測し、そこへ達したら位置を維持します。
+- QLIOTER（原文表記）などの位置保持モードに移行すると、QuadPlaneは減速しようとします。高速時は急激な機首上げが起こり、多くの場合、高度が大きく上昇します。これを防ぐため、初めにピッチを0度に制限し、「Q_BACKTRANS_MS」の時間をかけて「Q_ANGLE_MAX」と「PTCH_LIM_MAX_DEG」の小さい方まで制限を緩めます。制限があっても、移行中の減速で高度が上昇する場合があります。
+
+QuadPlaneのVTOLモードで前進用モーターが停止しない例外は、「Q_VFWD_GAIN」が0以外の場合です。この場合、風の中で位置を保持するために前進用モーターが使われます。
+
+**警告** VTOLから固定翼モードへの移行中は、すべてのモーターが高出力で回ることがあります。バッテリー電圧が下限（LiPoは1セルあたり3.0 V）を下回り、バッテリーを損傷するおそれがあります。極端な場合はVTOLモーターの出力不足で墜落する可能性もあります。長時間飛行用によく使われる大容量でCレートの低いバッテリーでは特に注意が必要です。手動移行では手動でスロットルを制御してある程度対処できますが、AUTOモードでは現在、移行が完了するまで前進用モーターに「TKOFF_THR_MAX」が適用されるため、非常に大きな電流が流れることがあります。手動で移行を開始した際のバッテリー電圧をフライトログで確認すると、問題の有無を判断できます。電圧降下が大きい場合は、Cレートが高いバッテリーを使う、前進用とVTOL用モーターでバッテリーを分ける、「BATT_WATT_MAX」などで移行中の過大な電流を制限する、という対策が有効です。
+
+#### 6.3.2 補助付き固定翼飛行
+QuadPlaneではMANUAL、ACRO以外のフライトモードで固定翼制御を補助できます。「Q_ASSIST_SPEED」が0以外の場合、VTOLモーターの補助が有効になります。初期値の0ではパラメーターの設定を求めるアーム前警告が出ます。−1にすると補助と警告が無効になります。
+
+「Q_ASSIST_SPEED」が正の値の場合、対気速度がしきい値を下回るとマルチコプター用モーターが安定性と揚力を補います。例えばFBWAモードでの低速飛行や、自動での固定翼離陸の補助に使えます。
+
+**警告**
+
+<span id="pix6-plane-p47-body" data-translation-unit="pix6-plane-p47-body"></span>
+
+対気速度センサーを使用しない場合は、センサー故障時のバックアップ用に内部で生成される合成対気速度を使います。この推定値は大きく外れる場合があります。実際の対気速度がしきい値を上回っていても、内部推定値が誤って補助を作動させることがあるため、センサーを使わない場合は補助付き固定翼飛行を有効にしないことも検討してください。「Q_ASSIST_SPEED」を−1にすると、アーム前警告と、移行時を除く補助が無効になります。
+
+初回の飛行では「Q_ASSIST_SPEED」を無効にして機体の基本動作の試験と調整を行い、補助が必要なら次に失速速度より高い値を設定することを推奨します。
+
+「Q_ASSIST_SPEED」が正の値の場合、姿勢誤差による補助も利用できます。「Q_ASSIST_ANGLE」が0以外であれば、対気速度が「Q_ASSIST_SPEED」を上回っていても、姿勢誤差が指定した角度を超えると補助が有効になります。
+
+「Q_ASSIST_SPEED」が正の値の場合に補助を起動する第3の条件は「Q_ASSIST_ALT」です。VTOLモーターが停止している状態で、機体が設定高度を下回ると補助が作動します。0で無効になります。高度は地上高で計算します。LiDARが使用可能で「RNGFND_LANDING」のビット0または1を設定している場合はLiDARを使い、「TERRAIN_FOLLOW = 1」の場合は地形データを使い、それ以外ではホーム位置からの高度を使用します。
+
+いずれかのしきい値に達してから「Q_ASSIST_DELAY」の経過後に補助が作動します。RCスイッチを「RCx_OPTION = 82」に設定することでも補助を無効、有効、強制作動にできます。チャンネル値が1200 µs未満（LOW）では常に無効、1800 µs超（HIGH）では常に有効で、それ以外では上述の条件に従います。
+
+「Q_OPTIONS」のビット7を1にすると、補助を常時強制作動させられます。テールシッターでは、ビット8を1にして補助をVTOLモーターだけに制限できます。動翼にマルチコプター型のPIDゲインを適用せず、VTOLモーターだけを使うことで、補助中の安定性を高められます。サーボで制御する動翼を持たない、マルチコプター型テールシッターにも使えます。
+
+**注記** 単発テールシッターと、チルトしない双発テールシッターを除くすべてのQuadPlaneフレームタイプで補助を利用できます。
+
+補助の動作は固定翼のフライトモードにより異なります。自律または半自律モードでは、対気速度が「Q_ASSIST_SPEED」未満、姿勢誤差が「Q_ASSIST_ANGLE」超、または高度が「Q_ASSIST_ALT」未満になって補助が有効になると、モードが要求する上昇率・旋回率を補います。手動操縦するモードでは操縦者の入力に合わせて補助します。
+
+- AUTOでは、次のウェイポイントの高度に達するように揚力を補い、航法コントローラーが要求する率で機体を旋回させます。
+- 固定翼のLOITER、RTL、GUIDEDでは、航法コントローラーが要求する上昇率と旋回率を補います。
+- CRUISE、FBWBでは、操縦者がピッチスティックで要求する上昇率に応じて揚力を補います。マルチコプター用モーターは、エルロンとラダーの入力を組み合わせた操縦者の要求旋回率で旋回しようとします。
+
+<span id="pix6-plane-p48-body" data-translation-unit="pix6-plane-p48-body"></span>
+
+- FBWAでは、ピッチスティック入力を、操縦者が望む上昇率に比例するものとして扱います。引くとマルチコプター用モーターが上昇させようとし、押すと安定した降下を維持しようとします。
+- AUTOTUNEではFBWAと同じ補助が働きます。「Q_ASSIST_SPEED」を高くすると、補助が固定翼のゲイン学習を妨げるため推奨しません。
+- MANUAL、ACRO、TRAININGではマルチコプター用モーターが完全に停止し、純粋な固定翼機として飛行します。
+- STABILIZEでは、補助が有効な場合、マルチコプター用モーターが揚力を補おうとします。
+
+#### 6.3.3 離陸地点への帰還
+離陸地点（HOMEまたはラリーポイント）へ帰還するには、RTLまたはQRTLに切り替えます。いずれも帰還地点が重要で、最寄りのラリーポイント、またはラリーポイントがない場合はHOMEを指します。ラリーポイントの詳細は「Rally Points」ページを参照してください。
+
+RTLには4種類の動作があり、基本的には帰還の大部分を固定翼で飛行します。動作は、切替時の帰還地点までの距離や、固定翼、VTOL、QAssistのどのモードから切り替えたかでも変わります。「Q_RTL_MODE」で動作が決まり、次節で説明します。
+
+QRTLの初期動作では、「Q_RTL_MODE = 3」で選ぶRTLと同じように固定翼モードで帰還してVTOLで着陸するか、「Q_OPTIONS」のビット16を使用して帰還から着陸までVTOLで行います。
+
+**注記** VTOLモード中のRCフェイルセーフでは、「FS_SHORT_ACTN」と「FS_LONG_ACTN」の設定にかかわらず、「Q_OPTIONS」のビット5（QRTL）とビット20（RTL）の設定に応じ、QLAND、RTL、QRTLのいずれかに切り替わります。ビット20がビット5に優先します。
+
+**RTLモード**
+**固定翼RTL（Q_RTL_MODE = 0）：固定翼で帰還して旋回**
+初期値では固定翼機と同じ動作です。最寄りのラリーポイント（未設定ならHOME）へ飛行し、その周囲を固定翼機として旋回します。対気速度が「Q_ASSIST_SPEED」で定めた値を下回らない限り、VTOLモーターは使われません。旋回高度はラリーポイントで指定した高度、またはラリーポイントを使用しない場合は「RTL_ALTITUDE」です。
+VTOLモード中にフェイルセーフまたは操縦者がRTLを選択すると、直ちに固定翼飛行に移行し、通常の固定翼RTLとして帰還します。
+
+**ハイブリッドRTL**
+QuadPlaneで選べるもう一つの方法は、帰還地点の近くまで固定翼機として飛行してからVTOLのQRTLモードへ切り替え、帰還地点に垂直着陸する方法です。「Q_RTL_MODE」を1、2、3のいずれかに設定すると有効になります。
+
+<span id="pix6-plane-p49-body" data-translation-unit="pix6-plane-p49-body"></span>
+
+**注記** 所定地点でVTOLへの移行が完了するように、コードは「Q_TRANS_DECEL」を使って移行開始位置を計算します。機体が所定位置を行き過ぎる場合はこの値を下げ、手前で止まる場合は逆に上げられます。
+
+**Q_RTL_MODE = 1：固定翼で帰還、QRTLへ切り替え、着陸**
+固定翼モード中にRTLに入った場合、ハイブリッドRTLの固定翼区間が最初に目指す高度は通常の固定翼RTLと同じです。安全な高度を維持できるよう、ラリーポイントの高度と「RTL_ALTITUDE」を適切に設定してください。固定翼飛行からVTOL飛行へ切り替える帰還地点からの距離は「RTL_RADIUS」で設定し、その設定がなければ「WP_LOITER_RAD」を使用します。機体は帰還地点に近づくと減速し、「Q_RTL_ALT」で設定した高度を目指します。帰還地点に達すると降下して着陸します。VTOLモード中にフェイルセーフまたは操縦者がRTLを選択した場合は、直ちに固定翼へ移行し、固定翼モードでRTLに入った場合と同じように帰還します。
+
+**Q_RTL_MODE = 2：固定翼で帰還、指定高度まで旋回、QRTLへ切り替え、着陸**
+上記と似た動作ですが、「Q_FW_LND_APR_RAD」に達するまでは通常の固定翼RTLで帰還し、次に固定翼モードで「Q_RTL_ALT」まで旋回しながら降下し、風上を向いて旋回を抜け、ホーム位置へQRTLを行います。旋回経路が障害物を回避することを確認してください。VTOLモードまたは補助付き固定翼飛行中、現在地が「RTL_RADIUS」と「WP_LOITER_RAD」の大きい方の半径内にあり、かつ「Q_RTL_ALT」より低い場合、RTLが作動すると直ちに「Q_RTL_ALT」と着陸地点を目指して移動し、着陸します（QRTLモード）。この半径の外で同じ飛行状態からRTLを選択すると、直ちに固定翼へ移行し、固定翼モードでRTLに入った場合と同じように帰還します。
+
+**Q_RTL_MODE = 3：固定翼で帰還、VTOL移行地点へ進入、空力制動、QRTLへ切り替え、着陸**
+通常のQRTLと似た動作です。機体は「APPROACH」段階に入り、「RTL_ALTITUDE」で帰還し、計算した距離で「Q_RTL_ALT」に向けて降下を始めます。着陸地点に近づくと、テールシッター以外の機体は「airbraking」段階で減速します。減速後に完全なVTOLモードへ移行し、垂直着陸します。「Q_OPTIONS」のビット16で上記のハイブリッド動作を無効にしていなければ、QRTLモードも既定でこの動作を使います。フェイルセーフ、QRTLへのモード変更、ミッション完了（最後の項目でRTLを妨げる場合を除く）でこのQRTL動作が利用されます。
+
+**注記** 「Q_OPTIONS」のビット16で無効にしていなければ、このモードはミッションのすべての「VTOL_LANDING」でも既定で使われます。固定翼の進入によって、高度を下げてVTOLで着陸地点へ向かえる位置まで近づくための進入ウェイポイントを設定せずに、垂直着陸できます。ビット16で無効にした場合、対象ミッション項目の実行時、
+
+<span id="pix6-plane-p50-body" data-translation-unit="pix6-plane-p50-body"></span>
+
+またはQRTLへのモード変更時に直ちにVTOLに移行し、VTOLで着陸地点へ移動してからQLANDを実行します。つまり、ミッションで固定翼の進入を無効にした場合、機体は着陸地点までVTOLで飛ぶため、着陸地点のすぐ近くにいる必要があります。
+
+進入の段階は次のとおりです。原典では「RTL_RADIUS」と「WP_LOITER_RADS」のうち大きい方を「MAXRAD」としています。
+- 固定翼モードでは、MAXRADの2倍に「RTL_ALTITUDE」から「Q_RTL_ALT」へ降下するための計算距離を足した距離より遠い場合、「RTL_ALTITUDE」まで上昇または降下しようとします。その範囲内では、図のように直線の降下経路に向けて上昇または降下し、経路に達したら降下を続けます。
+- MAXRADの2倍より遠いものの前項の距離より近い位置から開始した場合、MAXRADの2倍の地点では「Q_RTL_ALT」で固定翼飛行を続けます。
+- 着陸地点までの距離がVTOLの停止距離以内になると、VTOLモードに移行し、「VTOL Position1」のメッセージを送って着陸地点へ進みます。停止距離はVTOL移行時の減速を表す「Q_TRANS_DECEL」と現在速度から計算します。テールシッター以外では、移行に先立って「AIRBRAKING」段階に入り、VTOLモーターを回して制動を加える場合があります。「VTOL Position1」を行き過ぎる場合は「Q_TRANS_DECEL」を段階的に下げます。ただし、VTOLへの移行開始は「VTOL Position1」より手前になります。
+- 着陸地点から5 m以内かつ移動速度が2 m/s未満になると、「VTOL Position 2」を示すGCSメッセージを送り、着陸地点の真上で最終位置に合わせ、着陸降下を始めます。降下開始もGCSメッセージで示されます。
+- MAXRADの1.5倍未満の距離から進入に入った場合は、固定翼とVTOLのいずれから入っても、直ちに「VTOL Position 1」に移り、「Q_RTL_ALT」を目指しながら着陸地点へ進みます。
+- MAXRADの1.5倍より遠くでVTOLモードにある場合、「Q_RTL_ALT」より低ければその高度まで上昇し、固定翼に移行して通常の固定翼RTLを開始し、ホームへ向かって進入を実行しようとします。
+
+上昇と着陸地点に向かう旋回は「Q_RTL_ALT」で決まる低い高度でも起こります。固定翼区間の初期段階では、「FLIGHT_OPTIONS」のビット4（Climb before turn in RTL）や「Q_OPTIONS」のビット0（Level Transitions）の利用を検討できます。
+
+**注記** VTOLモード時にMAXRADの1.5倍ではホームに近すぎることが懸念される場合、「Q_OPTIONS」のビット16で機能全体を無効にする代わりに、「Q_APPROACH_DIST」で、固定翼へ移行して進入するために必要なホームからの距離を大きくできます。
+
+**QRTLモード**
+既定では、QRTLへ切り替えると前述の「Q_RTL_MODE = 3」と同じ動作になります。マルチローター機のようにVTOL飛行だけで離陸地点に帰還したい場合は、QRTLフライトモードで「Q_OPTIONS」のビット16を設定し、上記のハイブリッドRTLに相当するQRTLの既定動作を無効にできます。機体はVTOLへ移行します。
+
+<span id="pix6-plane-p51-body" data-translation-unit="pix6-plane-p51-body"></span>
+
+まだVTOLで飛行していなければVTOL飛行に移行します。その後、「Q_RTL_ALT」の高度で「Q_WP_SPEED」の速度を保ち、帰還地点へ向かいます。
+
+帰還地点に達すると、機体は着陸のため地面へ垂直に降下し始めます。初期降下率は「Q_WP_SPEED_DN」で設定します。「Q_LAND_FINAL_ALT」の高度に達すると、着陸の最終段階では降下率が「Q_LAND_FINAL_SPD」に変わります。
+
+最終着陸段階では、VTOLモーターのスロットルが5秒間、最小しきい値を下回ると着陸と判定します。その時点で機体がディスアームし、VTOLモーターが停止します。
+
+#### 6.3.4 VTOLと固定翼飛行の水平トリム
+固定翼で水平とするトリム、すなわち姿勢安定化モードが維持しようとするピッチ姿勢は、巡航中の揚力を得るため、翼弦線より数度上向きにすることがよくあります。
+
+ただし、VTOLモードでは機体が数度後方へ傾き、後方に流れやすくなる場合があります。「Q_TRIM_PITCH」で補正して解消できます。VTOLモーターの配置が重心の周りで完全に釣り合わないことによる、わずかな重心の不均衡も補正できます。
+
+**VTOLモードでの前進用手動スロットル**
+RCチャンネルのオプション「RCx_OPTION」を209にすると、QSTABILIZE、QACRO、QHOVERの各VTOLモードで、前進用モーターに独立したスロットル入力を与えられます。機体を前傾させずに前進できます。機体を前傾させる場合は、QSTABILIZEとQACROでは高度を維持するためスロットルスティックの入れ直しが必要で、どのモードでも前進方向の投影面積が増えて抵抗が大きくなります。このチャンネルで適用される最大スロットル率は「Q_FWD_MANTHR_MAX」で設定します。
+
+**無線またはスロットルのフェイルセーフ**
+固定翼モードまたはAUTOで飛行中の動作は、「FS_SHORT_ACTN」と「FS_LONG_ACTN」で決まります。「Q_RTL_MODE = 1」では、フェイルセーフによるRTL時に通常の固定翼動作の代わりに、ラリーポイントまたはホームでQRTLへ移行して着陸するよう設定できます。「Q_RTL_MODE = 2」では、固定翼で進入し、旋回降下してからQRTLを実行します。QuadPlaneのAUTOミッションの「AUTO VTOL Landing」で説明する動作と同様です。
+
+QHOVER、QSTABなどのVTOLモードでミッションを実行していない場合は、「Q_OPTIONS」のビット5と20の設定に従い、フェイルセーフでQLAND、QRTL、RTLのいずれかへ移行します。
+
+**注記** VTOL離陸中にフェイルセーフが発生すると、直ちにQLANDへ移行します。
+
+**VTOL着陸時の位置調整**
+QRTL／QLANDまたはミッションのVTOL LANDコマンドの最終降下段階では、通常、QLOITERなど操縦者が制御するモードへ切り替えない限り、機体の位置を変えたり降下を一時停止したりできません。ただし、次の二つのオプションで操縦者が制御できるようになります。
+
+**スロットルによる降下制御**
+「Q_OPTIONS」のビット15（パラメーター値に32768を加算）を設定すると、VTOLの自動着陸段階で、QHOVERやQLOITERのスロットルスティック操作と同様に降下を制御できます。ただし、降下中にスロットルスティックを一度以上、一時的に70%を超える位置へ上げるまで作動しません。
+
+<span id="pix6-plane-p52-body" data-translation-unit="pix6-plane-p52-body"></span>
+
+**水平方向の位置調整**
+「Q_OPTIONS」のビット17（パラメーター値に131072を加算）を設定すると、VTOLの自動着陸段階で、QLOITERと同様にピッチとロールのスティックで水平位置を調整でき、その間は降下が一時停止します。
+
+**各状況での動作**
+ハイブリッド機の動作は初めは理解しにくいため、以下に状況と制御の例を示します。
+
+**QHOVER／QLOITERでホバリング中にFBWAへ切り替えた場合**
+機体はホバリングを続け、スロットルスティックの位置に応じて前進推力を設定し、加速します。移行中にスロットルをゼロにすると、機体は現在の高度と水平姿勢を維持したまま減速して停止します。位置保持は行わないため、風で流されます。
+
+スロットルスティックを上げると前進用モーターの出力が増え、機体は前進し始めます。低速の間、マルチコプター用モーターは揚力と安定性を補います。ロールとピッチのスティックで姿勢を制御できます。ピッチスティック（エレベーター）を操作すると、マルチコプター用モーターが作る上昇率が変わります。エレベーターを引くと上昇を補い、ピッチスティックを押すと出力が下がり、機体が降下します。
+
+ロールとピッチの入力は機体の姿勢も制御します。低速時に右へロールさせると、機体が右へ移動します。同時に右へヨーします。これはQuadPlaneの制御が固定翼モードの右エルロン入力を旋回指示として扱うためです。
+
+対気速度が「AIRSPEED_MIN」、または設定済みの「Q_ASSIST_SPEED」の方が大きい場合はその値に達すると、マルチコプター用モーターによる補助が5秒かけて減少します。その後は固定翼のみで飛行します。
+
+**FBWAで高速飛行中にQHOVERへ切り替えた場合**
+マルチコプター用モーターが直ちに作動し、現在の高度の維持を始めます。上昇・降下率はスロットルスティックで決まり、上げると上昇し、下げると降下します。中間位置では高度を保持します。
+
+前進用モーターは停止しますが、慣性で機体は前進を続け、空気抵抗で徐々に停止します。ロールとピッチのスティック（エルロンとエレベーター）で姿勢を、ラダーでヨーを制御できます。
+
+**ホバリング中にRTLへ切り替えた場合**
+通常は固定翼飛行へ移行します。前進用モーターで機体が前進し始める間、マルチコプター用モーターが揚力と姿勢を補います。「Q_RTL_MODE」に応じ、ラリーポイントまたはホームへの帰還時に異なる動作を選べます。「離陸地点への帰還」を参照してください。「RTL_AUTOLAND」を設定している場合は、機体はミッションの設定に従います。
+
+**HOMEの近くでQRTLへ切り替えた場合**
+「RTL_RADIUS」と「WP_LOITER_RAD」の大きい方の1.5倍より近ければ、VTOLモードでホームへ向かって着陸します。それより遠ければ、固定翼飛行へ移行して「RTL_ALTITUDE」に向けて上昇し、通常のQRTLを実行します。ホームまでの距離によっては短時間だけ上昇し、進入またはエアブレーキの段階へ戻ります。ホームから遠いほど、帰還中に高く上昇します。進入動作を無効にした場合は、
+
+<span id="pix6-plane-p53-body" data-translation-unit="pix6-plane-p53-body"></span>
+
+「Q_OPTIONS」のビット16で進入動作を無効にしている場合、VTOLでなければVTOLへ切り替え、ホームへ向かって着陸します。
+
+**EKFフェイルセーフが発生した場合**
+EKFが異常になった場合にVTOL動作を保護するフェイルセーフがあります。通常の固定翼運用では、EKFが異常になると別の慣性誘導フィルターDCMへ切り替えます。AUTO中にVTOLで動作している場合は、EKF障害時にQLANDへ切り替わります。その他の位置制御型VTOLモード（QLOITER、QRTL、QLAND、QAUTOTUNE）ではQHOVERへ切り替わります。
+
+**一般的な飛行**
+試験飛行の一例：
+- QLOITERまたはQHOVERでVTOL離陸します。
+- FBWAへ切り替え、スロットルを50%より上げて固定翼飛行を始めます。
+- QHOVERへ切り替えてマルチコプターモードへ戻り、スロットルを50%まで下げてホバリングします。
+
+### 6.4 初回設定
+#### 6.4.1 フレーム設定
+QuadPlaneは通常の前進用モーターに揚力用モーターを加えた、クアッドコプター、ヘキサコプター、オクタコプター、オクタクアッドのマルチコプターフレーム構成に対応します。移行や制御のためVTOLモーターを傾ける構成と、VTOL時の水平姿勢または垂直姿勢（テールシッター）にも対応します。
+
+**テールシッター**
+フレーム設定は「Tailsitter Planes」の節を参照してください。フレームを設定したら、残りのQuadPlaneの設定手順に進みます。
+
+**固定翼機のVTOLモーター構成**
+通常の固定翼構成にマルチコプター型の揚力用モーターを加えます。一部またはすべてのモーターをチルトできるようにして、通常の固定前進用モーターの代わりに固定翼飛行で使うこともできます。
+
+**フレームタイプとクラス**
+別のフレームタイプを使う場合は「Q_FRAME_CLASS」と「Q_FRAME_TYPE」を設定できます。
+
+**フレームクラス**
+「Q_FRAME_CLASS」は使用するモーター数を指定します。
+- 1：クアッド
+- 2：ヘキサ
+- 3：オクタ
+- 4：オクタクアッド
+- 5：Y6。タイプ10と11を除き後述のタイプを無視し、Y6A構成になります。
+- 7：トライ。逆トライコプターのタイプ6を除き、後述のタイプを無視します。
+- 10：単発または双発モーターを使用するテールシッター。後述のタイプをすべて無視します。
+
+<span id="pix6-plane-p54-body" data-translation-unit="pix6-plane-p54-body"></span>
+
+**フレームタイプ**
+各フレームクラスのモーター配置と回転方向は「Q_FRAME_TYPE」で選びます。
+- 0：プラス型
+- 1：X型
+- 2：V型
+- 3：H型
+- 6：反転X型
+- 10：Y6B専用
+- 11：FireFly6Y6（Y6F専用）
+
+**VTOLモーターの割り当て順**
+モーターの順序と出力チャンネルはCopterと同じです。「Copter motor layout」を参照してください。ただし、通常は出力番号が1ではなく5から始まります。「Q_ENABLE」を1にしてオートパイロットを再起動し、QuadPlaneを設定すると、通常、固定翼の基本動翼は初期設定で出力1〜4に割り当てられるためです。
+
+**注記** テールシッターは例外です。後述のテールシッターの注記を参照してください。
+
+初期設定のQuad-X型では、出力5〜8にモーターを次のように割り当てます。
+- 出力5：モーター1、右前、反時計回り
+- 出力6：モーター2、左後、反時計回り
+- 出力7：モーター3、左前、時計回り
+- 出力8：モーター4、右後、時計回り
+
+時計回りと反時計回りは「モーターが胴体へ向かって内側に回る」と覚えられます。ただしH型ではすべての方向が逆になります。
+
+一般的な別構成であるOctoQuad X8では次の順になります。
+- 出力5：モーター1、右前上段、反時計回り
+- 出力6：モーター2、左前上段、時計回り
+- 出力7：モーター3、左後上段、反時計回り
+- 出力8：モーター4、右後上段、時計回り
+- 出力9：モーター5、左前下段、反時計回り
+- 出力10：モーター6、右前下段、時計回り
+- 出力11：モーター7、右後下段、反時計回り
+- 出力12：モーター8、左後下段、時計回り
+
+オクタクアッドは「上段のモーターは胴体へ向かって内側に、下段は胴体から離れる外側に回る」と覚えられます。
+
+トライコプターの初期出力割り当て：
+- 出力5：モーター1、上から見て右前
+- 出力6：モーター2、左前
+- 出力8：モーター4、後部
+- 出力11：モーター7、尾部のチルトサーボ（後述）
+
+<span id="pix6-plane-p55-body" data-translation-unit="pix6-plane-p55-body"></span>
+
+通常の固定翼出力は、従来どおり1〜4を前提とします。通常、高いPWM周波数（400 Hz）で駆動するのは垂直揚力用の出力だけです。クアッド構成では出力5〜8です。これらの初期構成を使う場合、その他の出力には任意の機能を割り当てられます。
+
+後述の手順で、モーターを任意の他チャンネルへ移すこともできます。
+
+**トライコプター**
+原文ではフレームタイプ7がトライコプターとされています。チルトローターを使用しない構成、前部モーターをチルトし後部モーターはヨー制御用に別サーボで左右へ傾ける構成、または前部のチルトモーターによる推力偏向でヨーを制御する構成があります。
+
+チルトによるヨー制御を用いる場合、ヨー用モーターであるモーター4を左右に傾けるサーボ機構に、モーター7の出力（「SERVOn_FUNCTION = 39」）を割り当てます。プロペラが地面やフレームに接触しないよう、「Q_M_YAW_SV_ANGLE」でヨーサーボの最大傾斜角を度単位で設定してください。「SERVOn_MIN」と「SERVOn_MAX」の範囲を±90度とし、「SERVOn_TRIM」を0度とする前提です。
+
+**注記** 後部モーターのチルトサーボはヨー制御にのみ使われ、垂直・水平推進には関わらないため、「Q_TILT_MASK」その他のチルトローターパラメーターの影響を受けません。
+
+**別のチャンネル割り当て**
+「SERVOn_FUNCTION」の値を設定すると、揚力用モーターの出力チャンネルを変更できます。方法は他の出力機能と同じです。
+
+**注記** 非標準のモーター順、推力偏向、またはテールシッターを使用する場合を除き、「SERVOn_FUNCTION」の設定は不要です。標準の順序を使用し、これらのパラメーターを0のままにすることを強く推奨します。起動時にフレームに適した値が自動で設定されます。
+
+| 出力機能番号 | モーター |
+| --- | --- |
+| 33 | モーター1 |
+| 34 | モーター2 |
+| 35 | モーター3 |
+| 36 | モーター4 |
+| 37 | モーター5 |
+| 38 | モーター6 |
+| 39 | モーター7 |
+| 40 | モーター8 |
+
+クアッドのモーターを出力9〜12（Pixhawkの補助チャンネル）に割り当てる場合は、詳細パラメーター一覧で次のように設定します。
+- SERVO9_FUNCTION = 33
+- SERVO10_FUNCTION = 34
+- SERVO11_FUNCTION = 35
+- SERVO12_FUNCTION = 36
+
+<span id="pix6-plane-p56-body" data-translation-unit="pix6-plane-p56-body"></span>
+
+#### 6.4.2 チルトローター機
+チルトローターはQuadPlaneの一種です。チルトローター固有の説明に進む前にQuadPlaneの資料を読んでください。
+
+チルトローターは、1基以上のローターを傾け、上向きの代わりに前向きの推力を発生させて、ホバリングから前進飛行へ、またはその逆へ移行するVTOL機です。
+
+**注記** ホバリングと前進飛行の間でオートパイロットと主胴体の向きが変わるテールシッターとは異なります。一部のパラメーターは共通ですが、以下をテールシッターには使用せず、「Tailsitter Planes」の手順に従ってください。
+
+**チルトローターの種類**
+多様な構成に対応します。一般的な例：
+- 前部2基のモーターが傾くチルトクアッドプレーン
+- 4基すべてのモーターが傾くチルトクアッドプレーン
+- 前部2基のモーターが傾き、ヨー制御では後部もチルトするチルトトライコプター
+- 前部2基のモーターが傾き、推力偏向でヨーを制御するチルトトライコプター
+- 前部4基のモーターが傾くチルトヘキサコプター
+- 2基のモーターとともに主翼が傾くチルトウイング
+- チルト機構が2位置のいずれかにしか移動できない2位置式
+- 真上から真前まで、範囲内の任意の角度へチルト機構を制御できる連続式
+- 左右のローターを独立して傾けられる推力偏向式
+
+これらの派生型に、固定翼飛行でエルロン、エレボン、Vテール、その他の動翼を用いる構成を組み合わせられます。組み合わせは非常に多く、さまざまなVTOL設計が試されています。
+
+**チルトローターの設定**
+まず「Q_ENABLE」を1にしてQuadPlaneを、「Q_TILT_ENABLE」を1にしてチルトローターを有効にし、適切なQuadPlaneのフレームクラスとフレームタイプを選びます。
+
+QuadPlaneのフレームクラスは「Q_FRAME_CLASS」で設定します。ホバリング時のローター構成に合わせて選びます。現在対応しているチルトローターのフレームクラス：
+
+| フレームクラス | Q_FRAME_CLASS |
+| --- | --- |
+| クアッドコプター | 1 |
+| ヘキサコプター | 2 |
+| オクタコプター | 3 |
+| オクタクアッド | 4 |
+| Y6 | 5 |
+
+<span id="pix6-plane-p57-body" data-translation-unit="pix6-plane-p57-body"></span>
+
+| フレームクラス（続き） | Q_FRAME_CLASS |
+| --- | --- |
+| トライコプター | 7 |
+| バイコプター | 10 |
+
+フレームクラスを選んだら、サブタイプである「Q_FRAME_TYPE」を設定します。例えばクアッドコプターでは、1がX型、3がH型です。TriとY6の場合は無視されます。フレームタイプの選択に関する詳細は、マルチコプター用のArduCopter設定ガイドを参照してください。
+
+「Q_ENABLE」「Q_FRAME_CLASS」「Q_FRAME_TYPE」を設定したら再起動します。
+
+**チルトマスク**
+チルトローターで特に重要なパラメーターは「Q_TILT_MASK」です。機体のどのモーターが傾くかを指定するビットマスクで、設定するビットは、選んだフレームクラスとタイプの標準ArduCopterモーター配置における番号に対応します。例えばビット0はモーター1です。
+
+前部2基が傾くチルトトライコプターでは、「Q_TILT_MASK」を3（2+1）にします。4基すべてが傾くチルトクアッドプレーンでは、15（8+4+2+1）にします。
+
+**チルト方式**
+多くのチルトローターは通常のサーボでローターを傾け、オートパイロットが真上から真前まで連続的に角度を制御します。一方、一般には引込脚用サーボで構成する2位置の機構を使い、完全に上または前へ向けられても中間角度で止められない機体もあります。左右のローターを独立して傾け、推力偏向でヨーを制御するチルトローターもあります。
+
+方式は「Q_TILT_TYPE」で設定します。有効な値：
+
+| チルト方式 | Q_TILT_TYPE |
+| --- | --- |
+| Continuous（連続式） | 0 |
+| Binary（2位置式） | 1 |
+| Vectored（推力偏向式） | 2 |
+| BiCopter | 3 |
+
+**チルトサーボ**
+次に、傾けられるローターを制御するサーボ出力を設定します。次頁のサーボ機能値で指定します。
+
+<span id="pix6-plane-p58-body" data-translation-unit="pix6-plane-p58-body"></span>
+
+| チルト制御 | SERVOn_FUNCTION |
+| --- | --- |
+| TiltMotorsFront | 41 |
+| TiltMotorFrontLeft | 75 |
+| TiltMotorFrontRight | 76 |
+| TiltMotorsRear | 45 |
+| TiltMotorRearLeft | 46 |
+| TiltMotorRearRight | 47 |
+
+**注記** 推力偏向でヨーを制御する場合、前部や後部の左右のチルトサーボを使用します。それ以外では通常の「TiltMotorsFront」「TiltMotorsRear」のいずれか、または両方を選びます。
+
+**チルト方向の反転と可動範囲**
+サーボの向きに合わせてチルトサーボの「SERVOn_REVERSED」を設定します。MANUALではローターが前進方向を、QSTABILIZEでは真上を向くように調整します。
+
+各サーボの可動範囲と、前進飛行・ホバリング時の角度を正確に合わせるには、「SERVOn_MIN」と「SERVOn_MAX」の調整も必要になる場合があります。
+
+**チルト角度**
+連続式チルト機体が移行中に取る角度は「Q_TILT_MAX」で制御します。移行に必要な対気速度へ達するのを待つ間に、ローターが傾く角度を度単位で表します。
+
+適切な値は、翼が揚力の大半を担うのに十分な対気速度を得るため、どれだけ傾ける必要があるかで異なります。多くのチルトローターでは初期値の45度で適切です。
+
+**チルト速度**
+チルトローターでは、ホバリングと前進飛行の間を移行するときにチルトサーボを動かす速度が重要です。チルト速度は次の二つのパラメーターで制御します。
+- Q_TILT_RATE_UP：上向きのチルト速度（度/秒）
+- Q_TILT_RATE_DN：下向きのチルト速度（度/秒）
+
+「Q_TILT_RATE_DN」が0の場合は、両方向に「Q_TILT_RATE_UP」を使用します。
+
+適切な速度は、機体のマルチコプター飛行の調整状態をはじめとするさまざまな要因で異なります。一般には、初期試験ではゆっくり移行させ、必要に応じて徐々に速めることを推奨します。典型的な値は上下とも15度/秒です。
+
+チルトローターの制御には、チルト速度が自動で変わる例外があります。
+- MANUALへ切り替えると、チルト速度は90度/秒です。MANUALが必要な場合にすばやく前進飛行を制御できます。
+- 前進飛行への移行が完了すると、モーターは残りの角度を90度/秒で移動します。
+
+<span id="pix6-plane-p59-body" data-translation-unit="pix6-plane-p59-body"></span>
+
+**注記** Binary型のチルトサーボでは、制御とは独立して動作するため、これらの速度をサーボの実測値に設定してください。
+
+**固定翼飛行時のチルト安定化補助**
+Binary型以外のチルトモーターは、固定翼飛行時のロールとピッチの補助に使えます。「Q_TILT_FIX_GAIN」を0より大きくすると有効になり、この値で制御要求に対してモーターをどれだけ傾けるかが決まります。最大傾き角は「Q_TILT_FIX_ANGLE」で決まります。「Q_TILT_FIX_GAIN」は0.1から始め、希望の応答が得られるまで上げることを推奨します。サーボの可動範囲の設定は「チルトローターのサーボ設定」を参照してください。
+
+**ベクタードヨー**
+ベクタードヨー機は、ホバリング中に左右のローター（使用する前後のローター）を個別に傾けてヨーを制御します。チルトトライコプターでは後部モーターにヨー制御用のチルトサーボが不要になるため、機構が簡素になります。「Q_TILT_TYPE」を2にし、チルトモーターが90°を超えて傾けられる角度を「Q_TILT_YAW_ANGLE」に度単位で設定します。例えば前進飛行の位置から前部モーターが合計110°傾く場合は、90°を超える分の20を設定します。左前チルトサーボには「SERVOn_FUNCTION = 75」、右前には「SERVOn_FUNCTION = 76」を設定します。可動範囲は「チルトローターのサーボ設定」を参照してください。
+
+**非ベクタードヨー**
+非ベクタードヨー機（「Q_TILT_TYPE」が0または1）にはヨー制御用チルトサーボが必要です。トライコプターでは前部のチルトサーボに「SERVOn_FUNCTION = 41」、ヨー制御サーボに「SERVOn_FUNCTION = 39」を設定します。「Q_M_YAW_SV_ANGLE」でヨーサーボの最大傾き角を度単位で設定します。「SERVOn_MIN」「SERVOn_MAX」は±90°、「SERVOn_TRIM」は傾き0°を表すものとします。
+
+**注記** 「SERVO_FUNCTION = 39」は通常モーター7の出力機能ですが、この構成のトライコプターでは「SERVOn_FUNCTION = 39」がヨーサーボを制御します。原典表記のBLEHeli ESCテレメトリーを設定する場合は、「Q_M_PWM_TYPE」を4（DShot 150）にし、信号をシリアルポートへ接続して「SERIALn_PROTOCOL」を23に設定します。非ベクタードヨーのトライコプターでBLHeliパススルー設定やテレメトリーを使う場合は、「SERVO_BLH_AUTO」を1にせず、BLHeli ESCを実際に接続したサーボチャンネルを出力ビットマスク「SERVO_BLH_MASK」に設定します。例えばPixhawk1の最初の3つの補助出力であるサーボ9、10、11にモーターを接続する場合は1792です。
+
+**バイコプター型チルトローター**
+チルトローターQuadPlaneの特殊な構成です。設定は多少異なりますが、通常のQuadPlaneとして移行飛行を行います。
+- 「Q_FRAME_CLASS = 10」（テールシッターではありませんが、設定上はTailsitter）
+- 「Q_TILT_TYPE = 3」（BiCopter）
+
+<span id="pix6-plane-p60-body" data-translation-unit="pix6-plane-p60-body"></span>
+
+**モーターとチルトの設定**
+左右モーターのチルトサーボ2個と、左右モーターのスロットルに「SERVOn_FUNCTION」を設定します。チルトサーボの可動限界は他のチルトローターとは設定方法が異なります。通常のチルトローター範囲では「Q_TILT_YAW_ANGLE」を設定し、チルトサーボのMINとMAXを、ベンチ上で「QSTABLIZE」（原文表記）では垂直、「MANUAL」では水平になるように設定します。TRIMは無視されます。
+
+このフレームタイプでは、チルトサーボのMINは水平、TRIMは垂直、MAXは最も後方（VTOLで最大ヨー）の位置を設定します。この場合は垂直から前方に傾けるヨー角を「Q_TILT_YAW_ANGLE」に設定します。片方向のヨー制御力が非対称になるのを防ぐため、後方の角度と揃えてください。適切な向きに動くようチルトサーボを反転した場合、MINとMAXが逆になることがあります。それ以外の移行動作とパラメーターは一般的なベクタードヨーのチルトローターQuadPlaneに従います。
+
+**チルトウィングによるフラップ動作**
+チルトウィング型は、モーターの代わりに主翼全体を回転させます。「TiltMotorsFront」（「SERVOx_FUNCTION」の41）で固定翼飛行やVTOL用に主翼全体を傾けます。通常の手動または自動フラップと同様に、またはそれらに加えて、固定翼モードで主翼がフラップのように傾く設定にもできます。フラップを完全に展開したときの主翼の傾きは「Q_TILT_WING_FLAP」で設定でき、最大15°まで傾けられます。
+
+**飛行前点検**
+通常のQuadPlaneの飛行前点検に加え、地上で「MANUAL」と「QSTABILIZE」を切り替え、チルトローターの移行動作を確認してください。チルトが滑らかに動き、適切なローター角になるようサーボのトリムが調整されていることを確認します。
+
+#### 6.4.3 テールシッター機
+テールシッターは、前進飛行とホバリングの間で機体とオートパイロットの向きが変わるVTOL機です。名前に反して、すべてが尾部で着陸するわけではありません。風の中で離着陸を安定させるため機体を水平に寝かせる胴体着陸機や、車輪で離陸する脚、スタンドなどの着陸補助を備える機体もあります。テールシッターはいずれもQuadPlaneの一種です。本節の前にQuadPlaneの説明を読んでください。
+
+「Q_TAILSIT_ENABLE」を多くの機体では1、エレボンやエルロン・エレベーターなどの舵面がないCopter Motor Only型では2にすると、テールシッターとそのパラメーターが有効になります。
+- ベクタード型は機体の動きとは独立してローターを傾けられ、推力の向きを変えられます。
+
+<span id="pix6-plane-p61-body" data-translation-unit="pix6-plane-p61-body"></span>
+
+- 非ベクタード型は機体に対してローターの向きが固定され、大きな舵面でホバリング中の制御力を得ます。2モーター機では差動推力を使って機体座標系のヨーを制御することもできます。
+
+非ベクタード型にはSingle/Dual MotorとCopterMotorの2種類があります。
+- Single/Dual Motorはモーター1基または2基で、差動推力が使えるのは2基の場合です。1基の機体は、モーター1基のプロペラ後流を受ける大きな舵面でホバリングする通常の3D機に似ていますが、ホバリング、定点維持、VTOLミッションの航法には安定化制御が働きます。2基の機体では機体座標系のヨー制御を差動推力で補助します。CopterMotor型はVTOL姿勢ではマルチローターに近い動作をし、舵面があれば制御に使います。
+- CopterMotorは3基、4基、またはそれ以上のモーターを使用し、よりマルチローターに近い動作をします。固定翼飛行中の制御に使える舵面を備える場合と、備えない場合があります。
+
+**舵面のないCopterMotor型**（揚力を生む主翼だけの機体）は、固定翼モード中も常にモーターで制御する必要があります。「Q_TAILSIT_ENABLE = 2」で自動的にこの動作になります。
+
+**ファームウェア4.1以前のテールシッター設定**
+「Q_FRAME_CLASS = 10」または「Q_TAILSIT_MOTMX」を0以外に設定し、QuadPlaneコードでテールシッター用VTOL制御を使用します。
+
+**ファームウェア4.2以降**
+「Q_TAILSIT_ENABLE」を1または2にして、QuadPlaneコードでテールシッター用VTOL制御を使用します。「Q_TAILSIT_MOTMX」が既定の0でマルチローター型モーターがない場合、ロール、ピッチ、ヨー、および推力（Throttle、Throttle Left、Throttle Right）の値を固定翼制御コードに渡し、エルロン、エレボン、エレベーター、ラダー、前進用モーターを制御します。このため、「MANUAL」と「FBWA」で通常の固定翼設定ガイドに従って設定でき、ホバリングへ切り替えたときにも各制御方向が正しくなります。3D飛行可能な固定翼機を1基または2基のテールシッターとして、「QSTABILIZE」「QHOVER」「QLOITER」などで飛ばすこともできます。
+
+「Q_TAILSIT_MOTMX」が0以外の場合は、従来のQuadPlaneと同様にマルチローター型のモーターを備えることもできます。この値で通常の前進飛行（固定翼モード）中に有効なモーターを決めます。0以外の場合は「Q_FRAME_CLASS」「Q_FRAME_TYPE」でマルチローターの構成を設定し、対応する「MOTORx」出力を有効にします。「Q_FRAME_CLASS」はVTOLモーターの基数と配置、「Q_TAILSIT_MOTMX」は固定翼モード中に有効なモーターを決めます。例外は舵面のないCopter Motor Only型で、固定翼モードでもCopterモードと同様、低スロットル時を含めて姿勢制御のためモーターを稼働させ続けます。
+
+<span id="pix6-plane-p62-body" data-translation-unit="pix6-plane-p62-body"></span>
+
+| テールシッターの構成 | ENABLE | CLASS | TYPE | MOTORMASK | モーター出力機能 |
+| --- | --- | --- | --- | --- | --- |
+| 3D単発 | 1 | 10（Single/Dual） | 該当なし | 0 | Throttle |
+| 双発・推力偏向型双発 | 1 | 10（Single/Dual） | 該当なし | 0 | Left Throttle、Right Throttle |
+| 固定翼用舵面ありのCopterテールシッター | 1 | VTOLモーター数に合わせる | モーターミキシングに合わせる | 固定翼モードで動作するモーター | Motor 1〜Motor x |
+| 固定翼用舵面なしのCopterテールシッター | 2 | VTOLモーター数に合わせる | モーターミキシングに合わせる | 固定翼モードで動作するモーター | Motor 1〜Motor x |
+
+ENABLEは「Q_TAILSIT_ENABLE」、CLASS、TYPE、MOTORMASKはそれぞれ「Q_FRAME_CLASS」「Q_FRAME_TYPE」「Q_TAILSIT_MOTMX」を示します。
+
+**モーター配置：Copterテールシッター**
+「Q_TAILSIT_MOTMX」が0以外の場合、Copterのすべてのモーター配置をCopterMotorテールシッターで使用できます。Copterのモーター配置の節を参照してください。この値が0以外のときは「Q_FRAME_CLASS」と「Q_FRAME_TYPE」でマルチローターのモーター構成を設定し、該当する「MOTORx」出力を有効にします。
+
+**注記** ファームウェア4.1より前のCopterMotorテールシッターでは、ヨートルク制御を使いませんでした。固定翼機体座標でのロールは、エルロンまたはエレボンだけで制御します。現在のQUAD PLUSとXフレームではモーターでヨーを制御し、従来のPLUSやXと同様にヨートルク制御を行わないフレームタイプ16・17が追加されています。
+
+**注記（ファームウェア4.1以前）** 固定翼用舵面のないCopterMotorテールシッターも使用できます。基本的には主翼を備えたクアッドコプターです。この構成では「Q_TAILSIT_MOTMX」ですべてのCopterモーターを固定翼モードでも動作させ、「Q_OPTIONS」ビットマスクのビット7（Force QASSIST）を設定してすべてのモードでQASSISTを有効にします。ファームウェア4.2以降では「Q_TAILSIT_ENABLE = 2」によってQASSISTを常時強制します。この場合、「Q_TAILSIT_MOTMX」は無視されます。
+
+<span id="pix6-plane-p63-body" data-translation-unit="pix6-plane-p63-body"></span>
+
+Copterテールシッター専用には、Copter型モーターでヨートルク制御を行わない（No Yaw Torque、NYT）構成が2つあります。「Q_FRAME_TYPE = 16」（Plus）と「Q_FRAME_TYPE = 17」（X）です。図は機首を上から見下ろした配置です。
+
+- **NYT QUAD PLUSモーターテールシッター**：モーターはM1〜M4出力で制御します。
+- **NYT QUAD Xモーターテールシッター**：モーターはM1〜M4出力で制御します。
+
+**単発・双発テールシッター**
+「Q_TAILSIT_MOTMX」が0で「Q_FRAME_CLASS」が10の場合、単発・双発構成が使われます。チルトサーボでモーターの推力方向を変えることもでき、制御力が大きく向上します。推力偏向しない機体では、プロペラ後流に置かれた大きな舵面で制御力を確保します。モーター配置は下図のとおりです。モーターはThrottle、Throttle Left、Throttle Right出力で制御します。
+
+<span id="pix6-plane-p63-f1-unit" data-translation-unit="pix6-plane-p63-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p63-f1.jpeg" width={573} height={573} figureId="pix6-plane-p63-f1" alt={"PIX6固定翼・QuadPlane版 原典物理63頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理63頁の図1"} />
+
+<span id="pix6-plane-p63-f3-unit" data-translation-unit="pix6-plane-p63-f3-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p63-f3.jpeg" width={573} height={575} figureId="pix6-plane-p63-f3" alt={"PIX6固定翼・QuadPlane版 原典物理63頁の図3"} caption={"PIX6固定翼・QuadPlane版 原典物理63頁の図3"} />
+
+<span id="pix6-plane-p63-f2-unit" data-translation-unit="pix6-plane-p63-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p63-f2.jpeg" width={573} height={228} figureId="pix6-plane-p63-f2" alt={"PIX6固定翼・QuadPlane版 原典物理63頁の図2"} caption={"PIX6固定翼・QuadPlane版 原典物理63頁の図2"} />
+
+<span id="pix6-plane-p64-body" data-translation-unit="pix6-plane-p64-body"></span>
+
+### オートパイロットの取り付け方向
+AHRS_ORIENTATION、加速度計の校正、水平トリムは、いずれも固定翼飛行時の姿勢を基準に設定します。テールシッターでは固定翼飛行時の向きが通常姿勢です。
+- VTOL飛行では、「水平」飛行時に機首を垂直に向けようとします。
+- 固定翼飛行では、「水平」飛行時に機首を水平に向けようとします。
+
+### 主要パラメーター
+テールシッターの固定翼飛行とVTOLの主な違いは次のとおりです。
+- VTOLではマルチコプター用のPIDゲイン（Q_A_RAT_xで始まるパラメーター）を使います。
+- 固定翼飛行では固定翼用のPIDゲイン（RLL_RATE_x、PTCH_RATE_x）を使います。
+- Q_TAILSIT_RLL_MXでは、ロール角の上限をQ_ANGLE_MAXと別に設定できます。ゼロの場合、ピッチとロールの両方にQ_ANGLE_MAXが適用されます。ゼロ以外の場合はロール角が個別に制限され、ピッチ角の上限は引き続きQ_ANGLE_MAXです。ピッチ角をロールの安全な上限より大幅に大きく取れる機体では、この設定を使用します。高速のナイフエッジ飛行からラダー操作だけでは復帰できない機体があるためです。
+- Q_TRIM_PITCHは、推力線が重心を通らないために生じるホバリング時のピッチ角のずれや、巡航時の迎角を設定する固定翼用AHRSトリムの影響を補正できます。PTCH_TRIM_DEGは固定翼モードだけに適用され、AHRSトリムはすべてのモードに影響します。QSTABILIZEまたはQHOVERで操縦入力がなくても機体が前後に流れないように設定します。
+
+**ヒント** 加速度計を校正し、通常の固定翼飛行姿勢を「LEVEL」の位置にした後、機首を上げたVTOLホバリングで機体が前後だけでなく左右（地球座標系のロール方向）にも流れる場合があります。ピッチ用のQ_TRIM_PITCHに相当するロール用パラメーターはありません。QSTABILIZEまたはQHOVERに切り替えたうえで、機首を上げたVTOLホバリング姿勢でMission Plannerの「LEVEL」専用校正ボタン（MAVProxyでは「ahrstrim」コマンド）を使用すると、ピッチとロールのトリムを設定できます。固定翼飛行時のピッチトリムは変わる場合がありますが、ロールトリムは変わりません。固定翼飛行で所望のピッチ姿勢を得るためにPTCH_TRIM_DEGとQ_TRIM_PITCHを再調整する必要がある場合がありますが、この方法で横流れは補正できるはずです。
+
+### 推力偏向
+推力偏向式のテールシッターでは、左右のモーターを傾ける2つのサーボと左右のモーターのスロットルに、SERVOn_FUNCTIONを設定します。
+**注** すべてのテールシッターはQ_TILT_TYPEを無視します。連続出力のサーボが必要で、チルトサーボは機体に合わせて駆動されます。
+左チルトサーボがチャンネル5、右チルトサーボがチャンネル6の場合の例：
+- SERVO5_FUNCTION = 75
+- SERVO6_FUNCTION = 76
+左スロットルを左モーター、右スロットルを右モーターに割り当てます。左と右のESCにそれぞれSERVO 7、SERVO 8を使用する例：
+- SERVO7_FUNCTION = 73
+- SERVO8_FUNCTION = 74
+
+<span id="pix6-plane-p65-body" data-translation-unit="pix6-plane-p65-body"></span>
+
+必要に応じてSERVOn_REVERSED、SERVOn_TRIM、SERVOn_MIN、SERVOn_MAXも適切に設定します。
+推力偏向式テールシッターではQ_A_ANGLE_BOOSTを無効にします。無効にしないと機首が下がったときにスロットルが下がり、機首がさらに下がって墜落します。
+
+**注意** ディスアーム中にQHOVERまたはQLOITERに切り替えると、モーターは前方を向く固定翼飛行姿勢になります。この位置でアームすると、胴体下面を接地させる機体ではプロペラが地面に当たるおそれがあります。スロットルをアイドルより上げるとチルト機構はVTOL位置に上がりますが、それまでにプロペラは接触しています。対処方法は、スロットルを一時的にアイドル以上に上げてチルト機構を起こし、スロットルスティックをアイドルに戻してからアームすることです。AUTOでの離陸でも必要です。QSTABILIZEでモーターを起こし、アームしてから、離陸のためにAUTOへ切り替えます。
+
+### チルトローターの可動設定
+「Tilt Rotor Setup Tips」と「Tilt Rotor Servo Setup」を参照してください。
+
+### TVBS（推力偏向式ベリーシッター）
+TVBSは2基のモーターを備えた推力偏向式テールシッターで、尾部ではなく胴体下面で接地します。水平姿勢でプロペラが地面に当たらないように十分なチルトサーボの可動範囲を確保すれば、水平姿勢からの離陸に特別な対応は不要です。中立位置（固定翼飛行の位置）の両側に少なくとも45°の可動範囲が必要で、60°が最適です。これより小さいと、離陸時にスロットルを上げて機体を垂直にする際に、機体が地面を少し滑ります。この滑りを抑えるには、離陸時にスロットルをホバリング出力以上まで一気に上げる必要があります。
+固定翼飛行で手動スロットル制御モードを使って着陸する場合、RCx_OPTION（89）を使うと、アイドル時にチルトサーボを垂直にできます。また、通常の固定翼着陸のフレアに向けて、必要に応じてピッチの目標値をLAND_PITCH_DEGに設定できます。これにより、プロペラが地面に接触するおそれのある機体でも、MANUAL、ACRO、STABILIZE、FBWAで意図的または緊急の固定翼着陸を行えます。
+
+### 推力偏向ゲイン
+ホバリング時と前進飛行時の推力偏向量をそれぞれ制御する、2種類のゲインがあります。
+- Q_TAILSIT_VHGAINはホバリング時の推力偏向を制御します。一般的な値は約0.8で、ホバリング中の推力偏向による操作量を大きく取れます。この制御は、MIXING_GAINで設定したエレボンミキシングの制御と組み合わされます。
+- Q_TAILSIT_VFGAINは前進飛行時の推力偏向を制御します。一般的な値は約0.2で、前進飛行中の推力偏向による操作量を小さく取れます。この制御もMIXING_GAINによるエレボンミキシングの制御と組み合わされます。
+Q_TAILSIT_VHGAIN、Q_TAILSIT_VFGAIN、MIXING_GAINの相対値を変えると、飛行モードごとのエレボンおよび推力偏向による制御の配分を調整できます。
+
+### CopterMotorのPIDゲインのスケーリング
+速度に応じた操舵面の動きの調整方法には、複数の選択肢があります。操舵面の効きは操舵面に当たる気流の速度で変わり、テールシッターではモーターの配置とプロペラ後流の影響が大きくなります。推力による制御力が大きく、操舵面が小さいマルチコプター型のテールシッターは、ゲインスケジューリングの設定に対して感度が低くなります。操舵面が大きい機体では、機体構成に最も適したゲインスケーリングを慎重に設定する必要があります。
+
+<span id="pix6-plane-p66-body" data-translation-unit="pix6-plane-p66-body"></span>
+
+ゲインスケーリング方式はビットマスクQ_TAILSIT_GSCMSKで選びます。併用できる方式と単独で使う必要がある方式があります。どの方式にも適用されるスケーリングの下限と上限は、Q_TAILSIT_GSCMINとQ_TAILSIT_GSCMAXで設定します。両端を除いて良好に動作する場合は、これらの端点を調整します。
+**ヒント** スケーリングはホバリング時のスロットル点を基準に行います。作業前にその設定が正しいことを確認してください。「フライトモード」のQHOVERを参照してください。
+ディスク理論によるゲインスケーリングは最も高度な方式で、正しく設定すれば最良の結果が期待できます。
+
+### スロットルに応じたスケーリング（ビット0）
+操舵面の動きをスロットルに直接連動させます。スロットルが高いほど操舵面の動きが小さく、低いほど大きくなります。CopterMotorを使用しないテールシッターの推力偏向のスケーリングには、Q_TAILSIT_GSCMSKの値にかかわらず常にこの方式が使われます。
+
+### 高スロットル・大きな傾斜時にゲインを低減（ビット1）
+姿勢とスロットルに基づきゲインを減衰させます。傾斜角とスロットルが大きいときに操舵面の舵角を小さくし、高対気速度での振動を防ぎます。スロットルによるスケーリングとの併用が可能です。
+
+### ディスク理論（ビット2）
+プロペラ後流と前進時の対気速度の両方から、操舵面に当たる気流の速度を推定します。この計算にはQ_TAILSIT_DSKLDの設定が必要です。機体の質量（kg）をすべてのプロペラのディスク面積の合計で割った値です。各面積はプロペラの半径から算出して合計します。この方法でプロペラ直後の気流速度を算出できますが、実機では操舵面の全体が直接後流を受けるわけではありません。
+例えば操舵面の半分が後流を受ける場合、算出したディスク荷重も半分にします。最良の性能を得るには調整が必要です。高スロットルで振動が見られる場合はQ_TAILSIT_DSKLDを下げます。最良の結果を得るために対気速度センサーを取り付けてください。
+
+### 高度補正（ビット3）
+高度に応じてゲインを調整します。広い高度範囲で運用する場合に検討してください。この方式はほかのどの方式とも併用できます。
+
+### 遷移
+テールシッターの遷移は、ほかのQuadPlaneの遷移と多少異なります。
+Q_TAILSIT_ANGLEは、前進飛行への遷移が完了するまでにVTOLモードで機首をどの程度下げるかを指定します。例えば60°なら、機首が水平線より30°上（垂直から60°下）に達したとき、マルチコプター制御から固定翼制御に切り替わります。前進飛行に向けて機首を下げるピッチレートはQ_TAILSIT_RAT_FWで指定し、Q_TAILSIT_ANGLEに達するまでこのレートを維持します。
+前進飛行からVTOLへ戻る遷移では、機首が水平線よりQ_TAILSIT_ANG_VTの角度まで上がるまで固定翼制御を使用します。Q_TAILSIT_ANG_VTが0の場合は、往路と復路の両方の遷移にQ_TAILSIT_ANGLEを使用します（次頁に続く）。
+
+<span id="pix6-plane-p67-body" data-translation-unit="pix6-plane-p67-body"></span>
+
+VTOL飛行へ機首を上げるピッチレートはQ_TAILSIT_RAT_VTで指定し、Q_TAILSIT_ANG_VTに達するまでこのレートを維持します。
+地上で固定翼モード、スロットルゼロ、アーム済みの状態からVTOLモードへ切り替えて復路遷移を行うと、遷移が完了してモーターが上を向くまで、モーターが直ちに回転し始めます。地上で機体が動くおそれがあります。これを防ぐ一助として、Q_OPTIONSのビット18を設定すると、すでにVTOLモードにある場合にだけアームできます。
+進入速度と遷移に必要な時間によっては、VTOLへの遷移中にスロットルが現在のホバリング推力Q_M_THRST_HOVERに設定され続けるため、機体が上昇し、ときには大きく高度を上げることがあります。Q_TAILSIT_THR_VTに低い値を設定して上書きできます。固定翼からVTOLへの遷移についてレート、角度、このパラメーターを試行調整すると、ほぼ同じ高度で遷移できる場合があります。特に、操舵面のないマルチコプター型テールシッターでQ_TAILSIT_ENABLE = 2を使う場合、低スロットルやスロットルゼロでも姿勢制御を有効に保てます。
+**注** 遷移中は操縦者の入力が無効になり、機体の姿勢とスロットルはすべてオートパイロットが制御します。
+**ヒント** 遷移が完了すると地上局にメッセージが送られます。Mission Plannerのメッセージタブで確認できます。正常に完了しない場合は遷移パラメーターと機体の調整を確認してください。メッセージ例は「Transition FW done, timeout」です。タイムアウトは、角度とレートのパラメーターから計算される想定遷移時間の1.5倍です。
+
+### 操舵面
+通常は推奨されませんが、テールシッターは操舵面なしでも飛行できます。まずホバリングモードで安定して飛行できるように注意して調整してください。
+- Q_OPTIONSビット7「Force Qassist」：すべてのフライトモードでマルチコプター制御を使用します。
+- Q_OPTIONSビット8「Mtrs_Only_Qassist」：モーターにはマルチコプター制御を使い、操舵面は固定翼制御のままにできます。これにより操舵面がモーターのトリムタブとして機能します。
+対気速度、高度、姿勢、RCx_OPTIONスイッチに基づくQassistの自動有効化・無効化については、「Assisted Fixed-Wing Flight」を参照してください。
+
+### テールシッターの操縦入力
+ホバリング時の操縦入力の解釈をQ_TAILSIT_INPUTで変更できます。
+- Q_TAILSIT_INPUT = 0：ホバリング中はマルチローターと同様に反応し、ヨースティックは地球座標系でのヨーを、ロールスティックは地球座標系でのロールを制御します。マルチローター機の操縦に慣れた操縦者に適しています。
+- Q_TAILSIT_INPUT = 1：ホバリング中は3D機と同様に反応し、ヨースティックは地球座標系でのロールを、ロールスティックは地球座標系でのヨーを制御します。（説明は次頁に続きます。）
+
+<span id="pix6-plane-p68-body" data-translation-unit="pix6-plane-p68-body"></span>
+
+この設定はプロペラで機体を吊るような姿勢で3D機を操縦することに慣れた操縦者に適しています。ただし、地球座標系のマルチコプター用入力となるため、飛び回るときにはあまり適しません。
+- Q_TAILSIT_INPUT = 2および3：水平飛行時は3D機と同様に反応し、ヨースティックが地球座標系のヨーを、ロールスティックが機体座標系のロールを制御します。ホバリング時はそれぞれ0および1と同じ動作です。オイラー角のピッチに応じて、ロールとヨーの指令入力を機体座標系のロール成分とヨー成分に分解して実現します。
+**注** マルチコプターの機体座標系に対してテールシッターの機体座標系が回転しているため、ロールの制限はQ_YAW_RATE_MAX（度）で、ヨーレートの制限はQ_TAILSIT_RLL_MX（度/秒）で設定します。ピッチの制限はQ_ANGLE_MAX（度）で設定し、Q_TAILSIT_RLL_MXがゼロのときはこの値がヨーレートの上限にもなります。機体に対してレート上限が高すぎると、高レートで姿勢制御が乱れることがあります。
+**注** QACROモードではQ_TAILSIT_INPUTは無視されます。すべての入力は機体座標系を基準とします。
+
+### 重心
+テールシッターでは重心について、もう一つの方向も考慮する必要があります。ホバリング時に機体が前後に傾かないよう、胴体の下面または上面に重量が偏りすぎないようにしてください。推力偏向のないテールシッターでは特に重要です。
+
+### アーム前の問題
+機首を真上に向けたときにヨーのコンパス統合に関係するDCMの問題があり、機首を上にして電源を入れるとAHRSサブシステムの推定値が一致しない場合があります。コンパス校正が成功していても、小さな校正誤差でこの問題が悪化することがあります。構成によってはアーム前チェックに失敗し、通常は「Pre-Arm:DCM roll/pitch inconsistent by “x” degrees」などが表示されます。繰り返し発生する場合は次のいずれかで対処できます。
+- 機体を水平にして電源を入れ、その姿勢のままオートパイロットの初期化を開始します。IMUの傾きの初期化が完了したら（通常は最初の10～15秒程度）、以後はテールシッターを垂直にして初期化を続け、GPSの測位が成立してEKFがGPSを使用する状態を経てアームできます。
+- 上記のアーム前エラーが発生した場合は、テールシッターを10～30秒間水平に寝かせ、AHRSサブシステムが同期するのを待ちます。その後、機体を起こすと通常どおりアームできるはずです。
+
+#### 6.4.4 ESCの校正
+PWM方式のESCは、同じ入力に対してすべてが同じ速度で応答するよう、ほとんどの機種で校正が必要です。校正するには、電源投入時に最大PWMを入力し、最大値が登録されたことを示すビープ音の後、最小PWMを入力します。
+
+<span id="pix6-plane-p69-body" data-translation-unit="pix6-plane-p69-body"></span>
+
+**警告** ESCを校正する前に、機体からすべてのプロペラを取り外してください。プロペラを取り付けたままの校正は危険です。
+
+### ESC校正手順
+Q_ESC_CALを使い、QSTABILIZEモードでESCを校正します。動作は2種類です。
+- Q_ESC_CAL = 1：QSTABILIZEで機体をアームすると、スロットルスティックがモーター出力を直接制御します。
+- Q_ESC_CAL = 2：モーターをアームすると、モーター出力は最大スロットルになります。
+
+**Q_ESC_CAL = 1の場合**
+1. 安全のためプロペラをすべて取り外します。
+2. フライトコントローラーだけに給電し、モーターには給電しません。バッテリー給電時にESCの電源を分離できない場合は、フライトコントローラーをUSBで給電します。
+3. Q_ESC_CALを1に設定します。
+4. QSTABILIZEモードに切り替えます。
+5. セーフティースイッチをオフにして出力を有効にします。
+6. 機体をアームします。全クアッドモーターのPWM出力をスロットルスティックで制御できるようになります。
+7. スロットルスティックを最大にします。
+8. バッテリーを接続してESCに給電します。
+9. ESCが最大PWMを登録したことを示すビープ音が鳴るまで待ちます。
+10. スロットルスティックをゼロに下げ、機体をディスアームします。
+11. スロットル範囲が登録されたことを示すビープ音がESCから鳴ります。
+
+**Q_ESC_CAL = 2の場合**
+1. 安全のためプロペラをすべて取り外します。
+2. フライトコントローラーだけに給電し、モーターには給電しません。バッテリー給電時にESCの電源を分離できない場合は、フライトコントローラーをUSBで給電します。
+3. Q_ESC_CALを2に設定します。
+4. QSTABILIZEモードに切り替えます。
+5. セーフティースイッチをオフにして出力を有効にします。
+6. 機体をアームします。全クアッドモーターのPWM出力が最大になります。
+7. バッテリーを接続してESCに給電します。
+8. ESCが最大PWMを登録したことを示すビープ音が鳴るまで待ちます。
+9. 機体をディスアームします。
+10. スロットル範囲が登録されたことを示すビープ音がESCから鳴ります。
+
+**注** Q_ESC_CAL = 1はモーターの応答確認にも使用できます。すべてのモーターのスロットルを同時に直接制御できるのはこのモードだけです。レーザー回転計があれば、このモードでスロットル位置ごとのモーターの回転数を測定できます。
+**警告** 通常運用に戻すには、校正後に必ずQ_ESC_CALをゼロに戻してください。
+
+<span id="pix6-plane-p70-body" data-translation-unit="pix6-plane-p70-body"></span>
+
+#### 6.4.5 QuadPlaneのパラメーター設定
+QuadPlane固有のパラメーターはすべて「Q_」で始まります。Copterの対応するパラメーターとよく似ているため、Copterの設定に慣れていればQuadPlaneも容易に設定できます。
+
+### 主要パラメーター
+- QuadPlaneの機能を有効にするにはQ_ENABLEを1に設定し、パラメーター一覧を更新します。
+- Q_M_PWM_MINとQ_M_PWM_MAXでVTOLモーター（MOTORx）のPWM範囲を設定します。それらのモーターを駆動する出力のSERVOx_MIN/MAXは無視されます。使用するESCの想定範囲に合わせて設定してください。
+- 特に重要な調整パラメーターはQ_A_RAT_RLL_PとQ_A_RAT_PIT_Pです。初期値は0.25ですが、QuadPlaneでは大幅に高い値が必要になる場合があります。
+- Q_M_SPIN_ARMは、クアッドモードでアームしたときのモーター出力を適切に設定するために重要です。
+- ラダーでディスアームできるよう、ARMING_RUDDERを2に設定することを推奨します。代わりに、クアッドモーターを停止するMANUALを選択可能なフライトモードの一つにしても構いません。飛行中にラダーを左いっぱいに切りながらスロットルをゼロにすると、モーターがディスアームされるおそれがあります。
+- QuadPlaneのSCHED_LOOP_RATEの初期値は300 Hzです。ほとんどのQuadPlaneでは上げる必要はありません。1 kg未満のごく小型の機体では400にすると改善する場合があります。重い機体は慣性が大きく制御応答が実質的に遅いため、ループ周波数を高くしても利点はありません。300を超える設定にするとログファイルが大きくなるだけです。
+
+### 姿勢制限パラメーター
+VTOLモードのピッチとロールの制限には、Q_ANGLE_MAXと固定翼用の制限（PTCH_LIM_MAX_DEG、PTCH_LIM_MIN_DEG、ROLL_LIMIT_DEG）のうち厳しい方が適用されます。Q_OPTIONSのビット14で、Q_ANGLE_MAXだけを適用できます。
+Q_BCK_PIT_LIMは、対気速度がAIRSPEED_MINのときにQモードで機体が後方に傾く、または機首を上げる最大角度を度単位で設定します。機首を上げて減速する際の過大な構造荷重を防ぐために使います。上記のパラメーターによる制限に加えて適用されます。この上限は、Q_FWD_THR_USEが1または2で、前傾の代わりに前進スロットルで前進速度を得るモードで飛行している場合にだけ適用されます。0にすると無効です。
+
+### 帰還動作の設定ガイド
+さまざまなホーム帰還モードや動作の距離・高度を設定するパラメーターがあります。詳しくは「Flying a QuadPlane」のフェイルセーフ、「QRTL」および「RTL」を参照してください。ここでは基本動作の設定を説明します。
+
+**RTLモード** 固定翼による帰還モードで、通常はホームポイントへ戻り旋回待機します。必要に応じてユーザー設定の自動ミッションを実行でき、一般には固定翼モードでホームに着陸するよう設定します。VTOL飛行中にRTLへ入った場合は、Q_RTL_MODEでほかの動作を選択できます。
+
+<span id="pix6-plane-p71-body" data-translation-unit="pix6-plane-p71-body"></span>
+
+**QRTLモード** ホーム近くではVTOLで帰還してホームに着陸します。遠方ではホームに近づくまで固定翼飛行に切り替え、近づくとVTOLに戻ってホームに着陸します。操縦者が中断しない限り、QRTLはホームへのVTOL着陸で終わります。
+
+### RCフェイルセーフ
+RCリンクが途絶えると、帰還モードやほかの動作へ切り替えることができます。
+
+### 設定
+1. 固定翼飛行中にFS_LONG_TIMEOUTを超えてRCリンクが途絶えた場合の動作は、FS_LONG_ACTNで設定します。
+   - 0：AUTOでは動作を変更せず、ほかのモードではRTLに切り替えます（下記3、4）。
+   - 1：RTLに切り替えます（下記3、4）。
+   - 2：スロットルを切り、FWBAモードで滑空します。
+   - 3：パラシュートを展開します（設定済みの場合）。
+   - 4：AUTOに切り替え、現在のミッションシーケンス位置からミッションを実行します。
+2. VTOL飛行中にFS_LONG_TIMEOUTを超えてRCリンクが途絶えると、次のいずれかを設定していない限り、直ちにQLANDへ切り替わります。
+   - Q_OPTIONSのビット5：代わりにQRTLへ切り替えます（下記5）。
+   - Q_OPTIONSのビット20：代わりにRTLへ切り替えます（下記3、4）。ビット5も設定されている場合はビット20が優先されます。
+3. 手動切り替えやフェイルセーフでRTLになったとき、帰還してホーム付近で旋回待機する代わりに自動着陸シーケンスを実行しますか。別の動作を望む場合、実際の着陸コマンドは不要です。実行する場合はDO_LAND_STARTを含むミッションシーケンスを設定し、RTL_AUTOLANDを有効にします。設定方法は「Using DO_LAND_START」を参照してください。
+4. VTOLモードから手動切り替えやフェイルセーフでRTLに入る場合、Q_RTL_MODEで動作を選びます。
+   - 0：固定翼飛行へ遷移し、通常のRTLへ切り替わります（上記3）。
+   - 1：固定翼飛行へ遷移し、ホームに向かいます。ホーム近くでVTOLに戻り、ホーム上空に移動し、QLANDに切り替えてVTOLで着陸します。
+   - 2：固定翼飛行へ遷移し、ホームに向かいます。ホーム付近で旋回しながら所定高度まで降下し、風上を向き、VTOLに戻ってホーム上空に移動し、QLANDに切り替えてVTOLで着陸します。
+   - 3：QRTLへ切り替えます。固定翼飛行へ遷移し、空力ブレーキを含む特殊な進入を行い、VTOLに戻ってホーム上空に移動し、QLANDに切り替えてVTOLで着陸します。
+5. QRTLに切り替えた場合の既定動作は、VTOL飛行でホーム近くにいる場合を除き、固定翼飛行へ遷移して帰還し、ホームに近づいたらVTOLに戻り、ホーム上空でQLANDに切り替えて着陸することです。詳しくは「QRTL Mode」を参照してください。Q_OPTIONSのビット16を設定すると、固定翼による進入を無効にし、VTOLのみで帰還・着陸できます。
+
+<span id="pix6-plane-p72-body" data-translation-unit="pix6-plane-p72-body"></span>
+
+### Q_OPTIONS
+ビットマスクQ_OPTIONSでQuadPlaneの動作を変更できます。初期設定ではすべてのビットがオフです。
+- ビット0（+1）：VTOLから固定翼モードへの遷移中に翼を水平に保ち、VTOLモーターによる上昇を開始しないようにします。VTOL離陸後に高いウェイポイントへ移動するミッションなどが対象です。
+- ビット1（+2）：独立したVTOL_TAKEOFFを送信できず、TAKEOFFのみを送信できるMission Plannerでは、VTOL離陸の代わりに固定翼離陸を使用します。オフの場合、QuadPlaneはTAKEOFFをVTOL離陸として実行します。
+- ビット2（+4）：独立したVTOL_LANDを送信できず、LANDのみを送信できるMission Plannerでは、VTOL着陸の代わりに固定翼着陸を使用します。オフの場合、QuadPlaneはLANDに対してVTOL_LANDを使用します。
+- ビット3（+8）：ミッションのVTOL_TAKEOFFの離陸高度をMission Plannerで指定した基準（ホーム相対、絶対高度ASL、地形相対AGL）として解釈します。オフの場合は離陸地点の高度を基準とします（AGL）。
+- ビット4（+16）「Always use FW spiral approach」：VTOL_LANDの際にすぐVTOLへ遷移せず、固定翼モードで着陸地点へ進みながら、VTOL_LANDウェイポイントの設定高度まで上昇または降下します。着陸地点からQ_FW_LND_APR_RADの圏内に入ると、LOITER_TO_ALTで旋回しながら設定高度までの上昇・降下を完了し、風上を向いてVTOLに遷移し、着陸地点まで移動して着陸します。オフの場合は標準のVTOL_LANDを実行します。詳しくは「QuadPlane AUTO Missions」を参照してください。
+- ビット5（+32）：VTOLモード時のフェイルセーフ動作をQLANDからQRTLに変更します。「Flying a QuadPlane」の無線・スロットルフェイルセーフの節を参照してください。
+- ビット6（+64）：MANUALでも内燃エンジン（ICE）のアイドルガバナーを適用します。
+- ビット7（+128）：VTOLモードで常にQASSISTを有効にします。「Assisted Fixed-Wing Flight」を参照してください。
+- ビット8（+256）：QASSISTをVTOLモーターだけに適用します。オフの場合は安定化に操舵面も使用します。「Assisted Fixed-Wing Flight」を参照してください。
+- ビット9（+512）：RCスイッチでアームした場合にAirModeを有効にします。補助機能のオプション値41を参照してください。バージョン4.2から非推奨です。補助機能の新しいアームスイッチオプションを参照してください。
+- ビット10（+1024）：推力偏向式のチルト構成で、ディスアーム中にもラダー入力でチルトサーボを動かし、可動範囲を確認できます。
+- ビット11（+2048）：VTOLモーターが回り始めるまで、アーム後2秒待機します。
+- ビット12（+4096）：推定対気速度を使用するとき、速度に基づくQassistを無効にします。
+- ビット13（+8192）：地面効果による気圧変動に対する気圧計の補正を無効にします。
+- ビット14（+16384）：Qモードで前進飛行時の角度制限を無視します。オフの場合はPTCH_LIM_MAX_DEG、PTCH_LIM_MIN_DEG、ROLL_LIMIT_DEGによってVTOLモードのQ_ANGLE_MAXが制限される場合があります。
+- ビット15（+32768）：VTOLのAUTO-LAND段階で、QHOVERやQLOITERのスロットル操作と同様に操縦者が降下を制御できます。降下中にスロットルスティックを少なくとも一度70%より上にしないと有効になりません。
+- ビット16（+65536）：QRTLモードとVTOL_LANDINGミッション項目で固定翼による進入を無効にします。この混合着陸進入については「Flying a QuadPlane」の「Hybrid RTL modes」を参照してください。
+
+<span id="pix6-plane-p73-body" data-translation-unit="pix6-plane-p73-body"></span>
+
+- ビット17（+131072）：VTOL自動着陸中に操縦者が水平位置を調整できます。調整中は一時的に降下を停止します。
+- ビット18（+262144）：VTOLとAUTOの各モードでのみアームを許可します。テールシッターがVTOL姿勢で接地中、固定翼モードでアームして転倒するのを防げます。AUTOモードでは、この設定でアームするにはウェイポイントがVTOL離陸である必要があります。
+- ビット19（+524288）：Q_TRANS_FAILがゼロ以外でその時間を超え、対気速度がAIRSPEED_MINの半分を超える場合、Q_TRANS_FAIL_ACTの動作を行わず、VTOLから固定翼への遷移を直ちに完了させます。「Transitions」を参照してください。
+- ビット20（+1048576）：ビット5より優先され、VTOLモード中にRCフェイルセーフが発生するとRTLを強制します。QLANDやQRTLが望ましくない水上運用で有用です。
+- ビット21（+2097152）：MANUALを除く固定翼モードでディスアーム中にチルトモーターを上に向け、地面への接触を防ぎます。
+- ビット22（+4194304）：VTOLモードで対気速度に応じてVTOLの角度Pを下げる代わりに、固定翼のPIDのFFゲインをVTOLと固定翼の角度Pゲインの比でスケーリングします。高速での復路遷移中に振動が出る場合に限り使用します。
+Q_RTL_MODEとQ_GUIDED_MODEでも動作を変更できます。
+
+**警告** INITIAL_MODEをVTOLモードにしてアーム前に固定翼モード（MANUAL、ACRO、TRAININGを除く）へ切り替えると、実質的にVTOL遷移状態になります。アームするとモーターが回り始め、チルト式であれば垂直方向に動きます。
+**注** QuadPlaneの正常動作にはGPS測位が必要です。この要件は固定翼のコードに由来します。GPS測位がないと姿勢と位置の慣性推定が無効になります。QuadPlaneを屋内で飛ばさないでください。良好に飛行できません。
+
+#### 6.4.6 フライトモード
+### QSTABILIZEモード
+機体を手動操縦しながら、ロールとピッチを自動で水平に戻すモードです。
+**ヒント** 飛行練習中はQSTABILIZEの代わりにQHOVERまたはQLOITERを試してください。同時に操作する項目が減り、墜落しにくくなります。
+**警告** QSTABILIZE自体は必ずしもGPSを必要としませんが、緊急時にQRTLまたはRTLに切り替えるにはGPSが必要です。アーム前に信頼できる位置推定があることを確認してください。通常は、HDOPが十分に良好なGPSの3D測位によって得られます。初期設定ではアーム前チェックの必須項目です。このチェックを無効にしないことを強く推奨します。
+**警告** QuadPlaneを高速で後進させたり、強風に向かって後進させたりすることは推奨しません。固定翼の操舵面が逆に作用し、不安定になるおそれがあります。
+
+<span id="pix6-plane-p74-body" data-translation-unit="pix6-plane-p74-body"></span>
+
+### 概要
+- ロールとピッチの入力でQuadPlaneの傾斜角を制御します。スティックを放すと機体は自動で水平に戻ります。
+- 風で流される機体の位置を維持するには、ロールとピッチの入力を随時行う必要があります。
+- ヨー入力は機首方位の変化率を制御します。ヨースティックを放すと現在の機首方位を維持します。
+- スロットル入力はモーターの平均回転速度を制御するため、高度を維持するには絶えずスロットルを調整する必要があります。スロットルを完全に下げるとモーターは最低回転（Q_M_SPIN_ARMED）になり、飛行中なら姿勢を制御できず、機体が転倒するように落下します。
+- 機体姿勢の変化に伴う操縦者の補正を減らすため、傾斜角に応じてモーターへのスロットル出力を自動補正します。機体が大きく傾くほど出力が増えます。
+**注** オートパイロットが機体を制御できなくなった場合は、必ずQSTABILIZEなどの手動モードに切り替えてください。機体の制御を維持する責任は操縦者にあります。
+
+### よくある問題
+- 離陸直後にひっくり返る：モーターの順序、回転方向、またはプロペラの種類（時計回り・反時計回り）が誤っていることが一般的な原因です。オートパイロットのRC接続を確認してください。
+- ロール軸またはピッチ軸で揺れる：通常、レートPの値が適切ではありません。Q_A_xxxパラメーターの調整のヒントは「Copter Tuning」を参照してください。
+- 急降下時に揺れる：機体が自らのプロペラ後流の中を降下するためで、調整での解消はほぼ不可能です。ただし、ロール・ピッチのレートPを上げると改善する場合があります。
+- 離陸時に左右に15°ヨーする：一部のモーターの向きが正しくないか、ESCの校正が必要な可能性があります。「QuadPlane ESC Calibration」を参照してください。
+- 高度を維持しない、または空中で静止しない：手動フライトモードのため、高度と位置を維持するには連続したスティック操作が必要です。
+- ロールやピッチ方向にときどき急な動きが出る：通常はFPV機器が近すぎるなど、受信機への干渉、またはESCの問題が原因です。ESCの問題は「QuadPlane ESC Calibration」による校正で解消する場合があります。
+- 飛行中に突然ひっくり返る：ほとんどの場合、モーターまたはESCの機械的な故障が原因です。
+
+### ホバリングスロットル
+通常はどのモードでも、スロットルスティックの中央でホバリングできると、スロットル位置を変えずにモードを切り替えやすくなります。Q_M_THST_HOVERで調整でき、Q_M_HOVER_LEARNを有効にすればQHOVERまたはQLOITERで自動学習できます。
+**注** QACROおよびQSTABILIZEでQ_THROTTLE_EXPO = 0の場合、手動設定またはQ_M_HOVER_LEARNで学習したQ_M_THST_HOVERは適用されず、スロットルはRC入力から直接決まります。
+
+<span id="pix6-plane-p75-body" data-translation-unit="pix6-plane-p75-body"></span>
+
+### QHOVERモード
+QHOVERでは、QuadPlaneは一定高度を維持しながら、通常どおりロール、ピッチ、ヨーを操作できます。本頁では高度維持の使い方と調整について説明します。
+
+### 概要
+高度維持モード（QHOVER）では、スロットル位置で上昇率または降下率を制御し、中央位置では現在の高度を維持します。ロール、ピッチ、ヨーはQSTABILIZEと同様で、操縦者がロール角、ピッチ角、機首方位を制御します。自動高度維持はQLOITERなどほかのモードにも共通するため、以下の説明はそれらにも当てはまります。
+**注** オートパイロットは主に気圧計で気圧を測り、高度（気圧高度）を求めます。極端な天候により飛行場所の気圧が変化する場合、QuadPlaneは実際の高度ではなく気圧の変化に追従します。
+
+### 操作
+- スロットルスティックで上昇率・降下率を制御できます。スティックがRCn_DZの中央デッドゾーン内にあれば、機体は現在の高度を維持します。nはスロットル入力に割り当てたチャンネルです。スロットルチャンネルのデッドゾーンの初期値は60（±6%）です。
+- 中央デッドゾーンの外では、スティックの偏位に応じて降下または上昇します。最下端ではQ_PILOT_SPD_DNの速度で降下し、最上端ではQ_PILOT_SPD_UPの速度で上昇します。
+
+### 調整
+Q_P_POSZ_Pは、高度誤差（目標高度と実際の高度の差）を目標上昇率または降下率に変換します。高い値では高度をより積極的に維持しますが、高すぎるとスロットル応答がぎくしゃくします。
+通常は調整不要のQ_P_VELZ_Pは、目標上昇率・降下率を、上方向または下方向の目標加速度に変換します。
+Q_P_ACCZ_P、Q_P_ACCZ_I、Q_P_ACCZ_Dは、加速度誤差（目標加速度と実加速度の差）をモーター出力に変換します。これらを変更する場合、PとIの比を1対2（IはPの2倍）に保ちます。値は増やさないでください。非常に強力なQuadPlaneでは、両方を50%下げると応答が改善する場合があります（Pを0.5、Iを1.0）。
+
+### DataFlashログで高度維持性能を確認する
+飛行のDataFlashログをダウンロードし、Mission Plannerで開き、気圧計高度、目標高度、慣性航法による推定高度をグラフにすると確認しやすくなります。QTUNのBarAlt（気圧計高度）、DAlt（目標高度）、Alt（慣性航法による推定高度）を使用します。
+
+### よくある問題
+1. 振動が大きいと、高度維持が作動した直後にQuadPlaneが急上昇する場合があります。振動の測定と軽減方法については「Measuring Vibration」と「Vibration Dampening」のWikiを参照してください。
+
+<span id="pix6-plane-p76-body" data-translation-unit="pix6-plane-p76-body"></span>
+
+2. 高度維持モードに切り替えた直後、モーターが一瞬停止したように見え、その後すぐ復帰することがあります。通常、急上昇中に高度維持へ入った場合に起こります。切り替えた時点の高度が目標になりますが、急上昇中なので機体は目標高度を超えます。高度維持制御が強く働き、機体が目標高度まで戻り始めるまでは、モーター出力を一時的に最小近くまで下げます。安定した高度で飛行しているときにこのモードへ切り替えると回避できます。
+3. 気圧変化により、長時間かけて機体が数m上昇または降下したり、地上局の高度表示が数mずれたりします。表示が負の高度（ホーム高度より低い高度）になることもあります。
+4. 高速の前進飛行から水平へ戻ったとき、一時的に1～2 m高度を失うことがあります。オートパイロットが取り付けられている機体上部に空力の影響で一時的な低圧域が生じると、QHOVERの制御が上昇と判断して降下させます。現時点で根本的な対処方法はありません。EKx_ALT_M_NSEを上げると影響を抑えられますが、上記の問題1が起きやすくなります。EKx_ALT_M_NSEは0.1～10.0の範囲で、0.1刻みで設定できます。
+5. 地面に近いときや着陸時に高度維持が不安定になることがあります。プロペラ後流による気圧変動が気圧計に影響している可能性があります。オートパイロットを後流の影響がない位置に移すか、適切に通気するケースで保護します。
+6. 気圧計に光が当たると高度が急変する場合があります。気圧計に直射日光が当たらないようにします。
+7. Stabilizeに戻して操縦者が操作を取り戻すまで、QuadPlaneがゆっくり降下または上昇することがあります。通常はスロットルスティックが中央にないことが原因です。スロットル中央でホバリングしない機体で、QSTABILIZEなどの手動モードから高度維持モードへ切り替える際によく起こります。一般に、スティック中央でどのモードでもホバリングできれば、位置を変えずに切り替えられます。Q_M_THST_HOVERで調整するか、Q_M_HOVER_LEARNを有効にして、QHOVERまたはQLOITERでスロットル中央のまま操縦入力なしでホバリングし、自動学習させます。
+
+### 十分な動力
+機体に十分な動力があることが非常に重要です。動力が不足すると、高度維持・姿勢制御が一つ以上のモーターの発揮可能な出力を超える出力を求め、一部の制御を犠牲にせざるを得ず、姿勢や高度を維持できなくなるおそれがあります。理想的には約50%（スティック中央）でホバリングできることが望ましく、70%を超えると危険です。
+**警告** 送信機でエクスポを設定すると、スロットルの実質的なデッドバンドが広がります。
+
+### QLOITERモード
+QLOITERは現在の位置、機首方位、高度を自動で維持しようとします。操縦者は手動に近いモードと同様に飛ばすことができますが、スティックを放すと機体は減速して停止し、その位置を維持します。
+
+<span id="pix6-plane-p77-body" data-translation-unit="pix6-plane-p77-body"></span>
+
+良好なQLOITER動作には、確実なGPS測位、コンパスへの磁気干渉の少なさ、振動の少なさが重要です。
+
+### 操作
+操縦スティックでQuadPlaneの位置を制御できます。
+- ロールとピッチのスティックで水平位置を調整します。水平速度の初期上限は5 m/sです（変更方法は下記「調整」を参照）。スティックを放すと減速して停止します。
+- 高度はQHOVERと同様にスロットルスティックで制御できます。
+- ヨースティックで機首方位を設定できます。
+
+QLOITERでも他のモードと同じ方法でアームできます。初期設定のアーム前チェックからGPSのチェックを外すよう変更していない限り、GPSの3D測位が成立し、HDOPが2.0未満になってからアームします。チェックを外すことは推奨しません。詳しくは[LEDの点灯パターン](https://ardupilot.org/plane/docs/common-leds-pixhawk.html)を参照してください。
+
+### 調整
+QLOITERはQHOVERの高度制御を使用します。調整の詳細はQHOVERの説明を参照してください。
+- Q_LOIT_SPEED：最大水平速度（cm/s）。1250は12.5 m/sです。
+- Q_LOIT_ACC_MAX：最大加速度（cm/s²）。値を大きくすると加速と停止が速くなります。
+- Q_LOIT_ANG_MAX：最大傾斜角（0.01°単位。3000は30°）。初期値は0で、ANGLE_MAXの値が使われます。
+- Q_LOIT_BRK_ACCEL：スティックを中央に戻した後の制動時の最大加速度（cm/s²）。値を大きくすると停止が速くなります。
+- Q_LOIT_BRK_DELAY：スティックを中央に戻してから制動が始まるまでの時間（秒）。
+- Q_LOIT_BRK_JERK：制動時の加速度の最大変化率（cm/s³）。値を大きくすると最大制動角に早く達し、小さくすると制動が滑らかになります。
+- Q_P_NE_POS_P：水平位置誤差（目標位置と実位置の差）を目標へ向かう速度に変換します。通常は調整不要です。
+- Q_P_VELXY_P：目標に向かう速度を目標加速度に変換します。目標加速度は傾斜角に変換され、QSTABILIZEと同じ角度制御器に渡されます。通常は調整不要です。
+
+### よくある問題
+1. 機体が円を描く（「トイレットボウル」現象）：通常はコンパスの問題です。最も考えられるのはオートパイロット下の電源ケーブルからの磁気干渉です。校正時のオフセット不良やコンパスの向きの誤りも考えられます。
+2. QLOITERに入った直後に意図しない方向へ飛び出す：原因は1と同じですが、コンパスの誤差が90°を超えています。上記の原因を確認してください。
+3. QLOITER中に突然意図しない方向へ飛び出す：通常はGPSの測位異常が原因です。完全に防ぐことはできません。（次頁に続きます。）
+
+<span id="pix6-plane-p78-body" data-translation-unit="pix6-plane-p78-body"></span>
+
+操縦者はいつでも手動操縦に戻せるようにしてください。離陸前にGPSのHDOPが良好であることを確認してください。異常検出を厳しくするには、EK2_GLITCH_RADまたはEK3_GLITCH_RAD、あるいは両方を下げると改善する場合があります。詳しくはGPS測位異常のWikiを参照してください。
+4. Stabilizeに戻して操縦者が操作を取り戻すまで機体がゆっくり降下または上昇する：通常はスロットルスティックが中央にないことが原因です。スロットル中央でホバリングしない機体でQSTABILIZEなどの手動モードから高度維持モードに切り替えるときによく起こります。どのモードでも中央でホバリングできると、スティック位置を変えずに切り替えられます。Q_M_THST_HOVERで調整するか、Q_M_HOVER_LEARNを有効にしてQHOVERまたはQLOITERで自動学習できます。
+
+### DataFlashログでQLOITERの性能を確認する
+水平動作を確認するには、飛行のDataFlashログをダウンロードしてMission Plannerで開き、NTUNメッセージのDesVelXとVelX、DesVelYとVelYをグラフ化します。正常に動作するQuadPlaneでは、下図のように実速度が目標速度に追従します。Xは緯度方向（正は北、負は南）、Yは経度方向（正は東、負は西）です。
+
+### QLANDモード
+QLANDは、モードに入った位置で機体を真下に降ろします。Q_WP_SPEED_DNの速度でQ_LAND_FINAL_ALTまで降下し、その後はQ_LAND_FINAL_SPDの速度で着陸まで降下します。
+**注** モーターが最小出力に5秒間あり、4秒間の高度変化が0.2 m以下なら、着陸と認識します。モーター停止の判定に高度の絶対値は使用しませんが、ホームからの高度がQ_LAND_FINAL_ALTを下回り、最終着陸段階にある必要があります。EKFの高度推定のノイズが大きい場合は、Q_LAND_ALTCHGを初期値0.2 mから上げ、判定に許容する高度変化を増やせます。
+- 機体が着地してプロペラが止まるまでに数回跳ねたり浮き上がったりする場合は、Q_LAND_FINAL_SPDを少し下げてみてください。
+- GPS測位が成立していれば、着陸制御器は水平位置を制御し、操縦者はQLOITERと同様に目標水平位置を調整できます。
+- GPS測位がなければ水平制御はQSTABILIZEと同様となり、操縦者がロール・ピッチの傾斜角を制御できます。
+**警告** 気圧計を使うQLAND、QLOITER、QHOVER、QRTLで、地面近くや着陸中に機体の動作が不安定になったり、自動着陸後に機体が跳ねたりモーターが正しく停止しなかったりする場合、オートパイロットの気圧計（高度計）が、地面に当たったプロペラ後流による圧力変化の影響を受ける位置にある可能性が高いです。
+
+<span id="pix6-plane-p79-body" data-translation-unit="pix6-plane-p79-body"></span>
+
+### QRTLモード
+QRTL（QuadPlane Return To Launch）は、現在位置からホーム上空まで飛行してホバリングし、着陸するモードです。複数のパラメーターで動作を設定できます。
+
+### 概要
+QRTLを選ぶとホームに戻ります。通常は固定翼モードへ遷移します。切り替え前がVTOLで高度がQ_RTL_ALT未満なら、その高度まで上昇してから遷移します。通常のRTLの前半を実行し、着陸地点に近づくと進入を行ってVTOLに切り替え、着陸地点まで飛行して降下・着陸します。「Hybrid RTL」のQ_RTL_MODE = 3の説明を参照してください。
+
+VTOLのみでQRTLを行うには、Q_OPTIONSのビット16を設定し、固定翼によるRTLと進入を無効にします。QRTL時には次の動作になります。
+- 直ちにQ_WP_SPEEDでホームに向かいながら、Q_RTL_ALTに向けて上昇または降下します。
+- ホームからQ_WP_RADIUSの範囲内に入ると、Q_WP_SPEED_DNでQ_LAND_FINAL_ALTまで降下し、その後はQ_LAND_FINAL_SPDで着陸まで降下します。
+
+**注** モーターが最小出力に5秒間あり、4秒間の高度変化が0.2 m以下なら、着陸と認識します。モーター停止の判定に高度の絶対値は使用しませんが、ホームからの高度がQ_LAND_FINAL_ALTを下回り、最終着陸段階にある必要があります。EKFの高度推定のノイズが大きい場合は、Q_LAND_ALTCHGを初期値0.2 mから上げ、判定に許容する高度変化を増やせます。
+ホームの代わりにラリーポイントへ戻るように設定することもできます。
+
+<span id="pix6-plane-p79-f1-unit" data-translation-unit="pix6-plane-p79-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p79-f1.jpeg" width={800} height={600} figureId="pix6-plane-p79-f1" alt={"PIX6固定翼・QuadPlane版 原典物理79頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理79頁の図1"} />
+
+<span id="pix6-plane-p80-body" data-translation-unit="pix6-plane-p80-body"></span>
+
+**警告** 「ホーム」は常に機体が離陸した実際のGPS位置であることが前提です。
+1. QRTL、QLOITER、AUTOなどGPSに依存するモードが正常に動くよう、アーム前にGPS測位を成立させることが非常に重要です。初期設定のアーム前チェックに含まれています。このチェックを無効にしないことを強く推奨します。
+2. QuadPlaneのホームは最初にGPS測位が成立した時点で設定され、その後はディスアーム中、継続的に更新されます。
+   - GPS測位が成立していれば、QRTLを実行するとアームした位置に戻ります。
+   - QRTLでアーム位置へ直接戻るのを避けたい場合は、ラリーポイントの利用を検討してください。
+**警告** QRTLではオートパイロットが主に気圧計で気圧を測り、高度（気圧高度）を求めます。飛行場所の気圧が変化する場合は、実際の高度ではなく気圧の変化に追従します。
+
+### QAUTOTUNE
+このフライトモードでは、CopterのAUTOTUNEと同じ仕組みを使い、QuadPlaneのPIDを自動調整できます。PIDを手動で変更せずに調整を改善できるはずです。テールシッターのピッチ軸・ヨー軸や、PIDのフィードフォワード成分を必要とする軸でのQAUTOTUNEの使用は推奨しません。
+
+### 設定
+- モードスイッチの位置の一つにQAUTOTUNE（モード22）を設定します。地上局の選択肢に出ない場合は、全パラメーター一覧でFLTMODEnを設定します。
+- Q_AUTOTUNE_AXESで調整対象の軸を選択します。
+
+### 操作
+**注** 多くのQuadPlaneモードと異なり、ディスアーム中はQAUTOTUNEに入れません。
+軸ごとに通常3～5分かかるため、一軸ずつ調整しても構いません。調整時の位置保持を使うか選びます。QLOITERから入ると緩やかな位置保持が働き、調整中に風で流されるのを防ぎます。QHOVERから入ると位置を保持しないため、調整中に位置を戻す必要がある場合があります。ただし、応答測定のための小刻みな動作はスティックが中央のときだけ行います。調整を開始できるよう、入力チャンネルのデッドゾーン（RCx_DZ）を広げるか、RCチャンネルを再校正する必要がある場合があります。
+調整を開始すると、対象軸を小刻みに動かします。ロール調整では鋭い小さなロール動作で応答を測ります。動作が止まると調整完了です。保存するには、QAUTOTUNEのまま着陸し、モードを切り替えずにディスアームします。一部の軸の調整が完了していれば、全体が完了する前でも同モードで着陸・ディスアームした時点で完了済み軸のPIDが保存されます。調整中もスティックを動かして位置を戻せます。中央に戻せば調整を再開します。モードを変えると調整は直ちに止まります。
+
+<span id="pix6-plane-p81-body" data-translation-unit="pix6-plane-p81-body"></span>
+
+### QACROモード
+QACRO（アクロバット）は上級者向けのQuadPlaneモードです。TRAININGは実装されていません。固定翼のMANUALに似た動作で、地球座標系のロール、ピッチ、ヨーには制限がありません。
+エルロンとエレベーターのスティック入力のスケールは、Q_ACRO_RLL_RATEとQ_ACRO_PIT_RATEで設定し、初期値はそれぞれ180°/秒です。ヨーのスケールはQ_ACRO_YAW_RATEで設定し、初期値は90°/秒です。
+操舵面の振動を防ぐため、VTOLモードで対気速度が高い場合は舵角を小さくする必要があります。対気速度センサーがない機体では、通常は速度と相関する姿勢（垂直からの傾斜角）とスロットル設定に基づいて低減します。センサーがあれば実測の対気速度に基づきます。
+ゲインスケーリングを制御するパラメーターはQ_TAILSIT_GSCMSKとQ_TAILSIT_GSCMINです。Q_TAILSIT_GSCMSKの2ビットは、BOOST（ビット0、低スロットルでゲインを上げる）とATT THR（ビット1、高スロットル・大きな傾斜でゲインを下げる）です。
+BOOSTを設定した場合、Q_TAILSIT_THSCMXの設定により、ホバリングスロットル未満でゲイン増幅（初期値2）が適用されます。一般的な3D機のホバリングで用います。
+ATT THRを設定すると、高スロットル・大きな傾斜でゲインが減衰します。マルチコプター型テールシッターで用います。Q_TAILSIT_GSC_MIN（初期値0.4）は、ATT THR有効時の高スロットル・大きな傾斜での最小倍率です。
+
+### パラメーターの概要
+1. 低スロットルでゲインを増幅する場合：
+   - Q_TAILSIT_GSCMSKのビット0を設定します（値1）。
+   - Q_TAILSIT_THSCMXを希望する最大増幅値に設定します。
+2. VTOLモードの対気速度が高いときの振動を抑えるため、姿勢・スロットルに応じてゲインを減衰させる場合：
+   - Q_TAILSIT_GSC_MSKのビット1を設定します（値2）。
+   - Q_TAILSIT_GSC_MINに希望する最小倍率（0より大きく1未満）を設定します。高速で振動する場合は値を下げます。
+3. 両方を使う場合：
+   - Q_TAILSIT_GSC_MSKを3に設定します。
+   - Q_TAILSIT_THSCMXとQ_TAILSIT_GSC_MINを必要に応じて設定します。
+
+### QACRO飛行のヒント
+QACROからほかのQモードへの遷移はオートパイロットの補助を受けず、スロットルの自動増加はありません。推力偏向のない2モーターのテールシッターのように、姿勢制御に対気速度や高いスロットルが必要な機体では特に重要です。水平飛行ならエレボンが十分に効く対気速度を確保し、そうでなければ機首を上げた安定したホバリングを確立してからQACROを切り替えるのが最も安全です。
+
+### ホバリングスロットル
+通常はすべてのモードでスロットル中央でホバリングできると、スティック位置を変えずに切り替えやすくなります。Q_M_THST_HOVERで調整するか、Q_M_HOVER_LEARNを有効にしてQHOVERまたはQLOITERで自動学習できます。
+
+<span id="pix6-plane-p82-body" data-translation-unit="pix6-plane-p82-body"></span>
+
+**注** QACROおよびQSTABILIZEでQ_THROTTLE_EXPO = 0の場合、手動設定またはQ_M_HOVER_LEARNで学習したQ_M_THST_HOVERは適用されず、スロットルはRC入力から直接決まります。
+
+### その他のフライトモード
+**指定高度までのLOITERとQLAND** 直前が固定翼モードであれば、固定翼のままLOITERでQ_RTL_ALTまで降下し、その後QLANDに切り替わります。切り替え時にすでに旋回していれば中心は変わりません。それ以外の場合は、モードに入った位置がLOITERの中心になります。
+
+**AirMode** 独立したフライトモードではなく、QACROとQSTABILIZEの重要な機能です。他の飛行制御ソフトウェアではフライトモードと呼ばれるため、表記を揃えてQuadPlaneのフライトモード資料にも含めています。
+
+**VTOL QUICKTUNE** VTOLモードでQuadPlaneを短時間で調整する機能です。振動を検出するまで対象ゲインを徐々に上げ、検出後はゲインを60%下げて次のゲインに進みます。すべての調整が終わったら、新しいゲインを保存するか破棄するかを選べます。
+
+### 避けるべきフライトモード
+垂直揚力と固定翼制御が連動するため、QuadPlaneのオートパイロットは操縦者の求める速度・姿勢を常に把握する必要があります。そのためACRO、STABILIZE、TRAININGは避けてください。これらのモードではスティック入力だけでは目標姿勢や上昇率を判断できず、QuadPlaneの制御はクアッドモーターを作動させません。ログ解析も難しくなります。手動飛行ではSTABILIZEの代わりにFBWAを使用してください。将来これらのモードでクアッドモーターを利用できるようになる可能性はありますが、現時点では避けてください。
+MANUALでもクアッドモーターは無効です。固定翼飛行時のトリム確認や地上走行には利用できます。
+
+#### 6.4.7 QuadPlaneのセットアップのヒント
+初めて使用する人向けのヒントです。
+
+### モーターの位置合わせ
+モーターの位置合わせは固定翼機全般の性能に重要ですが、QuadPlaneでは特に重要です。VTOLモーターがずれているとVTOLの基本性能、特にヨートリムと効き、および固定翼飛行の性能に大きく影響します。作業台では機体を水平に支持し、すべてのモーターについて、プロペラを前後および左右に向けたときのプロペラから台までの距離を測定して確認できます。
+
+<span id="pix6-plane-p83-body" data-translation-unit="pix6-plane-p83-body"></span>
+
+測定値の差からずれを容易に見つけられます。プロペラ両端の高さの差を直径で割り、その逆正弦を求めると傾斜角になります。1～2°のずれはピッチやロールには致命的でなくても、推力偏向を使わないヨー制御では大きなトリムずれの原因になります。
+ホバリング時のVTOLモーターのDataFlashログにあるRCOUT値にも、ずれが現れます。ヨーの問題は対角のモーターペア間の大きな差として現れます。
+推力偏向式では、固定翼モードの位置合わせも重要です。前進飛行中のモーター推力角にごく小さな差があるだけでも、望ましくないロールトリムが生じ、制御できないことがあります。作業台で、固定翼前進時の各モーター位置を機体と相互の位置関係に照らして慎重に確認・調整してください。
+
+### クアッドミキシングのX方式とH方式
+機体が完全に剛体なら、XとHの性能差は無視できます。しかしQuadPlaneの構造は従来のマルチローター機ほど剛性が高くない場合が多く、ねじれの影響を考慮する必要があります。ヨー入力によって機体重量の大半を対角のモーターペアが支えると、胴体や翼にねじれが生じ、モーターの一部またはすべての推力方向が変わる可能性があります。適切なミキシングを使用しないと、この変形によるヨーモーメントがヨーの効きを低下させ、完全に失わせることもあります。機体によって異なりますが、一般に次の2種類に分けられます。
+- クアッドモーターを、翼から翼弦方向の前後へ伸びるアームに取り付けた機体：ねじれが意図したヨーを助けるようX方式を使います。H方式ではヨー入力に伴う翼のねじれが、意図したヨーを打ち消すことがあります。
+- クアッドモーターを、通常は機首・尾部付近から胴体の左右へ伸びるアームに取り付けた機体：ねじれが意図したヨーを助けるようH方式を使います。X方式ではヨー入力に伴う胴体のねじれが、意図したヨーを打ち消すことがあります。
+
+### ヨーの制御力を高める
+推力偏向を使わず、モーター間のトルク差だけでヨーを発生・維持する場合、ヨーの制御力が不足することがあります。位置合わせを慎重に調整しても、モーターのずれやフレームのねじれにより、ホバリング時の機首方位の安定を保てない場合があります。各マウントでモーターを適切な方向へ意図的に傾けると、VTOLモーターの垂直揚力をわずかに犠牲にするだけで、ヨーの制御力を大きく改善できます。
+H方式では、シムを挟むかマウントを設計段階で調整し、全モーターを機体側の内向きに2～3°傾けます。対角モーターペアを加速・減速すると、トルク差に加えて回転方向の推力が得られます。ヨーの制御力が増すと、オートパイロットは小さなモーター角度の誤差を自動で補正でき、操縦者のヨー操作にも余裕が生まれます。
+**注** 固定翼機は質量が大きく、風を受ける面積も広いため、QuadPlaneがマルチコプターと同じヨーの制御力を持つことはまれです。風が比較的穏やかでなければ、風上に機首を向けることしかできないと考えてください。
+
+<span id="pix6-plane-p84-body" data-translation-unit="pix6-plane-p84-body"></span>
+
+### 「LEVEL」トリム
+QuadPlaneを設定するときは通常の巡航姿勢（翼の迎角）で水平校正を行います。テールシッター以外でVTOLモーターの垂直位置がこの姿勢に対して90°でなければ、ホバリング時に前後へ流れ、ピッチをスティックで補う必要があります。テールシッターでも、垂直姿勢でモーターのトリム位置、垂直方向の重心、またはその両方が推力線と一致しなければ流れが生じます。
+Q_TRIM_PITCHに正または負の角度を設定してAHRSの「水平」に加えると、VTOLのAHRS水平姿勢を個別に調整できます。ただし、テールシッター以外では、機構上可能なら、固定翼の水平姿勢で各モーターを垂直に合わせる方法の方が適しています。この場合、Q_TRIM_PITCHは不要です。通常は3～5°の前傾が必要です。この方法には、風の中でホバリングしているときに翼が揚力を発生させ、VTOLモーターの負担を抑え、固定翼からVTOLへ戻る際の急なピッチ変化を防ぐ利点があります。
+**注** マウントを3Dプリンターで製作する場合、この前傾と前述のヨーを強めるための傾斜は簡単に付けられます。
+**注** 固定翼の水平ピッチトリムは、加速度計校正時のAHRSの水平設定で調整されるAHRS_TRIM_Yと、PTCH_TRIM_DEG（度）の合計です。詳しくは「Accelerometer Calibration」と「Tuning Cruise Configuration」を参照してください。
+
+### 加速度計の水平のみの校正によるVTOL水平トリム
+テールシッターに限り、Q_TRIM_PITCHを使わずにVTOL姿勢のピッチトリムを設定する、やや複雑な方法もあります。
+1. 通常の固定翼用の加速度計校正を行い、校正後のAHRS_TRIM_Yの値を記録します。
+2. 機首を垂直に向けたVTOL姿勢にし、QSTABILIZEに設定します。Q_TRIM_PITCHを0にしてください。それ以外では次の操作が失敗します。
+3. 加速度計の「LEVEL only」（水平のみ）校正を行います。Mission Plannerでは加速度計校正の下にボタンがあり、MAVProxyでは「ahrstrim」コマンドを使用します。
+4. 記録しておいたAHRS_TRIM_Yを復元し、固定翼姿勢のピッチトリムを戻します。
+校正時の姿勢が実際のホバリング姿勢と異なる場合は、Q_TRIM_PITCHを調整する必要が残ることがあります。
+
+### マルチコプター用モーターとサーボ
+マルチコプター用モーターを含む構成（1基または2基のモーターを持つテールシッターを除き、ほとんどのQuadPlaneが該当）では、変更していなければモーター出力にPWMプロトコルが割り当てられます。「PWM、OneShot、OneShot125 ESC」を参照してください。ただし、PWMの更新周波数は50 Hzではなく400 Hzです。モーター出力のいずれかと同じタイマーを共有する出力グループにサーボを接続すると、そのサーボも400 Hzで駆動されるため、この周波数に耐える必要があります。ほとんどのアナログサーボは過熱または焼損します。ほとんどのデジタルサーボはこの周波数に対応できます。どの出力がタイマーを共有するかは、オートパイロットのハードウェア解説のDShot出力グループで確認してください。
+
+<span id="pix6-plane-p85-body" data-translation-unit="pix6-plane-p85-body"></span>
+
+### バッテリー電圧の降下
+多くのQuadPlaneは飛行時間を重視しており、重量に対する容量は大きいものの、Cレートが低いバッテリーを使う場合があります。VTOLから固定翼飛行への遷移初期には、バッテリー電圧の降下が問題になり得ます。「Flying a QuadPlane」の警告を必ず読み、BATT_WATT_MAX、Q_M_BAT_CURR_MAX、Q_M_BAT_VOLT_MINを適切に設定してください。
+
+### 6.5 初飛行とVTOLの調整
+#### 6.5.1 QuadPlaneのVTOL調整の概要
+この節では、QuadPlaneの各VTOLパラメーターの調整方法を概説します。
+
+### 概要
+モーターの機械的な取り付けと位置合わせが正しく、ESCを校正してあれば、VTOLモーターのPIDループの初期値で、ほとんどの機体を制御可能な状態でホバリングさせられます。安定性を決める最も重要なパラメーターはロール、ピッチ、ヨーのPIDです。高度制御には垂直位置制御器とモーター推力スケーリングのパラメーターを使用し、航法と位置保持にはLoiter制御器のパラメーターを使用します。
+通常はQSTABILIZEモードでロール・ピッチのレートPを調整し、次にQHOVERの高度維持、QLOITER（多くの場合は調整不要）、最後にAutoモードでのウェイポイント航法性能を調整するのが適切です。
+**注** テールシッター型のQuadPlaneでは、機体構成によって一部の軸のPID調整方法が少し異なります。「TailSitter Tuning」も必ず参照してください。
+
+### フィルターの調整
+QuadPlaneは振動の影響を受けやすいため、利用可能なソフトウェアフィルターを調整することが、全体を最適に調整するうえで重要です。ノッチフィルターの調整手引きは「Notch Filtering」のWikiページにあります。先にフィルタリングを最適化すると、以下のD項を最適に調整できます。ただし、多くの場合、PIDのP項だけの調整でも妥当な性能を得られます。
+
+### ロール・ピッチの調整
+目標回転レートをモーター出力に変換するロール・ピッチのレートパラメーター、Q_A_RAT_RLL_xとQ_A_RAT_PIT_xが最も重要です。テールシッター以外ではQ_A_RAT_PIT_FFはゼロで、補正は主にP・I・Dが行います。テールシッターではFF項が支配的になり（ピッチ軸のみ）、P・Dは主に外乱の補正を担います。テールシッターのピッチ軸の調整については「Pitch and Yaw Tuning」を参照してください。
+ロール・ピッチのP項、Q_A_ANG_RLL_PとQ_A_ANG_PIT_Pは、目標角度を目標回転レートに変換し、レート制御器に渡します。
+- 値を上げるとロール・ピッチ入力への応答が速くなり、下げると滑らかになります。
+- 高すぎると、ロール軸、ピッチ軸、またはその両方で振動します。
+- 低すぎると、入力への応答が鈍くなります。
+
+<span id="pix6-plane-p86-body" data-translation-unit="pix6-plane-p86-body"></span>
+
+ロールとピッチの全体的な応答は、DataFlashログのATTメッセージのDesRollとRoll、およびDesPitとPitchをグラフにして客観的に確認できます。安定化モードでは、Roll（実際のロール角）はDesRollによく追従し、Pitchも同様にDesPitによく追従するはずです。QUICKTUNEによるレートパラメーターの自動調整を試す方法もあります。
+
+### ヨーの調整
+ヨーの応答はヨー角とヨーレートのパラメーターで制御します。QuadPlaneは構成の幅が広いため、望ましいヨー応答を得るには、これらを調整することがよくあります。テールシッター以外ではQ_A_RAT_YAW_FFはゼロで、主にP・I・Dで補正します。テールシッターではFF項が支配的で、P・Dは主に外乱の補正を担います。テールシッターのヨー軸の調整については「Pitch and Yaw Tuning」を参照してください。
+ロールやピッチと同様に、Q_A_RAT_YAW_PまたはQ_A_ANG_YAW_Pが高すぎると機首方位が振動します。低すぎると機首方位を維持できない場合があります。Q_A_ANG_YAW_Pはオートパイロットの目標機首方位と実際の方位との差に対するゲインです。その出力をレート制御器に渡して回転レートを指令します。Q_A_RAT_YAW_Pは指令した回転レートと実際の回転レートとの差に適用するゲインです。Q_YAW_RATE_MAXは、安定化モードで操縦者のヨー入力に対して機体がどれだけ速く回るかを制御します。
+
+### 高度の調整
+QHOVER（高度維持）の調整パラメーターは、垂直位置制御器とモーター推力スケーリングに関連します。モーター推力スケーリングは、スロットルに対する推力応答を線形化し、位置制御器の応答を改善します。
+Q_P_POSZ_Pは、高度誤差（目標高度と実際の高度との差）を目標上昇率または降下率に変換します。値を上げると高度維持が積極的になりますが、高すぎるとスロットルの応答がぎくしゃくします。
+通常は調整不要のQ_P_VELZ_Pは、目標上昇率・降下率を、上方向または下方向の目標加速度に変換します。
+Q_P_ACCZ_P、Q_P_ACCZ_I、Q_P_ACCZ_DのPIDゲインは、加速度誤差（目標加速度と実際の加速度との差）をモーター出力に変換します。これらを変更する場合は、P対Iを1対2（IをPの2倍）に保ちます。値は増やさないでください。ただし、非常に強力なQuadPlaneのVTOLモーターでは、両方を50%下げると応答が改善する場合があります（Pを0.5、Iを1.0）。
+
+### Loiterの調整
+一般には、ロールとピッチの調整が正しく、GPSとコンパスが適切にセットアップされ正常に動作し、振動が許容範囲なら、Loiterに大きな調整は不要です。水平速度など調整可能なパラメーターの詳細は「Loiter Mode」を参照してください。
+
+### 飛行中の調整
+多くのパラメーターは飛行中に調整できます。
+
+#### 6.5.2 調整手順
+### 機体を調整できる状態にする
+以下のパラメーターを機体の仕様に合わせて正しく設定してください。
+
+<span id="pix6-plane-p87-body" data-translation-unit="pix6-plane-p87-body"></span>
+
+### ステップ1：バッテリーとエクスポの設定
+VTOLモーターの推力曲線をできる限り線形にすることが重要です。線形な推力曲線では、モーターが実際に発生する推力の変化が、指令する推力の変化に比例します。非線形性が大きいと良好な調整ができず、調整状態によっては機体がまったく安定せず、墜落に至るおそれがあります。推力曲線が非線形になる主な原因は次の3つです。
+- スロットルを上げたとき、または前進用モーターが作動したときの電圧降下。QuadPlaneでは非常によく起こります。
+- ESCに送るPWM範囲のエンドポイント設定が正しくないこと（後述の「モーターの設定」を参照）。
+- プロペラ、ESC、モーターの組み合わせが発生する推力の非線形性。
+
+まず、電圧降下に対応できる電圧範囲を設定します。
+- Q_M_BAT_IDX：VTOLの電源システムの電圧測定に使うバッテリーのインデックス。0が1番目、1が2番目のバッテリーです。
+- Q_M_BAT_VOLT_MAX：LiPoの場合、4.2 V × セル数。
+- Q_M_BAT_VOLT_MIN：LiPoの場合、3.3 V × セル数。
+- Q_M_OPTIONS = 0（初期値）。初期設定では上記の処理と調整時の計算に電圧降下補正後の電圧を使用します。1に設定すると未補正の電圧を使用でき、軽量な機体では調整結果が改善する場合があります。
+
+Q_M_BAT_IDXではVTOLモーターに対応するバッテリーを指定してください。前進用モーターとVTOLモーターに別のバッテリーを使う場合は、正しい方を指定してください。
+次に推力のエクスポを設定します。業務用の機体を調整する場合は、推力測定台を用意して、スロットルを変えながらモーター、ESC、プロペラの組み合わせが発生する実際の推力を正確に測定してください。エンドポイント（後述の「モーターの設定」で設定）とエクスポ値を調整し、両端間の推力をできる限り線形にします。メーカー公表の推力曲線は不正確な場合が多いため、そのまま信用しないでください。推力スケーリングの詳細は「Motor Thrust Scaling」を参照してください。
+ホビー向けの機体では、下図から適切なQ_M_THST_EXPOの値を見積もれます。
+Q_M_THST_EXPO：5インチのプロペラは0.55、10インチは0.65、20インチは0.75。
+
+### ステップ2：モーターの設定
+モーターパラメーターは、ESCへ送信するPWM出力の範囲を定義します。飛行中に使用するスロットル値の全域を推進系の線形範囲に収めるために重要です。
+標準的なPWM方式のESCでは、Q_M_PWM_MINをモーターが回り始める最小値より約20 µs低く設定します。DShotなどのデジタルモーター出力を使う場合は調整不要で、初期値の1000を使用します。
+次にQ_M_PWM_MAXを、ESCの推力がそれ以上増えなくなる値に調整します。通常、初期値の最大値2000をやや下回ります。プロペラを取り外してテストし、地上局のモーターテスト機能でモーターが最大回転数に達する最小のPWM値を探してください。PWM値を変えたときの音で推力が増えなくなる点を判別できる場合があります。回転計も使用できます。
+Q_M_SPIN_MINとQ_M_SPIN_MAXは、モーター出力から線形な範囲を選ぶために使います。ホビー用途では通常、初期値で問題ありません。業務用の機体では推力測定台のデータを使い、エクスポ適用後に推力が線形になる範囲を選んでください。
+
+<span id="pix6-plane-p88-body" data-translation-unit="pix6-plane-p88-body"></span>
+
+- Q_M_PWM_MAX：固定範囲はESCの説明書を確認。固定範囲の指定がなければ2000 µs。
+- Q_M_PWM_MIN：固定範囲はESCの説明書を確認。固定範囲の指定がなければ1000 µs。
+- Q_M_SPIN_ARM：モーターテスト機能を使って設定。
+- Q_M_SPIN_MAX：0.95。
+- Q_M_SPIN_MIN：モーターテスト機能を使って設定。
+- Q_M_THST_HOVER：0.25、または予想ホバリング推力の割合を下回る値（低い方が安全）。
+
+### ステップ3：PID制御器の初期設定
+以下の設定は、機体に合わせてPID制御器の加速度とフィルターの設定をおおよそ適切な範囲に収めるためのものです。これらのパラメーターは調整に不可欠です。
+- INS_ACCEL_FILTER：10～20 Hz。
+- INS_GYRO_FILTER：プロペラが5インチなら80 Hz、10インチなら40 Hz、20インチなら20 Hz。
+- Q_A_ACCEL_P_MAX：プロペラが10インチなら110000、20インチなら50000、30インチなら20000。
+- Q_A_ACCEL_R_MAX：プロペラが10インチなら110000、20インチなら50000、30インチなら20000。
+- Q_A_ACCEL_Y_MAX：プロペラが6インチなら7500、10インチなら6750、20インチなら4500、30インチなら2250。
+- Q_A_RAT_YAW_P：0.5 × Q_A_ACCEL_Y_MAX ÷ 4500。
+- Q_A_RAT_PIT_FLTD：INS_GYRO_FILTER ÷ 2。
+- Q_A_RAT_PIT_FLTT：INS_GYRO_FILTER ÷ 2。
+- Q_A_RAT_RLL_FLTD：INS_GYRO_FILTER ÷ 2。
+- Q_A_RAT_RLL_FLTT：INS_GYRO_FILTER ÷ 2。
+- Q_A_RAT_YAW_FLTE：推力偏向でヨーを制御する機体は0、その他のQuadPlaneは2.5。
+- Q_A_RAT_YAW_FLTT：INS_GYRO_FILTER ÷ 2。
+
+初期調整は、機体の応答が最も機敏な構成で行ってください。一般には、離陸重量が最小でバッテリーを満充電にした状態です。
+
+### ステップ4：初飛行前の操縦者の準備
+未調整のVTOL機の最初の離陸は、機体にとって最も危険な数秒間です。機体が非常に不安定なために出力が急増して跳ね上がったり、調整が著しく不十分で離陸後に機体を十分に制御できなかったりするおそれがあります。事故や破損を避けるため、調整飛行では細心の注意を払ってください。初期調整のリスクを下げるため、操縦者は次の対応を取れます。
+1. モーター番号と向きを確認します（「Checking the motor numbering with the Mission Planner Motor test」参照）。正しいフレームタイプが選ばれていることを確認してください。誤ったフレームタイプでは、機体がヨー方向に急回転したり、完全に制御不能になったりするおそれがあります。プロペラが回り始めるのに必要な出力の割合を確認し、次の設定を行います。
+   - Q_M_SPIN_ARMは、モーターが滑らかに回転する値以上に設定します。
+   - Q_M_SPIN_MINは、最小限の推力を発生してモーターが回る値以上に設定します。
+2. 調整値を大きく変更した後は、すべてQSTABILIZEで飛行してください。姿勢制御器が不安定な場合でも、QSTABILIZEでは操縦者が機体を大幅に制御しやすくなります。
+
+<span id="pix6-plane-p89-body" data-translation-unit="pix6-plane-p89-body"></span>
+
+3. 高度制御器を飛行中に試験するまでは、QHOVERで離陸しないでください。QSTABILIZEで離陸してからQHOVERに切り替えて試験します。ただし、機体のホバリングスロットルが非常に低い場合を除き、QHOVERで問題が生じることはまれです。
+4. 初期飛行では次のように設定してください。
+   - Q_A_THR_MIX_MANを0.1にします。
+   - Q_M_THST_HOVERを0.25（または予想ホバリングスロットルを下回る値）にします。
+5. 送信機を使用し、正しく校正します（「Radio Control Calibration」参照）。
+6. アーム・ディスアームスイッチを設定し、動作を試験します（「Auxiliary Functions」参照）。
+7. 弱風で通常の天候（雨がなく、15 °C／59 °F～25 °C／77 °F）のときに調整飛行を行います。
+8. まずシミュレーターまたは入門用ドローンでQSTABILIZEの飛行を練習してください。未調整の機体で離着陸できる自信を持てるようにしてください。
+
+### 調整手順
+### ステップ5：初飛行
+最初の離陸は、どのQuadPlaneにとっても最も危険な時です。離陸直後に機体が破損したり人が負傷したりしないよう、十分に注意してください。
+- 見学者全員を安全な距離に離します。
+- 操縦者が安全な距離と位置を確保します。
+- 操縦者は機体のディスアーム方法を再確認します（補助機能のモーターインターロックまたはアーム・ディスアーム機能を使う方法が有効な場合があります）。
+
+この飛行で、機体を「調整のために飛行可能」な状態にします。
+1. 機体がQSTABILIZEモードにあることを確認します。
+2. 機体をアームします。
+3. ディスアーム手順が正しいことを確かめるため、直ちにディスアームします。
+4. 機体をアームします。
+5. 振動の兆候を確認しながら、ゆっくりスロットルを上げます。長い、または柔軟な着陸装置は、機体が地面を離れるまで振動することがあります。
+6. 機体が地面を離れたらすぐに、できるだけ穏やかに接地させます。
+7. 機体をディスアームします。
+8. 観察結果を評価し、調整パラメーターに変更が必要か、安全に再離陸できるかを判断します。
+9. アームしてスロットルを上げ、離陸します。
+10. 高度約1 mでホバリングし、ロールとピッチに小さな（5°の）操縦入力を加えます。
+11. 振動が認められたら直ちに着陸します。
+
+次節では振動を取り除く方法を説明します。
+
+### ステップ6：機体の初期調整
+QuadPlaneの調整で最も優先されるのは、その後の試験に使える、振動のない安定した調整状態を確立することです。
+1. QSTABILIZEで機体をアームします。
+2. 機体が地面を離れるまでゆっくりスロットルを上げます。
+3. 機体が振動し始めたら、直ちに離陸を中止するか着陸します（必要に応じて両方）。
+4. 次のすべてのパラメーターを50%下げます。
+
+<span id="pix6-plane-p90-body" data-translation-unit="pix6-plane-p90-body"></span>
+
+a. Q_A_RAT_PIT_P\
+b. Q_A_RAT_PIT_I\
+c. Q_A_RAT_PIT_D\
+d. Q_A_RAT_RLL_P\
+e. Q_A_RAT_RLL_I\
+f. Q_A_RAT_RLL_D
+
+目や耳で振動を確認できなくなるまで、この手順を繰り返します。非常に長い、または柔軟な着陸装置を備えた機体では、地上共振が止まるには機体が地面を離れる必要がある場合があります。この状態では、大きな操縦入力や外乱に対して機体の応答が非常に遅い場合があることに注意してください。墜落のおそれを避けるため、操縦者は細心の注意を払い、スティック操作を最小限に抑えてください。
+
+### ステップ7：QHOVERの試験
+この試験で高度制御器を試し、機体の安定性を確認します。
+1. Q_M_HOVER_LEARNが2になっていることを確認します。これにより、飛行中に制御器が適切なホバリング値を自動で学習します。ホバリングスロットル値が学習されるのは、2秒間、操縦者またはオートパイロット（QLOITERなど）が中立から5°を超える姿勢を指令しないときだけです。
+2. QSTABILIZEで離陸し、高度を5 mまで上げます。QHOVERに切り替え、すぐQSTABILIZEに戻せるようにしておきます。機体が非常に低いスロットル値でホバリングする場合、モーターの比較的速い振動音が聞こえることがあります。ホバリングスロットルパラメーターが適切な値に収束するよう、少なくとも30秒ホバリングしてください。その後、着陸して機体をディスアームします。
+3. 地上で、できればディスアームした状態で次のパラメーターを設定します。十分な自信のある操縦者であれば、飛行中に地上局から設定することもできます。
+   - Q_P_ACCZ_Iを2 × Q_M_THST_HOVERにします。
+   - Q_P_ACCZ_PをQ_M_THST_HOVERにします。
+
+QHOVERでQuadPlaneが上下に動き始める場合、垂直位置制御器と垂直速度制御器の値を50%下げる必要があるかもしれません。対象はQ_P_POSZ_PとQ_P_VELZ_Pです。
+**注** 学習したQ_M_THST_HOVERの目安は約0.3～0.6です。それより高い値は推力不足を示します。モーター系の設計、胴体や翼によるプロペラ気流の妨げ、または過大なヨーバイアス（次節を参照）が原因として考えられます。
+
+### ステップ8：ヨーバイアス
+QuadPlaneでは、揚力を発生させる代わりにヨーの保持へ過剰なVTOL出力を使ってしまう問題がよくあります。次の要因が考えられます。
+- VTOLモーターのわずかな取り付けずれ。
+- 推力がかかったときの機体フレームのねじれ（多くは翼のねじれが原因）。
+
+<span id="pix6-plane-p91-body" data-translation-unit="pix6-plane-p91-body"></span>
+
+- TVBS型テールシッターでは、翼がプロペラ気流を遮ることで、モーターの傾斜による推力偏向式ヨー制御の効果が弱まることがあります。通常の推力も低下し、ホバリングやVTOLでの上昇が難しくなる場合があります。
+
+ヨーの保持に出力を使いすぎると、遷移中のヨー制御、またはロールとピッチの安定性を失うおそれがあります。最もよく見られる症状は、ホバリングに要するスロットル位置が高いことや、スティックを高い位置にしてもホバリングできる高さまで上がらないことです。
+大型のQuadPlaneでは、ヨーの制御力を増すために、モーターを意図的に数度傾けることがよくあります。X型フレーム（Q_FRAME_TYPE = 1）では外側、H型（Q_FRAME_TYPE = 3）では内側に傾けてください。
+ヨー保持に使われる推力の量は、ホバリングログのRATEのYOutで確認します。無風、操縦入力なしのホバリング時に10%（0.1）を超えている場合は、ヨーの非対称性を修正する必要があります。その場でのホバリングが正常に見えても、ログを調べるまで問題に気付かないことがあります。対処には、ねじれを防ぐための機体の剛性向上、TVBS機で翼がプロペラ気流を遮らないための調整、モーター傾斜角の補正・調整など、機械的な改善が含まれます。
+QuadPlaneによっては、X型ではなくH型として設定すると改善する場合があります。どちらが適するかは、推力がかかったときにモーターマウントがどうねじれるかによります。ヨー制御の問題が続く場合は、X型とH型の切り替えを試すことを検討してください。ただし、翼に固定したブームにモーターを取り付けているQuadPlaneは、通常X型に設定します。
+
+### ステップ9：ノッチフィルタリング
+QHOVERで振動なく飛行できるようになったら、ノッチフィルターを正しく設定し、VTOLのPID制御器に入るノイズを減らします。ノッチのパラメーターが適切であることは、良好な調整に不可欠です。
+ノッチを設定するには、INS_LOG_BAT_MASKを1にし、操縦入力を加えずにQuadPlaneを2分間ホバリングさせます。これによりFFTログが有効になり、ノッチフィルターを適切に設定するための手がかりが得られます。次に「Managing Gyro Noise with the Dynamic Harmonic Notch Filters」をよく読み、ジャイロのノイズを除去する高調波ノッチを設定してください。
+フィルターを設定する際には、検出された振動の原因を考慮します。ほとんどの機体では振動は回転数の整数倍に直接起因しますが、機体やオートパイロットの取り付け部の共振が原因の場合もあります。良好な調整に十分なところまでノイズを減らすには、共振の原因を把握することが重要です。
+
+### ステップ10：ロールとピッチの手動調整
+すぐに自動調整を始めたくなるかもしれませんが、推奨しません。多くのQuadPlaneでは、自動調整に対応できるようにするため、事前にロールとピッチをある程度手動で調整する必要があります。いきなり自動調整を行うと、機体が不安定になり墜落するおそれがあります。適切な手動調整は自動調整にかかる時間も短縮します。多くのQuadPlaneではVTOLでホバリングできる時間が短いため、これは重要です。
+手動調整を始める前に、上記の手順をすべて済ませていることを確認し、ノッチフィルターがジャイロのノイズを取り除ける状態であることを確認してください。
+
+<span id="pix6-plane-p92-body" data-translation-unit="pix6-plane-p92-body"></span>
+
+弱風で空がよく見え、GPS測位が良好な場所で、QSTABILIZEまたはQHOVERにして機体をホバリングさせます。下記に従いレートゲインを調整し、変更のたびにスティックを小さく瞬間的に動かして、振動が出るかを確認します。振動が出始めたら、スティックを大きく動かしたり急に動かしたりしないでください。ロールとピッチを非常にゆっくり、わずかに操作して機体の位置を制御しながら、スロットルを滑らかに下げて着陸させます。調整対象のパラメーターは次のとおりです。
+- Q_A_RAT_RLL_D
+- Q_A_RAT_RLL_PとQ_A_RAT_RLL_I
+- Q_A_RAT_PIT_D
+- Q_A_RAT_PIT_PとQ_A_RAT_PIT_I
+
+**注** VTOLモーターが傾斜しない場合、Q_A_RAT_PIT_FFとQ_A_RAT_YAW_FFはゼロで、主にP・I・Dで補正します。ピッチやヨーを主にモーターの傾斜で制御する場合、FF項が支配的になり、P・Dは主に外乱の補正を担います。モーターの傾斜で制御する軸の調整については「Pitch and Yaw Tuning」を参照してください。
+
+ロールのパラメーターから始め、その後にピッチを調整します。
+1. 振動が認められるまで、D項を50%ずつ上げます。
+2. 振動が消えるまで、D項を10%ずつ下げます。
+3. D項をさらに25%下げます。
+4. 振動が認められるまで、P項を50%ずつ上げます。
+5. 振動が消えるまで、P項を10%ずつ下げます。
+6. P項をさらに25%下げます。
+
+上記の手順でP項を変更するたびに、対応するI項をP項と同じ値に設定してください。これらのパラメーターは地上で、できればディスアームして変更します。十分な自信のある操縦者は、飛行中に地上局から設定するか、送信機からの調整機能を使うこともできます。「Transmitter Based Tuning」を参照してください。
+ノッチフィルターを適切に設定すると、多くの場合、D値を初期値から大幅に増やせます。初期値の10倍になることも珍しくありません。Dゲインを大きくできることは適切なノッチ設定の主な利点の一つで、調整状態を大きく改善できる場合があります。
+上記の手順が終わったら、見えない振動がないか、ログを詳しく確認してください。QuadPlaneの構造によっては、振動が外から見えないことがあります。RATE、PIQR、PIQPのメッセージで振動を確認します。
+
+### ステップ11：調整状態の評価
+ここまでの調整が遷移飛行または自動調整を行える水準に達しているかを評価します。
+1. QHOVERまたはQSTABILIZEで離陸します。
+2. ロールとピッチに小さな入力を加えます。まず5°の入力を加えてからスティックを中央に戻す操作を、ピッチ、左、右、ロールの前後、続いて対角線の4方向すべてで行います。
+3. スティックの入力を徐々に大きくし、最大舵まで増やします。
+4. スティックを素早く一瞬だけ最大舵まで動かし、放して中央に戻します。
+
+スティック入力の後に機体が大きくオーバーシュートしたり振動したりする場合は、機体に危険が及ぶ前に試験を中止してください。自動調整の前に、さらに手動で調整する必要がある場合があります。
+
+<span id="pix6-plane-p93-body" data-translation-unit="pix6-plane-p93-body"></span>
+
+入力整形とは独立して安定化ループを試験するには、Q_A_RATE_FF_ENABを0に設定します。
+
+1. QHOVERまたはQSTABILIZEで離陸します。
+2. ロールまたはピッチの入力を一定に保ちます。
+3. スティックを放し、機体が水平に戻るときの行き過ぎを確認します。
+4. スティックの操作量を徐々に100%まで増やします。
+
+機体が水平を大幅に通り越すか、振動する場合は、試験を中断して手動調整に戻ってください。試験が終わったらQ_A_RATE_FF_ENABを1に戻します。
+
+### ステップ12：自動調整
+
+多くの場合、既定のパラメーターや適切な手動調整で十分です。ただし、通常は自動調整によってさらに改善できます。自動調整を試せる程度に機体が安定し、1回の調整を終えるまでのバッテリー残量が十分であれば、次のいずれかの方法を使えます。
+
+- [QUICKTUNE](https://ardupilot.org/plane/docs/quicktune.html)
+- QAUTOTUNEモード（現在は推奨されておらず、ほとんどのファームウェアのビルドには含まれていません）
+
+#### QAUTOTUNEモードによる自動調整
+
+[「QAUTOTUNE」のページ](https://ardupilot.org/plane/docs/qautotune-mode.html)の手順に従ってください。QAUTOTUNEは1軸ずつ実施し、調整する軸をQ_AUTOTUNE_AXESで指定します。1軸の自動調整は通常5～8分ですが、手動調整が十分でなければさらに時間がかかります。少なくとも8分間の垂直飛行に必要なバッテリー残量がなければ、QAUTOTUNEは推奨されません。
+
+QAUTOTUNEで適切な調整結果が得られない原因には、次のものがあります。
+
+- ジャイロノイズが大きい。
+- Q_M_THST_EXPOの値が適切でない。
+- フレームやペイロードの取付部がたわむ。
+- 防振マウントが柔らかすぎる。
+- ESCの応答が非線形である。
+- Q_M_SPIN_MINの設定値が非常に低い。
+- プロペラやモーターに過大な負荷がかかっている。
+- テールシッターのピッチ軸またはヨー軸、あるいはティルトローターの推力偏向ヨー軸を自動調整している。これらの軸ではフィードフォワードが必要です。
+
+QAUTOTUNEが失敗した場合は、手動調整をやり直す必要があります。QAUTOTUNEが成功した目安は次のとおりです。
+
+- Q_A_ANG_PIT_PとQ_A_ANG_RLL_Pの値が増加する。
+- Q_A_RAT_PIT_DとQ_A_RAT_RLL_DがQ_AUTOTUNE_MIN_Dより大きい。
+
+QAUTOTUNEは、各軸を機体が許容できる限界まで追い込んで調整します。機体によっては応答が鋭くなりすぎます。多くの機体では次が目安です。
+
+- Q_A_ANG_PIT_Pを10から6に下げる。
+- Q_A_ANG_RLL_Pを10から6に下げる。
+- Q_A_ANG_YAW_Pを10から6に下げる。
+- Q_A_RAT_YAW_Pを1から0.5に下げる。
+- Q_A_RAT_YAW_I：Q_A_RAT_YAW_P × 0.1
+
+<span id="pix6-plane-p94-body" data-translation-unit="pix6-plane-p94-body"></span>
+
+これらの値は、QAUTOTUNEがそれより高い値を設定した場合に限って変更してください。小型の曲技機では、これらの値を可能な限り高く保つほうが適している場合があります。
+
+### ステップ13：入力整形パラメーターの設定
+
+QuadPlaneには、飛行時の操縦感覚を決めるパラメーターがあります。強めに調整した機体でも、穏やかで扱いやすい操縦感覚にできます。特に重要なパラメーターは次のとおりです。
+
+- Q_A_RAT_YAW_P：ヨーレート × 45度/秒
+- Q_ANGLE_MAX：最大傾斜角
+- Q_A_ACCEL_P_MAX：ピッチ角加速度
+- Q_A_ACCEL_R_MAX：ロール角加速度
+- Q_A_ACCEL_Y_MAX：ヨー角加速度
+- Q_A_ANG_LIM_TC：機体応答を滑らかにする時間
+
+QAUTOTUNEモードは、試験中の測定結果に基づき、Q_A_ACCEL_P_MAX、Q_A_ACCEL_R_MAX、Q_A_ACCEL_Y_MAXをそれぞれの最大値に設定します。慎重な試験を行わずに、QAUTOTUNEの提示値を超えてこれらの値を上げないでください。多くの場合、操縦者はこれらの値を大幅に下げることを望みます。Quick VTOL TuneのLuaアプレットでは、これらの値は既定値から調整されません。求める操縦感覚に合わせて調整できます。
+
+機体に直接取り付ける大型ペイロードを搭載する設計では、最小離陸重量と最大離陸重量（TOW）に基づき、Q_A_ACCEL_P_MAX、Q_A_ACCEL_R_MAX、Q_A_ACCEL_Y_MAXの上限を次のように引き下げます。
+
+- Q_A_ACCEL_P_MAX × (min_TOW / max_TOW)
+- Q_A_ACCEL_R_MAX × (min_TOW / max_TOW)
+- Q_A_ACCEL_Y_MAX × (min_TOW / max_TOW)
+
+約0.5秒で最大ヨーレートに達するよう、Q_A_RAT_YAW_Pはおよそ0.5 × Q_A_ACCEL_Y_MAX / 4500に設定します。Q_A_ANG_LIM_TCを大きくすると、反応が遅くなる代わりにスティック操作に対する応答が非常に滑らかになります。曲技機では、QAUTOTUNEで得たQ_A_ACCEL_P_MAX、Q_A_ACCEL_R_MAX、Q_A_ACCEL_Y_MAXを維持し、操縦者の好みの操作感が得られるようにQ_A_ANG_LIM_TCを小さくします。
+
+入力整形パラメーターの全項目は次のとおりです。
+
+- Q_A_RAT_YAW_P
+- Q_ANGLE_MAX
+- Q_A_ACCEL_P_MAX
+- Q_A_ACCEL_R_MAX
+- Q_A_ACCEL_Y_MAX
+- Q_A_ANG_LIM_TC
+- Q_A_RATE_P_MAX
+- Q_A_RATE_R_MAX
+- Q_A_RATE_Y_MAX
+- Q_A_SLEW_YAW
+- Q_P_JERK_XY
+- Q_P_JERK_Z
+- Q_LOIT_ACC_MAX
+
+<span id="pix6-plane-p95-body" data-translation-unit="pix6-plane-p95-body"></span>
+
+- Q_LOIT_ANG_MAX
+- Q_LOIT_BRK_ACCEL
+- Q_LOIT_BRK_DELAY
+- Q_LOIT_BRK_JERK
+- Q_LOIT_SPEED
+
+### 6.5.3 ティルトによる推力偏向でヨー制御する構成の調整
+
+ティルトによる推力偏向を使う場合、ヨー軸の調整方法は少し異なります。ティルトによる推力偏向を使うテールシッターや、ティルト式トライコプター構成などのQuadPlaneでは、モーターを傾けてヨーを制御します。ヨー応答はモーターの回転数差で生じるものではないため、調整方法が少し異なります。このようなシステムでは、ヨーのD項とP項を調整する前にFF項を求めて設定します。
+
+- まず、通常の[「QuadPlaneの調整手順の準備」](https://ardupilot.org/plane/docs/quadplane-vtol-tuning-process.html)のステップ1～4に従います。
+- 通常、既定のPID値で、QSTABILIZEまたはQHOVERで最初の試験ホバリングを行える程度には機体が安定します。[ハーモニックノッチフィルター](https://ardupilot.org/plane/docs/common-imu-notch-filtering.html)を設定できるよう、ログを有効にして短時間のホバリング飛行を行います。適切に調整するには、スロットルに基づくハーモニックノッチフィルターでモーターのノイズをできる限り除去することが重要です。
+- ノッチフィルターを設定したら、再びホバリング飛行を行い、ヨースティックを左右両方向に短く素早く動かします。機体を危険にさらさない範囲で、左右それぞれにスティックをいっぱいまで短時間動かす操作を数回行います。ヨースティックを左右それぞれいっぱいまで倒した状態を約1秒間保ち、向きを反転する間は約1秒間中立に戻します。
+- 解析用に[DataFlashログをダウンロード](https://ardupilot.org/plane/docs/common-downloading-and-analyzing-data-logs-in-mission-planner.html)します。Q_A_RAT_YAW_FF項を求めるには、https://plot.ardupilot.org などのログ解析ツールで「Add Expression」ボタンを使い、次の2式を同じ尺度でプロットします。Xの初期値は0.2です。
+
+  `PIQY.FF+PIQY.P+PIQY.D`\
+  `X * (PIQY.Act)`
+
+- 2つのプロットの振幅がおおむね等しくなるまでXを調整します。そのXの値をQ_A_RAT_YAW_FF項に設定します。Q_A_RAT_YAW_I項も同じ値に設定します。
+- 再びホバリングし、調整を繰り返すか[送信機を使った調整](https://ardupilot.org/plane/docs/common-transmitter-tuning.html)で、振動が生じるまでQ_A_RAT_YAW_D項を上げます。その後、その値の1/2～1/3に下げます。
+- 次に、振動が生じるまでQ_A_RAT_YAW_P項を上げ、その値の1/2～1/3に下げます。
+
+### 6.5.4 テールシッターのVTOL調整
+
+テールシッターの調整は、一般的なSLT（揚力用推進と前進用推進を分離した方式）やティルトローターのQuadPlaneの調整とは異なります。これらのQuadPlaneでは、VTOL中の姿勢をすべての軸でモーターの回転数・推力によって制御するため、マルチローターと非常によく似た方法で調整します。ただし、ティルトローターで推力偏向を使うヨー軸は例外です。
+
+多くのテールシッターでは、VTOL中の姿勢を固定翼の操舵面で制御し、構成によってはピッチやヨーの制御にモーターの傾きも組み合わせます。ロールは通常、モーターの回転数・推力で制御します。この軸はマルチコプターと同じように調整でき、自動調整も可能です。ロール軸の調整は[通常のQuadPlaneの方法](https://ardupilot.org/plane/docs/quadplane-vtol-tuning.html)に従います。以下に示す点を除き、調整前の準備と各段階の手順はテールシッターでも同じです。
+
+#### ピッチとヨーの調整
+
+ピッチとヨーは固定翼の操舵面で制御し、テールシッターの種類によってはモーターの傾きによる制御も組み合わせます。これらの軸では、通常の固定翼の手動調整に近い方法が必要です。
+
+<span id="pix6-plane-p96-body" data-translation-unit="pix6-plane-p96-body"></span>
+
+この方法では、PIDループのFF（フィードフォワード）成分が主な制御経路となり、P項とD項は外乱を補正します。
+
+既定のPID値から、次のように調整します。
+
+- まず、通常の[「QuadPlaneの調整手順の準備」](https://ardupilot.org/plane/docs/quadplane-vtol-tuning-process.html)のステップ1～4に従います。
+- 通常、既定のPID値で、QSTABILIZEまたはQHOVERで最初の試験ホバリングを行える程度には機体が安定します。[ハーモニックノッチフィルター](https://ardupilot.org/plane/docs/common-imu-notch-filtering.html)を設定できるよう、ログを有効にして短時間のホバリング飛行を行います。適切に調整するには、スロットルに基づくハーモニックノッチフィルターでモーターのノイズをできる限り除去することが重要です。
+- ノッチフィルターを設定したら、再びホバリング飛行を行い、ピッチスティックを前後両方向に短く素早く動かします。機体を危険にさらさない範囲で、前後それぞれにスティックをいっぱいまで短時間動かす操作を数回行います。ヨーも同様に行いますが、ヨースティックを左右それぞれいっぱいまで倒した状態を約1秒間保ち、向きを反転する間は約1秒間中立に戻します。
+- 解析用に[DataFlashログをダウンロード](https://ardupilot.org/plane/docs/common-downloading-and-analyzing-data-logs-in-mission-planner.html)します。Q_A_RAT_PIT_FF項とQ_A_RAT_YAW_FF項を求めるには、https://plot.ardupilot.org などのログ解析ツールで「Add Expression」ボタンを使い、次の2式を同じ尺度でプロットします。Xの初期値は0.2です。
+
+  `PIQP.FF+PIQP.P+PIQP.D`\
+  `X * (PIQP.Act)`
+
+- 2つのプロットの振幅がおおむね等しくなるまでXを調整します。そのXの値をQ_A_RAT_PIT_FF項に設定します。Q_A_RAT_PIT_I項も同じ値に設定します。
+- 次に、ヨー軸でも以下の2式を使って同様の操作を行います。Xの初期値は0.2です。
+
+  `PIQY.FF+PIQY.P+PIQY.D`\
+  `X * (PIQY.Act)`
+
+- 再びホバリングし、調整を繰り返すか[送信機を使った調整](https://ardupilot.org/plane/docs/common-transmitter-tuning.html)で、振動が生じるまでQ_A_RAT_PIT_D項を上げます。その後、その値の1/2～1/3に下げます。
+- 次に、振動が生じるまでQ_A_RAT_PIT_P項を上げ、その値の1/2～1/3に下げます。
+- ヨー軸でも同じ操作を行います。
+
+#### ロールの調整
+
+上記でピッチとヨーを適切な状態に調整できます。ロールは[QuadPlaneのロール調整](https://ardupilot.org/plane/docs/quadplane-vtol-tuning.html)のステップ10と同じように調整します。Q_AUTOTUNE_AXESで対象をロール軸だけに限定すれば、QAUTOTUNEで自動調整することもできます。
+
+#### 複数のアクチュエーターを持つ場合のVTOLゲインのスケーリング
+
+テールシッターによっては、同じ軸を制御するアクチュエーターが複数あります。推力偏向式のテールシッターには、ヨーを制御するティルトモーターとエレボンの両方を備えるものがあります。コプター型テールシッターには、コプター式のモーターに加え、ピッチまたはヨーを発生させる固定翼の操舵面を備えるものもあります。VTOL中の姿勢制御で、モーターよりも固定翼の操舵面に多くを担わせ、制御に必要な推力やスロットルを抑えたい場合があります。
+
+次のパラメーターで、各軸について固定翼の操舵面が担う制御量を調整できます。値を大きくすると操舵面に適用されるゲインが増え、システム全体のゲインも増えるため、ピッチとヨーのQ_A_RAT_系PIDゲインを下げる必要が生じる場合があります。例えばモーターの応答を抑えるには、角速度のP/D/I/FFゲインを半分にして、操舵面のスケール係数を2にします。こうすると、操舵面の応答は調整前と変わらず、モーター出力は半分になります。既定値の1では、従来の動作から変わりません。これらのゲインが有効になるのは、VTOLモード時またはQアシスト作動時のみです。
+
+- Q_TAILSIT_VT_P_P：ピッチPID出力から操舵面への出力をスケーリングする。
+
+<span id="pix6-plane-p97-body" data-translation-unit="pix6-plane-p97-body"></span>
+
+- Q_TAILSIT_VT_R_P：ロールPID出力から操舵面への出力をスケーリングする。
+- Q_TAILSIT_VT_Y_P：ヨーPID出力から操舵面への出力をスケーリングする。
+
+### 6.5.5 VTOL QUICKTUNE
+
+QUICKTUNEは、QuadPlaneのVTOLモードを短時間で適切に調整する機能です。対象のゲインを振動が検出されるまでゆっくり上げ、検出時のゲインを60%下げてから次のゲインに進みます。すべてのゲインの調整が終わると、操縦者は新しいゲインを保存するか破棄するかを選べます。
+
+RCx_OPTIONを「181」に設定した2ポジションまたは3ポジションのRCスイッチを「tune」の位置へ動かすと、スクリプトは調整が有効な軸ごとにP/IおよびDゲインの自動調整を試みます。既定では、INS_GYRO_FILTERの設定に基づき、PIDループの一部のフィルター値も調整します。
+
+QAUTOTUNEに比べて、機体を動かしたり小刻みに揺すったりする必要がないため、QUICKTUNEのほうが安全です。QAUTOTUNEでは機体が不安定になる場合があるため、熟練者を除き、現在は使用が推奨されていません。一方、QUICKTUNEでは機体の最大角加速度を求めたり、姿勢角の外側ループを既定値または事前に調整した値（[「Tuning Process Instructions」](https://ardupilot.org/plane/docs/quadplane-vtol-tuning-process.html)を参照）から再調整したりできません。ただし、角速度の内側ループだけの調整でも、通常は安定して安全に飛行できる状態になります。
+
+#### 設定
+
+- QWIK_ENABLEを「1」に設定してQUICKTUNEを有効にします。
+- QWIK_AXESで調整する軸（ロール／ピッチ／ヨー）を設定します。
+
+#### 作動用RCスイッチ
+
+RCx_OPTIONを「181」に設定した2ポジションまたは3ポジションのRCスイッチを用意します。
+
+2ポジションスイッチの場合は、QWIK_OPTIONSのビット0を「1」に設定します。調整完了後に自動で保存するには、QWIK_AUTO_SAVEを設定するとよいでしょう。
+
+3ポジションスイッチでは、「high」（1800 µs超）が「save」の位置で、調整が未完了でも現在の調整パラメーターを保存します。中間位置が「tune」で、調整を開始します。「low」（1200 µs未満）では調整が停止し、パラメーターは調整開始前の値に戻ります。
+
+**注記**：RC AUXスイッチは、位置が切り替わったときだけ機能します。起動時の位置では機能しません。例えば、起動時にスイッチが「high」なら、「high」の機能を使うには一度別の位置へ動かし、再び「high」に戻します。
+
+2ポジションスイッチでは、「high」が「tune」の位置で、「low」は調整を停止して元に戻します。パラメーターを保存するには、QWIK_AUTO_SAVEを設定しておくか、地上局（GCS）のAUXスイッチ機能を使う必要があります。
+
+#### 調整飛行
+
+- 風が穏やかな日に、GPSの受信状態が良い開けた場所へ移動します。
+- 調整結果が表示されるOSD、送信機のOSD（[Yaapu](https://ardupilot.org/plane/docs/common-frsky-yaapu.html)を使用）、またはGCSを使います。
+- RCスイッチを「low」にするか、Mission Plannerの「Aux Function」の「Low」ボタンを押します。
+- QLOITERモードでアームして離陸し、約3 mの高さまで上昇します。
+- RCスイッチを「tune」にするか、Mission Plannerの「Aux Function」の「Mid」ボタンを押して調整を開始します。
+
+<span id="pix6-plane-p98-body" data-translation-unit="pix6-plane-p98-body"></span>
+
+- GCSの「Messages」タブで調整の進み具合を確認します。
+- 必要に応じてRC送信機で機体の位置を修正します。その間、調整は一時停止します。RCスティックを中立に戻すと、数秒後に調整が再開します。
+- 機体が激しく振動し始めた場合は、RCスイッチを「low」にするか、Mission Plannerの「Aux Function」の「Low」ボタンを押して調整を中止できます。機体のロールまたはピッチがQWIK_ANGLE_MAXを超えると、調整は自動的に中止されます。
+- 調整が完了したら、RC AUXスイッチを「save」の位置に動かす、QWIK_AUTO_SAVEの設定時間が経過するまで待つ、またはMission Plannerの「Aux Function」の「High」ボタンを押す、のいずれかで新しいゲインを確定します。
+- 機体を着陸させ、ディスアームします。
+
+#### 詳細設定
+
+追加の詳細パラメーターを以下に示します。通常は変更する必要がなく、変更する場合も熟練者に限ります。
+
+- QWIK_AUTO_FILTER
+- QWIK_DOUBLE_TIME
+- QWIK_GAIN_MARGIN
+- QWIK_OSC_SMAX
+- QWIK_YAW_P_MAX
+- QWIK_YAW_D_MAX
+- QWIK_RP_PI_RATIO
+- QWIK_Y_PI_RATIO
+- QWIK_REDUCE_MAX
+- QWIK_ANGLE_MAX
+
+## 7. AutoTune
+
+AutoTuneは、大きなオーバーシュートを起こさずにできるだけ高い応答性が得られるよう、StabilizeのP、RateのPとD、および最大角加速度を自動調整します。この機能はコプターをロール軸とピッチ軸の方向に小刻みに揺するため、使用前に[AltHoldモード](http://ardupilot.org/copter/docs/altholdmode.html)で基本的な飛行ができる必要があります。AutoTune中の位置保持はCopter 3.5以降で使用できます。
+
+### 飛行前の準備
+
+1. フライトモードスイッチの1つの位置をAltHoldに割り当てます。
+2. [補助機能スイッチ](http://ardupilot.org/copter/docs/channel-7-and-8-options.html)に「Autotune」を割り当て、スイッチで自動調整をオン・オフできるようにします。
+3. カメラジンバルなど、飛行中に揺れる可能性のある部品をフレームから取り外します。
+4. AUTOTUNE_AXESで、調整する軸（ロール、ピッチ、ヨー）の組み合わせを選びます。
+5. AUTOTUNE_AGGRで自動調整の強さを設定します（0.1＝強、0.075＝中、0.050＝弱）。通常は既定値の0.1から始めます。
+6. 大型コプター（プロペラの直径が13インチまたは33 cm以上）では、Rateのロールとピッチのフィルターを10 Hzに設定します。Copter 3.3ではRATE_RLL_FILT_HZとRATE_PIT_FILT_HZ、Copter 3.4ではATC_RAT_RLL_FILTとATC_RAT_PIT_FILTです。
+7. [バッテリー電圧に応じたPIDゲインのスケーリング](http://ardupilot.org/copter/docs/current-limiting-and-voltage-scaling.html)を有効にすることを推奨します。
+
+<span id="pix6-plane-p99-body" data-translation-unit="pix6-plane-p99-body"></span>
+
+### AutoTuneの実行方法
+
+1. 風が穏やかな日に、広く開けた場所へ移動します。
+2. CH7またはCH8のスイッチが「LOW」にあることを確認します。
+3. 離陸し、余裕のある高度でAltHoldモードにします。
+4. 機体が風向に対して90度の方向に揺れるよう、機首を向けます。例えば、ロールを最初に調整する場合は、機首を風上に向けます。
+5. CH7／CH8のスイッチを「HIGH」にして自動調整を開始します。
+   1. 機体は数分間、左右に約20度ずつ小刻みに傾いた後、前後にも同じように動きます。
+   2. 機体が流されたら、いつでもロールとピッチのスティックで位置を修正できます。位置の修正中と試験の合間は元のPIDゲインが使用されます。スティックを放すと、中断したところから自動調整が再開します。
+   3. CH7／CH8のスイッチをいつでも「LOW」に戻して自動調整を中止し、元のPID値に戻せます。
+   4. 送信機のトリムが設定されていないことを確認します。トリムが設定されていると、自動調整機能がスティックの中立を検出できない場合があります。
+6. 調整が完了すると、コプターには元のPIDゲインが再び適用されます。
+7. CH7／CH8のスイッチを「LOW」にしてから再び「HIGH」にし、調整後のPIDゲインを試します。
+8. 元のPIDゲインで飛行するには、CH7／CH8のスイッチを「LOW」にします。
+9. 自動調整後のPIDゲインに満足した場合は、CH7／CH8のスイッチを「HIGH」のまま着陸し、ディスアームするとPID値が保存されます。新しいPID値が適切でなければ、CH7／CH8を「LOW」にして元の値に戻します。この場合、ディスアームしても新しいゲインは保存されません。
+
+AutoTune後、Loiter、RTL、Autoなど自動性の高いモードでは問題がない一方、Stabilize、AltHold、PosHoldで機体の反応が過敏に感じられる場合は、RC_FEELを0.25まで下げてみてください。操縦者の入力に対する応答が滑らかになります。あるいはAUTOTUNE_AGGRを下げて再度試してください。このパラメーターは常に0.05～0.10の範囲にしてください。
+
+<span id="pix6-plane-p99-f1-unit" data-translation-unit="pix6-plane-p99-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p99-f1.jpeg" width={1594} height={815} figureId="pix6-plane-p99-f1" alt={"PIX6固定翼・QuadPlane版 原典物理99頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理99頁の図1"} />
+
+<span id="pix6-plane-p100-body" data-translation-unit="pix6-plane-p100-body"></span>
+
+AutoTune後に機体の応答が鈍く感じられる場合は、AUTOTUNE_AGGRを最大0.10まで上げ、再度自動調整してください。
+
+## 8. パラメーター設定
+
+### 8.1 パラメーター画面の概要
+
+PIX6のすべてのパラメーターはMission Plannerで設定できます。飛行中はパラメーターを変更しないでください。
+
+#### 左側の項目
+
+- **GeoFence**：5.6「GeoFence」を参照してください。
+- **Basic Tuning**：ロールとピッチの感度を設定します。
+- **Extended Tuning**：PIDと、チャンネル7および8の機能を調整します。
+- **Standard Params**：ログ、追加機能、チャンネル機能などの基本的な設定を行います。
+- **Advanced Params**：PIDなどの詳細な設定を行います。
+- **Onboard OSD**：5.7「Onboard OSD」を参照してください。
+- **MAVFtp**：ファームウェア4.1以降にはFTP（File Transfer Protocol）が組み込まれており、この画面からSDカード（搭載されている場合）と内部フラッシュメモリーのファイルシステムへアクセスできます。この機能を使ってログをダウンロードすることは推奨されていません。原典では、より高速なログのダウンロード方法として第8章を参照しています。
+- **User Params**：送信機の補助チャンネルの機能をすばやく設定します。
+- **All parameter trees**：関連する機能のパラメーターをまとめて表示します。機能を展開すると、関連のパラメーターが表示されます。
+- **Planner**：Mission Plannerの設定を行います。
+
+#### 右側の項目
+
+- **Load from file**：設定済みのパラメーターファイルを読み込みます。
+- **Save to file**：パラメーターをファイルとしてコンピューターに保存します。
+- **Write Params**：変更したパラメーターをPIX6に書き込みます。
+- **Refresh Params**：変更後の最新パラメーターをMission Plannerに表示します。
+- **Compare Params**：現在のパラメーターを以前のものと比較します。
+
+<span id="pix6-plane-p100-f1-unit" data-translation-unit="pix6-plane-p100-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p100-f1.jpeg" width={1596} height={823} figureId="pix6-plane-p100-f1" alt={"PIX6固定翼・QuadPlane版 原典物理100頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理100頁の図1"} />
+
+<span id="pix6-plane-p101-body" data-translation-unit="pix6-plane-p101-body"></span>
+
+- **Load Presaved**：Radiolinkが更新した、210～250クラスのフレームのレース用ドローン向けパラメーターファイルをPIX6に読み込みます。
+- **Reset to default**：すべてのパラメーターを既定値に戻します。リセット後は、すべての校正とパラメーター設定をやり直してください。
+- **Search**：設定したいパラメーター名を入力します。キーボードショートカットとほぼ同様の機能です。
+
+### 8.2 パラメーターの調整
+
+フライトコントローラーの設定はすべて設定・調整できます。「Full Parameter List」を開き、変更するパラメーターを検索して変更します。変更後は、右側の「Write Params」をクリックしてください。
+
+### 8.3 パラメーターの手動調整
+
+フライトコントローラーの既定のパラメーターが機体に適していない場合は、さらに手動で調整する必要があります。以下の手動調整資料を参照し、必要に応じて微調整してください。皆さまが思いどおりに飛行できることを願っています。
+
+[「PID Paramater Adjustment Setup Tutorial」](https://www.radiolink.com/newsinfo/475985.html?templateId=148964)（PIDパラメーターの調整手順）
+
+## 9. DataFlashログのダウンロード
+
+問題の分析や飛行経路の確認などを行うため、以下の方法で飛行ログをダウンロードします。フライトコントローラーをMission Plannerに接続し、接続後に以下の操作でログをダウンロードします。
+
+<span id="pix6-plane-p101-f1-unit" data-translation-unit="pix6-plane-p101-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p101-f1.jpeg" width={1597} height={805} figureId="pix6-plane-p101-f1" alt={"PIX6固定翼・QuadPlane版 原典物理101頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理101頁の図1"} />
+
+<span id="pix6-plane-p102-body" data-translation-unit="pix6-plane-p102-body"></span>
+
+- **Download All Logs**：すべての飛行ログをダウンロードします。
+- **Download Selected Logs**：選択したログをダウンロードします。
+
+アフターサービスについては、after_service@radiolink.com.cn にメールでお問い合わせください。
+
+<span id="pix6-plane-p102-f1-unit" data-translation-unit="pix6-plane-p102-f1-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p102-f1.jpeg" width={1597} height={838} figureId="pix6-plane-p102-f1" alt={"PIX6固定翼・QuadPlane版 原典物理102頁の図1"} caption={"PIX6固定翼・QuadPlane版 原典物理102頁の図1"} />
+
+<span id="pix6-plane-p102-f2-unit" data-translation-unit="pix6-plane-p102-f2-unit"></span>
+
+<ManualFigure src="/assets/radiolink/pix6-plane-quadplane/web-ja-v1/pix6-plane-p102-f2.jpeg" width={783} height={441} figureId="pix6-plane-p102-f2" alt={"PIX6固定翼・QuadPlane版 原典物理102頁の図2"} caption={"PIX6固定翼・QuadPlane版 原典物理102頁の図2"} />
