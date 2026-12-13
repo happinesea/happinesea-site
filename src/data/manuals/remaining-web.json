@@ -72713,8 +72713,8 @@
         "source_receipt": "manuals/web-remaining/unconfirmed-source-audit.json"
       },
       "canonical_revision": "web-ja-v1",
-      "canonical_sha256": "0a0d40ca68f2120b2f1d372a5a27ea0f15353f87de0f806e74c27ee38339d600",
-      "mdx_sha256": "958f37aaeed33bcd8e506778e27e14245321618e7f932e1bb20ed09d75951075",
+      "canonical_sha256": "1baa7afa2e758286578fef037d8f12a671078a9801fbcde6ed1b55bc5a33a59d",
+      "mdx_sha256": "631101dbf6bf84264608d22f18f0e9013e43b875167039aebcd92aa04d71ff1d",
       "translation_qa_sha256": "7e3bc95f51e1621463374c9b5edca2cc400d887f7aa8f6c081636103858f2124",
       "unit_ids": [
         "am32_70a_4in1_esc-p1-f1-unit",
@@ -73078,13 +73078,13 @@
       "batch_id": "receiver-web-batch8",
       "source_product_id": "am32_70a_4in1_esc",
       "inventory_product_id": "am32_70a_4in1_esc",
-      "web_qa_status": "QA_REQUIRED",
+      "web_qa_status": "QA_REQUIRED_SOURCE_COPY_DELTA",
       "figure_localization": "DEFERRED",
       "untranslated_figure_string_count": null,
       "withheld_notice_count": 0,
       "projection": "FULL_SOURCE_DRAFT",
       "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
-      "upstream_mdx_sha256": "958f37aaeed33bcd8e506778e27e14245321618e7f932e1bb20ed09d75951075"
+      "upstream_mdx_sha256": "631101dbf6bf84264608d22f18f0e9013e43b875167039aebcd92aa04d71ff1d"
     },
     {
       "product_id": "bds200",
@@ -73102,7 +73102,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "d890532b4ed522d5483485790dca02935787839ce802802febc319f9299e761f",
-      "mdx_sha256": "57bf86eb45f339e073cded2efdc7f80478b718c5df111fc17ac54ac619530d79",
+      "mdx_sha256": "da0f766018d90d046ab84e11b565dcfcefafc16d605b0c4497cb9856add87b77",
       "translation_qa_sha256": "321ffe0d373b2e08f6c988876199a1e0e7f6bad068ac00d35e99829e059cc73b",
       "unit_ids": [
         "bds200-p1-f1-unit",
@@ -73224,7 +73224,9 @@
         "bds200-p15-row14",
         "bds200-p15-folio"
       ],
-      "withheld_unit_ids": [],
+      "withheld_unit_ids": [
+        "bds200-p15-row3"
+      ],
       "source_figures_total": 27,
       "withheld_figure_ids": [],
       "figures": [
@@ -73641,12 +73643,12 @@
       "batch_id": "receiver-web-batch8",
       "source_product_id": "bds200",
       "inventory_product_id": "bds200_drone_soccer",
-      "web_qa_status": "QA_REQUIRED",
+      "web_qa_status": "QA_REQUIRED_SOURCE_COPY_DELTA",
       "figure_localization": "DEFERRED",
       "untranslated_figure_string_count": null,
       "withheld_notice_count": 0,
-      "projection": "FULL_SOURCE_DRAFT",
-      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+      "projection": "FULL_SOURCE_WITH_TARGETED_ISOLATION",
+      "draft_scope": "FULL_CANONICAL_WITH_TARGETED_ISOLATION",
       "upstream_mdx_sha256": "57bf86eb45f339e073cded2efdc7f80478b718c5df111fc17ac54ac619530d79"
     },
     {
@@ -74015,8 +74017,8 @@
         "joint_source_scope_preserved": true
       },
       "canonical_revision": "web-ja-v1",
-      "canonical_sha256": "cf3820d93a4b4d650bf54e82fae90726fd654dc463b06b9e25a0ecc312ad8b79",
-      "mdx_sha256": "32b2c4e275c0501068a70af8ea1b203bfecefb5837bedfee289b1c3eec433949",
+      "canonical_sha256": "b322371feaa3df8eae67fc9dd6cce2ce35a3c7b6cd2220cd44884bcdb42a4d90",
+      "mdx_sha256": "e1a0063f38c232ecd3d3c3a951d2325caecfd087aa2d0a6b61408004aae8284e",
       "translation_qa_sha256": "7fa8cf2794224f8769776147afe66f40a528ed1c06e196dba6e718b628523ecd",
       "unit_ids": [
         "ld_b20_drone_soccer-p1-u01",
@@ -74087,8 +74089,8 @@
         "ld_b20_drone_soccer-p14-u02",
         "ld_b20_drone_soccer-p14-u03",
         "ld_b20_drone_soccer-p14-f1-unit",
-        "ld_b20_drone_soccer-p15-folio",
         "ld_b20_drone_soccer-p15-u01",
+        "ld_b20_drone_soccer-p15-folio",
         "ld_b20_drone_soccer-p15-u02",
         "ld_b20_drone_soccer-p15-u03",
         "ld_b20_drone_soccer-p15-u04",
@@ -74121,9 +74123,22 @@
         "ld_b20_drone_soccer-p20-u07",
         "ld_b20_drone_soccer-p20-f1-unit"
       ],
-      "withheld_unit_ids": [],
+      "withheld_unit_ids": [
+        "ld_b20_drone_soccer-p14-u03",
+        "ld_b20_drone_soccer-p15-u01",
+        "ld_b20_drone_soccer-p15-u02",
+        "ld_b20_drone_soccer-p20-u03",
+        "ld_b20_drone_soccer-p13-f1-unit",
+        "ld_b20_drone_soccer-p13-f2-unit",
+        "ld_b20_drone_soccer-p14-f1-unit",
+        "ld_b20_drone_soccer-p2-u03"
+      ],
       "source_figures_total": 30,
-      "withheld_figure_ids": [],
+      "withheld_figure_ids": [
+        "ld_b20_drone_soccer-p13-f1",
+        "ld_b20_drone_soccer-p13-f2",
+        "ld_b20_drone_soccer-p14-f1"
+      ],
       "figures": [
         {
           "figure_id": "ld_b20_drone_soccer-p1-f1",
@@ -74381,51 +74396,6 @@
           "sha256": "afe5f12a68345387338ec7882cecbedbb358815106d87bab00f4888747e8f1b5"
         },
         {
-          "figure_id": "ld_b20_drone_soccer-p13-f1",
-          "source_page": 13,
-          "source_bbox": [
-            42.84000015258789,
-            84.5999755859375,
-            523.5599975585938,
-            391.79998779296875
-          ],
-          "source_xref": 187,
-          "width": 4006,
-          "height": 2560,
-          "path": "assets/ld_b20_drone_soccer-p13-f1.jpeg",
-          "sha256": "d1baee0e23ea7015c17f1b032c7325cb664794fdeba9d859b4fb844eaf368fe6"
-        },
-        {
-          "figure_id": "ld_b20_drone_soccer-p13-f2",
-          "source_page": 13,
-          "source_bbox": [
-            28.200000762939453,
-            393.3600158691406,
-            522.1199951171875,
-            709.0800170898438
-          ],
-          "source_xref": 189,
-          "width": 4117,
-          "height": 2631,
-          "path": "assets/ld_b20_drone_soccer-p13-f2.jpeg",
-          "sha256": "6eaa48ddec608d91fd26bfa364717388f2641906e63d7979e5e2d649ebc705c5"
-        },
-        {
-          "figure_id": "ld_b20_drone_soccer-p14-f1",
-          "source_page": 14,
-          "source_bbox": [
-            135.9600067138672,
-            35.28001403808594,
-            427.91998291015625,
-            256.20001220703125
-          ],
-          "source_xref": 193,
-          "width": 2433,
-          "height": 1841,
-          "path": "assets/ld_b20_drone_soccer-p14-f1.jpeg",
-          "sha256": "131286275217b26110e98cf28b99840f05311cc49951a3457cabe58d578d9248"
-        },
-        {
           "figure_id": "ld_b20_drone_soccer-p15-f1",
           "source_page": 15,
           "source_bbox": [
@@ -74583,13 +74553,13 @@
       "batch_id": "receiver-web-batch8",
       "source_product_id": "ld_b20_drone_soccer",
       "inventory_product_id": "ld_b20_drone_soccer",
-      "web_qa_status": "QA_REQUIRED",
+      "web_qa_status": "QA_REQUIRED_SOURCE_COPY_DELTA",
       "figure_localization": "DEFERRED",
       "untranslated_figure_string_count": null,
       "withheld_notice_count": 0,
-      "projection": "FULL_SOURCE_DRAFT",
-      "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
-      "upstream_mdx_sha256": "32b2c4e275c0501068a70af8ea1b203bfecefb5837bedfee289b1c3eec433949"
+      "projection": "FULL_SOURCE_WITH_TARGETED_ISOLATION",
+      "draft_scope": "FULL_CANONICAL_WITH_TARGETED_ISOLATION",
+      "upstream_mdx_sha256": "73f63a769ad3d1a085f80946baf59a15eadf5ae89ffb3d5a3a2a2e3c3ae4d268"
     },
     {
       "product_id": "cl9030",
@@ -78319,7 +78289,7 @@
       },
       "canonical_revision": "web-ja-v1",
       "canonical_sha256": "c5ba67dbf9c857f63ba24541ec6f9550ccfb50cf995226af94d759233b95e829",
-      "mdx_sha256": "f4548ca58188893433a8e29d2a31e61901af48fdefee5d493651323620baec19",
+      "mdx_sha256": "edc50f13113bdd4ea2e073fe4bd946a01e5e8a955001b13acdaeaef72c9efe3e",
       "translation_qa_sha256": "2da2fcc6b416ba6d12f7a4b082be423353208fdc984ba3842e23359a7b9c43d5",
       "unit_ids": [
         "vds200-text-001",
@@ -78514,7 +78484,9 @@
         "vds200-text-176",
         "vds200-text-177"
       ],
-      "withheld_unit_ids": [],
+      "withheld_unit_ids": [
+        "vds200-text-153"
+      ],
       "source_figures_total": 14,
       "withheld_figure_ids": [],
       "figures": [

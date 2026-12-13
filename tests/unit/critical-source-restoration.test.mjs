@@ -105,6 +105,38 @@ test('critical restoration updates no unrelated metadata records or release memb
   for (const snapshot of batch.metadata_preservation) {
     const parsed = JSON.parse(readFileSync(snapshot.path, 'utf8'));
     const records = Array.isArray(parsed) ? parsed : parsed.manuals;
+    const vdsProof = JSON.parse(
+      readFileSync(
+        'docs/vds200-single-instruction-isolation-dec13.json',
+        'utf8',
+      ),
+    );
+    const vdsIndex = records.findIndex(
+      (entry) => entry.route === vdsProof.route,
+    );
+    if (snapshot.path === 'src/data/manuals/remaining-web.json') {
+      assert.deepEqual(records[vdsIndex], vdsProof.metadata_after);
+      records[vdsIndex] = vdsProof.metadata_before;
+    } else if (snapshot.path === 'src/data/manuals/initial-release.json') {
+      assert.deepEqual(records[vdsIndex], vdsProof.release_after);
+      records[vdsIndex] = vdsProof.release_before;
+    }
+    const copyDelta = JSON.parse(
+      readFileSync('docs/source-copy-and-critical-rows-dec13.json', 'utf8'),
+    );
+    for (const proof of copyDelta.products) {
+      const index = records.findIndex((entry) => entry.route === proof.route);
+      if (snapshot.path === 'src/data/manuals/remaining-web.json') {
+        assert.equal(
+          sha(JSON.stringify(records[index])),
+          proof.metadata_after_sha256,
+        );
+        records[index] = proof.metadata_before;
+      } else if (snapshot.path === 'src/data/manuals/initial-release.json') {
+        assert.deepEqual(records[index], proof.release_after);
+        records[index] = proof.release_before;
+      }
+    }
     const twcProof = JSON.parse(
       readFileSync('docs/twc-official-html-restoration-dec13.json', 'utf8'),
     );

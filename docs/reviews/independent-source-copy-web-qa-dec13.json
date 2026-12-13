@@ -1,0 +1,191 @@
+{
+  "reviewer": "control_label_review independent of source-copy author",
+  "date": "2026-12-13",
+  "status": "PASS_RENDERED_DRAFT_SCOPE",
+  "publication": "UNCHANGED_NOT_APPROVED",
+  "environment": {
+    "artifact": "C:/projects/hs-rc8p-release-check/dist",
+    "served_as": "http://127.0.0.1:4371/",
+    "server": "python -m http.server on a fresh local port; no rebuild during review",
+    "publication_mode": "production build as supplied by coordinator; sitemap-0.xml URL entries=347",
+    "source_copy_proof": "docs/source-copy-and-critical-rows-dec13.json",
+    "source_copy_proof_sha256": "af8fc913a66f88136bbbb4d39abcc886f93ff2ecb6cd4a7e437f637c9c2be4a4",
+    "vds200_isolation_proof": "docs/vds200-single-instruction-isolation-dec13.json",
+    "vds200_isolation_proof_sha256": "4322598efdedc288482ff2d1abaad97571166e5f2cecaa98dc4c6a5aaf493e57",
+    "served_html": {
+      "ld-b20": {
+        "path": "dist/manuals/ld-b20/index.html",
+        "sha256": "7ea81ac1b4c973b9baa7cdc4c0091c3a1173db1dd44e410c35344c604c4643b6"
+      },
+      "am32-70a": {
+        "path": "dist/manuals/am32-70a/index.html",
+        "sha256": "5f4af2ef9a690eec5a5978e707f105bac35aa099b2ed597b1a7c6227c5f6dc5d"
+      },
+      "bds200": {
+        "path": "dist/manuals/bds200/index.html",
+        "sha256": "60ae3e91d5d09bacecb1f2c19c5286e2aa3ee3cd7e29b5a78abd17dc5c9c7181"
+      },
+      "vds200": {
+        "path": "dist/manuals/vds200/index.html",
+        "sha256": "726555acd814382b772908a9055b105c5f740ae318e627fa621dc3d2758053b5"
+      }
+    },
+    "sitemap_sha256": "b5bb9757d29f4a88f8df020b86a087e4aeec1b5c27a7d9473ef9c619cc87e655"
+  },
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "common_results": {
+    "http_status": 200,
+    "horizontal_overflow": false,
+    "tables_exceed_viewport": false,
+    "broken_in_page_anchors": 0,
+    "source_figures_loaded": true,
+    "failed_resources": 0,
+    "page_errors_or_console_errors": 0,
+    "new_reader_boilerplate": false,
+    "visual_review": "Full-page desktop/mobile captures directly viewed; page body, warning blocks, figures and tables fit the content column; no material visual defect observed."
+  },
+  "products": [
+    {
+      "route": "/manuals/ld-b20/",
+      "figures_visible_and_loaded": 27,
+      "tables": 1,
+      "specification_rows_excluding_header": 16,
+      "internal_anchors_checked": 87,
+      "warning_blocks": 18,
+      "critical_copy": {
+        "omitted_charger_figure_ids": [
+          "ld_b20_drone_soccer-p13-f1",
+          "ld_b20_drone_soccer-p13-f2",
+          "ld_b20_drone_soccer-p14-f1"
+        ],
+        "omitted_charger_procedure_units": [
+          "ld_b20_drone_soccer-p14-u03",
+          "ld_b20_drone_soccer-p15-u01",
+          "ld_b20_drone_soccer-p15-u02"
+        ],
+        "unsafe_propeller_unit": "ld_b20_drone_soccer-p20-u03",
+        "unsafe_propeller_unit_rendered_text": "",
+        "ambiguous_clause_unit": "ld_b20_drone_soccer-p2-u03",
+        "ambiguous_clause_text_visible": false,
+        "remaining_unit_text_visible": true,
+        "source_warning_content_visible": true
+      }
+    },
+    {
+      "route": "/manuals/am32-70a/",
+      "figures_visible_and_loaded": 16,
+      "table_render_instances": 38,
+      "internal_anchors_checked": 30,
+      "warning_blocks": 16
+    },
+    {
+      "route": "/manuals/bds200/",
+      "figures_visible_and_loaded": 27,
+      "table_render_instances": 16,
+      "internal_anchors_checked": 90,
+      "isolated_unsafe_unit": "bds200-p15-row3",
+      "isolated_unit_rendered_text": ""
+    },
+    {
+      "route": "/manuals/vds200/",
+      "figures_visible_and_loaded": 14,
+      "tables": 3,
+      "table_rows_including_header": [17, 9, 14],
+      "internal_anchors_checked": 63,
+      "isolated_instruction_unit": "vds200-text-153",
+      "isolated_cell_rendered_text": "",
+      "official_source_link": "https://www.radiolink.com/en/vds200_drone_soccer_manaul",
+      "official_source_link_present": true
+    }
+  ],
+  "tests": [
+    {
+      "command": "node --test tests/unit/remaining-web.test.mjs",
+      "result": "1 passed, 0 failed"
+    },
+    {
+      "command": "node --test tests/unit/full-source-batch.test.mjs",
+      "result": "3 passed, 0 failed"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "docs/reviews/independent-web-qa-dec13/am32-70a-desktop.png",
+      "sha256": "82d016a1b6695fc4a397383cd46a466c41568a0fbbeed8f7d19fc7ff5f10c7df",
+      "width": 1440,
+      "height": 15787,
+      "bytes": 2925163
+    },
+    {
+      "path": "docs/reviews/independent-web-qa-dec13/am32-70a-mobile.png",
+      "sha256": "2b769eae382bb61e43a5a950152543075333e9d32dfb7a23656adafebe02f5c4",
+      "width": 390,
+      "height": 15334,
+      "bytes": 1526429
+    },
+    {
+      "path": "docs/reviews/independent-web-qa-dec13/bds200-desktop.png",
+      "sha256": "9cb8286eaf4ff4c32cd72469abf216c94ab0e7ef7f6dd6d28c41849104be6cd1",
+      "width": 1440,
+      "height": 25526,
+      "bytes": 5630654
+    },
+    {
+      "path": "docs/reviews/independent-web-qa-dec13/bds200-mobile.png",
+      "sha256": "479176b01f564dfab1fa17af77f5cb34c969fc89555341d86e01ea4205d0fe5f",
+      "width": 390,
+      "height": 23268,
+      "bytes": 2753193
+    },
+    {
+      "path": "docs/reviews/independent-web-qa-dec13/ld-b20-desktop-overview.png",
+      "sha256": "cf07a03f0427daf5b3ea7afff1d5daddde87133c6346cf9517c46f8cc3014fda",
+      "width": 1440,
+      "height": 1000,
+      "bytes": 385978
+    },
+    {
+      "path": "docs/reviews/independent-web-qa-dec13/ld-b20-desktop.png",
+      "sha256": "c1c082c7a88899b2cd96f81326aeeae7cb7204cc5ec4ecb76b60e582e0e1b987",
+      "width": 1440,
+      "height": 21668,
+      "bytes": 7246792
+    },
+    {
+      "path": "docs/reviews/independent-web-qa-dec13/ld-b20-mobile.png",
+      "sha256": "9fef4d84b87f7a205e7d92cbc7e893b7722a5516ae4bbccd22e790c6ab635e67",
+      "width": 390,
+      "height": 19980,
+      "bytes": 3021586
+    },
+    {
+      "path": "docs/reviews/independent-web-qa-dec13/vds200-desktop.png",
+      "sha256": "fabe3ba6e8af8492d8d7d6d0197ac39cb3190777f75bea4780b905777fc36656",
+      "width": 1440,
+      "height": 13427,
+      "bytes": 2913004
+    },
+    {
+      "path": "docs/reviews/independent-web-qa-dec13/vds200-mobile.png",
+      "sha256": "f8e32f2b05df785d7c5958a46d91aaf377f07c09944da3e5dd102482eea216e0",
+      "width": 390,
+      "height": 14911,
+      "bytes": 1775809
+    }
+  ],
+  "limitations": [
+    "Checked the provided local production dist only; no live deployment, public link behavior, or external-site responses were tested.",
+    "No site content, source, publication approval, or deployment state was changed."
+  ]
+}

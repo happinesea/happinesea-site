@@ -1,0 +1,1539 @@
+{
+  "date": "2026-12-13",
+  "publication": "DRAFT_PR_ONLY_NO_DEPLOY",
+  "products": [
+    {
+      "product_id": "ld_b20_drone_soccer",
+      "route": "/manuals/ld-b20/",
+      "canonical_sha256": "b322371feaa3df8eae67fc9dd6cce2ce35a3c7b6cd2220cd44884bcdb42a4d90",
+      "source_candidate_sha256": "73f63a769ad3d1a085f80946baf59a15eadf5ae89ffb3d5a3a2a2e3c3ae4d268",
+      "before_mdx_sha256": "32b2c4e275c0501068a70af8ea1b203bfecefb5837bedfee289b1c3eec433949",
+      "after_mdx_sha256": "e1a0063f38c232ecd3d3c3a951d2325caecfd087aa2d0a6b61408004aae8284e",
+      "metadata_before": {
+        "product_id": "ld-b20",
+        "model": "LD-B20",
+        "route": "/manuals/ld-b20/",
+        "product_route": "/radiolink/ld-b20/",
+        "source": {
+          "document_id": "ld_b20_ld_b22_user_manual",
+          "repository_path": "manuals/ld_b20_drone_soccer/web-ja-v1/original.pdf",
+          "sha256": "0217adc58b52c1a9ff4f217ff8523c5567900e193f8f4e4f7db6c8ce1bde02e2",
+          "source_url": "https://www.radiolink.com/download/75ea9bf3051a243f84ae968280c60867.pdf",
+          "page_count": 20,
+          "version": null,
+          "official_download_label": "LD-B20 User Manual 2026.3.31.pdf",
+          "source_receipt": "manuals/web-remaining/unconfirmed-source-audit.json",
+          "source_scope_models": ["LD-B20", "LD-B22"],
+          "translation_product_scope": "LD-B20",
+          "joint_source_scope_preserved": true
+        },
+        "canonical_revision": "web-ja-v1",
+        "canonical_sha256": "cf3820d93a4b4d650bf54e82fae90726fd654dc463b06b9e25a0ecc312ad8b79",
+        "mdx_sha256": "32b2c4e275c0501068a70af8ea1b203bfecefb5837bedfee289b1c3eec433949",
+        "translation_qa_sha256": "7fa8cf2794224f8769776147afe66f40a528ed1c06e196dba6e718b628523ecd",
+        "unit_ids": [
+          "ld_b20_drone_soccer-p1-u01",
+          "ld_b20_drone_soccer-p1-f1-unit",
+          "ld_b20_drone_soccer-p1-f2-unit",
+          "ld_b20_drone_soccer-p1-f3-unit",
+          "ld_b20_drone_soccer-p2-folio",
+          "ld_b20_drone_soccer-p2-u01",
+          "ld_b20_drone_soccer-p2-u02",
+          "ld_b20_drone_soccer-p2-u03",
+          "ld_b20_drone_soccer-p2-u04",
+          "ld_b20_drone_soccer-p2-u05",
+          "ld_b20_drone_soccer-p2-u06",
+          "ld_b20_drone_soccer-p2-u07",
+          "ld_b20_drone_soccer-p3-folio",
+          "ld_b20_drone_soccer-p3-u01",
+          "ld_b20_drone_soccer-p4-folio",
+          "ld_b20_drone_soccer-p4-u01",
+          "ld_b20_drone_soccer-p5-folio",
+          "ld_b20_drone_soccer-p5-u01",
+          "ld_b20_drone_soccer-p5-f1-unit",
+          "ld_b20_drone_soccer-p6-folio",
+          "ld_b20_drone_soccer-p6-u01",
+          "ld_b20_drone_soccer-p6-f1-unit",
+          "ld_b20_drone_soccer-p6-f2-unit",
+          "ld_b20_drone_soccer-p6-f3-unit",
+          "ld_b20_drone_soccer-p7-folio",
+          "ld_b20_drone_soccer-p7-u01",
+          "ld_b20_drone_soccer-p7-f1-unit",
+          "ld_b20_drone_soccer-p7-f2-unit",
+          "ld_b20_drone_soccer-p7-f3-unit",
+          "ld_b20_drone_soccer-p8-folio",
+          "ld_b20_drone_soccer-p8-u01",
+          "ld_b20_drone_soccer-p8-f1-unit",
+          "ld_b20_drone_soccer-p9-folio",
+          "ld_b20_drone_soccer-p9-u01",
+          "ld_b20_drone_soccer-p9-u02",
+          "ld_b20_drone_soccer-p9-u03",
+          "ld_b20_drone_soccer-p9-u04",
+          "ld_b20_drone_soccer-p9-f1-unit",
+          "ld_b20_drone_soccer-p9-f2-unit",
+          "ld_b20_drone_soccer-p10-folio",
+          "ld_b20_drone_soccer-p10-u01",
+          "ld_b20_drone_soccer-p10-u02",
+          "ld_b20_drone_soccer-p10-u03",
+          "ld_b20_drone_soccer-p10-u04",
+          "ld_b20_drone_soccer-p10-u05",
+          "ld_b20_drone_soccer-p10-f1-unit",
+          "ld_b20_drone_soccer-p10-f2-unit",
+          "ld_b20_drone_soccer-p11-folio",
+          "ld_b20_drone_soccer-p11-u02",
+          "ld_b20_drone_soccer-p11-u03",
+          "ld_b20_drone_soccer-p11-u04",
+          "ld_b20_drone_soccer-p11-u05",
+          "ld_b20_drone_soccer-p11-u06",
+          "ld_b20_drone_soccer-p11-u07",
+          "ld_b20_drone_soccer-p11-u08",
+          "ld_b20_drone_soccer-p12-folio",
+          "ld_b20_drone_soccer-p12-u01",
+          "ld_b20_drone_soccer-p12-f1-unit",
+          "ld_b20_drone_soccer-p12-f2-unit",
+          "ld_b20_drone_soccer-p13-folio",
+          "ld_b20_drone_soccer-p13-u01",
+          "ld_b20_drone_soccer-p13-f1-unit",
+          "ld_b20_drone_soccer-p13-f2-unit",
+          "ld_b20_drone_soccer-p14-folio",
+          "ld_b20_drone_soccer-p14-u01",
+          "ld_b20_drone_soccer-p14-u02",
+          "ld_b20_drone_soccer-p14-u03",
+          "ld_b20_drone_soccer-p14-f1-unit",
+          "ld_b20_drone_soccer-p15-folio",
+          "ld_b20_drone_soccer-p15-u01",
+          "ld_b20_drone_soccer-p15-u02",
+          "ld_b20_drone_soccer-p15-u03",
+          "ld_b20_drone_soccer-p15-u04",
+          "ld_b20_drone_soccer-p15-u05",
+          "ld_b20_drone_soccer-p15-u06",
+          "ld_b20_drone_soccer-p15-f1-unit",
+          "ld_b20_drone_soccer-p16-folio",
+          "ld_b20_drone_soccer-p16-u01",
+          "ld_b20_drone_soccer-p16-f1-unit",
+          "ld_b20_drone_soccer-p16-f2-unit",
+          "ld_b20_drone_soccer-p16-f3-unit",
+          "ld_b20_drone_soccer-p17-folio",
+          "ld_b20_drone_soccer-p17-u01",
+          "ld_b20_drone_soccer-p17-f1-unit",
+          "ld_b20_drone_soccer-p17-f2-unit",
+          "ld_b20_drone_soccer-p18-folio",
+          "ld_b20_drone_soccer-p18-f1-unit",
+          "ld_b20_drone_soccer-p18-f2-unit",
+          "ld_b20_drone_soccer-p19-folio",
+          "ld_b20_drone_soccer-p19-u01",
+          "ld_b20_drone_soccer-p19-u02",
+          "ld_b20_drone_soccer-p19-f1-unit",
+          "ld_b20_drone_soccer-p20-folio",
+          "ld_b20_drone_soccer-p20-u01",
+          "ld_b20_drone_soccer-p20-u02",
+          "ld_b20_drone_soccer-p20-u03",
+          "ld_b20_drone_soccer-p20-u04",
+          "ld_b20_drone_soccer-p20-u05",
+          "ld_b20_drone_soccer-p20-u06",
+          "ld_b20_drone_soccer-p20-u07",
+          "ld_b20_drone_soccer-p20-f1-unit"
+        ],
+        "withheld_unit_ids": [],
+        "source_figures_total": 30,
+        "withheld_figure_ids": [],
+        "figures": [
+          {
+            "figure_id": "ld_b20_drone_soccer-p1-f1",
+            "source_page": 1,
+            "source_bbox": [
+              143.52000427246094, 85.80000305175781, 470.1600341796875,
+              183.72000122070312
+            ],
+            "source_xref": 8,
+            "width": 600,
+            "height": 180,
+            "path": "assets/ld_b20_drone_soccer-p1-f1.jpeg",
+            "sha256": "b419f9cddb66a2bf9d9ebb09122093104b66502756768b2a91ece764cd1de5cc"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p1-f2",
+            "source_page": 1,
+            "source_bbox": [
+              135.47999572753906, 336.719970703125, 468.47998046875,
+              669.719970703125
+            ],
+            "source_xref": 12,
+            "width": 2000,
+            "height": 2000,
+            "path": "assets/ld_b20_drone_soccer-p1-f2.jpeg",
+            "sha256": "ae96c7c0928a689be8d1b625445a36d000fd1afdd56a2352fd8a890c784d698c"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p1-f3",
+            "source_page": 1,
+            "source_bbox": [
+              500.2799987792969, 777, 533.760009765625, 796.9199829101562
+            ],
+            "source_xref": 11,
+            "width": 640,
+            "height": 380,
+            "path": "assets/ld_b20_drone_soccer-p1-f3.jpeg",
+            "sha256": "5e07bf4db1072e92d1652172a274b20c71c492be60d5b833e249ee6b3383f67d"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p5-f1",
+            "source_page": 5,
+            "source_bbox": [
+              56.7599983215332, 282.6000061035156, 537.719970703125,
+              508.9200134277344
+            ],
+            "source_xref": 136,
+            "width": 4008,
+            "height": 1886,
+            "path": "assets/ld_b20_drone_soccer-p5-f1.jpeg",
+            "sha256": "c204470be54583083c850b2b77b3c0352b6167f1f295a9be83a19855a2f830ec"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p6-f1",
+            "source_page": 6,
+            "source_bbox": [
+              95.63999938964844, 54.839996337890625, 492.5999755859375,
+              369.8399963378906
+            ],
+            "source_xref": 142,
+            "width": 3308,
+            "height": 2625,
+            "path": "assets/ld_b20_drone_soccer-p6-f1.jpeg",
+            "sha256": "8831e43f49ed9c07435e1933057cf453dc613d21b78b89520a4ab3b11fae8266"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p6-f2",
+            "source_page": 6,
+            "source_bbox": [
+              61.68000030517578, 424.20001220703125, 519.239990234375,
+              577.2000122070312
+            ],
+            "source_xref": 143,
+            "width": 2930,
+            "height": 980,
+            "path": "assets/ld_b20_drone_soccer-p6-f2.jpeg",
+            "sha256": "bd31ba44c31e4adf063c0d29d1a597b44f44af6c2e6b777a3915217eb0604c86"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p6-f3",
+            "source_page": 6,
+            "source_bbox": [
+              61.68000030517578, 597, 520.4400024414062, 750.47998046875
+            ],
+            "source_xref": 144,
+            "width": 2930,
+            "height": 980,
+            "path": "assets/ld_b20_drone_soccer-p6-f3.jpeg",
+            "sha256": "f5bbe3aafd42f9bb55d724d22857c43d75e65c1872ff68c24d9feaeff687eee6"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p7-f1",
+            "source_page": 7,
+            "source_bbox": [
+              56.7599983215332, 124.80000305175781, 537.9600219726562,
+              285.7200012207031
+            ],
+            "source_xref": 147,
+            "width": 2930,
+            "height": 980,
+            "path": "assets/ld_b20_drone_soccer-p7-f1.jpeg",
+            "sha256": "1379997ea38cf04aa831eda1383ad06166778b56c45424cfedf48cc64f3e96ac"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p7-f2",
+            "source_page": 7,
+            "source_bbox": [
+              56.7599983215332, 327.5999755859375, 537.9600219726562,
+              488.51995849609375
+            ],
+            "source_xref": 148,
+            "width": 2930,
+            "height": 980,
+            "path": "assets/ld_b20_drone_soccer-p7-f2.jpeg",
+            "sha256": "03aab4f05ceadd667f61b9b01ec96ee06ef40edf34e3828f19141a86aa43733c"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p7-f3",
+            "source_page": 7,
+            "source_bbox": [
+              56.7599983215332, 583.2000122070312, 537.9600219726562,
+              744.1199951171875
+            ],
+            "source_xref": 149,
+            "width": 2930,
+            "height": 980,
+            "path": "assets/ld_b20_drone_soccer-p7-f3.jpeg",
+            "sha256": "2a77356e73cf758c603fcf6269286399fa7a8b2de2726f6d54a693ef63cf1d91"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p8-f1",
+            "source_page": 8,
+            "source_bbox": [
+              57, 73.80000305175781, 538.2000122070312, 234.72000122070312
+            ],
+            "source_xref": 152,
+            "width": 2930,
+            "height": 980,
+            "path": "assets/ld_b20_drone_soccer-p8-f1.jpeg",
+            "sha256": "720f045f037f9fd0e8c398c1829e39fa01ea78285c16ff0da433b6435034a16c"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p9-f1",
+            "source_page": 9,
+            "source_bbox": [
+              56.7599983215332, 74.03999328613281, 535.6799926757812,
+              297.1199951171875
+            ],
+            "source_xref": 158,
+            "width": 3991,
+            "height": 1859,
+            "path": "assets/ld_b20_drone_soccer-p9-f1.jpeg",
+            "sha256": "20638178627874a5c036a74439a84c49162d241a557b6bd0a3377311e7e0900c"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p9-f2",
+            "source_page": 9,
+            "source_bbox": [
+              183.36000061035156, 379.32000732421875, 406.20001220703125,
+              538.3200073242188
+            ],
+            "source_xref": 157,
+            "width": 391,
+            "height": 279,
+            "path": "assets/ld_b20_drone_soccer-p9-f2.jpeg",
+            "sha256": "fbe890c999b071087ad5114c673bd6d0e2b3f4238fa6dbb72acf882249eaec97"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p10-f1",
+            "source_page": 10,
+            "source_bbox": [195.9600067138672, 72, 399.96002197265625, 276],
+            "source_xref": 167,
+            "width": 1700,
+            "height": 1700,
+            "path": "assets/ld_b20_drone_soccer-p10-f1.jpeg",
+            "sha256": "e73e0a4c78c780d3080865f6ef7cc87dd8ccd91ffc1886256df5840e799bd00e"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p10-f2",
+            "source_page": 10,
+            "source_bbox": [
+              192.9600067138672, 421.55999755859375, 398.280029296875,
+              626.8800048828125
+            ],
+            "source_xref": 168,
+            "width": 1711,
+            "height": 1711,
+            "path": "assets/ld_b20_drone_soccer-p10-f2.jpeg",
+            "sha256": "d49561322747fed3da4d28c04c01ad39ef0e63b0cb46ebb5efca15d289c2428c"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p12-f1",
+            "source_page": 12,
+            "source_bbox": [
+              136.67999267578125, 71.87998962402344, 446.2799987792969,
+              205.67999267578125
+            ],
+            "source_xref": 182,
+            "width": 2580,
+            "height": 1115,
+            "path": "assets/ld_b20_drone_soccer-p12-f1.jpeg",
+            "sha256": "70047e268dae2fa9c3d3edfa7a44f57d8df6411d60967d88577342c6bf9314b2"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p12-f2",
+            "source_page": 12,
+            "source_bbox": [
+              105.83999633789062, 287.3999938964844, 451.32000732421875,
+              377.1600036621094
+            ],
+            "source_xref": 181,
+            "width": 2879,
+            "height": 748,
+            "path": "assets/ld_b20_drone_soccer-p12-f2.jpeg",
+            "sha256": "afe5f12a68345387338ec7882cecbedbb358815106d87bab00f4888747e8f1b5"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p13-f1",
+            "source_page": 13,
+            "source_bbox": [
+              42.84000015258789, 84.5999755859375, 523.5599975585938,
+              391.79998779296875
+            ],
+            "source_xref": 187,
+            "width": 4006,
+            "height": 2560,
+            "path": "assets/ld_b20_drone_soccer-p13-f1.jpeg",
+            "sha256": "d1baee0e23ea7015c17f1b032c7325cb664794fdeba9d859b4fb844eaf368fe6"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p13-f2",
+            "source_page": 13,
+            "source_bbox": [
+              28.200000762939453, 393.3600158691406, 522.1199951171875,
+              709.0800170898438
+            ],
+            "source_xref": 189,
+            "width": 4117,
+            "height": 2631,
+            "path": "assets/ld_b20_drone_soccer-p13-f2.jpeg",
+            "sha256": "6eaa48ddec608d91fd26bfa364717388f2641906e63d7979e5e2d649ebc705c5"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p14-f1",
+            "source_page": 14,
+            "source_bbox": [
+              135.9600067138672, 35.28001403808594, 427.91998291015625,
+              256.20001220703125
+            ],
+            "source_xref": 193,
+            "width": 2433,
+            "height": 1841,
+            "path": "assets/ld_b20_drone_soccer-p14-f1.jpeg",
+            "sha256": "131286275217b26110e98cf28b99840f05311cc49951a3457cabe58d578d9248"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p15-f1",
+            "source_page": 15,
+            "source_bbox": [
+              73.55999755859375, 463.67999267578125, 519.3599853515625,
+              679.4400024414062
+            ],
+            "source_xref": 196,
+            "width": 1271,
+            "height": 615,
+            "path": "assets/ld_b20_drone_soccer-p15-f1.jpeg",
+            "sha256": "bb50d3d4b16355038c131e90615297ef31ade71364bc191c462ecd939a5ee18e"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p16-f1",
+            "source_page": 16,
+            "source_bbox": [
+              154.8000030517578, 50.639984130859375, 427.20001220703125,
+              274.79998779296875
+            ],
+            "source_xref": 204,
+            "width": 2000,
+            "height": 1645,
+            "path": "assets/ld_b20_drone_soccer-p16-f1.jpeg",
+            "sha256": "973d1be21de5f721b1b57f2ce5fdccc649095775040f965d8c94d8a7b788f28f"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p16-f2",
+            "source_page": 16,
+            "source_bbox": [
+              143.27999877929688, 337.67999267578125, 445.55999755859375,
+              468.239990234375
+            ],
+            "source_xref": 203,
+            "width": 2520,
+            "height": 1088,
+            "path": "assets/ld_b20_drone_soccer-p16-f2.jpeg",
+            "sha256": "4b3344a506b965f5fbac22c6b5c1add8637a025944bd863dd3f8c675afb1b574"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p16-f3",
+            "source_page": 16,
+            "source_bbox": [
+              75.72000122070312, 472.20001220703125, 521.6400146484375,
+              784.2000122070312
+            ],
+            "source_xref": 205,
+            "width": 1282,
+            "height": 897,
+            "path": "assets/ld_b20_drone_soccer-p16-f3.jpeg",
+            "sha256": "e0f2f1e70c4026136260dc0a991021dbf6254cc81764fbedd78441a9079d803f"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p17-f1",
+            "source_page": 17,
+            "source_bbox": [
+              58.20000076293945, 78.1199951171875, 540, 417.7200012207031
+            ],
+            "source_xref": 209,
+            "width": 1277,
+            "height": 900,
+            "path": "assets/ld_b20_drone_soccer-p17-f1.jpeg",
+            "sha256": "553b332dbd226b3624f00f2177cd28ff2cb9a050a9688dc94cec896b0ca47dc4"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p17-f2",
+            "source_page": 17,
+            "source_bbox": [
+              147.47999572753906, 561.8399658203125, 445.20001220703125,
+              706.7999877929688
+            ],
+            "source_xref": 208,
+            "width": 2481,
+            "height": 1209,
+            "path": "assets/ld_b20_drone_soccer-p17-f2.jpeg",
+            "sha256": "1855ca5bc42a0ff0c10010587c28890d1d84e17e413ca35c15b7ec4306954c5f"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p18-f1",
+            "source_page": 18,
+            "source_bbox": [
+              54.36000061035156, 77.52001953125, 535.5599975585938,
+              415.9200134277344
+            ],
+            "source_xref": 212,
+            "width": 1278,
+            "height": 899,
+            "path": "assets/ld_b20_drone_soccer-p18-f1.jpeg",
+            "sha256": "b0ecd2f5585292ebc5962044f3317097935071c371eec814f8e5c19d68437adc"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p18-f2",
+            "source_page": 18,
+            "source_bbox": [
+              57.47999954223633, 435.6000061035156, 539.2799682617188,
+              775.2000122070312
+            ],
+            "source_xref": 213,
+            "width": 1277,
+            "height": 900,
+            "path": "assets/ld_b20_drone_soccer-p18-f2.jpeg",
+            "sha256": "a7cd325d363aabba2c1366b8d3aa630e031cc501d343842f19ea85ed60f098dd"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p19-f1",
+            "source_page": 19,
+            "source_bbox": [
+              56.400001525878906, 341.63995361328125, 537.9600219726562,
+              591.5999755859375
+            ],
+            "source_xref": 216,
+            "width": 1597,
+            "height": 829,
+            "path": "assets/ld_b20_drone_soccer-p19-f1.jpeg",
+            "sha256": "22ead131ff12bd6b6d10760130dcaea0f5fcc324f8a04a0e606a77921e535209"
+          },
+          {
+            "figure_id": "ld_b20_drone_soccer-p20-f1",
+            "source_page": 20,
+            "source_bbox": [
+              54, 57.720001220703125, 535.5599975585938, 312.7200012207031
+            ],
+            "source_xref": 221,
+            "width": 1911,
+            "height": 1012,
+            "path": "assets/ld_b20_drone_soccer-p20-f1.jpeg",
+            "sha256": "b9cdc46b4b40ca637fd9105acf4dc87e09b11df4e6134cf46c694bcc8e31ce95"
+          }
+        ],
+        "publication_readiness": "WEB_HOLD",
+        "publication_status": "UNPUBLISHED",
+        "pdf": "DEFERRED",
+        "knowledge": "DEFERRED",
+        "batch_id": "receiver-web-batch8",
+        "source_product_id": "ld_b20_drone_soccer",
+        "inventory_product_id": "ld_b20_drone_soccer",
+        "web_qa_status": "QA_REQUIRED",
+        "figure_localization": "DEFERRED",
+        "untranslated_figure_string_count": null,
+        "withheld_notice_count": 0,
+        "projection": "FULL_SOURCE_DRAFT",
+        "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+        "upstream_mdx_sha256": "32b2c4e275c0501068a70af8ea1b203bfecefb5837bedfee289b1c3eec433949"
+      },
+      "metadata_after_sha256": "7168fc52a9d85dfb618bc7589c28c3b8f6416d37cedb8036a61246ac66aedb32",
+      "release_before": {
+        "route": "/manuals/ld-b20/",
+        "canonical_sha256": "cf3820d93a4b4d650bf54e82fae90726fd654dc463b06b9e25a0ecc312ad8b79",
+        "mdx_sha256": "32b2c4e275c0501068a70af8ea1b203bfecefb5837bedfee289b1c3eec433949"
+      },
+      "release_after": {
+        "route": "/manuals/ld-b20/",
+        "canonical_sha256": "b322371feaa3df8eae67fc9dd6cce2ce35a3c7b6cd2220cd44884bcdb42a4d90",
+        "mdx_sha256": "e1a0063f38c232ecd3d3c3a951d2325caecfd087aa2d0a6b61408004aae8284e"
+      },
+      "whole_unit_isolations": [
+        "ld_b20_drone_soccer-p14-u03",
+        "ld_b20_drone_soccer-p15-u01",
+        "ld_b20_drone_soccer-p15-u02",
+        "ld_b20_drone_soccer-p20-u03",
+        "ld_b20_drone_soccer-p13-f1-unit",
+        "ld_b20_drone_soccer-p13-f2-unit",
+        "ld_b20_drone_soccer-p14-f1-unit"
+      ],
+      "clause_isolations": [
+        {
+          "unit_id": "ld_b20_drone_soccer-p2-u03",
+          "exact_removed_text": "プロペラが停止するまで、バッテリーを取り外してください。",
+          "source_issue": "ld_b20_drone_soccer-ri01"
+        }
+      ],
+      "isolated_figures": [
+        "ld_b20_drone_soccer-p13-f1",
+        "ld_b20_drone_soccer-p13-f2",
+        "ld_b20_drone_soccer-p14-f1"
+      ],
+      "source_unit_ids_preserved": true,
+      "assets_unchanged": true,
+      "source_delta_record": "manuals/ld_b20_drone_soccer/web-ja-v1/canonical-copy-and-spec-binding-delta-dec13.json",
+      "report_before": {
+        "product_id": "ld_b20_drone_soccer",
+        "route": "/manuals/ld-b20/",
+        "source_candidate_sha256": "32b2c4e275c0501068a70af8ea1b203bfecefb5837bedfee289b1c3eec433949",
+        "canonical_sha256": "cf3820d93a4b4d650bf54e82fae90726fd654dc463b06b9e25a0ecc312ad8b79",
+        "source_sha256": "0217adc58b52c1a9ff4f217ff8523c5567900e193f8f4e4f7db6c8ce1bde02e2",
+        "previous_mdx_sha256": "16b40f8990957cdb6ce1fae16099641737301f9e65dca154609f78855f7a9dd1",
+        "mdx_sha256": "32b2c4e275c0501068a70af8ea1b203bfecefb5837bedfee289b1c3eec433949",
+        "units": 101,
+        "figures": 30,
+        "previous_figures": 18,
+        "previous_withheld_units": 29,
+        "preserved_withheld_units": [],
+        "nonisolated_unit_blocks_sha256": "77c00f11f3b0e27ec179fc80f0fb5d6e576c7a751c7b6ec2e383fdbc74630544",
+        "table_count": 0
+      },
+      "table_render_instances": 1
+    },
+    {
+      "product_id": "am32_70a_4in1_esc",
+      "route": "/manuals/am32-70a/",
+      "canonical_sha256": "1baa7afa2e758286578fef037d8f12a671078a9801fbcde6ed1b55bc5a33a59d",
+      "source_candidate_sha256": "631101dbf6bf84264608d22f18f0e9013e43b875167039aebcd92aa04d71ff1d",
+      "before_mdx_sha256": "958f37aaeed33bcd8e506778e27e14245321618e7f932e1bb20ed09d75951075",
+      "after_mdx_sha256": "631101dbf6bf84264608d22f18f0e9013e43b875167039aebcd92aa04d71ff1d",
+      "metadata_before": {
+        "product_id": "am32-70a",
+        "model": "AM32-70A",
+        "route": "/manuals/am32-70a/",
+        "product_route": "/radiolink/am32-70a/",
+        "source": {
+          "document_id": "am32_70a_4in1_esc_user_manual",
+          "repository_path": "sources/en/am32_70a_4in1_esc_user_manual.pdf",
+          "sha256": "99d4032d88a716cfac3a7ed38d5014aab5697648567f42d5d7032ea1fcf02574",
+          "source_url": "https://www.radiolink.com/download/12ce3c3f914751359dc07ac8c786f8f0.pdf",
+          "page_count": 9,
+          "version": null,
+          "official_download_label": "AM32-70A 2-6S 4-in-1 ESC User Manual 2026.5.19.pdf",
+          "source_receipt": "manuals/web-remaining/unconfirmed-source-audit.json"
+        },
+        "canonical_revision": "web-ja-v1",
+        "canonical_sha256": "0a0d40ca68f2120b2f1d372a5a27ea0f15353f87de0f806e74c27ee38339d600",
+        "mdx_sha256": "958f37aaeed33bcd8e506778e27e14245321618e7f932e1bb20ed09d75951075",
+        "translation_qa_sha256": "7e3bc95f51e1621463374c9b5edca2cc400d887f7aa8f6c081636103858f2124",
+        "unit_ids": [
+          "am32_70a_4in1_esc-p1-f1-unit",
+          "am32_70a_4in1_esc-p1-u01",
+          "am32_70a_4in1_esc-p1-f2-unit",
+          "am32_70a_4in1_esc-p1-f3-unit",
+          "am32_70a_4in1_esc-p2-u01",
+          "am32_70a_4in1_esc-p2-u02",
+          "am32_70a_4in1_esc-p2-u03",
+          "am32_70a_4in1_esc-p3-u01",
+          "am32_70a_4in1_esc-p3-u02",
+          "am32_70a_4in1_esc-p3-u03",
+          "am32_70a_4in1_esc-p3-u04",
+          "am32_70a_4in1_esc-p3-u05",
+          "am32_70a_4in1_esc-p3-u06",
+          "am32_70a_4in1_esc-p3-u07",
+          "am32_70a_4in1_esc-p3-u08",
+          "am32_70a_4in1_esc-p3-u09",
+          "am32_70a_4in1_esc-p3-u10",
+          "am32_70a_4in1_esc-p3-u11",
+          "am32_70a_4in1_esc-p3-u12",
+          "am32_70a_4in1_esc-p3-u13",
+          "am32_70a_4in1_esc-p3-u14",
+          "am32_70a_4in1_esc-p3-u15",
+          "am32_70a_4in1_esc-p3-u16",
+          "am32_70a_4in1_esc-p3-u17",
+          "am32_70a_4in1_esc-p3-f1-unit",
+          "am32_70a_4in1_esc-p3-u18",
+          "am32_70a_4in1_esc-p4-f1-unit",
+          "am32_70a_4in1_esc-p4-u01",
+          "am32_70a_4in1_esc-p4-f2-unit",
+          "am32_70a_4in1_esc-p4-u02",
+          "am32_70a_4in1_esc-p5-u01",
+          "am32_70a_4in1_esc-p5-u02",
+          "am32_70a_4in1_esc-p5-u03",
+          "am32_70a_4in1_esc-p5-u04",
+          "am32_70a_4in1_esc-p5-u05",
+          "am32_70a_4in1_esc-p5-u06",
+          "am32_70a_4in1_esc-p5-u07",
+          "am32_70a_4in1_esc-p5-u08",
+          "am32_70a_4in1_esc-p5-u09",
+          "am32_70a_4in1_esc-p5-u10",
+          "am32_70a_4in1_esc-p5-f1-unit",
+          "am32_70a_4in1_esc-p5-u11",
+          "am32_70a_4in1_esc-p5-f2-unit",
+          "am32_70a_4in1_esc-p5-u12",
+          "am32_70a_4in1_esc-p5-u13",
+          "am32_70a_4in1_esc-p6-f1-unit",
+          "am32_70a_4in1_esc-p6-f2-unit",
+          "am32_70a_4in1_esc-p6-u01",
+          "am32_70a_4in1_esc-p7-u01",
+          "am32_70a_4in1_esc-p7-u02",
+          "am32_70a_4in1_esc-p7-u03",
+          "am32_70a_4in1_esc-p7-u04",
+          "am32_70a_4in1_esc-p7-u05",
+          "am32_70a_4in1_esc-p7-u06",
+          "am32_70a_4in1_esc-p7-u07",
+          "am32_70a_4in1_esc-p7-u08",
+          "am32_70a_4in1_esc-p7-u09",
+          "am32_70a_4in1_esc-p7-u10",
+          "am32_70a_4in1_esc-p7-u11",
+          "am32_70a_4in1_esc-p7-u12",
+          "am32_70a_4in1_esc-p7-u13",
+          "am32_70a_4in1_esc-p7-u14",
+          "am32_70a_4in1_esc-p7-u15",
+          "am32_70a_4in1_esc-p7-u16",
+          "am32_70a_4in1_esc-p7-u17",
+          "am32_70a_4in1_esc-p7-u18",
+          "am32_70a_4in1_esc-p7-u19",
+          "am32_70a_4in1_esc-p7-u20",
+          "am32_70a_4in1_esc-p7-u21",
+          "am32_70a_4in1_esc-p8-u01",
+          "am32_70a_4in1_esc-p8-u02",
+          "am32_70a_4in1_esc-p8-u03",
+          "am32_70a_4in1_esc-p8-u04",
+          "am32_70a_4in1_esc-p8-u05",
+          "am32_70a_4in1_esc-p8-u06",
+          "am32_70a_4in1_esc-p8-u07",
+          "am32_70a_4in1_esc-p8-f1-unit",
+          "am32_70a_4in1_esc-p8-f2-unit",
+          "am32_70a_4in1_esc-p8-u08",
+          "am32_70a_4in1_esc-p8-u09",
+          "am32_70a_4in1_esc-p8-u10",
+          "am32_70a_4in1_esc-p9-u01",
+          "am32_70a_4in1_esc-p9-u02",
+          "am32_70a_4in1_esc-p9-u03",
+          "am32_70a_4in1_esc-p9-u04",
+          "am32_70a_4in1_esc-p9-u05",
+          "am32_70a_4in1_esc-p9-u06",
+          "am32_70a_4in1_esc-p9-u07",
+          "am32_70a_4in1_esc-p9-u08",
+          "am32_70a_4in1_esc-p9-u09",
+          "am32_70a_4in1_esc-p9-u10",
+          "am32_70a_4in1_esc-p9-u11",
+          "am32_70a_4in1_esc-p9-u12",
+          "am32_70a_4in1_esc-p9-u13",
+          "am32_70a_4in1_esc-p9-u14",
+          "am32_70a_4in1_esc-p9-u15",
+          "am32_70a_4in1_esc-p9-u16",
+          "am32_70a_4in1_esc-p9-u17",
+          "am32_70a_4in1_esc-p9-u18",
+          "am32_70a_4in1_esc-p9-f1-unit",
+          "am32_70a_4in1_esc-p9-f2-unit",
+          "am32_70a_4in1_esc-p9-f3-unit",
+          "am32_70a_4in1_esc-p9-f4-unit",
+          "am32_70a_4in1_esc-p9-u19",
+          "am32_70a_4in1_esc-p9-u20",
+          "am32_70a_4in1_esc-p9-u21",
+          "am32_70a_4in1_esc-p9-u22",
+          "am32_70a_4in1_esc-p9-u23"
+        ],
+        "withheld_unit_ids": [],
+        "source_figures_total": 16,
+        "withheld_figure_ids": [],
+        "figures": [
+          {
+            "figure_id": "am32_70a_4in1_esc-p1-f1",
+            "source_page": 1,
+            "source_bbox": [
+              152.63999938964844, 68.760009765625, 458.15997314453125,
+              160.32000732421875
+            ],
+            "source_xref": 10,
+            "width": 600,
+            "height": 180,
+            "path": "assets/am32_70a_4in1_esc-p1-f1.jpeg",
+            "sha256": "b419f9cddb66a2bf9d9ebb09122093104b66502756768b2a91ece764cd1de5cc"
+          },
+          {
+            "figure_id": "am32_70a_4in1_esc-p1-f2",
+            "source_page": 1,
+            "source_bbox": [
+              103.44000244140625, 247.44000244140625, 539.760009765625,
+              683.760009765625
+            ],
+            "source_xref": 12,
+            "width": 2000,
+            "height": 2000,
+            "path": "assets/am32_70a_4in1_esc-p1-f2.jpeg",
+            "sha256": "519d14714ca0c7520ca573c186a15909d5e7447ed210bccbb88e0429d768578b"
+          },
+          {
+            "figure_id": "am32_70a_4in1_esc-p1-f3",
+            "source_page": 1,
+            "source_bbox": [
+              523.5599975585938, 785.3999633789062, 553.3200073242188,
+              803.1599731445312
+            ],
+            "source_xref": 8,
+            "width": 640,
+            "height": 380,
+            "path": "assets/am32_70a_4in1_esc-p1-f3.jpeg",
+            "sha256": "5e07bf4db1072e92d1652172a274b20c71c492be60d5b833e249ee6b3383f67d"
+          },
+          {
+            "figure_id": "am32_70a_4in1_esc-p3-f1",
+            "source_page": 3,
+            "source_bbox": [
+              84.95999908447266, 431.39996337890625, 503.3999938964844,
+              682.9199829101562
+            ],
+            "source_xref": 58,
+            "width": 2000,
+            "height": 1202,
+            "path": "assets/am32_70a_4in1_esc-p3-f1.jpeg",
+            "sha256": "698290c0b559d07b4917a9a593af249520cdcf5a56db075398c676d7c79288b5"
+          },
+          {
+            "figure_id": "am32_70a_4in1_esc-p4-f1",
+            "source_page": 4,
+            "source_bbox": [
+              91.55999755859375, 48.71998596191406, 505.32000732421875,
+              297.3599853515625
+            ],
+            "source_xref": 63,
+            "width": 2000,
+            "height": 1202,
+            "path": "assets/am32_70a_4in1_esc-p4-f1.jpeg",
+            "sha256": "496a71d74f07c9c718d9e009e5d550414e541e228858d71e6509ba2b50721925"
+          },
+          {
+            "figure_id": "am32_70a_4in1_esc-p4-f2",
+            "source_page": 4,
+            "source_bbox": [
+              118.68000030517578, 313.67999267578125, 471.239990234375,
+              805.4400024414062
+            ],
+            "source_xref": 64,
+            "width": 2000,
+            "height": 2789,
+            "path": "assets/am32_70a_4in1_esc-p4-f2.jpeg",
+            "sha256": "3d67bc247245d24278632b27457c814f1ec27f52b00e04cdd3c050f79322a430"
+          },
+          {
+            "figure_id": "am32_70a_4in1_esc-p5-f1",
+            "source_page": 5,
+            "source_bbox": [
+              42.47999954223633, 437.6399841308594, 551.760009765625,
+              555.5999755859375
+            ],
+            "source_xref": 68,
+            "width": 1594,
+            "height": 369,
+            "path": "assets/am32_70a_4in1_esc-p5-f1.jpeg",
+            "sha256": "03c126aa63be8c667933b933ce2f1e3d31725176b84ced998815f685c10aa08e"
+          },
+          {
+            "figure_id": "am32_70a_4in1_esc-p5-f2",
+            "source_page": 5,
+            "source_bbox": [
+              41.400001525878906, 600.239990234375, 550.6799926757812,
+              712.4400024414062
+            ],
+            "source_xref": 69,
+            "width": 1594,
+            "height": 351,
+            "path": "assets/am32_70a_4in1_esc-p5-f2.jpeg",
+            "sha256": "ae4a3c721c835f6d06b8d2ad55ae92e04f88acc939728ba7b1420a567c489d89"
+          },
+          {
+            "figure_id": "am32_70a_4in1_esc-p6-f1",
+            "source_page": 6,
+            "source_bbox": [
+              43.31999969482422, 45.24000549316406, 553.5599975585938,
+              252.24000549316406
+            ],
+            "source_xref": 73,
+            "width": 1582,
+            "height": 642,
+            "path": "assets/am32_70a_4in1_esc-p6-f1.jpeg",
+            "sha256": "0d223a399c36b304b4c1b57652bcc965a539c0841e38dd200817ae48b1f00c29"
+          },
+          {
+            "figure_id": "am32_70a_4in1_esc-p6-f2",
+            "source_page": 6,
+            "source_bbox": [
+              43.439998626708984, 264.719970703125, 553.4400024414062,
+              672.719970703125
+            ],
+            "source_xref": 74,
+            "width": 924,
+            "height": 739,
+            "path": "assets/am32_70a_4in1_esc-p6-f2.jpeg",
+            "sha256": "2d930d67a6f8a24f8826a4f3439be7265a309ecd168f2b388c12d6ac60f503b2"
+          },
+          {
+            "figure_id": "am32_70a_4in1_esc-p8-f1",
+            "source_page": 8,
+            "source_bbox": [
+              48.119998931884766, 278.1600341796875, 558.47998046875,
+              460.9200439453125
+            ],
+            "source_xref": 84,
+            "width": 1575,
+            "height": 564,
+            "path": "assets/am32_70a_4in1_esc-p8-f1.jpeg",
+            "sha256": "83f4f6735503684909942f01b10e5ce0aeccb95e0f34792f522d87001cdd5218"
+          },
+          {
+            "figure_id": "am32_70a_4in1_esc-p8-f2",
+            "source_page": 8,
+            "source_bbox": [
+              174.24000549316406, 470.0400085449219, 416.2799987792969,
+              710.6400146484375
+            ],
+            "source_xref": 85,
+            "width": 492,
+            "height": 489,
+            "path": "assets/am32_70a_4in1_esc-p8-f2.jpeg",
+            "sha256": "794c844842a23516c52664e8bf51eefc6c7322c7fa9f6e8d7b397d0514f12a4f"
+          },
+          {
+            "figure_id": "am32_70a_4in1_esc-p9-f1",
+            "source_page": 9,
+            "source_bbox": [
+              195.9600067138672, 528.8399658203125, 273.1199951171875, 606
+            ],
+            "source_xref": 89,
+            "width": 300,
+            "height": 300,
+            "path": "assets/am32_70a_4in1_esc-p9-f1.jpeg",
+            "sha256": "61ef8dedda381d77a674ea121984b156c5ccda6417c91aa5ea235281c429b897"
+          },
+          {
+            "figure_id": "am32_70a_4in1_esc-p9-f2",
+            "source_page": 9,
+            "source_bbox": [
+              322.79998779296875, 529.4400024414062, 400.79998779296875,
+              607.4400024414062
+            ],
+            "source_xref": 90,
+            "width": 300,
+            "height": 300,
+            "path": "assets/am32_70a_4in1_esc-p9-f2.jpeg",
+            "sha256": "1b23bada2ebaf1159abad32b09d960c753de98633789477416e8ef1e9fb3c55d"
+          },
+          {
+            "figure_id": "am32_70a_4in1_esc-p9-f3",
+            "source_page": 9,
+            "source_bbox": [
+              459.9599914550781, 530.280029296875, 537.239990234375,
+              607.56005859375
+            ],
+            "source_xref": 91,
+            "width": 300,
+            "height": 300,
+            "path": "assets/am32_70a_4in1_esc-p9-f3.jpeg",
+            "sha256": "a730b35ab393b11e594a036d5947237e394dd3a24af576ea4602f75b64341266"
+          },
+          {
+            "figure_id": "am32_70a_4in1_esc-p9-f4",
+            "source_page": 9,
+            "source_bbox": [
+              70.44000244140625, 531, 144.72000122070312, 604.6799926757812
+            ],
+            "source_xref": 92,
+            "width": 920,
+            "height": 911,
+            "path": "assets/am32_70a_4in1_esc-p9-f4.jpeg",
+            "sha256": "e09dd876a3a3bdfd3ef44a692d3dd196045ad0126c8fb4546892d94c8a41eccb"
+          }
+        ],
+        "publication_readiness": "WEB_HOLD",
+        "publication_status": "UNPUBLISHED",
+        "pdf": "DEFERRED",
+        "knowledge": "DEFERRED",
+        "batch_id": "receiver-web-batch8",
+        "source_product_id": "am32_70a_4in1_esc",
+        "inventory_product_id": "am32_70a_4in1_esc",
+        "web_qa_status": "QA_REQUIRED",
+        "figure_localization": "DEFERRED",
+        "untranslated_figure_string_count": null,
+        "withheld_notice_count": 0,
+        "projection": "FULL_SOURCE_DRAFT",
+        "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+        "upstream_mdx_sha256": "958f37aaeed33bcd8e506778e27e14245321618e7f932e1bb20ed09d75951075"
+      },
+      "metadata_after_sha256": "d6da7b9317da699f28235da7b54ecfdae09d56909cdf46666786553800a2d569",
+      "release_before": {
+        "route": "/manuals/am32-70a/",
+        "canonical_sha256": "0a0d40ca68f2120b2f1d372a5a27ea0f15353f87de0f806e74c27ee38339d600",
+        "mdx_sha256": "958f37aaeed33bcd8e506778e27e14245321618e7f932e1bb20ed09d75951075"
+      },
+      "release_after": {
+        "route": "/manuals/am32-70a/",
+        "canonical_sha256": "1baa7afa2e758286578fef037d8f12a671078a9801fbcde6ed1b55bc5a33a59d",
+        "mdx_sha256": "631101dbf6bf84264608d22f18f0e9013e43b875167039aebcd92aa04d71ff1d"
+      },
+      "whole_unit_isolations": [],
+      "clause_isolations": [],
+      "isolated_figures": [],
+      "source_unit_ids_preserved": true,
+      "assets_unchanged": true,
+      "source_delta_record": "manuals/am32_70a_4in1_esc/web-ja-v1/canonical-table-copy-delta-dec13.json",
+      "report_before": {
+        "product_id": "am32_70a_4in1_esc",
+        "route": "/manuals/am32-70a/",
+        "source_candidate_sha256": "958f37aaeed33bcd8e506778e27e14245321618e7f932e1bb20ed09d75951075",
+        "canonical_sha256": "0a0d40ca68f2120b2f1d372a5a27ea0f15353f87de0f806e74c27ee38339d600",
+        "source_sha256": "99d4032d88a716cfac3a7ed38d5014aab5697648567f42d5d7032ea1fcf02574",
+        "previous_mdx_sha256": "4627879199936604fa85f588ee24668e196266cd8286aa25f19e02da6962ecb7",
+        "mdx_sha256": "958f37aaeed33bcd8e506778e27e14245321618e7f932e1bb20ed09d75951075",
+        "units": 108,
+        "figures": 16,
+        "previous_figures": 7,
+        "previous_withheld_units": 26,
+        "preserved_withheld_units": [],
+        "nonisolated_unit_blocks_sha256": "4ae3b4ac58c24708d87b20f8aacacc522285d1959dd7e6afcc37632fadadaee1",
+        "table_count": 37
+      },
+      "table_render_instances": 38
+    },
+    {
+      "product_id": "bds200",
+      "route": "/manuals/bds200/",
+      "canonical_sha256": "d890532b4ed522d5483485790dca02935787839ce802802febc319f9299e761f",
+      "source_candidate_sha256": "57bf86eb45f339e073cded2efdc7f80478b718c5df111fc17ac54ac619530d79",
+      "before_mdx_sha256": "57bf86eb45f339e073cded2efdc7f80478b718c5df111fc17ac54ac619530d79",
+      "after_mdx_sha256": "da0f766018d90d046ab84e11b565dcfcefafc16d605b0c4497cb9856add87b77",
+      "metadata_before": {
+        "product_id": "bds200",
+        "model": "BDS200",
+        "route": "/manuals/bds200/",
+        "product_route": "/radiolink/bds200/",
+        "source": {
+          "document_id": "bds200_manual",
+          "document_id_status": "WEB_PRODUCTION_SOURCE_RECEIPT",
+          "repository_path": "manuals/bds200/web-ja-v1/original.pdf",
+          "sha256": "f87a7852fc594261eef3b29941579b97593a7208c366ad585e5ce307389cd997",
+          "source_url": "https://www.radiolink.com/download/7ab181a2388bebd97a85c8c6699824a0.pdf",
+          "page_count": 15,
+          "version": null
+        },
+        "canonical_revision": "web-ja-v1",
+        "canonical_sha256": "d890532b4ed522d5483485790dca02935787839ce802802febc319f9299e761f",
+        "mdx_sha256": "57bf86eb45f339e073cded2efdc7f80478b718c5df111fc17ac54ac619530d79",
+        "translation_qa_sha256": "321ffe0d373b2e08f6c988876199a1e0e7f6bad068ac00d35e99829e059cc73b",
+        "unit_ids": [
+          "bds200-p1-f1-unit",
+          "bds200-p1-title",
+          "bds200-p1-f2-unit",
+          "bds200-p1-f3-unit",
+          "bds200-p2-support",
+          "bds200-p2-safety",
+          "bds200-p2-warning",
+          "bds200-p2-revision",
+          "bds200-p3-contents",
+          "bds200-p3-folio",
+          "bds200-p4-heading",
+          "bds200-p4-f1-unit",
+          "bds200-p4-f2-unit",
+          "bds200-p4-f4-unit",
+          "bds200-p4-f3-unit",
+          "bds200-p4-f7-unit",
+          "bds200-p4-f5-unit",
+          "bds200-p4-f8-unit",
+          "bds200-p4-f6-unit",
+          "bds200-p4-f9-unit",
+          "bds200-p4-folio",
+          "bds200-p5-heading",
+          "bds200-p5-features-heading",
+          "bds200-p5-feature1",
+          "bds200-p5-feature2",
+          "bds200-p5-feature3",
+          "bds200-p5-feature4",
+          "bds200-p5-feature5",
+          "bds200-p5-feature6",
+          "bds200-p5-spec-heading",
+          "bds200-p5-spec-table",
+          "bds200-p5-folio",
+          "bds200-p6-heading",
+          "bds200-p6-power",
+          "bds200-p6-charge-heading",
+          "bds200-p6-charge1",
+          "bds200-p6-charge2",
+          "bds200-p6-charge3",
+          "bds200-p6-charge4",
+          "bds200-p6-folio",
+          "bds200-p7-f1-unit",
+          "bds200-p7-led-heading",
+          "bds200-p7-led-table",
+          "bds200-p7-direction",
+          "bds200-p7-folio",
+          "bds200-p8-f1-unit",
+          "bds200-p8-throttle",
+          "bds200-p8-f2-unit",
+          "bds200-p8-folio",
+          "bds200-p9-yaw",
+          "bds200-p9-f1-unit",
+          "bds200-p9-yaw-left",
+          "bds200-p9-f2-unit",
+          "bds200-p9-yaw-right",
+          "bds200-p9-pitch",
+          "bds200-p9-f3-unit",
+          "bds200-p9-pitch-up",
+          "bds200-p9-f4-unit",
+          "bds200-p9-pitch-down",
+          "bds200-p9-folio",
+          "bds200-p10-roll",
+          "bds200-p10-f1-unit",
+          "bds200-p10-roll-left",
+          "bds200-p10-f2-unit",
+          "bds200-p10-roll-right",
+          "bds200-p10-led-intro",
+          "bds200-p10-team-led",
+          "bds200-p10-tail-led",
+          "bds200-p10-switches",
+          "bds200-p10-folio",
+          "bds200-p11-switch2",
+          "bds200-p11-switch3",
+          "bds200-p11-switch4",
+          "bds200-p11-f1-unit",
+          "bds200-p11-calibration-intro",
+          "bds200-p11-calibration1",
+          "bds200-p11-f2-unit",
+          "bds200-p11-calibration2",
+          "bds200-p11-folio",
+          "bds200-p12-f1-unit",
+          "bds200-p12-calibration3",
+          "bds200-p12-f2-unit",
+          "bds200-p12-inspection",
+          "bds200-p12-propeller-inspection",
+          "bds200-p12-fuselage-inspection",
+          "bds200-p12-motor-inspection",
+          "bds200-p12-transmitter-inspection",
+          "bds200-p12-folio",
+          "bds200-p13-inspection",
+          "bds200-p13-modes",
+          "bds200-p13-f1-unit",
+          "bds200-p13-battery",
+          "bds200-p13-f2-unit",
+          "bds200-p13-folio",
+          "bds200-p14-battery",
+          "bds200-p14-power",
+          "bds200-p14-takeoff",
+          "bds200-p14-landing",
+          "bds200-p14-low-voltage-warning",
+          "bds200-p14-off",
+          "bds200-p14-folio",
+          "bds200-p15-heading",
+          "bds200-p15-table-heading",
+          "bds200-p15-row1",
+          "bds200-p15-row2",
+          "bds200-p15-row3",
+          "bds200-p15-row4",
+          "bds200-p15-row5",
+          "bds200-p15-row6",
+          "bds200-p15-row7",
+          "bds200-p15-row8",
+          "bds200-p15-row9",
+          "bds200-p15-row10",
+          "bds200-p15-row11",
+          "bds200-p15-row12",
+          "bds200-p15-row13",
+          "bds200-p15-row14",
+          "bds200-p15-folio"
+        ],
+        "withheld_unit_ids": [],
+        "source_figures_total": 27,
+        "withheld_figure_ids": [],
+        "figures": [
+          {
+            "figure_id": "bds200-p1-f1",
+            "source_page": 1,
+            "source_bbox": [
+              157.32000732421875, 79.31999969482422, 449.1600036621094,
+              166.9199981689453
+            ],
+            "source_xref": 8,
+            "width": 451,
+            "height": 135,
+            "path": "assets/bds200-p1-f1.jpeg",
+            "sha256": "5eeeed030e829735db25e1d4625e215941f8205eeba148b99758c7c19558500f"
+          },
+          {
+            "figure_id": "bds200-p1-f2",
+            "source_page": 1,
+            "source_bbox": [
+              140.75999450683594, 290.2799987792969, 459.3599853515625,
+              608.8800048828125
+            ],
+            "source_xref": 12,
+            "width": 2000,
+            "height": 2000,
+            "path": "assets/bds200-p1-f2.jpeg",
+            "sha256": "03c2cad498fa5214c58125d7d2ad7649c5ebe05de86fefcba30b5577860bf12f"
+          },
+          {
+            "figure_id": "bds200-p1-f3",
+            "source_page": 1,
+            "source_bbox": [
+              489.9599914550781, 750.719970703125, 540.47998046875,
+              780.719970703125
+            ],
+            "source_xref": 11,
+            "width": 640,
+            "height": 380,
+            "path": "assets/bds200-p1-f3.jpeg",
+            "sha256": "5e07bf4db1072e92d1652172a274b20c71c492be60d5b833e249ee6b3383f67d"
+          },
+          {
+            "figure_id": "bds200-p4-f1",
+            "source_page": 4,
+            "source_bbox": [
+              51.36000061035156, 128.51998901367188, 135.60000610351562,
+              212.75997924804688
+            ],
+            "source_xref": 12,
+            "width": 2000,
+            "height": 2000,
+            "path": "assets/bds200-p4-f1.jpeg",
+            "sha256": "03c2cad498fa5214c58125d7d2ad7649c5ebe05de86fefcba30b5577860bf12f"
+          },
+          {
+            "figure_id": "bds200-p4-f2",
+            "source_page": 4,
+            "source_bbox": [
+              191.16000366210938, 133.67999267578125, 272.8800048828125,
+              215.39999389648438
+            ],
+            "source_xref": 88,
+            "width": 1000,
+            "height": 1000,
+            "path": "assets/bds200-p4-f2.jpeg",
+            "sha256": "b1f4e7c23f13217ef1e34ae44f9a2216e3d1dba80e76d55e7d72f0cdf361d0bb"
+          },
+          {
+            "figure_id": "bds200-p4-f3",
+            "source_page": 4,
+            "source_bbox": [
+              453.239990234375, 133.79998779296875, 540.47998046875,
+              221.03997802734375
+            ],
+            "source_xref": 90,
+            "width": 600,
+            "height": 600,
+            "path": "assets/bds200-p4-f3.jpeg",
+            "sha256": "b5bd0c9eeefd0710805e64eaf21c1c40eefae575313f950856d92681bff3c06f"
+          },
+          {
+            "figure_id": "bds200-p4-f4",
+            "source_page": 4,
+            "source_bbox": [
+              321.4800109863281, 135.3599853515625, 417.2400207519531,
+              231.1199951171875
+            ],
+            "source_xref": 89,
+            "width": 600,
+            "height": 600,
+            "path": "assets/bds200-p4-f4.jpeg",
+            "sha256": "954f6aa169e41610b3e34e645a28c8ba8cd1eb6e88c5d73b48410bcabed822ae"
+          },
+          {
+            "figure_id": "bds200-p4-f5",
+            "source_page": 4,
+            "source_bbox": [
+              186.83999633789062, 281.760009765625, 285.3599853515625,
+              380.2799987792969
+            ],
+            "source_xref": 92,
+            "width": 1000,
+            "height": 1000,
+            "path": "assets/bds200-p4-f5.jpeg",
+            "sha256": "a49cff56e833ab27b0fb227858970c181edf9439c6428aaec89359a7a8934785"
+          },
+          {
+            "figure_id": "bds200-p4-f6",
+            "source_page": 4,
+            "source_bbox": [441, 281.8800048828125, 546, 386.8800048828125],
+            "source_xref": 94,
+            "width": 1000,
+            "height": 1000,
+            "path": "assets/bds200-p4-f6.jpeg",
+            "sha256": "ced163244f80db244de62c911c25c6b36a008907cec7c4c7213a6c36f08f2e79"
+          },
+          {
+            "figure_id": "bds200-p4-f7",
+            "source_page": 4,
+            "source_bbox": [
+              46.439998626708984, 285, 137.39999389648438, 375.9599914550781
+            ],
+            "source_xref": 91,
+            "width": 1000,
+            "height": 1000,
+            "path": "assets/bds200-p4-f7.jpeg",
+            "sha256": "48ff35fe3182bd47657b3b05aeb65ce2655f154ffaffb7e09643df0a2a10a53c"
+          },
+          {
+            "figure_id": "bds200-p4-f8",
+            "source_page": 4,
+            "source_bbox": [
+              328.55999755859375, 289.44000244140625, 415.79998779296875,
+              376.67999267578125
+            ],
+            "source_xref": 93,
+            "width": 1200,
+            "height": 1200,
+            "path": "assets/bds200-p4-f8.jpeg",
+            "sha256": "ca02a46ae722177129c7aa44298ff8e594c137411051d8b867194b4152c30da7"
+          },
+          {
+            "figure_id": "bds200-p4-f9",
+            "source_page": 4,
+            "source_bbox": [
+              44.52000045776367, 450.3600158691406, 135.47999572753906,
+              541.3200073242188
+            ],
+            "source_xref": 95,
+            "width": 800,
+            "height": 800,
+            "path": "assets/bds200-p4-f9.jpeg",
+            "sha256": "91db1375f4c7234fa4da8d1d2d71413b03a9f14555fd273d7fc5a12ac844585d"
+          },
+          {
+            "figure_id": "bds200-p7-f1",
+            "source_page": 7,
+            "source_bbox": [
+              116.5199966430664, 60.24000549316406, 464.5199890136719,
+              292.32000732421875
+            ],
+            "source_xref": 108,
+            "width": 944,
+            "height": 630,
+            "path": "assets/bds200-p7-f1.jpeg",
+            "sha256": "39d3de8f1731e6dfd89b6ffb935b58d3223bf7175392daab14998b8d59f1936a"
+          },
+          {
+            "figure_id": "bds200-p8-f1",
+            "source_page": 8,
+            "source_bbox": [
+              121.08000183105469, 59.52000427246094, 448.32000732421875,
+              281.8800048828125
+            ],
+            "source_xref": 117,
+            "width": 1004,
+            "height": 624,
+            "path": "assets/bds200-p8-f1.jpeg",
+            "sha256": "5c5cf21c59af28a7ba395d3b3d0b2e3fdf451f015f149cd4b87aeda7ab2c4144"
+          },
+          {
+            "figure_id": "bds200-p8-f2",
+            "source_page": 8,
+            "source_bbox": [
+              106.91999816894531, 437.6400146484375, 490.67999267578125,
+              758.52001953125
+            ],
+            "source_xref": 118,
+            "width": 2013,
+            "height": 1683,
+            "path": "assets/bds200-p8-f2.jpeg",
+            "sha256": "536872afd58920ec31276e71083676a81c1e00a040d112440e266fe8d866ce86"
+          },
+          {
+            "figure_id": "bds200-p9-f1",
+            "source_page": 9,
+            "source_bbox": [
+              56.7599983215332, 120.23999786376953, 538.3200073242188,
+              222.36000061035156
+            ],
+            "source_xref": 122,
+            "width": 2013,
+            "height": 427,
+            "path": "assets/bds200-p9-f1.jpeg",
+            "sha256": "fbe8bc8100fa97714fa20df3fc88a31cf98f77b8de9fcde9fee4ac0f17915cf4"
+          },
+          {
+            "figure_id": "bds200-p9-f2",
+            "source_page": 9,
+            "source_bbox": [
+              56.7599983215332, 269.3999938964844, 538.3200073242188,
+              371.5199890136719
+            ],
+            "source_xref": 123,
+            "width": 2013,
+            "height": 427,
+            "path": "assets/bds200-p9-f2.jpeg",
+            "sha256": "93d5c1036216e6ae70b76e7a4d9e55400d52922a87f585c5e7f6c6440e875e42"
+          },
+          {
+            "figure_id": "bds200-p9-f3",
+            "source_page": 9,
+            "source_bbox": [
+              56.7599983215332, 478.55999755859375, 538.3200073242188,
+              580.6799926757812
+            ],
+            "source_xref": 124,
+            "width": 2013,
+            "height": 427,
+            "path": "assets/bds200-p9-f3.jpeg",
+            "sha256": "b59828d9d7e4569c66d9d936fe1683d1df5cad2519e83e36497dc9134206e4d6"
+          },
+          {
+            "figure_id": "bds200-p9-f4",
+            "source_page": 9,
+            "source_bbox": [
+              56.7599983215332, 627.8400268554688, 538.3200073242188,
+              729.9600219726562
+            ],
+            "source_xref": 125,
+            "width": 2013,
+            "height": 427,
+            "path": "assets/bds200-p9-f4.jpeg",
+            "sha256": "3cfc358e14f4348e47fc47469c571f1c12cf2777b2b472f33352d2bfeba8370d"
+          },
+          {
+            "figure_id": "bds200-p10-f1",
+            "source_page": 10,
+            "source_bbox": [
+              56.7599983215332, 120.23999786376953, 538.3200073242188,
+              222.36000061035156
+            ],
+            "source_xref": 128,
+            "width": 2013,
+            "height": 427,
+            "path": "assets/bds200-p10-f1.jpeg",
+            "sha256": "3c886090232b3107b8db3add830e997812e4f9c963034de870fd6c293b87a968"
+          },
+          {
+            "figure_id": "bds200-p10-f2",
+            "source_page": 10,
+            "source_bbox": [
+              56.7599983215332, 265.44000244140625, 538.3200073242188,
+              367.55999755859375
+            ],
+            "source_xref": 129,
+            "width": 2013,
+            "height": 427,
+            "path": "assets/bds200-p10-f2.jpeg",
+            "sha256": "10f674f8594304128a8b173ca9ea136649f98ed20c860cc064b9b877a5de0266"
+          },
+          {
+            "figure_id": "bds200-p11-f1",
+            "source_page": 11,
+            "source_bbox": [
+              56.7599983215332, 297.1199951171875, 536.760009765625,
+              436.55999755859375
+            ],
+            "source_xref": 135,
+            "width": 3122,
+            "height": 907,
+            "path": "assets/bds200-p11-f1.jpeg",
+            "sha256": "ad3dce5b4b6c7b942515f9c6baf07806ad71a83c421dc3e4105ebae01f91c7a6"
+          },
+          {
+            "figure_id": "bds200-p11-f2",
+            "source_page": 11,
+            "source_bbox": [
+              161.75999450683594, 585.47998046875, 373.44000244140625,
+              733.6799926757812
+            ],
+            "source_xref": 134,
+            "width": 647,
+            "height": 453,
+            "path": "assets/bds200-p11-f2.jpeg",
+            "sha256": "f468fba67ccb8e78962e1dc92856d4ea9505cf5d6db370a31e0facd5572c0440"
+          },
+          {
+            "figure_id": "bds200-p12-f1",
+            "source_page": 12,
+            "source_bbox": [
+              140.16000366210938, 62.279998779296875, 413.6400146484375,
+              236.39999389648438
+            ],
+            "source_xref": 139,
+            "width": 959,
+            "height": 610,
+            "path": "assets/bds200-p12-f1.jpeg",
+            "sha256": "608f87d2c377809c5cd4cfc81fa7541ba705bda4d59453b6a4aa29ea357dd319"
+          },
+          {
+            "figure_id": "bds200-p12-f2",
+            "source_page": 12,
+            "source_bbox": [
+              173.8800048828125, 307.32000732421875, 386.8800048828125,
+              456.3599853515625
+            ],
+            "source_xref": 140,
+            "width": 637,
+            "height": 446,
+            "path": "assets/bds200-p12-f2.jpeg",
+            "sha256": "a3912a784d15ac57ea40ecd5522da4247d8556157ac519c16a3e51aa94977b7d"
+          },
+          {
+            "figure_id": "bds200-p13-f1",
+            "source_page": 13,
+            "source_bbox": [
+              56.7599983215332, 256.32000732421875, 536.760009765625,
+              395.760009765625
+            ],
+            "source_xref": 135,
+            "width": 3122,
+            "height": 907,
+            "path": "assets/bds200-p13-f1.jpeg",
+            "sha256": "ad3dce5b4b6c7b942515f9c6baf07806ad71a83c421dc3e4105ebae01f91c7a6"
+          },
+          {
+            "figure_id": "bds200-p13-f2",
+            "source_page": 13,
+            "source_bbox": [
+              126.23999786376953, 547.6799926757812, 427.55999755859375,
+              774.239990234375
+            ],
+            "source_xref": 144,
+            "width": 613,
+            "height": 467,
+            "path": "assets/bds200-p13-f2.jpeg",
+            "sha256": "71960b080d01ffece5700db6c5cfb037d02ff08de67635056e12e4dfb7c80252"
+          }
+        ],
+        "publication_readiness": "WEB_HOLD",
+        "publication_status": "UNPUBLISHED",
+        "pdf": "DEFERRED",
+        "knowledge": "DEFERRED",
+        "batch_id": "receiver-web-batch8",
+        "source_product_id": "bds200",
+        "inventory_product_id": "bds200_drone_soccer",
+        "web_qa_status": "QA_REQUIRED",
+        "figure_localization": "DEFERRED",
+        "untranslated_figure_string_count": null,
+        "withheld_notice_count": 0,
+        "projection": "FULL_SOURCE_DRAFT",
+        "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+        "upstream_mdx_sha256": "57bf86eb45f339e073cded2efdc7f80478b718c5df111fc17ac54ac619530d79"
+      },
+      "metadata_after_sha256": "3ac3c35e21227ba8d4ffec5982f6cc0c778b144c0c499d03d1907d41eb980d02",
+      "release_before": {
+        "route": "/manuals/bds200/",
+        "canonical_sha256": "d890532b4ed522d5483485790dca02935787839ce802802febc319f9299e761f",
+        "mdx_sha256": "57bf86eb45f339e073cded2efdc7f80478b718c5df111fc17ac54ac619530d79"
+      },
+      "release_after": {
+        "route": "/manuals/bds200/",
+        "canonical_sha256": "d890532b4ed522d5483485790dca02935787839ce802802febc319f9299e761f",
+        "mdx_sha256": "da0f766018d90d046ab84e11b565dcfcefafc16d605b0c4497cb9856add87b77"
+      },
+      "whole_unit_isolations": ["bds200-p15-row3"],
+      "clause_isolations": [],
+      "isolated_figures": [],
+      "source_unit_ids_preserved": true,
+      "assets_unchanged": true,
+      "source_delta_record": "existing bds200-ri01 canonical technical issue",
+      "report_before": {
+        "product_id": "bds200_drone_soccer",
+        "route": "/manuals/bds200/",
+        "source_candidate_sha256": "57bf86eb45f339e073cded2efdc7f80478b718c5df111fc17ac54ac619530d79",
+        "canonical_sha256": "d890532b4ed522d5483485790dca02935787839ce802802febc319f9299e761f",
+        "source_sha256": "f87a7852fc594261eef3b29941579b97593a7208c366ad585e5ce307389cd997",
+        "previous_mdx_sha256": "0899cf32aef61d724bb8964f74a5d65f1cf33f7238f163548a3cfdd7e857d463",
+        "mdx_sha256": "57bf86eb45f339e073cded2efdc7f80478b718c5df111fc17ac54ac619530d79",
+        "units": 118,
+        "figures": 27,
+        "previous_figures": 14,
+        "previous_withheld_units": 50,
+        "preserved_withheld_units": [],
+        "nonisolated_unit_blocks_sha256": "763eeb9abd4620f5c599a9dbb5b7647edb92e27d9304c70cc821ebac4610d148",
+        "table_count": 17
+      },
+      "table_render_instances": 16
+    }
+  ],
+  "new_reader_notices": 0,
+  "original_figures_edited": 0
+}

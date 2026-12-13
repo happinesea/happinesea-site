@@ -4,6 +4,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import test from 'node:test';
 import remaining from '../../src/data/manuals/remaining-web.json' with { type: 'json' };
 import restorations from '../../src/data/manuals/fidelity-restorations.json' with { type: 'json' };
+import copyDeltas from '../../docs/source-copy-and-critical-rows-dec13.json' with { type: 'json' };
 
 const sha = (value) => createHash('sha256').update(value).digest('hex');
 
@@ -171,10 +172,25 @@ test('Remaining manual candidates isolate held units and images and preserve sou
     }
     for (const id of manual.withheld_figure_ids) {
       assert(!mdx.includes(`figureId="${id}"`));
-      assert(
-        !existsSync(dir) ||
-          !readdirSync(dir).some((filename) => filename.startsWith(id + '.')),
+      const delta = copyDeltas.products.find(
+        (entry) => entry.route === manual.route,
       );
+      if (delta?.isolated_figures.includes(id)) {
+        // Preserve existing download bytes while removing the unsafe dependent figure from HTML.
+        const original = delta.metadata_before.figures.find(
+          (figure) => figure.figure_id === id,
+        );
+        assert(original, id);
+        assert.equal(
+          sha(readFileSync(`${dir}/${original.path.split('/').at(-1)}`)),
+          original.sha256,
+        );
+      } else {
+        assert(
+          !existsSync(dir) ||
+            !readdirSync(dir).some((filename) => filename.startsWith(id + '.')),
+        );
+      }
     }
   }
 });

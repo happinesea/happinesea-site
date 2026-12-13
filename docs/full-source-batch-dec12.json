@@ -198,18 +198,19 @@
     {
       "product_id": "am32_70a_4in1_esc",
       "route": "/manuals/am32-70a/",
-      "source_candidate_sha256": "958f37aaeed33bcd8e506778e27e14245321618e7f932e1bb20ed09d75951075",
-      "canonical_sha256": "0a0d40ca68f2120b2f1d372a5a27ea0f15353f87de0f806e74c27ee38339d600",
+      "source_candidate_sha256": "631101dbf6bf84264608d22f18f0e9013e43b875167039aebcd92aa04d71ff1d",
+      "canonical_sha256": "1baa7afa2e758286578fef037d8f12a671078a9801fbcde6ed1b55bc5a33a59d",
       "source_sha256": "99d4032d88a716cfac3a7ed38d5014aab5697648567f42d5d7032ea1fcf02574",
       "previous_mdx_sha256": "4627879199936604fa85f588ee24668e196266cd8286aa25f19e02da6962ecb7",
-      "mdx_sha256": "958f37aaeed33bcd8e506778e27e14245321618e7f932e1bb20ed09d75951075",
+      "mdx_sha256": "631101dbf6bf84264608d22f18f0e9013e43b875167039aebcd92aa04d71ff1d",
       "units": 108,
       "figures": 16,
       "previous_figures": 7,
       "previous_withheld_units": 26,
       "preserved_withheld_units": [],
-      "nonisolated_unit_blocks_sha256": "4ae3b4ac58c24708d87b20f8aacacc522285d1959dd7e6afcc37632fadadaee1",
-      "table_count": 37
+      "nonisolated_unit_blocks_sha256": "dbce4a9a414ec8724419b57c51a259ea6656e51285de53341e6599facaf2d723",
+      "table_count": 38,
+      "isolated_figure_ids": []
     },
     {
       "product_id": "bds200_drone_soccer",
@@ -218,30 +219,45 @@
       "canonical_sha256": "d890532b4ed522d5483485790dca02935787839ce802802febc319f9299e761f",
       "source_sha256": "f87a7852fc594261eef3b29941579b97593a7208c366ad585e5ce307389cd997",
       "previous_mdx_sha256": "0899cf32aef61d724bb8964f74a5d65f1cf33f7238f163548a3cfdd7e857d463",
-      "mdx_sha256": "57bf86eb45f339e073cded2efdc7f80478b718c5df111fc17ac54ac619530d79",
+      "mdx_sha256": "da0f766018d90d046ab84e11b565dcfcefafc16d605b0c4497cb9856add87b77",
       "units": 118,
       "figures": 27,
       "previous_figures": 14,
       "previous_withheld_units": 50,
-      "preserved_withheld_units": [],
-      "nonisolated_unit_blocks_sha256": "763eeb9abd4620f5c599a9dbb5b7647edb92e27d9304c70cc821ebac4610d148",
-      "table_count": 17
+      "preserved_withheld_units": ["bds200-p15-row3"],
+      "nonisolated_unit_blocks_sha256": "1e9cb5ba72880b2b050f7d5a9adf10780b5dd23ab02d4fbb3378b614643566fa",
+      "table_count": 16,
+      "isolated_figure_ids": []
     },
     {
       "product_id": "ld_b20_drone_soccer",
       "route": "/manuals/ld-b20/",
-      "source_candidate_sha256": "32b2c4e275c0501068a70af8ea1b203bfecefb5837bedfee289b1c3eec433949",
-      "canonical_sha256": "cf3820d93a4b4d650bf54e82fae90726fd654dc463b06b9e25a0ecc312ad8b79",
+      "source_candidate_sha256": "73f63a769ad3d1a085f80946baf59a15eadf5ae89ffb3d5a3a2a2e3c3ae4d268",
+      "canonical_sha256": "b322371feaa3df8eae67fc9dd6cce2ce35a3c7b6cd2220cd44884bcdb42a4d90",
       "source_sha256": "0217adc58b52c1a9ff4f217ff8523c5567900e193f8f4e4f7db6c8ce1bde02e2",
       "previous_mdx_sha256": "16b40f8990957cdb6ce1fae16099641737301f9e65dca154609f78855f7a9dd1",
-      "mdx_sha256": "32b2c4e275c0501068a70af8ea1b203bfecefb5837bedfee289b1c3eec433949",
+      "mdx_sha256": "e1a0063f38c232ecd3d3c3a951d2325caecfd087aa2d0a6b61408004aae8284e",
       "units": 101,
-      "figures": 30,
+      "figures": 27,
       "previous_figures": 18,
       "previous_withheld_units": 29,
-      "preserved_withheld_units": [],
-      "nonisolated_unit_blocks_sha256": "77c00f11f3b0e27ec179fc80f0fb5d6e576c7a751c7b6ec2e383fdbc74630544",
-      "table_count": 0
+      "preserved_withheld_units": [
+        "ld_b20_drone_soccer-p14-u03",
+        "ld_b20_drone_soccer-p15-u01",
+        "ld_b20_drone_soccer-p15-u02",
+        "ld_b20_drone_soccer-p20-u03",
+        "ld_b20_drone_soccer-p13-f1-unit",
+        "ld_b20_drone_soccer-p13-f2-unit",
+        "ld_b20_drone_soccer-p14-f1-unit",
+        "ld_b20_drone_soccer-p2-u03"
+      ],
+      "nonisolated_unit_blocks_sha256": "b1c4bdd0f2ee376dee58403bf5f2988c41f2544ad812fb30899be5c674966980",
+      "table_count": 1,
+      "isolated_figure_ids": [
+        "ld_b20_drone_soccer-p13-f1",
+        "ld_b20_drone_soccer-p13-f2",
+        "ld_b20_drone_soccer-p14-f1"
+      ]
     },
     {
       "product_id": "cool9030",
@@ -298,13 +314,13 @@
       "canonical_sha256": "c5ba67dbf9c857f63ba24541ec6f9550ccfb50cf995226af94d759233b95e829",
       "source_sha256": "24ec5aaa7016d314497300f5afdb2656d89ed4ceb80ed3bc6f0489dc9897bfad",
       "previous_mdx_sha256": "72536917bc25849cf4619ad07ec835a9f53c4503221e32f55731f629a3ab8aa3",
-      "mdx_sha256": "f4548ca58188893433a8e29d2a31e61901af48fdefee5d493651323620baec19",
+      "mdx_sha256": "edc50f13113bdd4ea2e073fe4bd946a01e5e8a955001b13acdaeaef72c9efe3e",
       "units": 191,
       "figures": 14,
       "previous_figures": 11,
       "previous_withheld_units": 78,
-      "preserved_withheld_units": [],
-      "nonisolated_unit_blocks_sha256": "ada7108ddc568dc40ea8733d339aaf57a0845309a1d2b2d86aa5086631fd6955",
+      "preserved_withheld_units": ["vds200-text-153"],
+      "nonisolated_unit_blocks_sha256": "bac39aba0658b46c2cca8280ef5527223a65bee8e599cad3432ca4022c303528",
       "table_count": 0
     },
     {

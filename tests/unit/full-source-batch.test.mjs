@@ -91,7 +91,46 @@ test('full-source batch preserves complete unit bodies and all figures with only
     ),
   );
   const isolated = batch.products.flatMap((r) => r.preserved_withheld_units);
-  assert.equal(isolated.length, 27);
+  assert.equal(new Set(isolated).size, isolated.length);
+  assert.deepEqual(
+    batch.products
+      .filter((r) => r.preserved_withheld_units.length)
+      .map((r) => r.route)
+      .sort(),
+    [
+      '/manuals/bds200/',
+      '/manuals/d16pro-200/',
+      '/manuals/elrs-915mhz/',
+      '/manuals/ld-b20/',
+      '/manuals/prm-03/',
+      '/manuals/trainer-cable/',
+      '/manuals/vds200/',
+    ],
+  );
+  assert.deepEqual(
+    batch.products.find((r) => r.route === '/manuals/d16pro-200/')
+      .preserved_withheld_units,
+    ['d16pro-p2-battery-removal-ambiguous'],
+  );
+  assert.deepEqual(
+    batch.products.find((r) => r.route === '/manuals/ld-b20/')
+      .preserved_withheld_units,
+    [
+      'ld_b20_drone_soccer-p14-u03',
+      'ld_b20_drone_soccer-p15-u01',
+      'ld_b20_drone_soccer-p15-u02',
+      'ld_b20_drone_soccer-p20-u03',
+      'ld_b20_drone_soccer-p13-f1-unit',
+      'ld_b20_drone_soccer-p13-f2-unit',
+      'ld_b20_drone_soccer-p14-f1-unit',
+      'ld_b20_drone_soccer-p2-u03',
+    ],
+  );
+  assert.deepEqual(
+    batch.products.find((r) => r.route === '/manuals/bds200/')
+      .preserved_withheld_units,
+    ['bds200-p15-row3'],
+  );
   assert(isolated.includes('d16pro-p2-battery-removal-ambiguous'));
   const firmware = batch.products.find(
     (r) => r.route === '/manuals/elrs-915mhz/',
@@ -222,4 +261,80 @@ test('full-source batch preserves complete unit bodies and all figures with only
     assert.match(text, /^status: draft$/m);
     assert.match(text, /noindex, nofollow/);
   }
+});
+
+test('source-copy corrections restore specification tables and isolate only the recorded critical rows', () => {
+  const proof = JSON.parse(
+    readFileSync('docs/source-copy-and-critical-rows-dec13.json', 'utf8'),
+  );
+  assert.equal(proof.new_reader_notices, 0);
+  assert.equal(proof.original_figures_edited, 0);
+  for (const item of proof.products) {
+    const text = readFileSync(`src/content/docs${item.route}index.mdx`, 'utf8');
+    assert.equal(sha(Buffer.from(text)), item.after_mdx_sha256);
+    assert(item.source_unit_ids_preserved);
+    assert(item.assets_unchanged);
+    assert.doesNotMatch(
+      text,
+      /独立安全確認まで保留|実行保留|実施は保留|意味確認待ち/,
+    );
+    for (const id of item.whole_unit_isolations) {
+      const matches = [
+        ...text.matchAll(
+          /<span id="([^"]+)" data-translation-unit="\1"><\/span>/g,
+        ),
+      ];
+      const index = matches.findIndex((m) => m[1] === id);
+      const body = text.slice(
+        matches[index].index + matches[index][0].length,
+        matches[index + 1]?.index ?? text.length,
+      );
+      assert.equal(body.trim(), '', id);
+    }
+    for (const cut of item.clause_isolations)
+      assert(!text.includes(cut.exact_removed_text));
+  }
+  const ld = readFileSync('src/content/docs/manuals/ld-b20/index.mdx', 'utf8');
+  assert.match(ld, /\| 最大充電電力 \| 60 W \|/);
+  assert.match(ld, /\| 出力電圧 \| DC 2\.5～18 V \|/);
+  assert.match(
+    ld,
+    /\| 対応バッテリー \| LiPo\/LiHv\/LiFe（2～4S）、NiMH（2～12S） \|/,
+  );
+  assert.match(ld, /飛行後はディスアームが成功したことを確認してください/);
+  assert.match(ld, /注：アーム時はスロットルを最下位置にしてください/);
+  const am32 = readFileSync(
+    'src/content/docs/manuals/am32-70a/index.mdx',
+    'utf8',
+  );
+  assert.match(
+    am32,
+    /\| 自動タイミング進角 \| モーターの進角を動的に調整し、レース／flower flying（原文表記）に適します。 \|/,
+  );
+});
+
+test('VDS200 isolates only the source instruction to handle an armed propeller', () => {
+  const proof = JSON.parse(
+    readFileSync('docs/vds200-single-instruction-isolation-dec13.json'),
+  );
+  const bytes = readFileSync('src/content/docs/manuals/vds200/index.mdx');
+  assert.equal(sha(bytes), proof.after_mdx_sha256);
+  const text = bytes.toString();
+  const cell =
+    '<span id="vds200-text-153" data-translation-unit="vds200-text-153"></span>{""}</td>';
+  assert.equal(text.split(cell).length, 2);
+  assert(!text.includes(proof.original_japanese));
+  const restored = text.replace(
+    cell,
+    '<span id="vds200-text-153" data-translation-unit="vds200-text-153"></span>{' +
+      JSON.stringify(proof.original_japanese) +
+      '}</td>',
+  );
+  assert.equal(sha(Buffer.from(restored)), proof.before_mdx_sha256);
+  assert.deepEqual(
+    batch.products.find((r) => r.route === proof.route)
+      .preserved_withheld_units,
+    [proof.isolated_unit],
+  );
+  assert.equal(proof.new_reader_notice, false);
 });
