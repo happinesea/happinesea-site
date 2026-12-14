@@ -1,12 +1,23 @@
+
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { OPERATOR_NAME, SITE_NAME } from '../../lib/site';
+import {
+  CONTACT_EMAIL,
+  LINE_ACCOUNT_ID,
+  LINE_URL,
+  OPERATOR_ADDRESS,
+  OPERATOR_NAME,
+  OPERATOR_POSTAL_CODE,
+  OPERATOR_REPRESENTATIVE,
+  OPERATOR_TYPE,
+  SITE_NAME,
+} from '../../lib/site';
 import { withBase } from '../../lib/urls';
 ---
 
 <BaseLayout
   title="運営者情報"
-  description="happinesea hobby の運営者と事業内容をご案内します。"
+  description="happinesea hobby の運営者、事業内容およびお問い合わせ窓口をご案内します。"
   canonicalPath="/about/"
 >
   <article class="mx-auto max-w-4xl px-5 py-12 lg:px-8">
@@ -15,14 +26,119 @@ import { withBase } from '../../lib/urls';
       {SITE_NAME}は、千葉県船橋市の個人事業主{OPERATOR_NAME}
       が運営するサービスブランドです。Radiolinkメーカーの公式サイトではありません。
     </p>
+
+    <h2 class="mt-8 text-2xl font-bold">事業者概要</h2>
+
+    <dl class="my-5 divide-y divide-slate-200 border-y border-slate-200">
+      <div class="grid gap-1 py-3 sm:grid-cols-[160px_1fr]">
+        <dt class="font-bold">屋号</dt>
+        <dd>{OPERATOR_NAME}</dd>
+      </div>
+      <div class="grid gap-1 py-3 sm:grid-cols-[160px_1fr]">
+        <dt class="font-bold">サービスブランド</dt>
+        <dd>{SITE_NAME}</dd>
+      </div>
+      <div class="grid gap-1 py-3 sm:grid-cols-[160px_1fr]">
+        <dt class="font-bold">事業形態</dt>
+        <dd>{OPERATOR_TYPE}</dd>
+      </div>
+      <div class="grid gap-1 py-3 sm:grid-cols-[160px_1fr]">
+        <dt class="font-bold">事業主</dt>
+        <dd>{OPERATOR_REPRESENTATIVE}</dd>
+      </div>
+      <div class="grid gap-1 py-3 sm:grid-cols-[160px_1fr]">
+        <dt class="font-bold">所在地</dt>
+        <dd>
+          〒{OPERATOR_POSTAL_CODE}
+          <br />
+          {OPERATOR_ADDRESS}
+        </dd>
+      </div>
+      <div class="grid gap-1 py-3 sm:grid-cols-[160px_1fr]">
+        <dt class="font-bold">Webサイト</dt>
+        <dd>
+          <a class="text-teal-800 underline" href="https://happinesea.com/">
+            https://happinesea.com/
+          </a>
+        </dd>
+      </div>
+      <div class="grid gap-1 py-3 sm:grid-cols-[160px_1fr]">
+        <dt class="font-bold">メール</dt>
+        <dd>
+          <a
+            class="text-teal-800 underline"
+            href={`mailto:${CONTACT_EMAIL}`}
+          >
+            {CONTACT_EMAIL}
+          </a>
+        </dd>
+      </div>
+      <div class="grid gap-1 py-3 sm:grid-cols-[160px_1fr]">
+        <dt class="font-bold">LINE公式アカウント</dt>
+        <dd>
+          <a class="text-teal-800 underline" href={LINE_URL}>
+            {SITE_NAME}（{LINE_ACCOUNT_ID}）
+          </a>
+        </dd>
+      </div>
+    </dl>
+
     <h2 class="mt-8 text-2xl font-bold">事業内容</h2>
+
+    <p>
+      ラジコン・ドローン・航空技術を中心とした専門情報の提供、
+      製品の技術サポートおよび機材導入支援を行っています。
+    </p>
+
     <ul class="list-disc space-y-2 pl-5">
       <li>ラジコン・ドローン・航空技術の専門情報の提供</li>
       <li>Radiolink製品情報と日本語マニュアルの提供</li>
       <li>製品の設定や操作に関する技術サポート</li>
       <li>教育機関・法人向けの機材選定と導入支援</li>
+      <li>ラジコン・ドローン関連機材および部品の販売</li>
     </ul>
-    <p>Yahoo!ショッピングへの出店は2026年11月30日に終了しました。</p>
+
+    <h2 class="mt-8 text-2xl font-bold">現在の事業活動</h2>
+
+    <p>
+      Yahoo!ショッピングへの出店は2026年11月30日に終了しました。
+      現在は、当Webサイトを通じた専門情報の提供、技術サポート、
+      機材導入相談および個別見積もりに対応しています。
+    </p>
+
+    <h2 class="mt-8 text-2xl font-bold">関連サービス</h2>
+
+    <ul class="list-disc space-y-2 pl-5">
+      <li>
+        <a class="text-teal-800 underline" href={withBase('/radiolink/')}>
+          Radiolink製品情報
+        </a>
+      </li>
+      <li>
+        <a class="text-teal-800 underline" href={withBase('/manuals/')}>
+          Radiolink製品マニュアル
+        </a>
+      </li>
+      <li>
+        <a class="text-teal-800 underline" href={withBase('/support/')}>
+          サポート情報
+        </a>
+      </li>
+      <li>
+        <a class="text-teal-800 underline" href={withBase('/education/')}>
+          ドローン教育・法人向け支援
+        </a>
+      </li>
+      <li>
+        <a
+          class="text-teal-800 underline"
+          href={withBase('/privacy-policy/')}
+        >
+          プライバシーポリシー
+        </a>
+      </li>
+    </ul>
+
     <a class="font-bold text-teal-800 underline" href={withBase('/contact/')}>
       お問い合わせ窓口を見る
     </a>
