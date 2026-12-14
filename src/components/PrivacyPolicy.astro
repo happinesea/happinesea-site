@@ -3,7 +3,10 @@ import { googleServiceFlags } from '../lib/google-services.mjs';
 import {
   CONTACT_EMAIL,
   LINE_ACCOUNT_ID,
+  OPERATOR_ADDRESS,
   OPERATOR_NAME,
+  OPERATOR_POSTAL_CODE,
+  OPERATOR_REPRESENTATIVE,
   SITE_NAME,
 } from '../lib/site';
 import { withBase } from '../lib/urls';
@@ -103,16 +106,18 @@ const flags = googleServiceFlags(import.meta.env.DEV ? {} : process.env);
 </p>
 <h2>13. お問い合わせ窓口</h2>
 <p>
-  〒274-0825
+  〒{OPERATOR_POSTAL_CODE}
   <br />
-  千葉県船橋市前原西4-33-13
+  {OPERATOR_ADDRESS}
   <br />
   {OPERATOR_NAME}
+  <br />
+  事業主：{OPERATOR_REPRESENTATIVE}
   <br />
   <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
 </p>
 <p>
-  保有個人データの取り扱いに関する照会や苦情は、上記のメールアドレスへお寄せください。事業者の氏名・住所と、法令に基づきお知らせする安全管理措置については、ご本人からの求めに応じて遅滞なく回答します。
+  保有個人データの取り扱いに関する照会や苦情は、上記のメールアドレスへお寄せください。法令に基づきお知らせする安全管理措置については、ご本人からの求めに応じて遅滞なく回答します。
 </p>
 <p>
   <a href={withBase('/contact/')}>お問い合わせ窓口</a>
@@ -120,5 +125,5 @@ const flags = googleServiceFlags(import.meta.env.DEV ? {} : process.env);
 <h2>14. ポリシーの改定</h2>
 <p>取扱いを変更した場合はこのページでお知らせします。</p>
 <p>
-  改定日 <time datetime="2026-12-04">2026年12月4日</time>
+  改定日 <time datetime="2026-12-14">2026年12月14日</time>
 </p>
