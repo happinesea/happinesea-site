@@ -5,6 +5,10 @@ export const SITE_TAGLINE = '夢を現実に！';
 export const SITE_DESCRIPTION =
   'ラジコン・ドローン・航空の話題から、電子工作や関連技術、Radiolink製品の使い方まで。';
 export const OPERATOR_NAME = 'happinesea';
+export const OPERATOR_TYPE = '個人事業主';
+export const OPERATOR_REPRESENTATIVE = '郝 春利';
+export const OPERATOR_POSTAL_CODE = '274-0825';
+export const OPERATOR_ADDRESS = '千葉県船橋市前原西4-33-13';
 export const CONTACT_EMAIL = 'info@happinesea.com';
 export const LINE_ACCOUNT_ID = '@322jbbxg';
 export const LINE_URL = `https://line.me/R/ti/p/${LINE_ACCOUNT_ID}`;
