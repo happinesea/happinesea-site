@@ -144,6 +144,18 @@ test('critical restoration updates no unrelated metadata records or release memb
       const index = records.findIndex((entry) => entry.route === proof.route);
       assert.deepEqual(records[index], proof.metadata_after);
       records[index] = proof.metadata_before;
+
+      const f450 = JSON.parse(
+        readFileSync(
+          'docs/f450-attitude-example-source-copy-dec17.json',
+          'utf8',
+        ),
+      );
+      const f450Index = records.findIndex(
+        (entry) => entry.route === f450.route,
+      );
+      assert.deepEqual(records[f450Index], f450.metadata_after);
+      records[f450Index] = f450.metadata_before;
     }
     const twcProof = JSON.parse(
       readFileSync('docs/twc-official-html-restoration-dec13.json', 'utf8'),
@@ -245,4 +257,18 @@ test('RC4GS V3 draft restores the official rain condition without changing any o
     released.filter((entry) => entry.route === proof.route).length,
     0,
   );
+});
+
+test('F450 ATTITUDE example restores exactly the official table in its draft', () => {
+  const proof = JSON.parse(
+    readFileSync('docs/f450-attitude-example-source-copy-dec17.json', 'utf8'),
+  );
+  const body = readFileSync('src/content/docs/manuals/f450/index.mdx', 'utf8');
+  const table = `\n${proof.source.table}\n`;
+  assert.equal(sha(body), proof.after_mdx_sha256);
+  assert.equal(sha(body.replace(table, '')), proof.before_mdx_sha256);
+  assert.equal(body.split(table).length, 2);
+  assert.equal(proof.source.rows.length, proof.table_rows);
+  assert.match(body, /^status: draft$/m);
+  assert.match(body, /content: noindex, nofollow/);
 });
