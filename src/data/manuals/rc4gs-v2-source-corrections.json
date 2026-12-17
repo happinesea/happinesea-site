@@ -1,0 +1,65 @@
+[
+  {
+    "section_id": 185,
+    "unit_id": "rc4-correction-RC4-A31",
+    "source_document": "sources/en/rc4gs-reconciliation/rc4gs-v2-en.pdf",
+    "source_sha256": "f77e5ad6f843ab7d4f4c535fbb8327cdc3d85266fe11c3db7a23330a18274623",
+    "physical_page": 11,
+    "before": "「Dec（-）」と「Inc（+）」ボタンを同時に1秒間以上押し続けると、初期値「100％」に戻ります。",
+    "after": "「Dec（-）」と「Inc（+）」を同時に約1秒間押すと、初期値0%に戻ります。"
+  },
+  {
+    "section_id": 47,
+    "unit_id": "rc4-correction-RC4-A34",
+    "source_document": "sources/en/rc4gs-reconciliation/rc4gs-v2-en.pdf",
+    "source_sha256": "f77e5ad6f843ab7d4f4c535fbb8327cdc3d85266fe11c3db7a23330a18274623",
+    "physical_page": 20,
+    "before": "<p>ブレーキングをして、ブレーキの効果を強くしたい時は「＋」側に、弱くしたいときは「−」側に調整します。</p>\n<p><strong>ブレーキレート設定項目：</strong><br />\nRATE：0%〜100%、初期値：100%</p>\n<p>(1) 機能メニューから、「Dec（-）」と「Inc（+）」ボタンを使用してD/R機能を選択して、「Enter」ボタンを押して遷移します。<br />\n(2) 「Dec（-）」と「Inc（+）」ボタンを使ってStreering D/Rを選択して、「Enter」ボタンを押します。<br />\n(3) 引き続き、STの初期値が点滅し、「Dec（-）」と「Inc（+）」ボタンを使って、値を設定します。<br />\n(※値を調整する画面で、「Dec（-）」と「Inc（+）」ボタンを同時に約1秒間押すと、初期値「100%」に戻ります。)<br />\n「Enter」ボタンを押すと、調整された値の点滅が停止し、値が設定されます。<br />\n(4) 同じステップで、Throttle D/Rの設定ができます。<br />\n(5) 設定を終了する場合は、「Exit」ボタンを2回押して初期画面に戻ります。</p>",
+    "after": "<p>ブレーキが強すぎる場合は設定値を下げ、弱すぎる場合は上げます。</p>\n<p><strong>ブレーキ量（RATE）</strong><br />設定範囲：0%～100%、初期値：100%</p>\n<p>機能メニューでATLを選択し、EnterでATL画面を開きます。Enterを押してRATEの初期値を点滅させ、Dec（-）またはInc（+）で調整します。調整画面でDec（-）とInc（+）を同時に約1秒間押すと、初期値の100%に戻ります。Enterで確定し、Exitを2回押して初期画面に戻ります。</p>"
+  },
+  {
+    "section_id": 1086,
+    "unit_id": "rc4-correction-RC4-A35",
+    "source_document": "sources/en/rc4gs-reconciliation/rc4gs-v2-en.pdf",
+    "source_sha256": "f77e5ad6f843ab7d4f4c535fbb8327cdc3d85266fe11c3db7a23330a18274623",
+    "physical_page": 25,
+    "before": "<p>この場合、マスター：スロットル、スレーブ：ステアリングとなります。</p>",
+    "after": "<p>ステアリングMIXスロットルでは、マスターをステアリング（ST）、スレーブをスロットル（TH）にします。</p>"
+  },
+  {
+    "section_id": 39,
+    "unit_id": "rc4-correction-RC4-A36",
+    "source_document": "sources/en/rc4gs-reconciliation/rc4gs-v2-en.pdf",
+    "source_sha256": "f77e5ad6f843ab7d4f4c535fbb8327cdc3d85266fe11c3db7a23330a18274623",
+    "physical_page": 26,
+    "before": "<p>予備チャンネルは、3チャンネルおよび3チャンネルサーボの動作位置の確認、また、各ミキシングの設定に割当てられている場合、ミキシングの種類が確認できます。</p>",
+    "after": "<p>送信機からCH3とCH4のサーボ位置を設定できます。</p>"
+  },
+  {
+    "section_id": 863,
+    "unit_id": "rc4-correction-RC4-A37",
+    "source_document": "sources/en/rc4gs-reconciliation/rc4gs-v2-en.pdf",
+    "source_sha256": "f77e5ad6f843ab7d4f4c535fbb8327cdc3d85266fe11c3db7a23330a18274623",
+    "physical_page": 29,
+    "before": "<p>リセット機能は送信機に保存されているデータをすべて消去して、初期状態にリセットする機能となります。<br />※データの復旧ができないため、ご利用時に注意してください。</p>",
+    "after": "<p>RESETは現在のモデルメモリの設定を工場出荷時の状態に戻します。そのモデルのすべての設定情報は永久に消去され、復元できません。</p>"
+  },
+  {
+    "section_id": 54,
+    "unit_id": "rc4-correction-RC4-A33",
+    "source_document": "sources/en/rc4gs-reconciliation/rc4gs-v2-en.pdf",
+    "source_sha256": "f77e5ad6f843ab7d4f4c535fbb8327cdc3d85266fe11c3db7a23330a18274623",
+    "physical_page": 19,
+    "before": "<p>送信機のステアリングチャンネル、スロットルチャンネル、3チャンネル及び4チャンネルの操作に対して、サーボの操作方向を変更する機能です。</p>\n<p>設定項目(チャンネル)：<br />\nST：ステアリングのサブトリム<br />\nTH：スロットルのサブトリム<br />\nCH3：3チャンネルのサブトリム<br />\nCH4：4チャンネルのサブトリム</p>\n<p>(1) 機能メニューから、「Dec（-）」と「Inc（+）」ボタンを使用してREV機能を選択して、「Enter」ボタンを押して遷移します。<br />\n(2) 「Dec（-）」と「Inc（+）」ボタンを使ってSTを選択して、「Enter」ボタンを押します。<br />\n(3) 引き続き、STの初期値が点滅し、「Dec（-）」と「Inc（+）」ボタンを使って、値を設定します。<br />\n(※値を調整する画面で、「Dec（-）」と「Inc（+）」ボタンを同時に約1秒間押すと、初期値「0%」に戻ります。)<br />\n「Enter」ボタンを押すと、調整された値の点滅が停止し、値が設定されます。<br />\n(4) 同じステップで、TH、CH3、CH4の設定ができます。<br />\n(5) 設定を終了する場合は、「Exit」ボタンを2回押して初期画面に戻ります。</p>",
+    "after": "<p>ステアリング（ST）、スロットル（TH）、CH3、CH4のサーボの作動方向を反転する機能です。</p>\n<ol><li>機能メニューでDec（-）またはInc（+）を使ってREVを選び、EnterでREV画面を開きます。</li><li>Dec（-）またはInc（+）でSTを選び、Enterを押すと「NOR」が点滅します。</li><li>Enterを押して「NOR」の点滅を止め、Dec（-）またはInc（+）でSTサーボの作動方向を反転します。</li><li>TH、CH3、CH4も同様に設定できます。</li><li>Exitを2回押して初期画面に戻ります。</li></ol>"
+  },
+  {
+    "section_id": 77,
+    "unit_id": "rc4-correction-RC4-A42",
+    "source_document": "sources/en/rc4gs-reconciliation/rc4gs-v2-en.pdf",
+    "source_sha256": "f77e5ad6f843ab7d4f4c535fbb8327cdc3d85266fe11c3db7a23330a18274623",
+    "physical_page": 18,
+    "before": "「100%」」：最大加速量(舵角のブレーキ(後進)側の1/2)",
+    "after": "「100%」：最大加速量（ブレーキ側の最大作動量）"
+  }
+]
