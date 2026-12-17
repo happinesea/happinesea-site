@@ -272,3 +272,16 @@ test('F450 ATTITUDE example restores exactly the official table in its draft', (
   assert.match(body, /^status: draft$/m);
   assert.match(body, /content: noindex, nofollow/);
 });
+
+for (const receipt of JSON.parse(
+  readFileSync('docs/transmitter-fcc-source-restoration.json', 'utf8'),
+)) {
+  test(`${receipt.route}: restores the source FCC statement ahead of the existing contents`, () => {
+    const page = readFileSync(receipt.site_page, 'utf8').replace(/\r\n/g, '\n');
+    const blocks = [
+      ...page.matchAll(/^## FCCに関する記載\n[\s\S]*?(?=\n\n## 目次)/gm),
+    ];
+    assert.equal(blocks.length, 1);
+    assert.equal(sha(blocks[0][0]), receipt.restored_block_sha256);
+  });
+}
