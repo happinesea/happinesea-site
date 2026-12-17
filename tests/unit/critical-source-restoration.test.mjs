@@ -137,6 +137,14 @@ test('critical restoration updates no unrelated metadata records or release memb
         records[index] = proof.release_before;
       }
     }
+    if (snapshot.path === 'src/data/manuals/remaining-web.json') {
+      const proof = JSON.parse(
+        readFileSync('docs/rc4gs-v3-source-copy-delta-dec14.json', 'utf8'),
+      );
+      const index = records.findIndex((entry) => entry.route === proof.route);
+      assert.deepEqual(records[index], proof.metadata_after);
+      records[index] = proof.metadata_before;
+    }
     const twcProof = JSON.parse(
       readFileSync('docs/twc-official-html-restoration-dec13.json', 'utf8'),
     );
@@ -194,4 +202,47 @@ test('critical source distinctions are not changed into technical guarantees', (
   assert.match(r12ds, /動作電圧：4\.8～10 V/);
   assert.match(r12ds, /寸法：50 × 31\.5 × 14\.5 mm/);
   assert.match(r12ds, /PWM信号出力モード：赤色LED、11チャンネル/);
+});
+
+test('RC4GS V3 draft restores the official rain condition without changing any other source content or publication fields', () => {
+  const proof = JSON.parse(
+    readFileSync('docs/rc4gs-v3-source-copy-delta-dec14.json', 'utf8'),
+  );
+  const text = readFileSync(proof.site_page, 'utf8');
+  assert.equal(sha(text), proof.mdx_sha256);
+  assert.equal(
+    sha(text.replace(proof.new_japanese_prefix, proof.old_japanese_prefix)),
+    proof.before_mdx_sha256,
+  );
+  assert(
+    !text.includes(
+      'この箇所は悪天候時の使用禁止との適用関係が確認されるまで保留します。',
+    ),
+  );
+  assert(text.includes(proof.new_japanese_prefix));
+  assert(text.includes('status: draft'));
+  assert(text.includes('noindex, nofollow'));
+  assert.deepEqual(
+    [...text.matchAll(/data-translation-unit="([^"]+)"/g)].map((m) => m[1]),
+    proof.unit_ids,
+  );
+  assert.deepEqual(
+    [...text.matchAll(/figureId="([^"]+)"/g)].map((m) => m[1]),
+    proof.figure_ids,
+  );
+  const fields = [
+    'publication_readiness',
+    'publication_status',
+    'draft_scope',
+    'route',
+    'product_route',
+    'withheld_unit_ids',
+    'withheld_figure_ids',
+  ];
+  for (const field of fields)
+    assert.deepEqual(proof.metadata_after[field], proof.metadata_before[field]);
+  assert.equal(
+    released.filter((entry) => entry.route === proof.route).length,
+    0,
+  );
 });
