@@ -1,0 +1,1944 @@
+{
+  "date": "2026-12-14",
+  "route": "/manuals/rc4gs-v3-official-edition/",
+  "site_page": "src/content/docs/manuals/rc4gs-v3-official-edition/index.mdx",
+  "canonical_source_delta": "manuals/rc4gs-v3/web-ja-v1/canonical-source-copy-delta-dec14.json",
+  "source_sha256": "22ce7be55d2a95c9328da5ccc5eb4146058a3e206c25e6ae477e3311d59e445d",
+  "old_canonical_sha256": "1a80cf8cb21bd73f47ba2a76b36cede5f4bdcca533fc9d858f2d3d2ec432c7bd",
+  "canonical_sha256": "88df40f88475e2d80f851e8e74faaa77be3f4eb81a6449b3d633c3a3bf176c02",
+  "old_japanese_prefix": "原典には、競技などで雨天時の使用を避けられない場合、送信機をビニール袋または防水布で覆うよう記載されています。この箇所は悪天候時の使用禁止との適用関係が確認されるまで保留します。",
+  "new_japanese_prefix": "競技などで雨天時の使用を避けられない場合は、必ずビニール袋または防水布で送信機を覆ってください。",
+  "before_mdx_sha256": "caa23a67e9c91e7109fdcdfd6b723c48c8ad6da9b6404e2db9f0cc59479adb9a",
+  "mdx_sha256": "81b9d9cb755631d4961ce61786200d1fbd2c8f6d9b2e8f868887d9366de38b1e",
+  "metadata_before": {
+    "product_id": "rc4gs-v3-official-edition",
+    "model": "RC4GS V3",
+    "route": "/manuals/rc4gs-v3-official-edition/",
+    "product_route": "/radiolink/rc4gs-v3/",
+    "source": {
+      "document_id": "rc4gs-v3-reconciliation-en",
+      "repository_path": "sources/en/rc4gs-reconciliation/rc4gs-v3-en.pdf",
+      "source_url": "https://www.radiolink.com/download/1f79c534568f2ba2b909b3f3f2bdf6d0-5978",
+      "sha256": "22ce7be55d2a95c9328da5ccc5eb4146058a3e206c25e6ae477e3311d59e445d",
+      "page_count": 15,
+      "version": null,
+      "product_scope": "RC4GS V3 / R6FG as bundled and explicitly identified in the source"
+    },
+    "canonical_revision": "web-ja-v1",
+    "canonical_sha256": "1a80cf8cb21bd73f47ba2a76b36cede5f4bdcca533fc9d858f2d3d2ec432c7bd",
+    "mdx_sha256": "caa23a67e9c91e7109fdcdfd6b723c48c8ad6da9b6404e2db9f0cc59479adb9a",
+    "translation_qa_sha256": null,
+    "unit_ids": [
+      "rc4gsv3-p1-body",
+      "rc4gsv3-p1-f1-unit",
+      "rc4gsv3-p1-f2-unit",
+      "rc4gsv3-p1-f3-unit",
+      "rc4gsv3-p2-safety",
+      "rc4gsv3-p2-water-ingress",
+      "rc4gsv3-p2-body",
+      "rc4gsv3-p3-body",
+      "rc4gsv3-p4-body",
+      "rc4gsv3-p5-body",
+      "rc4gsv3-p5-f1-unit",
+      "rc4gsv3-p5-f2-unit",
+      "rc4gsv3-p6-body",
+      "rc4gsv3-p6-f1-unit",
+      "rc4gsv3-p6-f2-unit",
+      "rc4gsv3-p6-f3-unit",
+      "rc4gsv3-p6-f4-unit",
+      "rc4gsv3-p7-body",
+      "rc4gsv3-p7-f1-unit",
+      "rc4gsv3-p7-f2-unit",
+      "rc4gsv3-p8-body",
+      "rc4gsv3-p8-f1-unit",
+      "rc4gsv3-p8-f2-unit",
+      "rc4gsv3-p8-f3-unit",
+      "rc4gsv3-p9-body",
+      "rc4gsv3-p9-f1-unit",
+      "rc4gsv3-p9-f2-unit",
+      "rc4gsv3-p9-f3-unit",
+      "rc4gsv3-p9-f4-unit",
+      "rc4gsv3-p9-f5-unit",
+      "rc4gsv3-p9-f6-unit",
+      "rc4gsv3-p10-body",
+      "rc4gsv3-p10-f1-unit",
+      "rc4gsv3-p10-f2-unit",
+      "rc4gsv3-p10-f3-unit",
+      "rc4gsv3-p10-f4-unit",
+      "rc4gsv3-p10-f5-unit",
+      "rc4gsv3-p10-f6-unit",
+      "rc4gsv3-p10-f7-unit",
+      "rc4gsv3-p11-body",
+      "rc4gsv3-p11-f1-unit",
+      "rc4gsv3-p11-f2-unit",
+      "rc4gsv3-p11-f3-unit",
+      "rc4gsv3-p12-body",
+      "rc4gsv3-p12-f1-unit",
+      "rc4gsv3-p12-f2-unit",
+      "rc4gsv3-p12-f3-unit",
+      "rc4gsv3-p12-f4-unit",
+      "rc4gsv3-p12-f5-unit",
+      "rc4gsv3-p12-f6-unit",
+      "rc4gsv3-p13-body",
+      "rc4gsv3-p13-f1-unit",
+      "rc4gsv3-p13-f2-unit",
+      "rc4gsv3-p13-f3-unit",
+      "rc4gsv3-p13-f4-unit",
+      "rc4gsv3-p13-f5-unit",
+      "rc4gsv3-p13-f6-unit",
+      "rc4gsv3-p13-f7-unit",
+      "rc4gsv3-p13-f8-unit",
+      "rc4gsv3-p14-body",
+      "rc4gsv3-p14-f1-unit",
+      "rc4gsv3-p14-f2-unit",
+      "rc4gsv3-p14-f3-unit",
+      "rc4gsv3-p14-f4-unit",
+      "rc4gsv3-p14-f5-unit",
+      "rc4gsv3-p14-f6-unit",
+      "rc4gsv3-p14-f7-unit",
+      "rc4gsv3-p14-f8-unit",
+      "rc4gsv3-p14-f9-unit",
+      "rc4gsv3-p15-body",
+      "rc4gsv3-p15-tutorial-directory",
+      "rc4gsv3-p15-f1-unit",
+      "rc4gsv3-p15-f2-unit",
+      "rc4gsv3-p15-f3-unit",
+      "rc4gsv3-p15-f4-unit",
+      "rc4gsv3-p15-f5-unit",
+      "rc4gsv3-p15-f6-unit"
+    ],
+    "withheld_unit_ids": [],
+    "source_figures_total": 59,
+    "withheld_figure_ids": [],
+    "figures": [
+      {
+        "figure_id": "rc4gsv3-p1-f1",
+        "source_page": 1,
+        "source_bbox": [
+          481.20001220703125, 771.9600219726562, 548.0400390625,
+          790.3200073242188
+        ],
+        "source_xref": 8,
+        "width": 1000,
+        "height": 274,
+        "sha256": "d9256b20cf2b5557d3d08b4ee2b4f597720501d41e19e27d0cd752e0e8204805",
+        "path": "assets/rc4gsv3-p1-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p1-f2",
+        "source_page": 1,
+        "source_bbox": [
+          116.63999938964844, 58.560001373291016, 306.3599853515625,
+          115.44000244140625
+        ],
+        "source_xref": 10,
+        "width": 600,
+        "height": 180,
+        "sha256": "b419f9cddb66a2bf9d9ebb09122093104b66502756768b2a91ece764cd1de5cc",
+        "path": "assets/rc4gsv3-p1-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p1-f3",
+        "source_page": 1,
+        "source_bbox": [
+          126.23999786376953, 248.87997436523438, 494.3999938964844,
+          690.719970703125
+        ],
+        "source_xref": 12,
+        "width": 1000,
+        "height": 1200,
+        "sha256": "26e0134713c3315dbe2a61d02570a5b14b4b32e2b34e6251b9b708ea97b92b74",
+        "path": "assets/rc4gsv3-p1-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p5-f1",
+        "source_page": 5,
+        "source_bbox": [
+          44.880001068115234, 103.80001831054688, 301.55999755859375,
+          360.4800109863281
+        ],
+        "source_xref": 164,
+        "width": 700,
+        "height": 700,
+        "sha256": "bfe0f042df51cfbc065b2d93dbf55dc9eb802e6be4f7cf93d070ba1b24f81d13",
+        "path": "assets/rc4gsv3-p5-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p5-f2",
+        "source_page": 5,
+        "source_bbox": [
+          306.8399963378906, 105.47999572753906, 559.7999877929688,
+          358.44000244140625
+        ],
+        "source_xref": 165,
+        "width": 700,
+        "height": 700,
+        "sha256": "78dffb9f0f7cb8f51cc136ee09c10938cf69102c16c36ca6bc52d7b32f693cba",
+        "path": "assets/rc4gsv3-p5-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p6-f1",
+        "source_page": 6,
+        "source_bbox": [
+          112.80000305175781, 521.6400146484375, 458.760009765625,
+          715.4400024414062
+        ],
+        "source_xref": 178,
+        "width": 1000,
+        "height": 560,
+        "sha256": "f1db968510c680238dda3e400ee4580164ca0a80b540a74e222ea60c70c696d2",
+        "path": "assets/rc4gsv3-p6-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p6-f2",
+        "source_page": 6,
+        "source_bbox": [
+          119.87999725341797, 713.2799682617188, 447.4800109863281,
+          798.47998046875
+        ],
+        "source_xref": 179,
+        "width": 1000,
+        "height": 260,
+        "sha256": "6f9dfe6f50ca073a842a1f62460c98e2fcd1c30fa40a13a11fe3407ff3b3288c",
+        "path": "assets/rc4gsv3-p6-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p6-f3",
+        "source_page": 6,
+        "source_bbox": [
+          69, 60.71998596191406, 496.20001220703125, 298.67999267578125
+        ],
+        "source_xref": 180,
+        "width": 1400,
+        "height": 780,
+        "sha256": "0cf22cdbcd5e40304f734812de452745412b988ed5bfa7a5f3cbfbf9ed00e5c1",
+        "path": "assets/rc4gsv3-p6-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p6-f4",
+        "source_page": 6,
+        "source_bbox": [
+          110.16000366210938, 325.67999267578125, 456.239990234375,
+          472.91998291015625
+        ],
+        "source_xref": 181,
+        "width": 800,
+        "height": 340,
+        "sha256": "956ace61a7dad273a4bcdfae86ca2b8f7ffb695bcd86f20bc8a0fb32073cd135",
+        "path": "assets/rc4gsv3-p6-f4.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p7-f1",
+        "source_page": 7,
+        "source_bbox": [
+          122.76000213623047, 44.279998779296875, 445.32000732421875,
+          270.8399963378906
+        ],
+        "source_xref": 187,
+        "width": 2420,
+        "height": 1700,
+        "sha256": "536ad923ba9ef4700d6ef19bda92843c899e1c6e0213989c72ebc83f68c0ae5a",
+        "path": "assets/rc4gsv3-p7-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p7-f2",
+        "source_page": 7,
+        "source_bbox": [
+          455.6400146484375, 416.03997802734375, 549, 504.1199951171875
+        ],
+        "source_xref": 188,
+        "width": 710,
+        "height": 670,
+        "sha256": "6768280717edf21b07d94db31fb1997ccf37f1cda16cfa637e48c7feb99b351c",
+        "path": "assets/rc4gsv3-p7-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p8-f1",
+        "source_page": 8,
+        "source_bbox": [
+          123.95999908447266, 690.9600219726562, 225.1199951171875,
+          777.9600219726562
+        ],
+        "source_xref": 196,
+        "width": 740,
+        "height": 636,
+        "sha256": "f1675263fd9b3a8baec5e3229c60f4d9c47b661bcf2b5c48d82d58b7eeeeadae",
+        "path": "assets/rc4gsv3-p8-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p8-f2",
+        "source_page": 8,
+        "source_bbox": [
+          318, 684.3600463867188, 417.6000061035156, 783.9600219726562
+        ],
+        "source_xref": 197,
+        "width": 700,
+        "height": 700,
+        "sha256": "f14b78cf2dd94f0bff0b239a427d8044cf3a525ed9c65e68dc946042b364cec2",
+        "path": "assets/rc4gsv3-p8-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p8-f3",
+        "source_page": 8,
+        "source_bbox": [
+          139.67999267578125, 384.4800109863281, 386.5199890136719,
+          577.0800170898438
+        ],
+        "source_xref": 198,
+        "width": 2000,
+        "height": 1560,
+        "sha256": "18ca6147a8c6b177f51e09dc141de97e491c9dcf78fbe197316c8c0a51368352",
+        "path": "assets/rc4gsv3-p8-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p9-f1",
+        "source_page": 9,
+        "source_bbox": [
+          406.32000732421875, 420.60003662109375, 502.55999755859375,
+          516.8400268554688
+        ],
+        "source_xref": 205,
+        "width": 700,
+        "height": 700,
+        "sha256": "d7b3a3de44878513c180365e8dce0af7ebe2bdc1f8c99897d02f625279ba67f3",
+        "path": "assets/rc4gsv3-p9-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p9-f2",
+        "source_page": 9,
+        "source_bbox": [
+          72.23999786376953, 420.9599914550781, 168.83999633789062,
+          517.5599975585938
+        ],
+        "source_xref": 206,
+        "width": 700,
+        "height": 700,
+        "sha256": "d693f7d044240e2d12f7c40e0126d51928e9dd9037014ff8bf40c05f8ea7c245",
+        "path": "assets/rc4gsv3-p9-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p9-f3",
+        "source_page": 9,
+        "source_bbox": [
+          236.75999450683594, 421.67999267578125, 332.6399841308594,
+          517.5599975585938
+        ],
+        "source_xref": 207,
+        "width": 700,
+        "height": 700,
+        "sha256": "3678ab155a003040f7f21c5ade5b63e2ddcf20ce79195695834a3ffe86cce567",
+        "path": "assets/rc4gsv3-p9-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p9-f4",
+        "source_page": 9,
+        "source_bbox": [
+          169.8000030517578, 85.91999816894531, 388.67999267578125,
+          229.0800018310547
+        ],
+        "source_xref": 208,
+        "width": 1070,
+        "height": 700,
+        "sha256": "0f4734e2d501c593e42f5746ea722ed244e6e95c392254f3ebf26117cdf01083",
+        "path": "assets/rc4gsv3-p9-f4.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p9-f5",
+        "source_page": 9,
+        "source_bbox": [
+          461.760009765625, 552.9600219726562, 555.1199951171875,
+          646.3200073242188
+        ],
+        "source_xref": 209,
+        "width": 700,
+        "height": 700,
+        "sha256": "545ef620fcbfedb4aa574d38520b0e195f15237849401e7a9852c12bc5a5bdcd",
+        "path": "assets/rc4gsv3-p9-f5.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p9-f6",
+        "source_page": 9,
+        "source_bbox": [
+          460.9200134277344, 641.3999633789062, 555, 735.47998046875
+        ],
+        "source_xref": 210,
+        "width": 700,
+        "height": 700,
+        "sha256": "1c21372693e57ad7ecb68fc2fedeec9410c0b1d75f2c8ad27b642a7c32e0cc51",
+        "path": "assets/rc4gsv3-p9-f6.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p10-f1",
+        "source_page": 10,
+        "source_bbox": [
+          41.279998779296875, 238.3199920654297, 129.47999572753906,
+          326.5199890136719
+        ],
+        "source_xref": 219,
+        "width": 500,
+        "height": 500,
+        "sha256": "487f73a69409646c8e7a505130ceb71190c45ca23e7ad692de6e9f62a020539e",
+        "path": "assets/rc4gsv3-p10-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p10-f2",
+        "source_page": 10,
+        "source_bbox": [
+          176.8800048828125, 238.44000244140625, 268.9200134277344,
+          330.4800109863281
+        ],
+        "source_xref": 221,
+        "width": 500,
+        "height": 500,
+        "sha256": "852bc5a92e4d3d1dcdf857956ddd739393949cc84136b2ccdd7de8eabeab3fe7",
+        "path": "assets/rc4gsv3-p10-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p10-f3",
+        "source_page": 10,
+        "source_bbox": [
+          313.79998779296875, 237.60000610351562, 408.47998046875,
+          332.2799987792969
+        ],
+        "source_xref": 222,
+        "width": 500,
+        "height": 500,
+        "sha256": "e124b27a1f60732ae81d74c5661eff0ea83c4c70809b313a857c1b46a02b1122",
+        "path": "assets/rc4gsv3-p10-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p10-f4",
+        "source_page": 10,
+        "source_bbox": [
+          451.32000732421875, 238.32000732421875, 545.6400146484375,
+          332.6400146484375
+        ],
+        "source_xref": 223,
+        "width": 500,
+        "height": 500,
+        "sha256": "b5e879245a91524d7fb173a86b7846c486577593b1df34b5db4afb7cd2c53b38",
+        "path": "assets/rc4gsv3-p10-f4.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p10-f5",
+        "source_page": 10,
+        "source_bbox": [
+          121.80000305175781, 541.199951171875, 220.32000732421875,
+          639.719970703125
+        ],
+        "source_xref": 224,
+        "width": 500,
+        "height": 500,
+        "sha256": "22a3da507d465d7ee92ffc7be76796cb4b6ebacea67cc5e4ca2ece99497649e2",
+        "path": "assets/rc4gsv3-p10-f5.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p10-f6",
+        "source_page": 10,
+        "source_bbox": [
+          324.9599914550781, 541.9200439453125, 421.67999267578125,
+          638.6400146484375
+        ],
+        "source_xref": 225,
+        "width": 500,
+        "height": 500,
+        "sha256": "350a2b48ad68a3762d12952e1f31e0d9af8f6680dfcd57b3d6f232e2416326a9",
+        "path": "assets/rc4gsv3-p10-f6.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p10-f7",
+        "source_page": 10,
+        "source_bbox": [
+          460.55999755859375, 79.31999969482422, 551.52001953125,
+          170.27999877929688
+        ],
+        "source_xref": 226,
+        "width": 500,
+        "height": 500,
+        "sha256": "8dfc980361f6d4d95f0c7d3977cac67b1bdefb84dea201057d7b7ba83f6da2db",
+        "path": "assets/rc4gsv3-p10-f7.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p11-f1",
+        "source_page": 11,
+        "source_bbox": [
+          178.55999755859375, 560.4000244140625, 351.1199951171875,
+          668.4000244140625
+        ],
+        "source_xref": 232,
+        "width": 700,
+        "height": 438,
+        "sha256": "32a4a1b56506b268414e93eabb22070e092b5bce59d731b8e5c2525e6ddfc2db",
+        "path": "assets/rc4gsv3-p11-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p11-f2",
+        "source_page": 11,
+        "source_bbox": [
+          455.3999938964844, 699.3600463867188, 547.3200073242188,
+          791.280029296875
+        ],
+        "source_xref": 233,
+        "width": 500,
+        "height": 500,
+        "sha256": "48b46d19b15099c604d220ab3c809b60176c42524ba9002a7dc72ffc59e243e2",
+        "path": "assets/rc4gsv3-p11-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p11-f3",
+        "source_page": 11,
+        "source_bbox": [
+          446.760009765625, 78.95999908447266, 553.0800170898438,
+          185.27999877929688
+        ],
+        "source_xref": 234,
+        "width": 700,
+        "height": 700,
+        "sha256": "05794ead4c79235c1346cbe1a5409ead376abf702d4e8642f33b971d54fd0b78",
+        "path": "assets/rc4gsv3-p11-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p12-f1",
+        "source_page": 12,
+        "source_bbox": [
+          459.3599853515625, 150.72000122070312, 550.199951171875,
+          241.55999755859375
+        ],
+        "source_xref": 239,
+        "width": 700,
+        "height": 700,
+        "sha256": "7af3f586e13b7d32b22776410ccad0acdb2890dd27c157d2ac3afde468ccc76f",
+        "path": "assets/rc4gsv3-p12-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p12-f2",
+        "source_page": 12,
+        "source_bbox": [
+          460.44000244140625, 599.8800048828125, 548.0399780273438,
+          687.47998046875
+        ],
+        "source_xref": 240,
+        "width": 500,
+        "height": 500,
+        "sha256": "6ca755c79045b00dd6bfebd7f2966950b0a08149a1682b71935192326f5d5267",
+        "path": "assets/rc4gsv3-p12-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p12-f3",
+        "source_page": 12,
+        "source_bbox": [
+          458.0400085449219, 397.55999755859375, 549.5999755859375,
+          489.1199951171875
+        ],
+        "source_xref": 241,
+        "width": 700,
+        "height": 700,
+        "sha256": "cbdd01d7fb0fd4da2be57c82ca7d0a6ece9e8b40efb54d95210522e511004492",
+        "path": "assets/rc4gsv3-p12-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p12-f4",
+        "source_page": 12,
+        "source_bbox": [
+          457.67999267578125, 311.2799987792969, 549.719970703125,
+          403.32000732421875
+        ],
+        "source_xref": 242,
+        "width": 700,
+        "height": 700,
+        "sha256": "360d60de0c02889c15d74ea4768fd4b05473797161901ab139aa2b7769096e65",
+        "path": "assets/rc4gsv3-p12-f4.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p12-f5",
+        "source_page": 12,
+        "source_bbox": [
+          458.6400146484375, 488.280029296875, 547.5599975585938,
+          577.2000122070312
+        ],
+        "source_xref": 243,
+        "width": 700,
+        "height": 700,
+        "sha256": "fb72862a70a753c03cf29e35f5f4a7c801e6936a406a302ebfe160467304b65a",
+        "path": "assets/rc4gsv3-p12-f5.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p12-f6",
+        "source_page": 12,
+        "source_bbox": [
+          461.6400146484375, 715.5599975585938, 546.9600219726562,
+          800.8800048828125
+        ],
+        "source_xref": 244,
+        "width": 700,
+        "height": 700,
+        "sha256": "308ac900f76fc1457f666d59027465b1eaa1e3a3703ee1722e15c4a6c033505b",
+        "path": "assets/rc4gsv3-p12-f6.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p13-f1",
+        "source_page": 13,
+        "source_bbox": [
+          48.36000061035156, 687.239990234375, 133.55999755859375,
+          772.4400024414062
+        ],
+        "source_xref": 255,
+        "width": 500,
+        "height": 500,
+        "sha256": "d1642c7a0673a400e84ea618fdbb8f45ea8797e1ba9cb93d0a1b686269129ceb",
+        "path": "assets/rc4gsv3-p13-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p13-f2",
+        "source_page": 13,
+        "source_bbox": [
+          315.1199951171875, 686.760009765625, 400.20001220703125,
+          771.8400268554688
+        ],
+        "source_xref": 257,
+        "width": 500,
+        "height": 500,
+        "sha256": "f593180346ffa7325e1d4929781f4d7f560c589cf1173a7f56efcd36e0ed6ec9",
+        "path": "assets/rc4gsv3-p13-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p13-f3",
+        "source_page": 13,
+        "source_bbox": [
+          178.55999755859375, 685.9200439453125, 264.7200012207031,
+          772.080078125
+        ],
+        "source_xref": 258,
+        "width": 500,
+        "height": 500,
+        "sha256": "83fd7309bfea280b9926a1dd37214a3309f7a2d5dbb2068ebb26175eb12b5d55",
+        "path": "assets/rc4gsv3-p13-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p13-f4",
+        "source_page": 13,
+        "source_bbox": [
+          449.6400146484375, 686.1600341796875, 534.239990234375,
+          770.760009765625
+        ],
+        "source_xref": 259,
+        "width": 500,
+        "height": 500,
+        "sha256": "56fb2f33fb8425c7218952b44260a5c8fd3d104af682eec3726833e140500bb1",
+        "path": "assets/rc4gsv3-p13-f4.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p13-f5",
+        "source_page": 13,
+        "source_bbox": [
+          140.27999877929688, 506.4000244140625, 231.83999633789062,
+          597.9600219726562
+        ],
+        "source_xref": 260,
+        "width": 700,
+        "height": 700,
+        "sha256": "ad434fd6a015713c6fc21918f1cd1b4fb1a93f9be2016460294c5d1385b8a9e9",
+        "path": "assets/rc4gsv3-p13-f5.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p13-f6",
+        "source_page": 13,
+        "source_bbox": [
+          324, 506.27996826171875, 415.20001220703125, 597.47998046875
+        ],
+        "source_xref": 261,
+        "width": 700,
+        "height": 700,
+        "sha256": "5b855291c5acffd2b7da7f5a7c87a54577e660eb7cd7188356a5e8d7a659150e",
+        "path": "assets/rc4gsv3-p13-f6.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p13-f7",
+        "source_page": 13,
+        "source_bbox": [
+          463.32000732421875, 394.32000732421875, 551.1600341796875,
+          482.1600036621094
+        ],
+        "source_xref": 262,
+        "width": 700,
+        "height": 700,
+        "sha256": "8abddd15ada8214bbc6d80e1d1932ee0cbdb5fc69b79a77f2a0f18b99d893569",
+        "path": "assets/rc4gsv3-p13-f7.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p13-f8",
+        "source_page": 13,
+        "source_bbox": [
+          463.55999755859375, 311.03997802734375, 551.8800048828125,
+          399.3599853515625
+        ],
+        "source_xref": 263,
+        "width": 700,
+        "height": 700,
+        "sha256": "d39621c943f2a09d993fa0aec091cfb9e96e6388b413a7b0d64f8ec68c192147",
+        "path": "assets/rc4gsv3-p13-f8.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p14-f1",
+        "source_page": 14,
+        "source_bbox": [
+          49.79999923706055, 87.35999298095703, 133.1999969482422,
+          170.75999450683594
+        ],
+        "source_xref": 273,
+        "width": 700,
+        "height": 700,
+        "sha256": "3b68afc286dfbad2c326c708e64ad1d63ed7c9c077534d65060d8683a951e98e",
+        "path": "assets/rc4gsv3-p14-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p14-f2",
+        "source_page": 14,
+        "source_bbox": [
+          448.55999755859375, 86.64000701904297, 532.0800170898438,
+          170.16000366210938
+        ],
+        "source_xref": 274,
+        "width": 700,
+        "height": 700,
+        "sha256": "41212af8f07934346411cde4a9c19714d80a6a959b6ebe56ff520be1f2e59614",
+        "path": "assets/rc4gsv3-p14-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p14-f3",
+        "source_page": 14,
+        "source_bbox": [
+          315, 87.1199951171875, 398.6400146484375, 170.75999450683594
+        ],
+        "source_xref": 275,
+        "width": 700,
+        "height": 700,
+        "sha256": "8cb93b1913fc9d5e9d5fb2ec17f2a0dcfd11cede4bb734440faaf19fa84fd6e0",
+        "path": "assets/rc4gsv3-p14-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p14-f4",
+        "source_page": 14,
+        "source_bbox": [
+          178.0800018310547, 87.59999084472656, 261.239990234375,
+          170.75999450683594
+        ],
+        "source_xref": 276,
+        "width": 700,
+        "height": 700,
+        "sha256": "c16fd07e390d3a9c79e4343a06fdb46e454e76266f4ce722a7e84f298f52d083",
+        "path": "assets/rc4gsv3-p14-f4.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p14-f5",
+        "source_page": 14,
+        "source_bbox": [
+          465.8399963378906, 458.760009765625, 547.2000122070312,
+          540.1199951171875
+        ],
+        "source_xref": 277,
+        "width": 700,
+        "height": 700,
+        "sha256": "e0a3165f7455996b73c8549426f4aa9f21e94df089d65b64c04477eee730fea0",
+        "path": "assets/rc4gsv3-p14-f5.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p14-f6",
+        "source_page": 14,
+        "source_bbox": [
+          464.3999938964844, 263.03997802734375, 548.1599731445312,
+          346.79998779296875
+        ],
+        "source_xref": 278,
+        "width": 500,
+        "height": 500,
+        "sha256": "12a5f1360a8ea7a0c64aed5efb4898bc737de2df2138457200e3358c7be098bf",
+        "path": "assets/rc4gsv3-p14-f6.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p14-f7",
+        "source_page": 14,
+        "source_bbox": [
+          466.79998779296875, 630.9600219726562, 548.3999633789062,
+          712.5599975585938
+        ],
+        "source_xref": 279,
+        "width": 700,
+        "height": 700,
+        "sha256": "aabf4e5aeb274655c6725e90fbd1385e412a9b9303c1ba74378f8b41671cd0d5",
+        "path": "assets/rc4gsv3-p14-f7.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p14-f8",
+        "source_page": 14,
+        "source_bbox": [
+          464.3999938964844, 354.9599914550781, 548.1599731445312,
+          438.7200012207031
+        ],
+        "source_xref": 280,
+        "width": 700,
+        "height": 700,
+        "sha256": "9a9465075ca59e0dc5d00cd01aacdafade00b1ad9bb653b5dc25557100938aa8",
+        "path": "assets/rc4gsv3-p14-f8.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p14-f9",
+        "source_page": 14,
+        "source_bbox": [
+          465.7200012207031, 715.5599975585938, 549.239990234375,
+          799.0800170898438
+        ],
+        "source_xref": 281,
+        "width": 1000,
+        "height": 1000,
+        "sha256": "825d2afc8e108c5f9cfcb7d9e7e43eff139b5c35a5a79daa271a9bb5a9e129c6",
+        "path": "assets/rc4gsv3-p14-f9.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p15-f1",
+        "source_page": 15,
+        "source_bbox": [
+          59.400001525878906, 628.3199462890625, 137.52000427246094,
+          705.719970703125
+        ],
+        "source_xref": 288,
+        "width": 920,
+        "height": 911,
+        "sha256": "e09dd876a3a3bdfd3ef44a692d3dd196045ad0126c8fb4546892d94c8a41eccb",
+        "path": "assets/rc4gsv3-p15-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p15-f2",
+        "source_page": 15,
+        "source_bbox": [
+          238.1999969482422, 626.1600341796875, 316.67999267578125,
+          704.6400146484375
+        ],
+        "source_xref": 290,
+        "width": 300,
+        "height": 300,
+        "sha256": "b594de6ad6193716d414f5dd2075bf548807306492d4c93068abd8eeda275cd2",
+        "path": "assets/rc4gsv3-p15-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p15-f3",
+        "source_page": 15,
+        "source_bbox": [
+          426.6000061035156, 626.4000244140625, 505.08001708984375,
+          704.8800048828125
+        ],
+        "source_xref": 291,
+        "width": 300,
+        "height": 300,
+        "sha256": "431e63de74b468411ee93c0b359547841f0d88a21793abe7ab8ab7a4db141f37",
+        "path": "assets/rc4gsv3-p15-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p15-f4",
+        "source_page": 15,
+        "source_bbox": [
+          469.32000732421875, 282.3599853515625, 549.9600219726562, 363
+        ],
+        "source_xref": 292,
+        "width": 500,
+        "height": 500,
+        "sha256": "40bec53eb698d46c4b6d2c5500bd593369864e086658a72e45f99b1bd8a674aa",
+        "path": "assets/rc4gsv3-p15-f4.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p15-f5",
+        "source_page": 15,
+        "source_bbox": [
+          467.6400146484375, 175.32000732421875, 551.1600341796875,
+          258.8399963378906
+        ],
+        "source_xref": 293,
+        "width": 700,
+        "height": 700,
+        "sha256": "7c1a43363ed1adb085c044203fbbbd75babba34bb2ec29cf68a1a3140ee791f5",
+        "path": "assets/rc4gsv3-p15-f5.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p15-f6",
+        "source_page": 15,
+        "source_bbox": [
+          467.8800048828125, 44.03999328613281, 552.239990234375,
+          128.39999389648438
+        ],
+        "source_xref": 294,
+        "width": 700,
+        "height": 700,
+        "sha256": "7b62e23186fc66bdce2ca1e91526308dcfa45f18f1aedb85e85f15660e9f86c9",
+        "path": "assets/rc4gsv3-p15-f6.jpeg"
+      }
+    ],
+    "publication_readiness": "WEB_QA_REQUIRED",
+    "publication_status": "UNPUBLISHED",
+    "pdf": "DEFERRED",
+    "knowledge": "DEFERRED",
+    "withheld_notice_count": 0,
+    "batch_id": "receiver-web-batch8",
+    "source_product_id": "rc4gs-v3",
+    "inventory_product_id": "rc4gsv3",
+    "web_qa_status": "QA_REQUIRED",
+    "figure_localization": "DEFERRED",
+    "untranslated_figure_string_count": null,
+    "translation_qa_status": "QA_REQUIRED",
+    "projection": "FULL_SOURCE_DRAFT",
+    "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+    "upstream_mdx_sha256": "caa23a67e9c91e7109fdcdfd6b723c48c8ad6da9b6404e2db9f0cc59479adb9a"
+  },
+  "metadata_after": {
+    "product_id": "rc4gs-v3-official-edition",
+    "model": "RC4GS V3",
+    "route": "/manuals/rc4gs-v3-official-edition/",
+    "product_route": "/radiolink/rc4gs-v3/",
+    "source": {
+      "document_id": "rc4gs-v3-reconciliation-en",
+      "repository_path": "sources/en/rc4gs-reconciliation/rc4gs-v3-en.pdf",
+      "source_url": "https://www.radiolink.com/download/1f79c534568f2ba2b909b3f3f2bdf6d0-5978",
+      "sha256": "22ce7be55d2a95c9328da5ccc5eb4146058a3e206c25e6ae477e3311d59e445d",
+      "page_count": 15,
+      "version": null,
+      "product_scope": "RC4GS V3 / R6FG as bundled and explicitly identified in the source"
+    },
+    "canonical_revision": "web-ja-v1",
+    "canonical_sha256": "88df40f88475e2d80f851e8e74faaa77be3f4eb81a6449b3d633c3a3bf176c02",
+    "mdx_sha256": "81b9d9cb755631d4961ce61786200d1fbd2c8f6d9b2e8f868887d9366de38b1e",
+    "translation_qa_sha256": null,
+    "unit_ids": [
+      "rc4gsv3-p1-body",
+      "rc4gsv3-p1-f1-unit",
+      "rc4gsv3-p1-f2-unit",
+      "rc4gsv3-p1-f3-unit",
+      "rc4gsv3-p2-safety",
+      "rc4gsv3-p2-water-ingress",
+      "rc4gsv3-p2-body",
+      "rc4gsv3-p3-body",
+      "rc4gsv3-p4-body",
+      "rc4gsv3-p5-body",
+      "rc4gsv3-p5-f1-unit",
+      "rc4gsv3-p5-f2-unit",
+      "rc4gsv3-p6-body",
+      "rc4gsv3-p6-f1-unit",
+      "rc4gsv3-p6-f2-unit",
+      "rc4gsv3-p6-f3-unit",
+      "rc4gsv3-p6-f4-unit",
+      "rc4gsv3-p7-body",
+      "rc4gsv3-p7-f1-unit",
+      "rc4gsv3-p7-f2-unit",
+      "rc4gsv3-p8-body",
+      "rc4gsv3-p8-f1-unit",
+      "rc4gsv3-p8-f2-unit",
+      "rc4gsv3-p8-f3-unit",
+      "rc4gsv3-p9-body",
+      "rc4gsv3-p9-f1-unit",
+      "rc4gsv3-p9-f2-unit",
+      "rc4gsv3-p9-f3-unit",
+      "rc4gsv3-p9-f4-unit",
+      "rc4gsv3-p9-f5-unit",
+      "rc4gsv3-p9-f6-unit",
+      "rc4gsv3-p10-body",
+      "rc4gsv3-p10-f1-unit",
+      "rc4gsv3-p10-f2-unit",
+      "rc4gsv3-p10-f3-unit",
+      "rc4gsv3-p10-f4-unit",
+      "rc4gsv3-p10-f5-unit",
+      "rc4gsv3-p10-f6-unit",
+      "rc4gsv3-p10-f7-unit",
+      "rc4gsv3-p11-body",
+      "rc4gsv3-p11-f1-unit",
+      "rc4gsv3-p11-f2-unit",
+      "rc4gsv3-p11-f3-unit",
+      "rc4gsv3-p12-body",
+      "rc4gsv3-p12-f1-unit",
+      "rc4gsv3-p12-f2-unit",
+      "rc4gsv3-p12-f3-unit",
+      "rc4gsv3-p12-f4-unit",
+      "rc4gsv3-p12-f5-unit",
+      "rc4gsv3-p12-f6-unit",
+      "rc4gsv3-p13-body",
+      "rc4gsv3-p13-f1-unit",
+      "rc4gsv3-p13-f2-unit",
+      "rc4gsv3-p13-f3-unit",
+      "rc4gsv3-p13-f4-unit",
+      "rc4gsv3-p13-f5-unit",
+      "rc4gsv3-p13-f6-unit",
+      "rc4gsv3-p13-f7-unit",
+      "rc4gsv3-p13-f8-unit",
+      "rc4gsv3-p14-body",
+      "rc4gsv3-p14-f1-unit",
+      "rc4gsv3-p14-f2-unit",
+      "rc4gsv3-p14-f3-unit",
+      "rc4gsv3-p14-f4-unit",
+      "rc4gsv3-p14-f5-unit",
+      "rc4gsv3-p14-f6-unit",
+      "rc4gsv3-p14-f7-unit",
+      "rc4gsv3-p14-f8-unit",
+      "rc4gsv3-p14-f9-unit",
+      "rc4gsv3-p15-body",
+      "rc4gsv3-p15-tutorial-directory",
+      "rc4gsv3-p15-f1-unit",
+      "rc4gsv3-p15-f2-unit",
+      "rc4gsv3-p15-f3-unit",
+      "rc4gsv3-p15-f4-unit",
+      "rc4gsv3-p15-f5-unit",
+      "rc4gsv3-p15-f6-unit"
+    ],
+    "withheld_unit_ids": [],
+    "source_figures_total": 59,
+    "withheld_figure_ids": [],
+    "figures": [
+      {
+        "figure_id": "rc4gsv3-p1-f1",
+        "source_page": 1,
+        "source_bbox": [
+          481.20001220703125, 771.9600219726562, 548.0400390625,
+          790.3200073242188
+        ],
+        "source_xref": 8,
+        "width": 1000,
+        "height": 274,
+        "sha256": "d9256b20cf2b5557d3d08b4ee2b4f597720501d41e19e27d0cd752e0e8204805",
+        "path": "assets/rc4gsv3-p1-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p1-f2",
+        "source_page": 1,
+        "source_bbox": [
+          116.63999938964844, 58.560001373291016, 306.3599853515625,
+          115.44000244140625
+        ],
+        "source_xref": 10,
+        "width": 600,
+        "height": 180,
+        "sha256": "b419f9cddb66a2bf9d9ebb09122093104b66502756768b2a91ece764cd1de5cc",
+        "path": "assets/rc4gsv3-p1-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p1-f3",
+        "source_page": 1,
+        "source_bbox": [
+          126.23999786376953, 248.87997436523438, 494.3999938964844,
+          690.719970703125
+        ],
+        "source_xref": 12,
+        "width": 1000,
+        "height": 1200,
+        "sha256": "26e0134713c3315dbe2a61d02570a5b14b4b32e2b34e6251b9b708ea97b92b74",
+        "path": "assets/rc4gsv3-p1-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p5-f1",
+        "source_page": 5,
+        "source_bbox": [
+          44.880001068115234, 103.80001831054688, 301.55999755859375,
+          360.4800109863281
+        ],
+        "source_xref": 164,
+        "width": 700,
+        "height": 700,
+        "sha256": "bfe0f042df51cfbc065b2d93dbf55dc9eb802e6be4f7cf93d070ba1b24f81d13",
+        "path": "assets/rc4gsv3-p5-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p5-f2",
+        "source_page": 5,
+        "source_bbox": [
+          306.8399963378906, 105.47999572753906, 559.7999877929688,
+          358.44000244140625
+        ],
+        "source_xref": 165,
+        "width": 700,
+        "height": 700,
+        "sha256": "78dffb9f0f7cb8f51cc136ee09c10938cf69102c16c36ca6bc52d7b32f693cba",
+        "path": "assets/rc4gsv3-p5-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p6-f1",
+        "source_page": 6,
+        "source_bbox": [
+          112.80000305175781, 521.6400146484375, 458.760009765625,
+          715.4400024414062
+        ],
+        "source_xref": 178,
+        "width": 1000,
+        "height": 560,
+        "sha256": "f1db968510c680238dda3e400ee4580164ca0a80b540a74e222ea60c70c696d2",
+        "path": "assets/rc4gsv3-p6-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p6-f2",
+        "source_page": 6,
+        "source_bbox": [
+          119.87999725341797, 713.2799682617188, 447.4800109863281,
+          798.47998046875
+        ],
+        "source_xref": 179,
+        "width": 1000,
+        "height": 260,
+        "sha256": "6f9dfe6f50ca073a842a1f62460c98e2fcd1c30fa40a13a11fe3407ff3b3288c",
+        "path": "assets/rc4gsv3-p6-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p6-f3",
+        "source_page": 6,
+        "source_bbox": [
+          69, 60.71998596191406, 496.20001220703125, 298.67999267578125
+        ],
+        "source_xref": 180,
+        "width": 1400,
+        "height": 780,
+        "sha256": "0cf22cdbcd5e40304f734812de452745412b988ed5bfa7a5f3cbfbf9ed00e5c1",
+        "path": "assets/rc4gsv3-p6-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p6-f4",
+        "source_page": 6,
+        "source_bbox": [
+          110.16000366210938, 325.67999267578125, 456.239990234375,
+          472.91998291015625
+        ],
+        "source_xref": 181,
+        "width": 800,
+        "height": 340,
+        "sha256": "956ace61a7dad273a4bcdfae86ca2b8f7ffb695bcd86f20bc8a0fb32073cd135",
+        "path": "assets/rc4gsv3-p6-f4.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p7-f1",
+        "source_page": 7,
+        "source_bbox": [
+          122.76000213623047, 44.279998779296875, 445.32000732421875,
+          270.8399963378906
+        ],
+        "source_xref": 187,
+        "width": 2420,
+        "height": 1700,
+        "sha256": "536ad923ba9ef4700d6ef19bda92843c899e1c6e0213989c72ebc83f68c0ae5a",
+        "path": "assets/rc4gsv3-p7-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p7-f2",
+        "source_page": 7,
+        "source_bbox": [
+          455.6400146484375, 416.03997802734375, 549, 504.1199951171875
+        ],
+        "source_xref": 188,
+        "width": 710,
+        "height": 670,
+        "sha256": "6768280717edf21b07d94db31fb1997ccf37f1cda16cfa637e48c7feb99b351c",
+        "path": "assets/rc4gsv3-p7-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p8-f1",
+        "source_page": 8,
+        "source_bbox": [
+          123.95999908447266, 690.9600219726562, 225.1199951171875,
+          777.9600219726562
+        ],
+        "source_xref": 196,
+        "width": 740,
+        "height": 636,
+        "sha256": "f1675263fd9b3a8baec5e3229c60f4d9c47b661bcf2b5c48d82d58b7eeeeadae",
+        "path": "assets/rc4gsv3-p8-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p8-f2",
+        "source_page": 8,
+        "source_bbox": [
+          318, 684.3600463867188, 417.6000061035156, 783.9600219726562
+        ],
+        "source_xref": 197,
+        "width": 700,
+        "height": 700,
+        "sha256": "f14b78cf2dd94f0bff0b239a427d8044cf3a525ed9c65e68dc946042b364cec2",
+        "path": "assets/rc4gsv3-p8-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p8-f3",
+        "source_page": 8,
+        "source_bbox": [
+          139.67999267578125, 384.4800109863281, 386.5199890136719,
+          577.0800170898438
+        ],
+        "source_xref": 198,
+        "width": 2000,
+        "height": 1560,
+        "sha256": "18ca6147a8c6b177f51e09dc141de97e491c9dcf78fbe197316c8c0a51368352",
+        "path": "assets/rc4gsv3-p8-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p9-f1",
+        "source_page": 9,
+        "source_bbox": [
+          406.32000732421875, 420.60003662109375, 502.55999755859375,
+          516.8400268554688
+        ],
+        "source_xref": 205,
+        "width": 700,
+        "height": 700,
+        "sha256": "d7b3a3de44878513c180365e8dce0af7ebe2bdc1f8c99897d02f625279ba67f3",
+        "path": "assets/rc4gsv3-p9-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p9-f2",
+        "source_page": 9,
+        "source_bbox": [
+          72.23999786376953, 420.9599914550781, 168.83999633789062,
+          517.5599975585938
+        ],
+        "source_xref": 206,
+        "width": 700,
+        "height": 700,
+        "sha256": "d693f7d044240e2d12f7c40e0126d51928e9dd9037014ff8bf40c05f8ea7c245",
+        "path": "assets/rc4gsv3-p9-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p9-f3",
+        "source_page": 9,
+        "source_bbox": [
+          236.75999450683594, 421.67999267578125, 332.6399841308594,
+          517.5599975585938
+        ],
+        "source_xref": 207,
+        "width": 700,
+        "height": 700,
+        "sha256": "3678ab155a003040f7f21c5ade5b63e2ddcf20ce79195695834a3ffe86cce567",
+        "path": "assets/rc4gsv3-p9-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p9-f4",
+        "source_page": 9,
+        "source_bbox": [
+          169.8000030517578, 85.91999816894531, 388.67999267578125,
+          229.0800018310547
+        ],
+        "source_xref": 208,
+        "width": 1070,
+        "height": 700,
+        "sha256": "0f4734e2d501c593e42f5746ea722ed244e6e95c392254f3ebf26117cdf01083",
+        "path": "assets/rc4gsv3-p9-f4.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p9-f5",
+        "source_page": 9,
+        "source_bbox": [
+          461.760009765625, 552.9600219726562, 555.1199951171875,
+          646.3200073242188
+        ],
+        "source_xref": 209,
+        "width": 700,
+        "height": 700,
+        "sha256": "545ef620fcbfedb4aa574d38520b0e195f15237849401e7a9852c12bc5a5bdcd",
+        "path": "assets/rc4gsv3-p9-f5.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p9-f6",
+        "source_page": 9,
+        "source_bbox": [
+          460.9200134277344, 641.3999633789062, 555, 735.47998046875
+        ],
+        "source_xref": 210,
+        "width": 700,
+        "height": 700,
+        "sha256": "1c21372693e57ad7ecb68fc2fedeec9410c0b1d75f2c8ad27b642a7c32e0cc51",
+        "path": "assets/rc4gsv3-p9-f6.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p10-f1",
+        "source_page": 10,
+        "source_bbox": [
+          41.279998779296875, 238.3199920654297, 129.47999572753906,
+          326.5199890136719
+        ],
+        "source_xref": 219,
+        "width": 500,
+        "height": 500,
+        "sha256": "487f73a69409646c8e7a505130ceb71190c45ca23e7ad692de6e9f62a020539e",
+        "path": "assets/rc4gsv3-p10-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p10-f2",
+        "source_page": 10,
+        "source_bbox": [
+          176.8800048828125, 238.44000244140625, 268.9200134277344,
+          330.4800109863281
+        ],
+        "source_xref": 221,
+        "width": 500,
+        "height": 500,
+        "sha256": "852bc5a92e4d3d1dcdf857956ddd739393949cc84136b2ccdd7de8eabeab3fe7",
+        "path": "assets/rc4gsv3-p10-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p10-f3",
+        "source_page": 10,
+        "source_bbox": [
+          313.79998779296875, 237.60000610351562, 408.47998046875,
+          332.2799987792969
+        ],
+        "source_xref": 222,
+        "width": 500,
+        "height": 500,
+        "sha256": "e124b27a1f60732ae81d74c5661eff0ea83c4c70809b313a857c1b46a02b1122",
+        "path": "assets/rc4gsv3-p10-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p10-f4",
+        "source_page": 10,
+        "source_bbox": [
+          451.32000732421875, 238.32000732421875, 545.6400146484375,
+          332.6400146484375
+        ],
+        "source_xref": 223,
+        "width": 500,
+        "height": 500,
+        "sha256": "b5e879245a91524d7fb173a86b7846c486577593b1df34b5db4afb7cd2c53b38",
+        "path": "assets/rc4gsv3-p10-f4.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p10-f5",
+        "source_page": 10,
+        "source_bbox": [
+          121.80000305175781, 541.199951171875, 220.32000732421875,
+          639.719970703125
+        ],
+        "source_xref": 224,
+        "width": 500,
+        "height": 500,
+        "sha256": "22a3da507d465d7ee92ffc7be76796cb4b6ebacea67cc5e4ca2ece99497649e2",
+        "path": "assets/rc4gsv3-p10-f5.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p10-f6",
+        "source_page": 10,
+        "source_bbox": [
+          324.9599914550781, 541.9200439453125, 421.67999267578125,
+          638.6400146484375
+        ],
+        "source_xref": 225,
+        "width": 500,
+        "height": 500,
+        "sha256": "350a2b48ad68a3762d12952e1f31e0d9af8f6680dfcd57b3d6f232e2416326a9",
+        "path": "assets/rc4gsv3-p10-f6.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p10-f7",
+        "source_page": 10,
+        "source_bbox": [
+          460.55999755859375, 79.31999969482422, 551.52001953125,
+          170.27999877929688
+        ],
+        "source_xref": 226,
+        "width": 500,
+        "height": 500,
+        "sha256": "8dfc980361f6d4d95f0c7d3977cac67b1bdefb84dea201057d7b7ba83f6da2db",
+        "path": "assets/rc4gsv3-p10-f7.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p11-f1",
+        "source_page": 11,
+        "source_bbox": [
+          178.55999755859375, 560.4000244140625, 351.1199951171875,
+          668.4000244140625
+        ],
+        "source_xref": 232,
+        "width": 700,
+        "height": 438,
+        "sha256": "32a4a1b56506b268414e93eabb22070e092b5bce59d731b8e5c2525e6ddfc2db",
+        "path": "assets/rc4gsv3-p11-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p11-f2",
+        "source_page": 11,
+        "source_bbox": [
+          455.3999938964844, 699.3600463867188, 547.3200073242188,
+          791.280029296875
+        ],
+        "source_xref": 233,
+        "width": 500,
+        "height": 500,
+        "sha256": "48b46d19b15099c604d220ab3c809b60176c42524ba9002a7dc72ffc59e243e2",
+        "path": "assets/rc4gsv3-p11-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p11-f3",
+        "source_page": 11,
+        "source_bbox": [
+          446.760009765625, 78.95999908447266, 553.0800170898438,
+          185.27999877929688
+        ],
+        "source_xref": 234,
+        "width": 700,
+        "height": 700,
+        "sha256": "05794ead4c79235c1346cbe1a5409ead376abf702d4e8642f33b971d54fd0b78",
+        "path": "assets/rc4gsv3-p11-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p12-f1",
+        "source_page": 12,
+        "source_bbox": [
+          459.3599853515625, 150.72000122070312, 550.199951171875,
+          241.55999755859375
+        ],
+        "source_xref": 239,
+        "width": 700,
+        "height": 700,
+        "sha256": "7af3f586e13b7d32b22776410ccad0acdb2890dd27c157d2ac3afde468ccc76f",
+        "path": "assets/rc4gsv3-p12-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p12-f2",
+        "source_page": 12,
+        "source_bbox": [
+          460.44000244140625, 599.8800048828125, 548.0399780273438,
+          687.47998046875
+        ],
+        "source_xref": 240,
+        "width": 500,
+        "height": 500,
+        "sha256": "6ca755c79045b00dd6bfebd7f2966950b0a08149a1682b71935192326f5d5267",
+        "path": "assets/rc4gsv3-p12-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p12-f3",
+        "source_page": 12,
+        "source_bbox": [
+          458.0400085449219, 397.55999755859375, 549.5999755859375,
+          489.1199951171875
+        ],
+        "source_xref": 241,
+        "width": 700,
+        "height": 700,
+        "sha256": "cbdd01d7fb0fd4da2be57c82ca7d0a6ece9e8b40efb54d95210522e511004492",
+        "path": "assets/rc4gsv3-p12-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p12-f4",
+        "source_page": 12,
+        "source_bbox": [
+          457.67999267578125, 311.2799987792969, 549.719970703125,
+          403.32000732421875
+        ],
+        "source_xref": 242,
+        "width": 700,
+        "height": 700,
+        "sha256": "360d60de0c02889c15d74ea4768fd4b05473797161901ab139aa2b7769096e65",
+        "path": "assets/rc4gsv3-p12-f4.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p12-f5",
+        "source_page": 12,
+        "source_bbox": [
+          458.6400146484375, 488.280029296875, 547.5599975585938,
+          577.2000122070312
+        ],
+        "source_xref": 243,
+        "width": 700,
+        "height": 700,
+        "sha256": "fb72862a70a753c03cf29e35f5f4a7c801e6936a406a302ebfe160467304b65a",
+        "path": "assets/rc4gsv3-p12-f5.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p12-f6",
+        "source_page": 12,
+        "source_bbox": [
+          461.6400146484375, 715.5599975585938, 546.9600219726562,
+          800.8800048828125
+        ],
+        "source_xref": 244,
+        "width": 700,
+        "height": 700,
+        "sha256": "308ac900f76fc1457f666d59027465b1eaa1e3a3703ee1722e15c4a6c033505b",
+        "path": "assets/rc4gsv3-p12-f6.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p13-f1",
+        "source_page": 13,
+        "source_bbox": [
+          48.36000061035156, 687.239990234375, 133.55999755859375,
+          772.4400024414062
+        ],
+        "source_xref": 255,
+        "width": 500,
+        "height": 500,
+        "sha256": "d1642c7a0673a400e84ea618fdbb8f45ea8797e1ba9cb93d0a1b686269129ceb",
+        "path": "assets/rc4gsv3-p13-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p13-f2",
+        "source_page": 13,
+        "source_bbox": [
+          315.1199951171875, 686.760009765625, 400.20001220703125,
+          771.8400268554688
+        ],
+        "source_xref": 257,
+        "width": 500,
+        "height": 500,
+        "sha256": "f593180346ffa7325e1d4929781f4d7f560c589cf1173a7f56efcd36e0ed6ec9",
+        "path": "assets/rc4gsv3-p13-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p13-f3",
+        "source_page": 13,
+        "source_bbox": [
+          178.55999755859375, 685.9200439453125, 264.7200012207031,
+          772.080078125
+        ],
+        "source_xref": 258,
+        "width": 500,
+        "height": 500,
+        "sha256": "83fd7309bfea280b9926a1dd37214a3309f7a2d5dbb2068ebb26175eb12b5d55",
+        "path": "assets/rc4gsv3-p13-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p13-f4",
+        "source_page": 13,
+        "source_bbox": [
+          449.6400146484375, 686.1600341796875, 534.239990234375,
+          770.760009765625
+        ],
+        "source_xref": 259,
+        "width": 500,
+        "height": 500,
+        "sha256": "56fb2f33fb8425c7218952b44260a5c8fd3d104af682eec3726833e140500bb1",
+        "path": "assets/rc4gsv3-p13-f4.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p13-f5",
+        "source_page": 13,
+        "source_bbox": [
+          140.27999877929688, 506.4000244140625, 231.83999633789062,
+          597.9600219726562
+        ],
+        "source_xref": 260,
+        "width": 700,
+        "height": 700,
+        "sha256": "ad434fd6a015713c6fc21918f1cd1b4fb1a93f9be2016460294c5d1385b8a9e9",
+        "path": "assets/rc4gsv3-p13-f5.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p13-f6",
+        "source_page": 13,
+        "source_bbox": [
+          324, 506.27996826171875, 415.20001220703125, 597.47998046875
+        ],
+        "source_xref": 261,
+        "width": 700,
+        "height": 700,
+        "sha256": "5b855291c5acffd2b7da7f5a7c87a54577e660eb7cd7188356a5e8d7a659150e",
+        "path": "assets/rc4gsv3-p13-f6.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p13-f7",
+        "source_page": 13,
+        "source_bbox": [
+          463.32000732421875, 394.32000732421875, 551.1600341796875,
+          482.1600036621094
+        ],
+        "source_xref": 262,
+        "width": 700,
+        "height": 700,
+        "sha256": "8abddd15ada8214bbc6d80e1d1932ee0cbdb5fc69b79a77f2a0f18b99d893569",
+        "path": "assets/rc4gsv3-p13-f7.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p13-f8",
+        "source_page": 13,
+        "source_bbox": [
+          463.55999755859375, 311.03997802734375, 551.8800048828125,
+          399.3599853515625
+        ],
+        "source_xref": 263,
+        "width": 700,
+        "height": 700,
+        "sha256": "d39621c943f2a09d993fa0aec091cfb9e96e6388b413a7b0d64f8ec68c192147",
+        "path": "assets/rc4gsv3-p13-f8.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p14-f1",
+        "source_page": 14,
+        "source_bbox": [
+          49.79999923706055, 87.35999298095703, 133.1999969482422,
+          170.75999450683594
+        ],
+        "source_xref": 273,
+        "width": 700,
+        "height": 700,
+        "sha256": "3b68afc286dfbad2c326c708e64ad1d63ed7c9c077534d65060d8683a951e98e",
+        "path": "assets/rc4gsv3-p14-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p14-f2",
+        "source_page": 14,
+        "source_bbox": [
+          448.55999755859375, 86.64000701904297, 532.0800170898438,
+          170.16000366210938
+        ],
+        "source_xref": 274,
+        "width": 700,
+        "height": 700,
+        "sha256": "41212af8f07934346411cde4a9c19714d80a6a959b6ebe56ff520be1f2e59614",
+        "path": "assets/rc4gsv3-p14-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p14-f3",
+        "source_page": 14,
+        "source_bbox": [
+          315, 87.1199951171875, 398.6400146484375, 170.75999450683594
+        ],
+        "source_xref": 275,
+        "width": 700,
+        "height": 700,
+        "sha256": "8cb93b1913fc9d5e9d5fb2ec17f2a0dcfd11cede4bb734440faaf19fa84fd6e0",
+        "path": "assets/rc4gsv3-p14-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p14-f4",
+        "source_page": 14,
+        "source_bbox": [
+          178.0800018310547, 87.59999084472656, 261.239990234375,
+          170.75999450683594
+        ],
+        "source_xref": 276,
+        "width": 700,
+        "height": 700,
+        "sha256": "c16fd07e390d3a9c79e4343a06fdb46e454e76266f4ce722a7e84f298f52d083",
+        "path": "assets/rc4gsv3-p14-f4.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p14-f5",
+        "source_page": 14,
+        "source_bbox": [
+          465.8399963378906, 458.760009765625, 547.2000122070312,
+          540.1199951171875
+        ],
+        "source_xref": 277,
+        "width": 700,
+        "height": 700,
+        "sha256": "e0a3165f7455996b73c8549426f4aa9f21e94df089d65b64c04477eee730fea0",
+        "path": "assets/rc4gsv3-p14-f5.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p14-f6",
+        "source_page": 14,
+        "source_bbox": [
+          464.3999938964844, 263.03997802734375, 548.1599731445312,
+          346.79998779296875
+        ],
+        "source_xref": 278,
+        "width": 500,
+        "height": 500,
+        "sha256": "12a5f1360a8ea7a0c64aed5efb4898bc737de2df2138457200e3358c7be098bf",
+        "path": "assets/rc4gsv3-p14-f6.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p14-f7",
+        "source_page": 14,
+        "source_bbox": [
+          466.79998779296875, 630.9600219726562, 548.3999633789062,
+          712.5599975585938
+        ],
+        "source_xref": 279,
+        "width": 700,
+        "height": 700,
+        "sha256": "aabf4e5aeb274655c6725e90fbd1385e412a9b9303c1ba74378f8b41671cd0d5",
+        "path": "assets/rc4gsv3-p14-f7.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p14-f8",
+        "source_page": 14,
+        "source_bbox": [
+          464.3999938964844, 354.9599914550781, 548.1599731445312,
+          438.7200012207031
+        ],
+        "source_xref": 280,
+        "width": 700,
+        "height": 700,
+        "sha256": "9a9465075ca59e0dc5d00cd01aacdafade00b1ad9bb653b5dc25557100938aa8",
+        "path": "assets/rc4gsv3-p14-f8.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p14-f9",
+        "source_page": 14,
+        "source_bbox": [
+          465.7200012207031, 715.5599975585938, 549.239990234375,
+          799.0800170898438
+        ],
+        "source_xref": 281,
+        "width": 1000,
+        "height": 1000,
+        "sha256": "825d2afc8e108c5f9cfcb7d9e7e43eff139b5c35a5a79daa271a9bb5a9e129c6",
+        "path": "assets/rc4gsv3-p14-f9.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p15-f1",
+        "source_page": 15,
+        "source_bbox": [
+          59.400001525878906, 628.3199462890625, 137.52000427246094,
+          705.719970703125
+        ],
+        "source_xref": 288,
+        "width": 920,
+        "height": 911,
+        "sha256": "e09dd876a3a3bdfd3ef44a692d3dd196045ad0126c8fb4546892d94c8a41eccb",
+        "path": "assets/rc4gsv3-p15-f1.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p15-f2",
+        "source_page": 15,
+        "source_bbox": [
+          238.1999969482422, 626.1600341796875, 316.67999267578125,
+          704.6400146484375
+        ],
+        "source_xref": 290,
+        "width": 300,
+        "height": 300,
+        "sha256": "b594de6ad6193716d414f5dd2075bf548807306492d4c93068abd8eeda275cd2",
+        "path": "assets/rc4gsv3-p15-f2.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p15-f3",
+        "source_page": 15,
+        "source_bbox": [
+          426.6000061035156, 626.4000244140625, 505.08001708984375,
+          704.8800048828125
+        ],
+        "source_xref": 291,
+        "width": 300,
+        "height": 300,
+        "sha256": "431e63de74b468411ee93c0b359547841f0d88a21793abe7ab8ab7a4db141f37",
+        "path": "assets/rc4gsv3-p15-f3.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p15-f4",
+        "source_page": 15,
+        "source_bbox": [
+          469.32000732421875, 282.3599853515625, 549.9600219726562, 363
+        ],
+        "source_xref": 292,
+        "width": 500,
+        "height": 500,
+        "sha256": "40bec53eb698d46c4b6d2c5500bd593369864e086658a72e45f99b1bd8a674aa",
+        "path": "assets/rc4gsv3-p15-f4.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p15-f5",
+        "source_page": 15,
+        "source_bbox": [
+          467.6400146484375, 175.32000732421875, 551.1600341796875,
+          258.8399963378906
+        ],
+        "source_xref": 293,
+        "width": 700,
+        "height": 700,
+        "sha256": "7c1a43363ed1adb085c044203fbbbd75babba34bb2ec29cf68a1a3140ee791f5",
+        "path": "assets/rc4gsv3-p15-f5.jpeg"
+      },
+      {
+        "figure_id": "rc4gsv3-p15-f6",
+        "source_page": 15,
+        "source_bbox": [
+          467.8800048828125, 44.03999328613281, 552.239990234375,
+          128.39999389648438
+        ],
+        "source_xref": 294,
+        "width": 700,
+        "height": 700,
+        "sha256": "7b62e23186fc66bdce2ca1e91526308dcfa45f18f1aedb85e85f15660e9f86c9",
+        "path": "assets/rc4gsv3-p15-f6.jpeg"
+      }
+    ],
+    "publication_readiness": "WEB_QA_REQUIRED",
+    "publication_status": "UNPUBLISHED",
+    "pdf": "DEFERRED",
+    "knowledge": "DEFERRED",
+    "withheld_notice_count": 0,
+    "batch_id": "receiver-web-batch8",
+    "source_product_id": "rc4gs-v3",
+    "inventory_product_id": "rc4gsv3",
+    "web_qa_status": "QA_REQUIRED",
+    "figure_localization": "DEFERRED",
+    "untranslated_figure_string_count": null,
+    "translation_qa_status": "QA_REQUIRED",
+    "projection": "FULL_SOURCE_DRAFT",
+    "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+    "upstream_mdx_sha256": "81b9d9cb755631d4961ce61786200d1fbd2c8f6d9b2e8f868887d9366de38b1e"
+  },
+  "unit_ids": [
+    "rc4gsv3-p1-body",
+    "rc4gsv3-p1-f1-unit",
+    "rc4gsv3-p1-f2-unit",
+    "rc4gsv3-p1-f3-unit",
+    "rc4gsv3-p2-safety",
+    "rc4gsv3-p2-water-ingress",
+    "rc4gsv3-p2-body",
+    "rc4gsv3-p3-body",
+    "rc4gsv3-p4-body",
+    "rc4gsv3-p5-body",
+    "rc4gsv3-p5-f1-unit",
+    "rc4gsv3-p5-f2-unit",
+    "rc4gsv3-p6-body",
+    "rc4gsv3-p6-f1-unit",
+    "rc4gsv3-p6-f2-unit",
+    "rc4gsv3-p6-f3-unit",
+    "rc4gsv3-p6-f4-unit",
+    "rc4gsv3-p7-body",
+    "rc4gsv3-p7-f1-unit",
+    "rc4gsv3-p7-f2-unit",
+    "rc4gsv3-p8-body",
+    "rc4gsv3-p8-f1-unit",
+    "rc4gsv3-p8-f2-unit",
+    "rc4gsv3-p8-f3-unit",
+    "rc4gsv3-p9-body",
+    "rc4gsv3-p9-f1-unit",
+    "rc4gsv3-p9-f2-unit",
+    "rc4gsv3-p9-f3-unit",
+    "rc4gsv3-p9-f4-unit",
+    "rc4gsv3-p9-f5-unit",
+    "rc4gsv3-p9-f6-unit",
+    "rc4gsv3-p10-body",
+    "rc4gsv3-p10-f1-unit",
+    "rc4gsv3-p10-f2-unit",
+    "rc4gsv3-p10-f3-unit",
+    "rc4gsv3-p10-f4-unit",
+    "rc4gsv3-p10-f5-unit",
+    "rc4gsv3-p10-f6-unit",
+    "rc4gsv3-p10-f7-unit",
+    "rc4gsv3-p11-body",
+    "rc4gsv3-p11-f1-unit",
+    "rc4gsv3-p11-f2-unit",
+    "rc4gsv3-p11-f3-unit",
+    "rc4gsv3-p12-body",
+    "rc4gsv3-p12-f1-unit",
+    "rc4gsv3-p12-f2-unit",
+    "rc4gsv3-p12-f3-unit",
+    "rc4gsv3-p12-f4-unit",
+    "rc4gsv3-p12-f5-unit",
+    "rc4gsv3-p12-f6-unit",
+    "rc4gsv3-p13-body",
+    "rc4gsv3-p13-f1-unit",
+    "rc4gsv3-p13-f2-unit",
+    "rc4gsv3-p13-f3-unit",
+    "rc4gsv3-p13-f4-unit",
+    "rc4gsv3-p13-f5-unit",
+    "rc4gsv3-p13-f6-unit",
+    "rc4gsv3-p13-f7-unit",
+    "rc4gsv3-p13-f8-unit",
+    "rc4gsv3-p14-body",
+    "rc4gsv3-p14-f1-unit",
+    "rc4gsv3-p14-f2-unit",
+    "rc4gsv3-p14-f3-unit",
+    "rc4gsv3-p14-f4-unit",
+    "rc4gsv3-p14-f5-unit",
+    "rc4gsv3-p14-f6-unit",
+    "rc4gsv3-p14-f7-unit",
+    "rc4gsv3-p14-f8-unit",
+    "rc4gsv3-p14-f9-unit",
+    "rc4gsv3-p15-body",
+    "rc4gsv3-p15-tutorial-directory",
+    "rc4gsv3-p15-f1-unit",
+    "rc4gsv3-p15-f2-unit",
+    "rc4gsv3-p15-f3-unit",
+    "rc4gsv3-p15-f4-unit",
+    "rc4gsv3-p15-f5-unit",
+    "rc4gsv3-p15-f6-unit"
+  ],
+  "figure_ids": [
+    "rc4gsv3-p1-f1",
+    "rc4gsv3-p1-f2",
+    "rc4gsv3-p1-f3",
+    "rc4gsv3-p5-f1",
+    "rc4gsv3-p5-f2",
+    "rc4gsv3-p6-f1",
+    "rc4gsv3-p6-f2",
+    "rc4gsv3-p6-f3",
+    "rc4gsv3-p6-f4",
+    "rc4gsv3-p7-f1",
+    "rc4gsv3-p7-f2",
+    "rc4gsv3-p8-f1",
+    "rc4gsv3-p8-f2",
+    "rc4gsv3-p8-f3",
+    "rc4gsv3-p9-f1",
+    "rc4gsv3-p9-f2",
+    "rc4gsv3-p9-f3",
+    "rc4gsv3-p9-f4",
+    "rc4gsv3-p9-f5",
+    "rc4gsv3-p9-f6",
+    "rc4gsv3-p10-f1",
+    "rc4gsv3-p10-f2",
+    "rc4gsv3-p10-f3",
+    "rc4gsv3-p10-f4",
+    "rc4gsv3-p10-f5",
+    "rc4gsv3-p10-f6",
+    "rc4gsv3-p10-f7",
+    "rc4gsv3-p11-f1",
+    "rc4gsv3-p11-f2",
+    "rc4gsv3-p11-f3",
+    "rc4gsv3-p12-f1",
+    "rc4gsv3-p12-f2",
+    "rc4gsv3-p12-f3",
+    "rc4gsv3-p12-f4",
+    "rc4gsv3-p12-f5",
+    "rc4gsv3-p12-f6",
+    "rc4gsv3-p13-f1",
+    "rc4gsv3-p13-f2",
+    "rc4gsv3-p13-f3",
+    "rc4gsv3-p13-f4",
+    "rc4gsv3-p13-f5",
+    "rc4gsv3-p13-f6",
+    "rc4gsv3-p13-f7",
+    "rc4gsv3-p13-f8",
+    "rc4gsv3-p14-f1",
+    "rc4gsv3-p14-f2",
+    "rc4gsv3-p14-f3",
+    "rc4gsv3-p14-f4",
+    "rc4gsv3-p14-f5",
+    "rc4gsv3-p14-f6",
+    "rc4gsv3-p14-f7",
+    "rc4gsv3-p14-f8",
+    "rc4gsv3-p14-f9",
+    "rc4gsv3-p15-f1",
+    "rc4gsv3-p15-f2",
+    "rc4gsv3-p15-f3",
+    "rc4gsv3-p15-f4",
+    "rc4gsv3-p15-f5",
+    "rc4gsv3-p15-f6"
+  ],
+  "publication_fields_unchanged": true,
+  "initial_release_membership": 0,
+  "production_deployed": false,
+  "full_source_manifest_before": {
+    "product_id": "rc4gsv3",
+    "route": "/manuals/rc4gs-v3-official-edition/",
+    "source_candidate_sha256": "caa23a67e9c91e7109fdcdfd6b723c48c8ad6da9b6404e2db9f0cc59479adb9a",
+    "canonical_sha256": "1a80cf8cb21bd73f47ba2a76b36cede5f4bdcca533fc9d858f2d3d2ec432c7bd",
+    "source_sha256": "22ce7be55d2a95c9328da5ccc5eb4146058a3e206c25e6ae477e3311d59e445d",
+    "previous_mdx_sha256": "6a159eef6710d8e955d345fb17e5df823dac57f27fc6c71fcddd383a9efbdfb1",
+    "mdx_sha256": "caa23a67e9c91e7109fdcdfd6b723c48c8ad6da9b6404e2db9f0cc59479adb9a",
+    "units": 77,
+    "figures": 59,
+    "previous_figures": 3,
+    "previous_withheld_units": 68,
+    "preserved_withheld_units": [],
+    "nonisolated_unit_blocks_sha256": "ea967ee160c913a977a4095d67cf191f372e98e024c4a187d3a9f596d2f82199",
+    "table_count": 4
+  },
+  "full_source_manifest_after": {
+    "product_id": "rc4gsv3",
+    "route": "/manuals/rc4gs-v3-official-edition/",
+    "source_candidate_sha256": "81b9d9cb755631d4961ce61786200d1fbd2c8f6d9b2e8f868887d9366de38b1e",
+    "canonical_sha256": "88df40f88475e2d80f851e8e74faaa77be3f4eb81a6449b3d633c3a3bf176c02",
+    "source_sha256": "22ce7be55d2a95c9328da5ccc5eb4146058a3e206c25e6ae477e3311d59e445d",
+    "previous_mdx_sha256": "6a159eef6710d8e955d345fb17e5df823dac57f27fc6c71fcddd383a9efbdfb1",
+    "mdx_sha256": "81b9d9cb755631d4961ce61786200d1fbd2c8f6d9b2e8f868887d9366de38b1e",
+    "units": 77,
+    "figures": 59,
+    "previous_figures": 3,
+    "previous_withheld_units": 68,
+    "preserved_withheld_units": [],
+    "nonisolated_unit_blocks_sha256": "b569d7e2ab836af67a90f9ce3562211bf845fcf3b253a13a8d7ea46f944052ed",
+    "table_count": 4
+  }
+}

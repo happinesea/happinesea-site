@@ -1,0 +1,1265 @@
+{
+  "route": "/manuals/f450/",
+  "source_receipt": "manuals/f450/working/attitude-example-table-source-cells.json",
+  "source": {
+    "source": "sources/en/f450_manual.pdf",
+    "source_sha256": "8ccee2f180b77f7a5e45fdae223cf5b9c905352ecfa4465eecce2a3e89ed0d74",
+    "physical_page": 18,
+    "canonical_path": "manuals/f450/web-ja-v1/canonical.json",
+    "old_canonical_sha256": "b8cbbbb439fb0f0e6cf0abbc214feb42c342d1ececa2c52b521250de86aa9aad",
+    "old_source_revision": "38805db",
+    "new_canonical_sha256": "08eb252f34021f9f403c8be5bd31b2a665d2d76c60f20cfbfcd7b8b996ecf50a",
+    "unit_id": "f450-p18-body",
+    "documentary_scope": "ATTITUDE screen example values only; original labels preserved; no technical or publication approval.",
+    "insertion_after": "図中の「ATTITUDE」例では「CH: CH5」「SW3: SwC」「SW2: SwD」が表示され、モードの表示は「STABL.」「PHOLD」「LOITER」「ARCO」「AUTO」「HOVER」です。原典の表示名を保持しています。",
+    "table": "| モード | SWT |\n| --- | --- |\n| STABL. | ON |\n| PHOLD | OFF |\n| LOITER | OFF |\n| ARCO | OFF |\n| AUTO | OFF |\n| HOVER | OFF |",
+    "rows": [
+      {
+        "mode": "STABL.",
+        "swt": "ON",
+        "native_swt": "( ON )",
+        "mode_bbox_pt": [64.08, 626.38, 93.63, 639.73],
+        "swt_bbox_pt": [251.52, 625.78, 276.85, 639.13]
+      },
+      {
+        "mode": "PHOLD",
+        "swt": "OFF",
+        "native_swt": "( OFF )",
+        "mode_bbox_pt": [64.08, 644.38, 94.3, 657.73],
+        "swt_bbox_pt": [251.52, 644.74, 279.49, 658.09]
+      },
+      {
+        "mode": "LOITER",
+        "swt": "OFF",
+        "native_swt": "( OFF )",
+        "mode_bbox_pt": [64.08, 662.38, 94.55, 675.73],
+        "swt_bbox_pt": [251.52, 663.7, 279.49, 677.05]
+      },
+      {
+        "mode": "ARCO",
+        "swt": "OFF",
+        "native_swt": "( OFF )",
+        "mode_bbox_pt": [64.08, 680.38, 88.9, 693.73],
+        "swt_bbox_pt": [251.52, 682.78, 279.49, 696.13]
+      },
+      {
+        "mode": "AUTO",
+        "swt": "OFF",
+        "native_swt": "( OFF )",
+        "mode_bbox_pt": [64.08, 698.38, 89.5, 711.73],
+        "swt_bbox_pt": [251.52, 701.74, 279.49, 715.09]
+      },
+      {
+        "mode": "HOVER",
+        "swt": "OFF",
+        "native_swt": "( OFF )",
+        "mode_bbox_pt": [64.08, 716.38, 94.91, 729.73],
+        "swt_bbox_pt": [251.52, 720.7, 279.49, 734.05]
+      }
+    ],
+    "legacy_omission_claim": "product.f450.192"
+  },
+  "before_mdx_sha256": "81b4de21bf204855dce41357e61f98125d91ab5a2b3ed022d16e251325ceb1fe",
+  "after_mdx_sha256": "b4d717eae5a548fb1c058a3c2048cdca83d7ebcace6bc5db653788cace8fef22",
+  "metadata_before": {
+    "product_id": "f450",
+    "model": "F450",
+    "route": "/manuals/f450/",
+    "product_route": "/radiolink/f450/",
+    "source": {
+      "document_id": "f450_manual",
+      "repository_path": "sources/en/f450_manual.pdf",
+      "source_url": "https://www.radiolink.com/download/b39b9801d872959532520ebda0c90348.pdf",
+      "sha256": "8ccee2f180b77f7a5e45fdae223cf5b9c905352ecfa4465eecce2a3e89ed0d74",
+      "page_count": 25,
+      "version": null,
+      "product_scope": "F450 PNP / ARF; standard and video transmission variants"
+    },
+    "canonical_revision": "web-ja-v1",
+    "canonical_sha256": "b8cbbbb439fb0f0e6cf0abbc214feb42c342d1ececa2c52b521250de86aa9aad",
+    "mdx_sha256": "81b4de21bf204855dce41357e61f98125d91ab5a2b3ed022d16e251325ceb1fe",
+    "translation_qa_sha256": null,
+    "unit_ids": [
+      "f450-p1-body",
+      "f450-p1-f1-unit",
+      "f450-p1-f2-unit",
+      "f450-p1-f3-unit",
+      "f450-p2-body",
+      "f450-p2-body-battery",
+      "f450-p2-body-continued",
+      "f450-p3-body-warning",
+      "f450-p3-body-tail",
+      "f450-p4-body",
+      "f450-p5-body",
+      "f450-p6-body",
+      "f450-p6-f1-unit",
+      "f450-p7-body",
+      "f450-p8-body",
+      "f450-p8-f1-unit",
+      "f450-p8-f2-unit",
+      "f450-p8-f3-unit",
+      "f450-p8-f4-unit",
+      "f450-p8-f5-unit",
+      "f450-p8-f6-unit",
+      "f450-p9-body",
+      "f450-p9-body-warning",
+      "f450-p9-body-tail",
+      "f450-p9-f1-unit",
+      "f450-p10-body",
+      "f450-p10-f1-unit",
+      "f450-p10-f2-unit",
+      "f450-p10-f3-unit",
+      "f450-p10-f4-unit",
+      "f450-p11-body",
+      "f450-p11-f1-unit",
+      "f450-p11-f2-unit",
+      "f450-p12-body-warning",
+      "f450-p12-body-tail",
+      "f450-p13-body",
+      "f450-p13-f1-unit",
+      "f450-p14-body",
+      "f450-p14-f1-unit",
+      "f450-p14-f2-unit",
+      "f450-p15-body",
+      "f450-p15-f1-unit",
+      "f450-p15-f2-unit",
+      "f450-p16-body",
+      "f450-p16-body-warning",
+      "f450-p16-body-tail",
+      "f450-p16-f1-unit",
+      "f450-p16-f2-unit",
+      "f450-p16-f3-unit",
+      "f450-p17-body",
+      "f450-p17-f1-unit",
+      "f450-p17-f2-unit",
+      "f450-p18-body",
+      "f450-p18-f1-unit",
+      "f450-p18-f2-unit",
+      "f450-p18-f3-unit",
+      "f450-p19-body",
+      "f450-p19-f1-unit",
+      "f450-p19-f2-unit",
+      "f450-p20-body",
+      "f450-p20-f1-unit",
+      "f450-p20-f2-unit",
+      "f450-p21-body",
+      "f450-p21-f1-unit",
+      "f450-p22-body",
+      "f450-p22-body-warning",
+      "f450-p22-body-tail",
+      "f450-p22-f1-unit",
+      "f450-p23-body-warning",
+      "f450-p23-body-tail",
+      "f450-p23-f1-unit",
+      "f450-p24-body",
+      "f450-p24-f1-unit",
+      "f450-p25-body"
+    ],
+    "withheld_unit_ids": [],
+    "source_figures_total": 38,
+    "withheld_figure_ids": [],
+    "figures": [
+      {
+        "figure_id": "f450-p1-f1",
+        "source_page": 1,
+        "source_bbox": [
+          162.0, 89.27999877929688, 439.20001220703125, 172.44000244140625
+        ],
+        "source_xref": 8,
+        "width": 600,
+        "height": 180,
+        "sha256": "b419f9cddb66a2bf9d9ebb09122093104b66502756768b2a91ece764cd1de5cc",
+        "path": "assets/f450-p1-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p1-f2",
+        "source_page": 1,
+        "source_bbox": [
+          517.5599975585938, 795.8400268554688, 551.52001953125, 816.0
+        ],
+        "source_xref": 11,
+        "width": 104,
+        "height": 62,
+        "sha256": "0bc341181b07d9fb9e1e0138b00ff3c52fc9ae5d6f3cc5cc87a9ee44679e1974",
+        "path": "assets/f450-p1-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p1-f3",
+        "source_page": 1,
+        "source_bbox": [
+          53.63999938964844, 226.67999267578125, 539.6400146484375,
+          712.6799926757812
+        ],
+        "source_xref": 12,
+        "width": 2000,
+        "height": 2000,
+        "sha256": "3e5693621e46abccbf0fbe47c307bfc82734b5b617aaeee1abf2a02beb2e31c0",
+        "path": "assets/f450-p1-f3.jpeg"
+      },
+      {
+        "figure_id": "f450-p6-f1",
+        "source_page": 6,
+        "source_bbox": [
+          99.0, 311.0400390625, 491.3999938964844, 753.8400268554688
+        ],
+        "source_xref": 123,
+        "width": 2046,
+        "height": 2308,
+        "sha256": "cdae1854fe4c5ace7b0bedcb0f2537b57593db15bf4038d6545a81b471643bf0",
+        "path": "assets/f450-p6-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p8-f1",
+        "source_page": 8,
+        "source_bbox": [54.0, 267.0, 540.0, 513.9600219726562],
+        "source_xref": 136,
+        "width": 4765,
+        "height": 2421,
+        "sha256": "7b9d18a7fa9a94970cc12c1fc50fb95afaed6d6192f2c1ee32029e0619f1ae15",
+        "path": "assets/f450-p8-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p8-f2",
+        "source_page": 8,
+        "source_bbox": [
+          55.560001373291016, 522.5999755859375, 536.4000244140625,
+          762.719970703125
+        ],
+        "source_xref": 137,
+        "width": 757,
+        "height": 378,
+        "sha256": "422443016f2b1bc463fbe745d22fcfb96aa3802e801b765fa075fbd055f4445e",
+        "path": "assets/f450-p8-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p8-f3",
+        "source_page": 8,
+        "source_bbox": [
+          185.27999877929688, 568.9200439453125, 264.7200012207031,
+          620.6400146484375
+        ],
+        "source_xref": 143,
+        "width": 91,
+        "height": 69,
+        "sha256": "c45e52ce893e4c6c76a26187d8e496b038a24c58c4fc045ef28039cae5420e16",
+        "path": "assets/f450-p8-f3.jpeg"
+      },
+      {
+        "figure_id": "f450-p8-f4",
+        "source_page": 8,
+        "source_bbox": [
+          442.20001220703125, 565.9200439453125, 512.280029296875,
+          611.52001953125
+        ],
+        "source_xref": 143,
+        "width": 91,
+        "height": 69,
+        "sha256": "c45e52ce893e4c6c76a26187d8e496b038a24c58c4fc045ef28039cae5420e16",
+        "path": "assets/f450-p8-f4.jpeg"
+      },
+      {
+        "figure_id": "f450-p8-f5",
+        "source_page": 8,
+        "source_bbox": [
+          445.79998779296875, 681.4800415039062, 504.0, 728.6400146484375
+        ],
+        "source_xref": 143,
+        "width": 91,
+        "height": 69,
+        "sha256": "c45e52ce893e4c6c76a26187d8e496b038a24c58c4fc045ef28039cae5420e16",
+        "path": "assets/f450-p8-f5.jpeg"
+      },
+      {
+        "figure_id": "f450-p8-f6",
+        "source_page": 8,
+        "source_bbox": [
+          199.8000030517578, 685.2000122070312, 258.0, 732.3599853515625
+        ],
+        "source_xref": 143,
+        "width": 91,
+        "height": 69,
+        "sha256": "c45e52ce893e4c6c76a26187d8e496b038a24c58c4fc045ef28039cae5420e16",
+        "path": "assets/f450-p8-f6.jpeg"
+      },
+      {
+        "figure_id": "f450-p9-f1",
+        "source_page": 9,
+        "source_bbox": [
+          71.63999938964844, 230.04000854492188, 515.760009765625,
+          512.760009765625
+        ],
+        "source_xref": 146,
+        "width": 3804,
+        "height": 2421,
+        "sha256": "a3dce46f61c41cbc927d17c305c9cdb57ef50349753ee92fc833df8aaa3ed7c5",
+        "path": "assets/f450-p9-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p10-f1",
+        "source_page": 10,
+        "source_bbox": [
+          81.72000122070312, 78.60000610351562, 277.91998291015625,
+          275.0400085449219
+        ],
+        "source_xref": 156,
+        "width": 599,
+        "height": 600,
+        "sha256": "7c172bdf0abb4a9795ef334b4b630084d58b28309774367205ce92b4b86f9bab",
+        "path": "assets/f450-p10-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p10-f2",
+        "source_page": 10,
+        "source_bbox": [
+          315.6000061035156, 78.36001586914062, 520.4400024414062,
+          272.760009765625
+        ],
+        "source_xref": 157,
+        "width": 626,
+        "height": 594,
+        "sha256": "44b9d09d91f8551d10b8fe4a46a30e58369acdd9d3c1217264d9123178360802",
+        "path": "assets/f450-p10-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p10-f3",
+        "source_page": 10,
+        "source_bbox": [
+          78.36000061035156, 439.9200134277344, 290.3999938964844,
+          614.52001953125
+        ],
+        "source_xref": 158,
+        "width": 648,
+        "height": 534,
+        "sha256": "f5e4ea385c6cf61fa2de652568cbfd7e13e1e301c4bdbd79c469e87299414bfc",
+        "path": "assets/f450-p10-f3.jpeg"
+      },
+      {
+        "figure_id": "f450-p10-f4",
+        "source_page": 10,
+        "source_bbox": [
+          322.44000244140625, 439.20001220703125, 531.0, 614.760009765625
+        ],
+        "source_xref": 159,
+        "width": 637,
+        "height": 536,
+        "sha256": "d461ed8d669998f0fb9de64d16777d558db0ad568b96d674c1ba69c4005a76e9",
+        "path": "assets/f450-p10-f4.jpeg"
+      },
+      {
+        "figure_id": "f450-p11-f1",
+        "source_page": 11,
+        "source_bbox": [
+          39.0, 225.95999145507812, 308.8800048828125, 394.67999267578125
+        ],
+        "source_xref": 162,
+        "width": 800,
+        "height": 500,
+        "sha256": "6219eb0f7a6b56734b6feccc7c913356545d29c66d6102ebc608e89e504f5e0f",
+        "path": "assets/f450-p11-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p11-f2",
+        "source_page": 11,
+        "source_bbox": [
+          318.9599914550781, 226.07998657226562, 554.0399780273438,
+          394.0799865722656
+        ],
+        "source_xref": 163,
+        "width": 700,
+        "height": 500,
+        "sha256": "dd828e96dd80aa535c9e5c3b3894e88d1910f7182062364310e83a2b181b0268",
+        "path": "assets/f450-p11-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p13-f1",
+        "source_page": 13,
+        "source_bbox": [
+          134.0500030517578, 72.0, 420.0579833984375, 286.50799560546875
+        ],
+        "source_xref": 175,
+        "width": 800,
+        "height": 600,
+        "sha256": "6eddecab2fc322bf64009071f5f5e6175c51ecf6f08a97da3ac3e88f49b54b70",
+        "path": "assets/f450-p13-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p14-f1",
+        "source_page": 14,
+        "source_bbox": [
+          54.2400016784668, 155.28001403808594, 523.7999877929688,
+          335.6400146484375
+        ],
+        "source_xref": 180,
+        "width": 1435,
+        "height": 551,
+        "sha256": "aaac21b4e3ce860eebcfb2b68a9e4a17114d68519dbfad5f33a56ff8bf466f62",
+        "path": "assets/f450-p14-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p14-f2",
+        "source_page": 14,
+        "source_bbox": [
+          55.20000076293945, 342.6000061035156, 525.8400268554688, 555.0
+        ],
+        "source_xref": 181,
+        "width": 1438,
+        "height": 649,
+        "sha256": "852f0ece36b583f5739ab9f619783ddd971a1174c31d5b8b1745f052a3bd4920",
+        "path": "assets/f450-p14-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p15-f1",
+        "source_page": 15,
+        "source_bbox": [
+          381.0, 383.8800048828125, 542.1600341796875, 504.7200012207031
+        ],
+        "source_xref": 185,
+        "width": 607,
+        "height": 455,
+        "sha256": "48c41a4e70f2ceed04399dd0ae2bec958df907faca4b5674f6e47da36e28af2e",
+        "path": "assets/f450-p15-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p15-f2",
+        "source_page": 15,
+        "source_bbox": [
+          379.20001220703125, 518.6400146484375, 541.9200439453125,
+          640.800048828125
+        ],
+        "source_xref": 186,
+        "width": 609,
+        "height": 457,
+        "sha256": "018bc78c052628d74f58ee44489d9c7cf3931d6dfcd8fbb83611fa859a6ea598",
+        "path": "assets/f450-p15-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p16-f1",
+        "source_page": 16,
+        "source_bbox": [
+          56.52000045776367, 118.55998229980469, 537.47998046875,
+          283.79998779296875
+        ],
+        "source_xref": 196,
+        "width": 1595,
+        "height": 548,
+        "sha256": "92fe5ecb644a31af62fdff6785a152682f7f4109c42d487e2e11c5ab2fbb3bd1",
+        "path": "assets/f450-p16-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p16-f2",
+        "source_page": 16,
+        "source_bbox": [
+          96.0, 385.32000732421875, 476.1600036621094, 489.4800109863281
+        ],
+        "source_xref": 197,
+        "width": 523,
+        "height": 144,
+        "sha256": "c1373d922b19cbed1d98197d7f0bd361718f325b46f5afc246c7966612fbdb8d",
+        "path": "assets/f450-p16-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p16-f3",
+        "source_page": 16,
+        "source_bbox": [
+          120.0, 559.7999877929688, 450.9599914550781, 667.7999877929688
+        ],
+        "source_xref": 198,
+        "width": 442,
+        "height": 144,
+        "sha256": "8bf0d84b02fdb0cdab8db5ed653ed11bf0b8f11552227e01e0faeb87b9f361a5",
+        "path": "assets/f450-p16-f3.jpeg"
+      },
+      {
+        "figure_id": "f450-p17-f1",
+        "source_page": 17,
+        "source_bbox": [
+          108.23999786376953, 84.0, 493.67999267578125, 229.9199981689453
+        ],
+        "source_xref": 201,
+        "width": 700,
+        "height": 265,
+        "sha256": "3cb5b9070bcf3cce6bab260fe9902d942681c761241ec2a461d734f3c33634fd",
+        "path": "assets/f450-p17-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p17-f2",
+        "source_page": 17,
+        "source_bbox": [
+          56.52000045776367, 390.7200012207031, 538.0800170898438,
+          556.5599975585938
+        ],
+        "source_xref": 202,
+        "width": 1597,
+        "height": 550,
+        "sha256": "273e934fd1ede541e60638f4d8dd207f55c6a7528bc6a5626c0c07f6d15c4ca6",
+        "path": "assets/f450-p17-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p18-f1",
+        "source_page": 18,
+        "source_bbox": [
+          103.19999694824219, 121.32000732421875, 476.27996826171875,
+          354.4800109863281
+        ],
+        "source_xref": 162,
+        "width": 800,
+        "height": 500,
+        "sha256": "6219eb0f7a6b56734b6feccc7c913356545d29c66d6102ebc608e89e504f5e0f",
+        "path": "assets/f450-p18-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p18-f2",
+        "source_page": 18,
+        "source_bbox": [
+          317.760009765625, 567.5999755859375, 548.52001953125,
+          732.3599853515625
+        ],
+        "source_xref": 163,
+        "width": 700,
+        "height": 500,
+        "sha256": "dd828e96dd80aa535c9e5c3b3894e88d1910f7182062364310e83a2b181b0268",
+        "path": "assets/f450-p18-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p18-f3",
+        "source_page": 18,
+        "source_bbox": [
+          48.720001220703125, 550.7999877929688, 315.0, 748.5599975585938
+        ],
+        "source_xref": 206,
+        "width": 647,
+        "height": 481,
+        "sha256": "b2dc8d6822288fd4fc0f2e038d4d550d6e2ca337761c685ecd70694ac6140152",
+        "path": "assets/f450-p18-f3.jpeg"
+      },
+      {
+        "figure_id": "f450-p19-f1",
+        "source_page": 19,
+        "source_bbox": [
+          57.47999954223633, 190.1999969482422, 538.6799926757812,
+          373.55999755859375
+        ],
+        "source_xref": 209,
+        "width": 1596,
+        "height": 608,
+        "sha256": "31aecc68f37d85b62e3e8811a43adbb768e1396c38850367bc0037dcc1b542b7",
+        "path": "assets/f450-p19-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p19-f2",
+        "source_page": 19,
+        "source_bbox": [
+          54.0, 574.6799926757812, 535.5599975585938, 738.47998046875
+        ],
+        "source_xref": 210,
+        "width": 1593,
+        "height": 542,
+        "sha256": "9cd3c98766e45ac414ed765f5376a7d7fdf4b01be8aad2c8a2e6e961ef5d5d12",
+        "path": "assets/f450-p19-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p20-f1",
+        "source_page": 20,
+        "source_bbox": [
+          59.040000915527344, 497.1600341796875, 540.239990234375,
+          670.2000122070312
+        ],
+        "source_xref": 214,
+        "width": 1596,
+        "height": 574,
+        "sha256": "bc1d7dc174cbe44a44bf7c28d7a69b740c197f7ca659ccc2564e5b4208448cbd",
+        "path": "assets/f450-p20-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p20-f2",
+        "source_page": 20,
+        "source_bbox": [
+          54.0, 90.84001159667969, 535.5599975585938, 258.4800109863281
+        ],
+        "source_xref": 215,
+        "width": 1597,
+        "height": 556,
+        "sha256": "0b2f63fb0d025da32d9bf9412e2757f3d730e129e6fa5d548ba0b2557bdf5cce",
+        "path": "assets/f450-p20-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p21-f1",
+        "source_page": 21,
+        "source_bbox": [
+          165.24000549316406, 351.0, 379.91998291015625, 514.5599975585938
+        ],
+        "source_xref": 218,
+        "width": 588,
+        "height": 448,
+        "sha256": "49459d202f86bb25d18bbc32e3437aba78191dddea24da91e7dd6edbce0111f0",
+        "path": "assets/f450-p21-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p22-f1",
+        "source_page": 22,
+        "source_bbox": [
+          66.72000122070312, 84.36000061035156, 525.47998046875,
+          292.44000244140625
+        ],
+        "source_xref": 221,
+        "width": 1024,
+        "height": 489,
+        "sha256": "f3a680182d4b59e88a662820089ef71c29c81c71c0bd737d53dac09fb11b986f",
+        "path": "assets/f450-p22-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p23-f1",
+        "source_page": 23,
+        "source_bbox": [54.0, 72.0, 539.0400390625, 380.760009765625],
+        "source_xref": 228,
+        "width": 3804,
+        "height": 2421,
+        "sha256": "41a0082f22e7b73f8b31416244cad49cb1f41e5559cadc340ba6ee5b982f45ae",
+        "path": "assets/f450-p23-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p24-f1",
+        "source_page": 24,
+        "source_bbox": [
+          98.5199966430664, 322.9200439453125, 493.91998291015625,
+          602.280029296875
+        ],
+        "source_xref": 237,
+        "width": 1268,
+        "height": 896,
+        "sha256": "d21868111e0176757cabc8339637ebbd43a445e4bfb975bdaa5e35027bb75f64",
+        "path": "assets/f450-p24-f1.jpeg"
+      }
+    ],
+    "publication_readiness": "WEB_QA_REQUIRED",
+    "publication_status": "UNPUBLISHED",
+    "pdf": "DEFERRED",
+    "knowledge": "DEFERRED",
+    "withheld_notice_count": 0,
+    "batch_id": "receiver-web-batch8",
+    "source_product_id": "f450",
+    "inventory_product_id": "f450",
+    "web_qa_status": "QA_REQUIRED",
+    "figure_localization": "DEFERRED",
+    "untranslated_figure_string_count": null,
+    "translation_qa_status": "QA_REQUIRED",
+    "projection": "FULL_SOURCE_DRAFT",
+    "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+    "upstream_mdx_sha256": "81b4de21bf204855dce41357e61f98125d91ab5a2b3ed022d16e251325ceb1fe"
+  },
+  "metadata_after": {
+    "product_id": "f450",
+    "model": "F450",
+    "route": "/manuals/f450/",
+    "product_route": "/radiolink/f450/",
+    "source": {
+      "document_id": "f450_manual",
+      "repository_path": "sources/en/f450_manual.pdf",
+      "source_url": "https://www.radiolink.com/download/b39b9801d872959532520ebda0c90348.pdf",
+      "sha256": "8ccee2f180b77f7a5e45fdae223cf5b9c905352ecfa4465eecce2a3e89ed0d74",
+      "page_count": 25,
+      "version": null,
+      "product_scope": "F450 PNP / ARF; standard and video transmission variants"
+    },
+    "canonical_revision": "web-ja-v1",
+    "canonical_sha256": "08eb252f34021f9f403c8be5bd31b2a665d2d76c60f20cfbfcd7b8b996ecf50a",
+    "mdx_sha256": "b4d717eae5a548fb1c058a3c2048cdca83d7ebcace6bc5db653788cace8fef22",
+    "translation_qa_sha256": null,
+    "unit_ids": [
+      "f450-p1-body",
+      "f450-p1-f1-unit",
+      "f450-p1-f2-unit",
+      "f450-p1-f3-unit",
+      "f450-p2-body",
+      "f450-p2-body-battery",
+      "f450-p2-body-continued",
+      "f450-p3-body-warning",
+      "f450-p3-body-tail",
+      "f450-p4-body",
+      "f450-p5-body",
+      "f450-p6-body",
+      "f450-p6-f1-unit",
+      "f450-p7-body",
+      "f450-p8-body",
+      "f450-p8-f1-unit",
+      "f450-p8-f2-unit",
+      "f450-p8-f3-unit",
+      "f450-p8-f4-unit",
+      "f450-p8-f5-unit",
+      "f450-p8-f6-unit",
+      "f450-p9-body",
+      "f450-p9-body-warning",
+      "f450-p9-body-tail",
+      "f450-p9-f1-unit",
+      "f450-p10-body",
+      "f450-p10-f1-unit",
+      "f450-p10-f2-unit",
+      "f450-p10-f3-unit",
+      "f450-p10-f4-unit",
+      "f450-p11-body",
+      "f450-p11-f1-unit",
+      "f450-p11-f2-unit",
+      "f450-p12-body-warning",
+      "f450-p12-body-tail",
+      "f450-p13-body",
+      "f450-p13-f1-unit",
+      "f450-p14-body",
+      "f450-p14-f1-unit",
+      "f450-p14-f2-unit",
+      "f450-p15-body",
+      "f450-p15-f1-unit",
+      "f450-p15-f2-unit",
+      "f450-p16-body",
+      "f450-p16-body-warning",
+      "f450-p16-body-tail",
+      "f450-p16-f1-unit",
+      "f450-p16-f2-unit",
+      "f450-p16-f3-unit",
+      "f450-p17-body",
+      "f450-p17-f1-unit",
+      "f450-p17-f2-unit",
+      "f450-p18-body",
+      "f450-p18-f1-unit",
+      "f450-p18-f2-unit",
+      "f450-p18-f3-unit",
+      "f450-p19-body",
+      "f450-p19-f1-unit",
+      "f450-p19-f2-unit",
+      "f450-p20-body",
+      "f450-p20-f1-unit",
+      "f450-p20-f2-unit",
+      "f450-p21-body",
+      "f450-p21-f1-unit",
+      "f450-p22-body",
+      "f450-p22-body-warning",
+      "f450-p22-body-tail",
+      "f450-p22-f1-unit",
+      "f450-p23-body-warning",
+      "f450-p23-body-tail",
+      "f450-p23-f1-unit",
+      "f450-p24-body",
+      "f450-p24-f1-unit",
+      "f450-p25-body"
+    ],
+    "withheld_unit_ids": [],
+    "source_figures_total": 38,
+    "withheld_figure_ids": [],
+    "figures": [
+      {
+        "figure_id": "f450-p1-f1",
+        "source_page": 1,
+        "source_bbox": [
+          162.0, 89.27999877929688, 439.20001220703125, 172.44000244140625
+        ],
+        "source_xref": 8,
+        "width": 600,
+        "height": 180,
+        "sha256": "b419f9cddb66a2bf9d9ebb09122093104b66502756768b2a91ece764cd1de5cc",
+        "path": "assets/f450-p1-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p1-f2",
+        "source_page": 1,
+        "source_bbox": [
+          517.5599975585938, 795.8400268554688, 551.52001953125, 816.0
+        ],
+        "source_xref": 11,
+        "width": 104,
+        "height": 62,
+        "sha256": "0bc341181b07d9fb9e1e0138b00ff3c52fc9ae5d6f3cc5cc87a9ee44679e1974",
+        "path": "assets/f450-p1-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p1-f3",
+        "source_page": 1,
+        "source_bbox": [
+          53.63999938964844, 226.67999267578125, 539.6400146484375,
+          712.6799926757812
+        ],
+        "source_xref": 12,
+        "width": 2000,
+        "height": 2000,
+        "sha256": "3e5693621e46abccbf0fbe47c307bfc82734b5b617aaeee1abf2a02beb2e31c0",
+        "path": "assets/f450-p1-f3.jpeg"
+      },
+      {
+        "figure_id": "f450-p6-f1",
+        "source_page": 6,
+        "source_bbox": [
+          99.0, 311.0400390625, 491.3999938964844, 753.8400268554688
+        ],
+        "source_xref": 123,
+        "width": 2046,
+        "height": 2308,
+        "sha256": "cdae1854fe4c5ace7b0bedcb0f2537b57593db15bf4038d6545a81b471643bf0",
+        "path": "assets/f450-p6-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p8-f1",
+        "source_page": 8,
+        "source_bbox": [54.0, 267.0, 540.0, 513.9600219726562],
+        "source_xref": 136,
+        "width": 4765,
+        "height": 2421,
+        "sha256": "7b9d18a7fa9a94970cc12c1fc50fb95afaed6d6192f2c1ee32029e0619f1ae15",
+        "path": "assets/f450-p8-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p8-f2",
+        "source_page": 8,
+        "source_bbox": [
+          55.560001373291016, 522.5999755859375, 536.4000244140625,
+          762.719970703125
+        ],
+        "source_xref": 137,
+        "width": 757,
+        "height": 378,
+        "sha256": "422443016f2b1bc463fbe745d22fcfb96aa3802e801b765fa075fbd055f4445e",
+        "path": "assets/f450-p8-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p8-f3",
+        "source_page": 8,
+        "source_bbox": [
+          185.27999877929688, 568.9200439453125, 264.7200012207031,
+          620.6400146484375
+        ],
+        "source_xref": 143,
+        "width": 91,
+        "height": 69,
+        "sha256": "c45e52ce893e4c6c76a26187d8e496b038a24c58c4fc045ef28039cae5420e16",
+        "path": "assets/f450-p8-f3.jpeg"
+      },
+      {
+        "figure_id": "f450-p8-f4",
+        "source_page": 8,
+        "source_bbox": [
+          442.20001220703125, 565.9200439453125, 512.280029296875,
+          611.52001953125
+        ],
+        "source_xref": 143,
+        "width": 91,
+        "height": 69,
+        "sha256": "c45e52ce893e4c6c76a26187d8e496b038a24c58c4fc045ef28039cae5420e16",
+        "path": "assets/f450-p8-f4.jpeg"
+      },
+      {
+        "figure_id": "f450-p8-f5",
+        "source_page": 8,
+        "source_bbox": [
+          445.79998779296875, 681.4800415039062, 504.0, 728.6400146484375
+        ],
+        "source_xref": 143,
+        "width": 91,
+        "height": 69,
+        "sha256": "c45e52ce893e4c6c76a26187d8e496b038a24c58c4fc045ef28039cae5420e16",
+        "path": "assets/f450-p8-f5.jpeg"
+      },
+      {
+        "figure_id": "f450-p8-f6",
+        "source_page": 8,
+        "source_bbox": [
+          199.8000030517578, 685.2000122070312, 258.0, 732.3599853515625
+        ],
+        "source_xref": 143,
+        "width": 91,
+        "height": 69,
+        "sha256": "c45e52ce893e4c6c76a26187d8e496b038a24c58c4fc045ef28039cae5420e16",
+        "path": "assets/f450-p8-f6.jpeg"
+      },
+      {
+        "figure_id": "f450-p9-f1",
+        "source_page": 9,
+        "source_bbox": [
+          71.63999938964844, 230.04000854492188, 515.760009765625,
+          512.760009765625
+        ],
+        "source_xref": 146,
+        "width": 3804,
+        "height": 2421,
+        "sha256": "a3dce46f61c41cbc927d17c305c9cdb57ef50349753ee92fc833df8aaa3ed7c5",
+        "path": "assets/f450-p9-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p10-f1",
+        "source_page": 10,
+        "source_bbox": [
+          81.72000122070312, 78.60000610351562, 277.91998291015625,
+          275.0400085449219
+        ],
+        "source_xref": 156,
+        "width": 599,
+        "height": 600,
+        "sha256": "7c172bdf0abb4a9795ef334b4b630084d58b28309774367205ce92b4b86f9bab",
+        "path": "assets/f450-p10-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p10-f2",
+        "source_page": 10,
+        "source_bbox": [
+          315.6000061035156, 78.36001586914062, 520.4400024414062,
+          272.760009765625
+        ],
+        "source_xref": 157,
+        "width": 626,
+        "height": 594,
+        "sha256": "44b9d09d91f8551d10b8fe4a46a30e58369acdd9d3c1217264d9123178360802",
+        "path": "assets/f450-p10-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p10-f3",
+        "source_page": 10,
+        "source_bbox": [
+          78.36000061035156, 439.9200134277344, 290.3999938964844,
+          614.52001953125
+        ],
+        "source_xref": 158,
+        "width": 648,
+        "height": 534,
+        "sha256": "f5e4ea385c6cf61fa2de652568cbfd7e13e1e301c4bdbd79c469e87299414bfc",
+        "path": "assets/f450-p10-f3.jpeg"
+      },
+      {
+        "figure_id": "f450-p10-f4",
+        "source_page": 10,
+        "source_bbox": [
+          322.44000244140625, 439.20001220703125, 531.0, 614.760009765625
+        ],
+        "source_xref": 159,
+        "width": 637,
+        "height": 536,
+        "sha256": "d461ed8d669998f0fb9de64d16777d558db0ad568b96d674c1ba69c4005a76e9",
+        "path": "assets/f450-p10-f4.jpeg"
+      },
+      {
+        "figure_id": "f450-p11-f1",
+        "source_page": 11,
+        "source_bbox": [
+          39.0, 225.95999145507812, 308.8800048828125, 394.67999267578125
+        ],
+        "source_xref": 162,
+        "width": 800,
+        "height": 500,
+        "sha256": "6219eb0f7a6b56734b6feccc7c913356545d29c66d6102ebc608e89e504f5e0f",
+        "path": "assets/f450-p11-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p11-f2",
+        "source_page": 11,
+        "source_bbox": [
+          318.9599914550781, 226.07998657226562, 554.0399780273438,
+          394.0799865722656
+        ],
+        "source_xref": 163,
+        "width": 700,
+        "height": 500,
+        "sha256": "dd828e96dd80aa535c9e5c3b3894e88d1910f7182062364310e83a2b181b0268",
+        "path": "assets/f450-p11-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p13-f1",
+        "source_page": 13,
+        "source_bbox": [
+          134.0500030517578, 72.0, 420.0579833984375, 286.50799560546875
+        ],
+        "source_xref": 175,
+        "width": 800,
+        "height": 600,
+        "sha256": "6eddecab2fc322bf64009071f5f5e6175c51ecf6f08a97da3ac3e88f49b54b70",
+        "path": "assets/f450-p13-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p14-f1",
+        "source_page": 14,
+        "source_bbox": [
+          54.2400016784668, 155.28001403808594, 523.7999877929688,
+          335.6400146484375
+        ],
+        "source_xref": 180,
+        "width": 1435,
+        "height": 551,
+        "sha256": "aaac21b4e3ce860eebcfb2b68a9e4a17114d68519dbfad5f33a56ff8bf466f62",
+        "path": "assets/f450-p14-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p14-f2",
+        "source_page": 14,
+        "source_bbox": [
+          55.20000076293945, 342.6000061035156, 525.8400268554688, 555.0
+        ],
+        "source_xref": 181,
+        "width": 1438,
+        "height": 649,
+        "sha256": "852f0ece36b583f5739ab9f619783ddd971a1174c31d5b8b1745f052a3bd4920",
+        "path": "assets/f450-p14-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p15-f1",
+        "source_page": 15,
+        "source_bbox": [
+          381.0, 383.8800048828125, 542.1600341796875, 504.7200012207031
+        ],
+        "source_xref": 185,
+        "width": 607,
+        "height": 455,
+        "sha256": "48c41a4e70f2ceed04399dd0ae2bec958df907faca4b5674f6e47da36e28af2e",
+        "path": "assets/f450-p15-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p15-f2",
+        "source_page": 15,
+        "source_bbox": [
+          379.20001220703125, 518.6400146484375, 541.9200439453125,
+          640.800048828125
+        ],
+        "source_xref": 186,
+        "width": 609,
+        "height": 457,
+        "sha256": "018bc78c052628d74f58ee44489d9c7cf3931d6dfcd8fbb83611fa859a6ea598",
+        "path": "assets/f450-p15-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p16-f1",
+        "source_page": 16,
+        "source_bbox": [
+          56.52000045776367, 118.55998229980469, 537.47998046875,
+          283.79998779296875
+        ],
+        "source_xref": 196,
+        "width": 1595,
+        "height": 548,
+        "sha256": "92fe5ecb644a31af62fdff6785a152682f7f4109c42d487e2e11c5ab2fbb3bd1",
+        "path": "assets/f450-p16-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p16-f2",
+        "source_page": 16,
+        "source_bbox": [
+          96.0, 385.32000732421875, 476.1600036621094, 489.4800109863281
+        ],
+        "source_xref": 197,
+        "width": 523,
+        "height": 144,
+        "sha256": "c1373d922b19cbed1d98197d7f0bd361718f325b46f5afc246c7966612fbdb8d",
+        "path": "assets/f450-p16-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p16-f3",
+        "source_page": 16,
+        "source_bbox": [
+          120.0, 559.7999877929688, 450.9599914550781, 667.7999877929688
+        ],
+        "source_xref": 198,
+        "width": 442,
+        "height": 144,
+        "sha256": "8bf0d84b02fdb0cdab8db5ed653ed11bf0b8f11552227e01e0faeb87b9f361a5",
+        "path": "assets/f450-p16-f3.jpeg"
+      },
+      {
+        "figure_id": "f450-p17-f1",
+        "source_page": 17,
+        "source_bbox": [
+          108.23999786376953, 84.0, 493.67999267578125, 229.9199981689453
+        ],
+        "source_xref": 201,
+        "width": 700,
+        "height": 265,
+        "sha256": "3cb5b9070bcf3cce6bab260fe9902d942681c761241ec2a461d734f3c33634fd",
+        "path": "assets/f450-p17-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p17-f2",
+        "source_page": 17,
+        "source_bbox": [
+          56.52000045776367, 390.7200012207031, 538.0800170898438,
+          556.5599975585938
+        ],
+        "source_xref": 202,
+        "width": 1597,
+        "height": 550,
+        "sha256": "273e934fd1ede541e60638f4d8dd207f55c6a7528bc6a5626c0c07f6d15c4ca6",
+        "path": "assets/f450-p17-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p18-f1",
+        "source_page": 18,
+        "source_bbox": [
+          103.19999694824219, 121.32000732421875, 476.27996826171875,
+          354.4800109863281
+        ],
+        "source_xref": 162,
+        "width": 800,
+        "height": 500,
+        "sha256": "6219eb0f7a6b56734b6feccc7c913356545d29c66d6102ebc608e89e504f5e0f",
+        "path": "assets/f450-p18-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p18-f2",
+        "source_page": 18,
+        "source_bbox": [
+          317.760009765625, 567.5999755859375, 548.52001953125,
+          732.3599853515625
+        ],
+        "source_xref": 163,
+        "width": 700,
+        "height": 500,
+        "sha256": "dd828e96dd80aa535c9e5c3b3894e88d1910f7182062364310e83a2b181b0268",
+        "path": "assets/f450-p18-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p18-f3",
+        "source_page": 18,
+        "source_bbox": [
+          48.720001220703125, 550.7999877929688, 315.0, 748.5599975585938
+        ],
+        "source_xref": 206,
+        "width": 647,
+        "height": 481,
+        "sha256": "b2dc8d6822288fd4fc0f2e038d4d550d6e2ca337761c685ecd70694ac6140152",
+        "path": "assets/f450-p18-f3.jpeg"
+      },
+      {
+        "figure_id": "f450-p19-f1",
+        "source_page": 19,
+        "source_bbox": [
+          57.47999954223633, 190.1999969482422, 538.6799926757812,
+          373.55999755859375
+        ],
+        "source_xref": 209,
+        "width": 1596,
+        "height": 608,
+        "sha256": "31aecc68f37d85b62e3e8811a43adbb768e1396c38850367bc0037dcc1b542b7",
+        "path": "assets/f450-p19-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p19-f2",
+        "source_page": 19,
+        "source_bbox": [
+          54.0, 574.6799926757812, 535.5599975585938, 738.47998046875
+        ],
+        "source_xref": 210,
+        "width": 1593,
+        "height": 542,
+        "sha256": "9cd3c98766e45ac414ed765f5376a7d7fdf4b01be8aad2c8a2e6e961ef5d5d12",
+        "path": "assets/f450-p19-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p20-f1",
+        "source_page": 20,
+        "source_bbox": [
+          59.040000915527344, 497.1600341796875, 540.239990234375,
+          670.2000122070312
+        ],
+        "source_xref": 214,
+        "width": 1596,
+        "height": 574,
+        "sha256": "bc1d7dc174cbe44a44bf7c28d7a69b740c197f7ca659ccc2564e5b4208448cbd",
+        "path": "assets/f450-p20-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p20-f2",
+        "source_page": 20,
+        "source_bbox": [
+          54.0, 90.84001159667969, 535.5599975585938, 258.4800109863281
+        ],
+        "source_xref": 215,
+        "width": 1597,
+        "height": 556,
+        "sha256": "0b2f63fb0d025da32d9bf9412e2757f3d730e129e6fa5d548ba0b2557bdf5cce",
+        "path": "assets/f450-p20-f2.jpeg"
+      },
+      {
+        "figure_id": "f450-p21-f1",
+        "source_page": 21,
+        "source_bbox": [
+          165.24000549316406, 351.0, 379.91998291015625, 514.5599975585938
+        ],
+        "source_xref": 218,
+        "width": 588,
+        "height": 448,
+        "sha256": "49459d202f86bb25d18bbc32e3437aba78191dddea24da91e7dd6edbce0111f0",
+        "path": "assets/f450-p21-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p22-f1",
+        "source_page": 22,
+        "source_bbox": [
+          66.72000122070312, 84.36000061035156, 525.47998046875,
+          292.44000244140625
+        ],
+        "source_xref": 221,
+        "width": 1024,
+        "height": 489,
+        "sha256": "f3a680182d4b59e88a662820089ef71c29c81c71c0bd737d53dac09fb11b986f",
+        "path": "assets/f450-p22-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p23-f1",
+        "source_page": 23,
+        "source_bbox": [54.0, 72.0, 539.0400390625, 380.760009765625],
+        "source_xref": 228,
+        "width": 3804,
+        "height": 2421,
+        "sha256": "41a0082f22e7b73f8b31416244cad49cb1f41e5559cadc340ba6ee5b982f45ae",
+        "path": "assets/f450-p23-f1.jpeg"
+      },
+      {
+        "figure_id": "f450-p24-f1",
+        "source_page": 24,
+        "source_bbox": [
+          98.5199966430664, 322.9200439453125, 493.91998291015625,
+          602.280029296875
+        ],
+        "source_xref": 237,
+        "width": 1268,
+        "height": 896,
+        "sha256": "d21868111e0176757cabc8339637ebbd43a445e4bfb975bdaa5e35027bb75f64",
+        "path": "assets/f450-p24-f1.jpeg"
+      }
+    ],
+    "publication_readiness": "WEB_QA_REQUIRED",
+    "publication_status": "UNPUBLISHED",
+    "pdf": "DEFERRED",
+    "knowledge": "DEFERRED",
+    "withheld_notice_count": 0,
+    "batch_id": "receiver-web-batch8",
+    "source_product_id": "f450",
+    "inventory_product_id": "f450",
+    "web_qa_status": "QA_REQUIRED",
+    "figure_localization": "DEFERRED",
+    "untranslated_figure_string_count": null,
+    "translation_qa_status": "QA_REQUIRED",
+    "projection": "FULL_SOURCE_DRAFT",
+    "draft_scope": "FULL_CANONICAL_NO_SOURCE_OMISSIONS",
+    "upstream_mdx_sha256": "b4d717eae5a548fb1c058a3c2048cdca83d7ebcace6bc5db653788cace8fef22"
+  },
+  "table_rows": 6,
+  "preserved_publication_gate": "UNPUBLISHED",
+  "rendered_check": {
+    "desktop_width": 1440,
+    "mobile_width": 390,
+    "table_cells_visible": true,
+    "page_overflow": false,
+    "captured_original_figure_pixels": false,
+    "decoded_source_figures_each": 38,
+    "toc_links_checked": 28,
+    "broken_toc_links": 0,
+    "existing_unit_anchor": "f450-p18-body",
+    "canonical": "https://happinesea.com/manuals/f450/",
+    "screenshots": [
+      {
+        "path": "docs/reviews/f450-attitude-example-dec17/desktop.png",
+        "sha256": "241759c1ec2bc862bb34b0b52988929efc1978cc70f262550be3d12c0ad6768d",
+        "viewport_width": 1440,
+        "independent_visual_check": "six table rows and example context"
+      },
+      {
+        "path": "docs/reviews/f450-attitude-example-dec17/mobile.png",
+        "sha256": "aed6736053dd213a66be3280f993e97371b37e8a293a9cb40bfc299097b2d93e",
+        "viewport_width": 390,
+        "independent_visual_check": "six table rows and example context"
+      }
+    ]
+  },
+  "source_commit": "ded96b0430b82277efddc366fb9e51e9f06e430f"
+}

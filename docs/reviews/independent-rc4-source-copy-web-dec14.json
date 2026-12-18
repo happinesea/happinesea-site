@@ -1,0 +1,112 @@
+{
+  "assessment_date": "2026-12-14",
+  "assessment": "INDEPENDENT_RC4GS_V3_SOURCE_COPY_WEB_DELTA_REVIEW",
+  "result": "PASS_SCOPED_SOURCE_COPY_WEB_DELTA",
+  "scope": "Single restored p2 source-copy delta for /manuals/rc4gs-v3-official-edition/ in the local staging static fidelity build. Not full-product web QA, R4W3/W5 completion, publication readiness, live production validation, or manufacturer approval. Reuses existing layout QA and upstream source-language review; no translation or figure re-review performed.",
+  "inputs": {
+    "site_page": {
+      "path": "src/content/docs/manuals/rc4gs-v3-official-edition/index.mdx",
+      "sha256": "81b9d9cb755631d4961ce61786200d1fbd2c8f6d9b2e8f868887d9366de38b1e",
+      "matches_delta_expected_mdx_sha256": true
+    },
+    "source_copy_delta_proof": {
+      "path": "docs/rc4gs-v3-source-copy-delta-dec14.json",
+      "sha256": "9a01114a348656b3331534e8b653cfac3c05da2f44850869e2e40526361a1d4c"
+    },
+    "author_browser_receipt": {
+      "path": "docs/reviews/rc4-source-copy-browser-dec14.json",
+      "sha256": "3732010850590b6e8a301c1cd9b840cf5f846f47ef626447903f8d3440d4d414",
+      "environment": "LOCAL_STAGING_STATIC_FIDELITY_BUILD_ONLY"
+    },
+    "screenshots": [
+      {
+        "path": "docs/reviews/rc4-source-copy-dec14/desktop.png",
+        "sha256": "7f7393bc6a89d746b81f19c76699ab67edcf87908f0a8d61c13c7303716830e8",
+        "bytes": 341950
+      },
+      {
+        "path": "docs/reviews/rc4-source-copy-dec14/mobile.png",
+        "sha256": "508069220342c18a9ba29a217dfebfa6e7c8a6c735b25ae642112530587a34da",
+        "bytes": 126394
+      }
+    ]
+  },
+  "source_copy_delta": {
+    "source_sha256": "22ce7be55d2a95c9328da5ccc5eb4146058a3e206c25e6ae477e3311d59e445d",
+    "canonical_sha256_before": "1a80cf8cb21bd73f47ba2a76b36cede5f4bdcca533fc9d858f2d3d2ec432c7bd",
+    "canonical_sha256_after": "88df40f88475e2d80f851e8e74faaa77be3f4eb81a6449b3d633c3a3bf176c02",
+    "restored_prefix": "競技などで雨天時の使用を避けられない場合は、必ずビニール袋または防水布で送信機を覆ってください。",
+    "prefix_occurrences": 1,
+    "previous_internal_hold_note_occurrences": 0,
+    "current_unit_anchor_count": 77,
+    "current_unit_anchor_ids_unique": true,
+    "current_anchor_order_matches_manifest": true,
+    "unit_ids_unchanged_before_after": true,
+    "figure_manifest_unchanged_before_after": true,
+    "figure_count": 59,
+    "source_figure_count": 59,
+    "table_count_before_after": [4, 4]
+  },
+  "page_metadata": {
+    "publication_metadata_changes_excluding_content_and_canonical_hashes": {},
+    "metadata_unchanged": true,
+    "route": "/manuals/rc4gs-v3-official-edition/",
+    "product_route": "/radiolink/rc4gs-v3/",
+    "publication_fields_unchanged_per_delta_proof": true,
+    "current_frontmatter": {
+      "slug": "manuals/rc4gs-v3-official-edition",
+      "draft_status": true,
+      "source_url": "https://www.radiolink.com/download/1f79c534568f2ba2b909b3f3f2bdf6d0-5978",
+      "robots_noindex_nofollow": true
+    },
+    "initial_release_membership": 0,
+    "production_deployed": false
+  },
+  "staging_browser_results": [
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "http_status": 200,
+      "h1_count": 1,
+      "translation_units": 77,
+      "images_loaded": 59,
+      "tables_reported": 4,
+      "overflow": false,
+      "robots": "noindex, nofollow",
+      "errors": []
+    },
+    {
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "http_status": 200,
+      "h1_count": 1,
+      "translation_units": 77,
+      "images_loaded": 59,
+      "tables_reported": 4,
+      "overflow": false,
+      "robots": "noindex, nofollow",
+      "errors": []
+    }
+  ],
+  "visual_observations": {
+    "desktop": "Saved 1440x1000 screenshot shows centered source figures between navigation and TOC; no visible horizontal clipping.",
+    "mobile": "Saved 390x844 screenshot shows figures constrained to viewport with captions; no visible horizontal overflow.",
+    "tables": "Browser receipt reports four tables and no overflow on both viewports. Saved screenshot positions show figures, not table rows; table cell layout is not directly judged from these images.",
+    "corrected_p2_prefix": "The exact restored sentence occurs once in current UTF-8 MDX and the staged MDX hash matches. Supplied screenshot scroll positions do not show p2, so visual readability at p2 is not evidenced by the screenshots."
+  },
+  "checks": {
+    "mdx_sha_matches_author_build": true,
+    "prefix_present_once": true,
+    "internal_hold_note_absent": true,
+    "metadata_route_anchors_and_figure_manifest_preserved": true,
+    "staging_browser_viewports_clean": true,
+    "production_untouched_by_receipt": true
+  },
+  "limitations": [
+    "Visual inspection used the supplied desktop/mobile captures; neither viewport shows p2 text or table cells. Source wording is directly confirmed in the current MDX; browser receipt supplies rendered unit/table/image counts and overflow results.",
+    "Local staging only; no live production browsing, complete site rerun, or full RC4GS V3 publication review.",
+    "Exact source meaning is reused from the existing independent source review; this receipt covers only the site-copy delta and rendering evidence."
+  ]
+}
