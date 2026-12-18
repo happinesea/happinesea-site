@@ -1,5 +1,17 @@
 ---
 import { withBase } from '../../lib/urls';
+import figureRoles from '../../data/manuals/figure-roles.json';
+
+type FigureRole =
+  | 'cover-photo'
+  | 'logo'
+  | 'age-mark'
+  | 'certification-mark'
+  | 'warning-icon'
+  | 'parts-diagram'
+  | 'wiring-diagram'
+  | 'screen'
+  | 'technical-diagram';
 
 interface Props {
   src: string;
@@ -8,12 +20,22 @@ interface Props {
   width?: number;
   height?: number;
   figureId?: string;
+  role?: FigureRole;
 }
 
-const { src, alt, caption, width, height, figureId } = Astro.props;
+const { src, alt, caption, width, height, figureId, role } = Astro.props;
+const reviewedRole = figureId
+  ? (figureRoles as Partial<Record<string, FigureRole>>)[figureId]
+  : undefined;
+const figureRole = role ?? reviewedRole;
 ---
 
-<figure data-manual-figure data-source-figure={figureId} class="manual-figure">
+<figure
+  data-manual-figure
+  data-source-figure={figureId}
+  data-figure-role={figureRole}
+  class="manual-figure"
+>
   <img
     src={withBase(src)}
     alt={alt}
@@ -36,6 +58,22 @@ const { src, alt, caption, width, height, figureId } = Astro.props;
     max-height: 44rem;
     margin-inline: auto;
     object-fit: contain;
+  }
+
+  [data-figure-role='cover-photo'] img {
+    max-inline-size: min(100%, 22rem);
+  }
+
+  [data-figure-role='logo'] img {
+    max-inline-size: min(100%, 9rem);
+    max-block-size: 3rem;
+  }
+
+  [data-figure-role='age-mark'] img,
+  [data-figure-role='certification-mark'] img,
+  [data-figure-role='warning-icon'] img {
+    max-inline-size: min(100%, 3.5rem);
+    max-block-size: 2.5rem;
   }
 
   figcaption {
