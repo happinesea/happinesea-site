@@ -18,6 +18,34 @@
   border-bottom-color: var(--site-border);
 }
 
+/* Product links and disclosure labels occupy the same menu level. */
+.sidebar-content .top-level > li > details > ul > li > a,
+.sidebar-content .top-level > li > details > ul > li > details > summary {
+  padding-block: 0.35em;
+  font-size: var(--sl-text-sm);
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.sidebar-content
+  .top-level
+  > li
+  > details
+  > ul
+  > li
+  > details
+  > summary
+  .large {
+  font-size: inherit;
+  font-weight: inherit;
+  overflow-wrap: anywhere;
+}
+
+.sidebar-content :is(summary, a):focus-visible {
+  outline: 2px solid var(--sl-color-accent-high);
+  outline-offset: 2px;
+}
+
 .sl-markdown-content table {
   display: block;
   max-width: 100%;

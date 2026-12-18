@@ -25,4 +25,4 @@ jobs:
       - run: npm test && npm run check
       - run: npm run build && npm run test:dist
       - run: npx playwright install --with-deps chromium
-      - run: npx playwright test tests/e2e/receiver-web-pilot.spec.ts
+      - run: npx playwright test tests/e2e/receiver-web-pilot.spec.ts tests/e2e/manual-design-reaudit.spec.ts
