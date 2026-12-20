@@ -62,6 +62,9 @@ test('RC8X full and quick editions provide a two-way link', async ({
   await page.goto('./manuals/rc8x/');
   await page.getByRole('link', { name: 'RC8X クイックリファレンス' }).click();
   await expect(page).toHaveURL(/\/manuals\/rc8x-quick-reference\/$/);
+  await expect(
+    page.locator('#starlight__sidebar a[aria-current="page"]'),
+  ).toHaveAttribute('href', /\/manuals\/rc8x-quick-reference\/$/);
   await page.getByRole('link', { name: 'RC8X 日本語マニュアル' }).click();
   await expect(page).toHaveURL(/\/manuals\/rc8x\/$/);
 });
