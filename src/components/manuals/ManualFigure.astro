@@ -4,10 +4,13 @@ import figureRoles from '../../data/manuals/figure-roles.json';
 
 type FigureRole =
   | 'cover-photo'
+  | 'photo'
   | 'logo'
   | 'age-mark'
   | 'certification-mark'
   | 'warning-icon'
+  | 'support-icon'
+  | 'qr-code'
   | 'parts-diagram'
   | 'wiring-diagram'
   | 'screen'
@@ -34,6 +37,9 @@ const figureRole = role ?? reviewedRole;
   data-manual-figure
   data-source-figure={figureId}
   data-figure-role={figureRole}
+  style={
+    width && height ? { '--manual-figure-width': `${width}px` } : undefined
+  }
   class="manual-figure"
 >
   <img
@@ -53,14 +59,16 @@ const figureRole = role ?? reviewedRole;
   }
 
   img {
-    width: auto;
+    width: var(--manual-figure-width, auto);
     height: auto;
+    max-inline-size: 100%;
     max-height: 44rem;
     margin-inline: auto;
     object-fit: contain;
   }
 
-  [data-figure-role='cover-photo'] img {
+  [data-figure-role='cover-photo'] img,
+  [data-figure-role='photo'] img {
     max-inline-size: min(100%, 22rem);
   }
 
@@ -71,9 +79,14 @@ const figureRole = role ?? reviewedRole;
 
   [data-figure-role='age-mark'] img,
   [data-figure-role='certification-mark'] img,
-  [data-figure-role='warning-icon'] img {
+  [data-figure-role='warning-icon'] img,
+  [data-figure-role='support-icon'] img {
     max-inline-size: min(100%, 3.5rem);
     max-block-size: 2.5rem;
+  }
+
+  [data-figure-role='qr-code'] img {
+    max-inline-size: min(100%, 10rem);
   }
 
   figcaption {

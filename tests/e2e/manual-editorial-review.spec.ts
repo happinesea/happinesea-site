@@ -75,6 +75,53 @@ test('R8FG print contents are expandable and shortest navigation stays single-pa
     }),
   ).toHaveCount(0);
   await expect(page.locator('main figure')).toHaveCount(18);
+  await expect(
+    page.locator('main .starlight-aside').filter({ hasText: '原典について' }),
+  ).toHaveCount(4);
+});
+
+test('R8FG section remains in view as lazy figures arrive', async ({
+  page,
+}, info) => {
+  let allowImages!: () => void;
+  const loadingPaused = new Promise<void>((resolve) => {
+    allowImages = resolve;
+  });
+  await page.route(
+    '**/assets/manual-fidelity-preview/r8fg/**',
+    async (route) => {
+      await loadingPaused;
+      await route.continue();
+    },
+  );
+  try {
+    await page.goto(`${root}/r8fg/`, { waitUntil: 'domcontentloaded' });
+    if (info.project.name === 'mobile') {
+      await page.locator('mobile-starlight-toc summary').click();
+    }
+    await page
+      .getByRole('link', { name: '8.3 ジャイロリバース', exact: true })
+      .click();
+    const heading = page.getByRole('heading', {
+      name: '8.3 ジャイロリバース',
+      exact: true,
+    });
+    await expect(heading).toBeInViewport();
+    allowImages();
+    await page.evaluate(async () => {
+      await Promise.all(
+        Array.from(
+          document.querySelectorAll<HTMLImageElement>('main figure img'),
+        ).map((image) => {
+          image.loading = 'eager';
+          return image.decode();
+        }),
+      );
+    });
+    await expect(heading).toBeInViewport();
+  } finally {
+    allowImages();
+  }
 });
 
 test('Byme-DB and PIXHAWK retain their reviewed edition and section placement', async ({
@@ -91,6 +138,16 @@ test('Byme-DB and PIXHAWK retain their reviewed edition and section placement', 
   await expect(
     page.locator('main details').filter({ hasText: '原典の印刷目次' }),
   ).toHaveCount(1);
+  await expect(
+    page.getByRole('heading', { name: '安全上の注意', level: 2 }),
+  ).toBeVisible();
+  await expect(
+    page.locator('main .starlight-aside').filter({ hasText: '原典確認待ち' }),
+  ).toHaveCount(3);
+  await expect(page.locator('main figure[data-figure-role]')).toHaveCount(28);
+  await expect(
+    page.getByRole('link', { name: 'チュートリアル動画' }),
+  ).toHaveAttribute('href', 'https://www.radiolink.com/bymedb_video');
   await page.goto(`${root}/pixhawk/`);
   await expect(page.locator('main')).toContainText(
     '2ポジションスイッチでは、0（無効）と2',
