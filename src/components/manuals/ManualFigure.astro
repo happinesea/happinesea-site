@@ -38,7 +38,12 @@ const figureRole = role ?? reviewedRole;
   data-source-figure={figureId}
   data-figure-role={figureRole}
   style={
-    width && height ? { '--manual-figure-width': `${width}px` } : undefined
+    width && height
+      ? {
+          '--manual-figure-width': `${width}px`,
+          '--manual-figure-aspect-ratio': width / height,
+        }
+      : undefined
   }
   class="manual-figure"
 >
@@ -59,12 +64,20 @@ const figureRole = role ?? reviewedRole;
   }
 
   img {
-    width: var(--manual-figure-width, auto);
+    --manual-figure-max-height: 44rem;
+    width: auto;
     height: auto;
     max-inline-size: 100%;
-    max-height: 44rem;
+    max-block-size: var(--manual-figure-max-height);
     margin-inline: auto;
     object-fit: contain;
+  }
+
+  img[width][height] {
+    width: min(
+      var(--manual-figure-width),
+      calc(var(--manual-figure-aspect-ratio) * var(--manual-figure-max-height))
+    );
   }
 
   [data-figure-role='cover-photo'] img,
@@ -73,16 +86,16 @@ const figureRole = role ?? reviewedRole;
   }
 
   [data-figure-role='logo'] img {
+    --manual-figure-max-height: 3rem;
     max-inline-size: min(100%, 9rem);
-    max-block-size: 3rem;
   }
 
   [data-figure-role='age-mark'] img,
   [data-figure-role='certification-mark'] img,
   [data-figure-role='warning-icon'] img,
   [data-figure-role='support-icon'] img {
+    --manual-figure-max-height: 2.5rem;
     max-inline-size: min(100%, 3.5rem);
-    max-block-size: 2.5rem;
   }
 
   [data-figure-role='qr-code'] img {
