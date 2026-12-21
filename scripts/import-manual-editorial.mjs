@@ -2,16 +2,20 @@ import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { basename, dirname, join, resolve, sep } from 'node:path';
 import GithubSlugger from 'github-slugger';
+import inventory from '../src/data/manuals/existing-ja.json' with { type: 'json' };
+import { buildRc8xQuickReview, quickSlug } from './lib/rc8x-quick-review.mjs';
 
-const [upstreamArg, ...receiptFiles] = process.argv.slice(2);
+const [upstreamArg, ...requested] = process.argv.slice(2);
+const includeQuick = requested.includes('--rc8x-quick');
+const receiptFiles = requested.filter((file) => file !== '--rc8x-quick');
 if (
   !upstreamArg ||
-  !receiptFiles.length ||
+  (!receiptFiles.length && !includeQuick) ||
   process.env.CI ||
   process.env.PUBLICATION_MODE === 'production'
 )
   throw new Error(
-    'Usage in local staging: node scripts/import-manual-editorial.mjs <RadiolinkManual> <receipt.json> ...',
+    'Usage in local staging: node scripts/import-manual-editorial.mjs <RadiolinkManual> [<receipt.json> ...] [--rc8x-quick]',
   );
 
 const upstream = resolve(upstreamArg);
@@ -244,6 +248,17 @@ for (const receiptFile of receiptFiles) {
   console.log(
     `${slug}: ${pages.length} pages, ${renderedUnits.length} units, ${Object.keys(targets).length} moved anchors`,
   );
+}
+if (includeQuick) {
+  if (sidebar.some(({ slug }) => slug === quickSlug))
+    throw new Error(`Duplicate editorial edition: ${quickSlug}`);
+  const manual = inventory.manuals.find(
+    ({ route }) => route === `/manuals/${quickSlug}/`,
+  );
+  const quick = await buildRc8xQuickReview(upstream, manual);
+  for (const [path, bytes] of quick.files) outputs.set(path, bytes);
+  sidebar.push(quick.sidebar);
+  console.log(`${quickSlug}: ${quick.sidebar.items.length} guarded pages`);
 }
 outputs.set(outputSidebar, JSON.stringify(sidebar, null, 2) + '\n');
 for (const [path, bytes] of outputs) {
