@@ -20,6 +20,17 @@ const categories = [...new Set(manualCards.map((card) => card.category))];
         level="h1"
         description="機種と製品世代に合った取扱説明書を選べます。日本語版と公式サイトの英語版をまとめています。"
       />
+      <div class="mt-6 max-w-3xl space-y-3 leading-7 text-slate-700">
+        <p>
+          日本語マニュアルは、Radiolinkメーカーの承諾を得て、happineseaが原典に基づき翻訳・編集し、公開しています。国内の利用者が製品の仕様や設定方法、操作手順を確認できるよう、技術情報の整備と更新を続けています。
+        </p>
+        <p>
+          当サイトはRadiolinkメーカーの公式サイトではありません。メーカーの承諾は翻訳・公開に関するものです。日本語版の翻訳・編集はhappineseaが担当しています。
+          <a class="text-teal-800 underline" href={withBase('/about/')}>
+            運営者情報を見る
+          </a>
+        </p>
+      </div>
     </div>
   </section>
   <section
