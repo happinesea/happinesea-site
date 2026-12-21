@@ -60,6 +60,17 @@ const groups = Object.entries(categoryIds).map(([category, id]) => ({
         level="h1"
         description="製品を選ぶ、設定を調べる、使い方を知る。happinesea hobbyのRadiolink関連情報をここから探せます。"
       />
+      <div class="mt-6 max-w-3xl space-y-3 leading-7 text-slate-700">
+        <p>
+          happineseaは、Radiolinkメーカーから直接商品を仕入れ、日本国内で製品の販売、技術サポート、機材の導入支援を行っています。
+        </p>
+        <p>
+          メーカー担当者と直接技術情報を交換し、国内の利用者に向けて製品情報、技術情報、日本語マニュアルを提供しています。
+          <a class="text-teal-800 underline" href={withBase('/about/')}>
+            運営者情報を見る
+          </a>
+        </p>
+      </div>
       <nav
         aria-label="Radiolink関連情報"
         data-radiolink-hub
