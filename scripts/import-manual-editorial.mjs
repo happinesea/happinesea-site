@@ -7,15 +7,18 @@ import { buildRc8xQuickReview, quickSlug } from './lib/rc8x-quick-review.mjs';
 
 const [upstreamArg, ...requested] = process.argv.slice(2);
 const includeQuick = requested.includes('--rc8x-quick');
-const receiptFiles = requested.filter((file) => file !== '--rc8x-quick');
+const includeFullMechanics = requested.includes('--rc8x-full-mechanics');
+const receiptFiles = requested.filter(
+  (file) => !['--rc8x-quick', '--rc8x-full-mechanics'].includes(file),
+);
 if (
   !upstreamArg ||
-  (!receiptFiles.length && !includeQuick) ||
+  (!receiptFiles.length && !includeQuick && !includeFullMechanics) ||
   process.env.CI ||
   process.env.PUBLICATION_MODE === 'production'
 )
   throw new Error(
-    'Usage in local staging: node scripts/import-manual-editorial.mjs <RadiolinkManual> [<receipt.json> ...] [--rc8x-quick]',
+    'Usage in local staging: node scripts/import-manual-editorial.mjs <RadiolinkManual> [<receipt.json> ...] [--rc8x-quick] [--rc8x-full-mechanics]',
   );
 
 const upstream = resolve(upstreamArg);
@@ -259,6 +262,53 @@ if (includeQuick) {
   for (const [path, bytes] of quick.files) outputs.set(path, bytes);
   sidebar.push(quick.sidebar);
   console.log(`${quickSlug}: ${quick.sidebar.items.length} guarded pages`);
+}
+if (includeFullMechanics) {
+  const slug = 'rc8x-full-mechanics';
+  const route = `manuals/fidelity-preview/${slug}`;
+  const sourceSha =
+    'b72b03b2975f30e4b0e421ed8aefbe4913a5cacab289ececca4cfd066b306368';
+  const canonicalSha =
+    'bb0aa2082e15ab324570f11249e7d126f96aca90098cbcbceac48b74d2f48d6d';
+  await verified(
+    underRoot(upstream, 'sources/en/RC8X+User+Manual2024.5.17.pdf'),
+    sourceSha,
+  );
+  const canonical = (
+    await readFile(
+      underRoot(upstream, 'manuals/rc8x/ja/full-mechanics-reaudit-r1.md'),
+      'utf8',
+    )
+  ).replaceAll('\r\n', '\n');
+  if (sha(canonical) !== canonicalSha)
+    throw new Error('RC8X Full mechanics review manuscript hash mismatch');
+  const mdx = `---
+title: RC8X Full ホイールとトリガーの調整
+description: RC8X Fullの機械的な調整4項目のレビュー版です。
+product: rc8x
+slug: ${route}
+status: draft
+source:
+  kind: publication_contract
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, nofollow
+---
+
+:::caution[レビュー用]
+このレビュー版を根拠に機器を調整しないでください。
+:::
+
+${canonical}`;
+  outputs.set(join(previewRoot, slug, 'index.mdx'), mdx);
+  sidebar.push({
+    slug,
+    label: 'RC8X Full 機械的な調整',
+    items: [{ label: '2.10 機械的な調整', slug: route }],
+  });
+  console.log(`${slug}: ${sha(mdx)} guarded chapter extract`);
 }
 outputs.set(outputSidebar, JSON.stringify(sidebar, null, 2) + '\n');
 for (const [path, bytes] of outputs) {
