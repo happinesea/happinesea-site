@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, readFile, unlink, writeFile } from 'node:fs/promises';
 import { basename, dirname, join, resolve, sep } from 'node:path';
 import GithubSlugger from 'github-slugger';
 import inventory from '../src/data/manuals/existing-ja.json' with { type: 'json' };
@@ -314,4 +314,13 @@ outputs.set(outputSidebar, JSON.stringify(sidebar, null, 2) + '\n');
 for (const [path, bytes] of outputs) {
   await mkdir(dirname(path), { recursive: true });
   await writeFile(path, bytes);
+}
+if (includeQuick) {
+  const quickAssetDirectory = join(previewAssets, quickSlug);
+  for (const entry of await readdir(quickAssetDirectory, {
+    withFileTypes: true,
+  })) {
+    const path = join(quickAssetDirectory, entry.name);
+    if (entry.isFile() && !outputs.has(path)) await unlink(path);
+  }
 }
