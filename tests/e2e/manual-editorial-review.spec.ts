@@ -47,6 +47,19 @@ test('AT10 II keeps the Program MIX legacy anchor beside its section', async ({
   await expect(page.locator('main')).not.toContainText('<span id=');
 });
 
+test('PIXHAWK keeps source diagnostic conditions while holding setting changes', async ({
+  page,
+}) => {
+  await page.goto(`${root}/pixhawk/#pixhawk-p47-body`);
+  const main = page.locator('main');
+  await expect(main).toContainText('RC3_MINとRC3_MAX');
+  await expect(main).toContainText('1100と1900');
+  await expect(main).toContainText('4.3 V未満または5.8 V超');
+  await expect(main).toContainText('角速度の差が20°/s超');
+  await expect(main).toContainText('点検を無効にする操作は案内しません');
+  await expect(main).not.toContainText('Arming CheckをDisabled');
+});
+
 test('AT10 II chapter links work with JavaScript disabled', async ({
   browser,
   baseURL,

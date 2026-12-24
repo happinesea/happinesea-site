@@ -3,6 +3,7 @@ import { mkdir, readdir, readFile, unlink, writeFile } from 'node:fs/promises';
 import { basename, dirname, join, resolve, sep } from 'node:path';
 import GithubSlugger from 'github-slugger';
 import inventory from '../src/data/manuals/existing-ja.json' with { type: 'json' };
+import { mergeEditorialSidebar } from './lib/manual-editorial-sidebar.mjs';
 import { buildRc8xFullReview, fullSlug } from './lib/rc8x-full-review.mjs';
 import { buildRc8xQuickReview, quickSlug } from './lib/rc8x-quick-review.mjs';
 
@@ -324,7 +325,17 @@ ${canonical}`;
   });
   console.log(`${slug}: ${sha(mdx)} guarded chapter extract`);
 }
-outputs.set(outputSidebar, JSON.stringify(sidebar, null, 2) + '\n');
+let previousSidebar = [];
+try {
+  previousSidebar = await read(outputSidebar);
+} catch (error) {
+  if (error.code !== 'ENOENT') throw error;
+}
+outputs.set(
+  outputSidebar,
+  JSON.stringify(mergeEditorialSidebar(previousSidebar, sidebar), null, 2) +
+    '\n',
+);
 for (const [path, bytes] of outputs) {
   await mkdir(dirname(path), { recursive: true });
   await writeFile(path, bytes);
