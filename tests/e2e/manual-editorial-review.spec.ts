@@ -34,6 +34,19 @@ test('AT10 II preserves an old source anchor and the current chapter', async ({
   );
 });
 
+test('AT10 II keeps the Program MIX legacy anchor beside its section', async ({
+  page,
+}) => {
+  await page.goto(`${at10}/#331-program-mix`);
+  await expect(page).toHaveURL(/\/part-3\/#331-program-mix$/);
+  const alias = page.locator('main [id="331-program-mix"]');
+  await expect(alias).toHaveCount(1);
+  await expect(alias.locator('xpath=following-sibling::*[1]')).toHaveText(
+    /3\.3\.1 プログラムミキシング/,
+  );
+  await expect(page.locator('main')).not.toContainText('<span id=');
+});
+
 test('AT10 II chapter links work with JavaScript disabled', async ({
   browser,
   baseURL,

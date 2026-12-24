@@ -3,22 +3,28 @@ import { mkdir, readdir, readFile, unlink, writeFile } from 'node:fs/promises';
 import { basename, dirname, join, resolve, sep } from 'node:path';
 import GithubSlugger from 'github-slugger';
 import inventory from '../src/data/manuals/existing-ja.json' with { type: 'json' };
+import { buildRc8xFullReview, fullSlug } from './lib/rc8x-full-review.mjs';
 import { buildRc8xQuickReview, quickSlug } from './lib/rc8x-quick-review.mjs';
 
 const [upstreamArg, ...requested] = process.argv.slice(2);
 const includeQuick = requested.includes('--rc8x-quick');
+const includeFull = requested.includes('--rc8x-full');
 const includeFullMechanics = requested.includes('--rc8x-full-mechanics');
 const receiptFiles = requested.filter(
-  (file) => !['--rc8x-quick', '--rc8x-full-mechanics'].includes(file),
+  (file) =>
+    !['--rc8x-quick', '--rc8x-full', '--rc8x-full-mechanics'].includes(file),
 );
 if (
   !upstreamArg ||
-  (!receiptFiles.length && !includeQuick && !includeFullMechanics) ||
+  (!receiptFiles.length &&
+    !includeQuick &&
+    !includeFull &&
+    !includeFullMechanics) ||
   process.env.CI ||
   process.env.PUBLICATION_MODE === 'production'
 )
   throw new Error(
-    'Usage in local staging: node scripts/import-manual-editorial.mjs <RadiolinkManual> [<receipt.json> ...] [--rc8x-quick] [--rc8x-full-mechanics]',
+    'Usage in local staging: node scripts/import-manual-editorial.mjs <RadiolinkManual> [<receipt.json> ...] [--rc8x-quick] [--rc8x-full] [--rc8x-full-mechanics]',
   );
 
 const upstream = resolve(upstreamArg);
@@ -258,10 +264,18 @@ if (includeQuick) {
   const manual = inventory.manuals.find(
     ({ route }) => route === `/manuals/${quickSlug}/`,
   );
-  const quick = await buildRc8xQuickReview(upstream, manual);
+  const quick = await buildRc8xQuickReview(upstream, manual, {
+    fullPreview: includeFull,
+  });
   for (const [path, bytes] of quick.files) outputs.set(path, bytes);
   sidebar.push(quick.sidebar);
   console.log(`${quickSlug}: ${quick.sidebar.items.length} guarded pages`);
+}
+if (includeFull) {
+  const full = await buildRc8xFullReview(upstream, includeQuick);
+  for (const [path, bytes] of full.files) outputs.set(path, bytes);
+  sidebar.push(full.sidebar);
+  console.log(`${fullSlug}: ${full.sidebar.items.length} guarded pages`);
 }
 if (includeFullMechanics) {
   const slug = 'rc8x-full-mechanics';

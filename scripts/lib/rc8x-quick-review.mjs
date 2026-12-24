@@ -406,7 +406,11 @@ export function projectQuickSections(manual, draft, editorial) {
   return changed;
 }
 
-export async function buildRc8xQuickReview(upstream, manual) {
+export async function buildRc8xQuickReview(
+  upstream,
+  manual,
+  { fullPreview = false } = {},
+) {
   const pdf = await readFile(join(upstream, sourcePath));
   assert.equal(sha(pdf), sourceSha, 'Quick original hash changed');
   const draft = await readFile(join(upstream, draftPath), 'utf8');
@@ -513,6 +517,17 @@ export async function buildRc8xQuickReview(upstream, manual) {
         /<ManualAnchorCompatibility manual="[^"]+" \/>/,
         `<ManualAnchorCompatibility targets={${JSON.stringify(targets)}} />`,
       );
+      if (fullPreview) {
+        mdx = replaceOnce(
+          mdx,
+          /^## 目次$/m,
+          '[RC8X Fullへ](/manuals/fidelity-preview/rc8x-full/)\n\n## 目次',
+        );
+        mdx = mdx.replace(
+          "withBase('/manuals/rc8x/')",
+          "withBase('/manuals/fidelity-preview/rc8x-full/')",
+        );
+      }
     }
     assert.ok(mdx.includes('status: draft\n'));
     assert.ok(!mdx.includes('.pdf'));
