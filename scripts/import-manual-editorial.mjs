@@ -183,10 +183,31 @@ for (const receiptFile of receiptFiles) {
       const figure = figureById.get(figureId);
       if (!figure || basename(figure.path) !== filename)
         throw new Error(`Unbound figure: ${figureId}`);
+      let figureRoot = directory;
+      if (figure.source_asset || figure.source_render) {
+        const render = figure.source_render;
+        const original = figure.source_asset;
+        const expected = layout.figure_renders?.[figureId];
+        if (
+          !original ||
+          !render ||
+          !expected ||
+          render.pdf_path !== receipt.source.repository_path ||
+          render.pdf_sha256 !== receipt.source.sha256 ||
+          render.source_xref !== expected.source_xref ||
+          render.smask_xref !== expected.smask_xref ||
+          figure.source_xref !== expected.source_xref
+        )
+          throw new Error(`Unbound PDF figure render: ${figureId}`);
+        await verified(underRoot(directory, original.path), original.sha256);
+        figureRoot = base;
+      } else if (layout.figure_renders?.[figureId]) {
+        throw new Error(`Missing PDF figure render: ${figureId}`);
+      }
       renderedFigures.push(figureId);
       outputs.set(
         join(previewAssets, slug, filename),
-        await verified(underRoot(directory, figure.path), figure.sha256),
+        await verified(underRoot(figureRoot, figure.path), figure.sha256),
       );
     }
     pages.push({ ...page, mdx });

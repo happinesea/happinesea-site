@@ -40,8 +40,50 @@ test('Full keeps the review holds with working edition and section links', async
   await expect(page.locator('main')).not.toContainText(
     'RSSI値が0から-30dBmの範囲であれば正常です',
   );
+  await expect(page.locator('main')).toContainText(
+    '条件確認までUSB接続と通電の手順は案内しません',
+  );
+  await expect(page.locator('main')).toContainText(
+    '実際の通知はAlarm typeの設定と対象FWを確認',
+  );
+  await expect(
+    page.locator('main table figure[data-source-figure^="RC8X-P015-I"]'),
+  ).toHaveCount(13);
+  for (const id of ['I14', 'I15', 'I18']) {
+    await expect(
+      page.locator('main figure[data-source-figure="RC8X-P015-' + id + '"]'),
+    ).toHaveCount(1);
+  }
+  await expect(
+    page.locator('main figure[data-source-figure="RC8X-P015-I05"] img'),
+  ).toHaveAttribute('alt', '基本（Basic menu）');
+  for (const image of await page
+    .locator('main table figure[data-source-figure^="RC8X-P015-I"] img')
+    .all()) {
+    const bounds = await image.boundingBox();
+    expect(bounds).not.toBeNull();
+    expect(bounds!.width).toBeLessThanOrEqual(40);
+    expect(bounds!.height).toBeLessThanOrEqual(40);
+  }
+  await expect(page.locator('main')).toContainText(
+    'プロトコル選択、Receiver Listの操作およびバインド手順は案内しません',
+  );
+  await expect(page.locator('main')).toContainText(
+    '一般的な保護の説明を配線の安全保証には使用できません',
+  );
+  await expect(page.locator('main')).not.toContainText('::: note');
+  await expect(page.locator('main')).not.toContainText('::: caution');
+  await expect(page.locator('main')).toContainText(
+    'ジャイロ切替、リバース、配線変更、感度設定の操作は案内しません',
+  );
+  await expect(page.locator('main iframe')).toHaveCount(0);
+  await expect(
+    page.getByRole('link', { name: /原典参考動画：RC8X 1.3.7/ }),
+  ).toHaveCount(1);
 
   await page.goto(`${full}/chapter-02/#section-2.11.2`);
+  await expect(page.locator('main')).not.toContainText('::: note');
+  await expect(page.locator('main')).not.toContainText('::: caution');
   await expect(page.locator('main #section-2\\.11\\.2')).toHaveCount(1);
   await expect(page.locator('main')).toContainText(
     '更新モードへの入り方と画面の操作手順を保留',

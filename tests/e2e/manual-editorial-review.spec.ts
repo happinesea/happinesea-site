@@ -60,6 +60,28 @@ test('PIXHAWK keeps source diagnostic conditions while holding setting changes',
   await expect(main).not.toContainText('Arming CheckをDisabled');
 });
 
+test('local manual review candidates stay out of the search index', async ({
+  page,
+}) => {
+  await page.goto(`${root}/pixhawk/`);
+  await expect(page.locator('[data-pagefind-body]')).toHaveCount(0);
+  const urls = await page.evaluate(async () => {
+    const searchModule = '/pagefind/pagefind.js';
+    const pagefind = await import(searchModule);
+    const results = await pagefind.search('PIXHAWK');
+    return Promise.all(
+      results.results.map(
+        async (result: { data: () => Promise<{ url: string }> }) =>
+          (await result.data()).url,
+      ),
+    );
+  });
+  expect(urls.length).toBeGreaterThan(0);
+  expect(
+    urls.every((url: string) => !url.includes('/manuals/fidelity-preview/')),
+  ).toBe(true);
+});
+
 test('AT10 II chapter links work with JavaScript disabled', async ({
   browser,
   baseURL,

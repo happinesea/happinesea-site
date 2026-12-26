@@ -15,7 +15,7 @@ const previousReviewSha =
   '0b6e5886e0e9c6bbe78423b0e82bff02b3ced591a2a3f8c783a04903eb9abb3a';
 const manuscripts = {
   'full-electrical-holds-reaudit-r1.md':
-    'd6cfa0e3dbdadd82d021905763a17665fac481fca621a4615387cb8f2e067c15',
+    '71cbcf83385d99a695fe5ca7e308f47cc993ab597f894cc20c78760aa57053a3',
   'full-controls-holds-reaudit-r1.md':
     '56bd5bda45b30304dca1b7a95bd44dd00d63d561438d8c5eaaa07acfd96b5a47',
   'full-installation-firmware-reaudit-r1.md':
@@ -25,10 +25,19 @@ const manuscripts = {
 };
 
 const revisedSections = new Set([
+  '1.2.4',
   '1.2.8.1',
   '1.2.8.2',
+  '1.2.8.3',
+  '1.2.9',
+  '1.2.10',
   '1.3.1',
+  '1.3.2',
+  '1.3.3.1',
+  '1.3.3.2',
+  '1.3.3.3',
   '1.3.4',
+  '1.3.5',
   '2.4.6',
   '2.4.9',
   '2.5.2',
@@ -82,6 +91,118 @@ function collectHeadings(source) {
   }));
 }
 
+function labelFigure(figure, label) {
+  return figure
+    .replace(/alt="[^"]*"/, 'alt="' + label + '"')
+    .replace(/caption="[^"]*"/, 'caption="' + label + '"');
+}
+
+function reviewIconTable(original, body) {
+  const labels = [
+    '設定メニューへ入る',
+    'モデル選択（Model select）',
+    'システム（System menu）',
+    'SDカードフォルダー（SD Card Folder）',
+    '基本（Basic menu）',
+    '前のメニューへ戻る',
+    'テレメトリー設定（Telemetry setting）',
+    '値を増やす',
+    'レーシング（Racing menu）',
+    '値を減らす',
+    'ミキシング（Mixing setting）',
+    '値をリセット',
+    'ツール（Tools menu）',
+    '設定メニューへ入る',
+    '基本（Basic menu）',
+    '前のメニューへ戻る',
+  ];
+  const ids = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 18, 14, 15];
+  const figures = new Map(
+    Array.from(original.matchAll(/^<ManualFigure[^\n]+\/>$/gm), ([figure]) => [
+      figure.match(/figureId="([^"]+)"/)?.[1],
+      figure,
+    ]),
+  );
+  assert.equal(figures.size, ids.length, 'RC8X icon figure count changed');
+  const icons = ids.map((id, index) => {
+    const key = 'RC8X-P015-I' + String(id).padStart(2, '0');
+    assert.ok(figures.has(key), 'Missing RC8X icon: ' + key);
+    return labelFigure(figures.get(key), labels[index]).replace(
+      '<ManualFigure ',
+      '<ManualIcon ',
+    );
+  });
+  const table = [
+    '| アイコン | 機能 |',
+    '| --- | --- |',
+    ...icons
+      .slice(0, 13)
+      .map((icon, index) => '| ' + icon + ' | ' + labels[index] + ' |'),
+  ].join('\n');
+  assert.ok(body.includes('<!-- RC8X_ICON_TABLE -->'));
+  return body.replace(
+    '<!-- RC8X_ICON_TABLE -->',
+    table +
+      '\n\n原典の例に登場するアイコン\n\n' +
+      icons
+        .slice(13)
+        .map((icon, index) => labels[index + 13] + '\n\n' + icon)
+        .join('\n\n'),
+  );
+}
+
+function normalizeLegacyAdmonitions(source) {
+  // The old label-only blocks introduce the following paragraphs.
+  const ranges = [
+    ['注：モデルを操作する前に', '1. RSSI試験', '<span id="section-1.3.3.2">'],
+    ['注意：', '1. R8FGの8チャンネル', '<span id="section-1.3.3.3">'],
+    [
+      '注：',
+      '1. RC8XのType-Cポート',
+      '<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-082.webp"',
+    ],
+    ['注意：', '1. RC8XにはR8FG受信機', '<span id="section-2.2.12">'],
+    ['注意：', '1. 設定が完了していても', '<span id="section-2.3.2">'],
+    ['注意：', '1. この機能はステアリングサーボ', '<span id="section-2.4.6">'],
+    [
+      '注意：',
+      '<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-147.webp"',
+      '- Mode switch:',
+    ],
+    ['注意：', 'a. スクリーンショット撮影中', '<span id="section-2.6.2">'],
+  ];
+  const blocks = /^::: (note|caution)\n([^\n]+)\n:::\n\n/gm;
+  let match;
+  while ((match = blocks.exec(source))) {
+    const label = match[2];
+    if (
+      label !== '注：' &&
+      label !== '注意：' &&
+      !label.startsWith('注：モデルを操作する前に')
+    )
+      continue;
+    const after = match.index + match[0].length;
+    const range = ranges.find(
+      ([intro, start]) =>
+        label.startsWith(intro) && source.startsWith(start, after),
+    );
+    assert.ok(range, 'Unknown RC8X label-only admonition: ' + label);
+    const end = source.indexOf(range[2], after);
+    assert.ok(end > after, 'Missing RC8X admonition boundary: ' + range[2]);
+    const content = source.slice(after, end).trimEnd();
+    const replacement =
+      ':::' + match[1] + '\n' + label + '\n\n' + content + '\n:::\n\n';
+    source = source.slice(0, match.index) + replacement + source.slice(end);
+    blocks.lastIndex = match.index + replacement.length;
+  }
+  return source
+    .replace(/^::: (note|caution)$/gm, ':::$1')
+    .replace(
+      'R8FGの8チャンネルすべてに逆極性保護回路が設計されており、重要部品を逆極性接続から保護します。',
+      '原典はR8FGの8チャンネルすべてに逆極性保護回路があり、重要部品を保護すると説明しています。対象端子の保護範囲は確認待ちで、この説明は逆接続の安全を保証しません。',
+    );
+}
+
 function moveHeldSections(source, replacements, applied) {
   const originalHeadings = collectHeadings(source);
   const anchors = Array.from(
@@ -101,6 +222,19 @@ function moveHeldSections(source, replacements, applied) {
     }
     assert.ok(!applied.has(id), `Duplicate RC8X Full site section: ${id}`);
     applied.add(id);
+    if (id === '1.3.3.1') {
+      const prefix = 'RadioLink受信機はすべて';
+      const pattern = new RegExp(
+        '^::: note\\n注：' + prefix + '[^\\n]+\\n:::',
+        'm',
+      );
+      assert.match(original, pattern, 'Missing RC8X source note: ' + id);
+      const text = replacement.body
+        .slice(replacement.body.indexOf('\n'))
+        .trim();
+      result += original.replace(pattern, ':::note\n' + text + '\n:::');
+      continue;
+    }
     changes.push({
       id,
       oldIds: originalHeadings
@@ -111,6 +245,44 @@ function moveHeldSections(source, replacements, applied) {
     const level = original.match(/^(#{2,6}) \d/m)?.[1];
     assert.ok(level, `RC8X Full section heading missing: ${id}`);
     let body = replacement.body.replace(/^#{2,6} /, `${level} `);
+    if (id === '1.2.9') body = reviewIconTable(original, body);
+    if (id === '1.3.3.2') {
+      const figure = original.match(
+        /^<ManualFigure[^\n]+figureId="RC8X-P018-I01"[^\n]+\/>$/m,
+      )?.[0];
+      assert.ok(figure, 'Missing RC8X telemetry wiring figure');
+      body +=
+        '\n\n' +
+        labelFigure(
+          figure,
+          '原典参考図：R8FGの電圧検出線と受信機給電線（接続操作には使用しない）',
+        );
+    }
+    if (
+      ['1.2.4', '1.2.8.3', '1.2.10', '1.3.2', '1.3.3.3', '1.3.5'].includes(id)
+    ) {
+      const figures = Array.from(
+        original.matchAll(/^<ManualFigure[^\n]+\/>$/gm),
+        ([figure]) => {
+          const alarmLabels = {
+            'RC8X-P015-I16': 'System menu',
+            'RC8X-P015-I17': 'Information menu',
+            'RC8X-P015-I19': '送信機電圧・アラーム設定画面',
+          };
+          const figureId = figure.match(/figureId="([^"]+)"/)?.[1];
+          const label = id === '1.2.10' ? alarmLabels[figureId] : undefined;
+          return labelFigure(
+            figure,
+            '原典参考図 ' + (label ?? id) + '（操作判断には使用しない）',
+          );
+        },
+      );
+      if (figures.length) body += '\n\n' + figures.join('\n\n');
+    }
+    if (id === '1.3.2' || id === '1.3.4') {
+      const video = original.match(/^<ManualVideo[^\n]+\/>$/m)?.[0];
+      if (video) body += '\n\n' + video;
+    }
     if (id === '1.2.8.2') {
       const home = original.match(
         /^<ManualFigure[^\n]+figureId="RC8X-P014-I04"[^\n]+>$/m,
@@ -188,10 +360,8 @@ export async function buildRc8xFullReview(upstream, includeQuick) {
     const name = basename(file);
     const chapter =
       name === 'index.mdx' ? '' : `/${name.replace(/\.mdx$/, '')}`;
-    let mdx = moveHeldSections(
-      await fixedText(file, digest),
-      replacements,
-      applied,
+    let mdx = normalizeLegacyAdmonitions(
+      moveHeldSections(await fixedText(file, digest), replacements, applied),
     )
       .replace(/^slug: manuals\/rc8x.*$/m, `slug: ${route}${chapter}`)
       .replace(/^status: manufacturer_review$/m, 'status: draft')
@@ -221,6 +391,22 @@ export async function buildRc8xFullReview(upstream, includeQuick) {
           /^## /m,
           '[RC8X Quickへ](../rc8x-quick-reference/)\n\n## ',
         );
+    } else if (name === 'chapter-01.mdx') {
+      mdx = mdx
+        .replace(
+          /^(import ManualFigure[^\n]+\n)/m,
+          "$1import ManualIcon from '../../../../../components/manuals/ManualIcon.astro';\n",
+        )
+        .replace(
+          /<ManualVideo youtubeId="([^"]+)" title="([^"]+)" \/>/g,
+          (_, videoId, title) =>
+            '[原典参考動画：' +
+            title +
+            '](https://www.youtube.com/watch?v=' +
+            videoId +
+            ')（内容未確認。操作や正常判定には使用しないでください。）',
+        )
+        .replace(/^import ManualVideo[^\n]+\n/m, '');
     } else if (name === 'back-matter.mdx') {
       mdx = mdx.replace(/^status: draft$/m, 'status: draft\nnext: false');
     } else if (name === 'chapter-02.mdx') {
