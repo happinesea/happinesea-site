@@ -8,6 +8,7 @@ import {
   isInitialManualRelease,
 } from '../src/lib/manual-release.mjs';
 import catalogue from '../src/data/product-catalogue.json' with { type: 'json' };
+import continuationBaseline from './fixtures/manual-continuation-headings.json' with { type: 'json' };
 import assert from 'node:assert/strict';
 import { access, readFile, readdir, stat } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -28,6 +29,7 @@ import {
   verifyBuiltManualCopy,
 } from '../scripts/lib/manual-public-copy.mjs';
 import {
+  continuationHeading,
   headingText,
   pageHeading,
 } from '../scripts/lib/manual-semantic-structure.mjs';
@@ -378,19 +380,38 @@ test('all public manual headings and TOCs are semantic, including V2 and RC8X fu
   );
   for (const path of paths) {
     const html = await route(`manuals/${path.replaceAll('\\', '/')}`);
-    for (const heading of html.matchAll(/<h([1-6])\b[^>]*>([\s\S]*?)<\/h\1>/g))
-      assert(
-        !pageHeading.test(headingText(heading[2])),
-        `${path}: page placeholder heading`,
-      );
+    const knownContinuations = new Map();
+    const sourcePath = path.replaceAll('\\', '/').replace(/\.html$/, '.mdx');
+    for (const label of continuationBaseline[sourcePath] ?? []) {
+      const title = headingText(label);
+      knownContinuations.set(title, (knownContinuations.get(title) ?? 0) + 1);
+    }
+    const baselineLabels = new Set(knownContinuations.keys());
+    for (const heading of html.matchAll(
+      /<h([1-6])\b[^>]*>([\s\S]*?)<\/h\1>/g,
+    )) {
+      const title = headingText(heading[2]);
+      assert(!pageHeading.test(title), `${path}: page placeholder heading`);
+      if (continuationHeading.test(title)) {
+        const remaining = knownContinuations.get(title) ?? 0;
+        assert(
+          remaining > 0,
+          `${path}: new rendered continuation heading "${title}"`,
+        );
+        knownContinuations.set(title, remaining - 1);
+      }
+    }
     for (const toc of html.matchAll(
       /<(?:starlight-toc|mobile-starlight-toc)\b[^>]*>([\s\S]*?)<\/(?:starlight-toc|mobile-starlight-toc)>/g,
     ))
-      for (const link of toc[1].matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g))
+      for (const link of toc[1].matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g)) {
+        const title = headingText(link[1]);
+        assert(!pageHeading.test(title), `${path}: page placeholder TOC`);
         assert(
-          !pageHeading.test(headingText(link[1])),
-          `${path}: page placeholder TOC`,
+          !continuationHeading.test(title) || baselineLabels.has(title),
+          `${path}: new continuation in TOC "${title}"`,
         );
+      }
     const manual = inventory.manuals.find(
       (manual) =>
         `manuals${manual.route.slice('/manuals'.length)}index.html` ===

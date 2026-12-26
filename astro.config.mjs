@@ -1,4 +1,4 @@
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { manualPublicCopy, verifyBuiltManualCopy } from './scripts/lib/manual-public-copy.mjs';
 import receiverManuals from './src/lib/receiver-manuals.mjs';
 import sitemap from '@astrojs/sitemap';
@@ -21,6 +21,11 @@ if (!['staging', 'production'].includes(publicationMode))
   throw new TypeError(`Unknown PUBLICATION_MODE: ${publicationMode}`);
 const production = publicationMode === 'production';
 const fidelityPreview = process.env.MANUAL_FIDELITY_PREVIEW === '1';
+const editorialSidebarPath = new URL('./.superpowers/manual-editorial-sidebar.json', import.meta.url);
+const editorialSidebar = fidelityPreview && existsSync(editorialSidebarPath)
+  ? [{ label: 'レビュー用マニュアル', items: JSON.parse(readFileSync(editorialSidebarPath, 'utf8')).map(({ label, items }) =>
+      items.length === 1 ? { ...items[0], label } : { label, items, collapsed: true }) }]
+  : [];
 const fidelityPreviewPaths = [
   './src/content/docs/manuals/fidelity-preview/',
   './public/assets/manual-fidelity-preview/',
@@ -66,7 +71,7 @@ export default defineConfig({
       locales: {
         root: { label: '日本語', lang: 'ja' },
       },
-      sidebar: catalogueManualSidebar({
+      sidebar: [...editorialSidebar, ...catalogueManualSidebar({
         generated: receiverManuals.manuals,
         existing: existingJapaneseManuals.manuals,
         includePreview: !production,
@@ -104,7 +109,7 @@ export default defineConfig({
             ],
           },
         ],
-      }),
+      })],
       customCss: ['./src/styles/global.css', './src/styles/starlight.css'],
       components: {
         Head: './src/components/manuals/Head.astro',

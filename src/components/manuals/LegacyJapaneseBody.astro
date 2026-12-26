@@ -9,7 +9,19 @@ import { renderSemanticSection } from '../../../scripts/lib/manual-semantic-stru
 interface Props {
   manual: string;
   section: string;
+  reviewHtml?: string;
 }
+const { reviewHtml } = Astro.props;
+if (
+  reviewHtml !== undefined &&
+  (process.env.MANUAL_FIDELITY_PREVIEW !== '1' ||
+    process.env.CI ||
+    process.env.PUBLICATION_MODE === 'production' ||
+    !Astro.url.pathname.startsWith('/manuals/fidelity-preview/'))
+)
+  throw new Error(
+    'Manual review markup requires a guarded local preview route',
+  );
 const manual = inventory.manuals.find(
   (entry) => entry.id === Astro.props.manual,
 );
@@ -25,7 +37,7 @@ for (const source of manual.sections) {
   )
     throw new Error('Existing Japanese manual publication hash mismatch');
 }
-const body = renderSemanticSection(manual, section.id)
+const body = (reviewHtml ?? renderSemanticSection(manual, section.id))
   .replaceAll(
     /<p>([^<]+)<\/p>/g,
     (_match: string, text: string) => `<p>${readerManualCopy(text)}</p>`,

@@ -3,13 +3,15 @@ import { withBase } from '../../lib/urls';
 import inventory from '../../data/manuals/existing-ja.json';
 import { manualAnchorTargets } from '../../../scripts/lib/manual-navigation.mjs';
 interface Props {
-  manual: string;
+  manual?: string;
+  targets?: Record<string, string>;
 }
+const { targets } = Astro.props;
 const manual = inventory.manuals.find(
   (entry) => entry.id === Astro.props.manual,
 );
-if (!manual) throw new Error('Unknown manual anchor compatibility');
-const anchors = manualAnchorTargets(manual);
+if (!manual && !targets) throw new Error('Unknown manual anchor compatibility');
+const anchors = targets ?? (manual ? manualAnchorTargets(manual) : {});
 ---
 
 <div data-manual-anchor-compatibility hidden>
