@@ -256,7 +256,10 @@ export function applySystemSettingsReview(source, patch) {
       typeof edit.after === 'string' && edit.after.length,
       'Empty RC8X revised text',
     );
-    source = replaceUnique(source, edit.web_before ?? edit.before, edit.after);
+    const before = Object.hasOwn(edit, 'web_before')
+      ? edit.web_before
+      : edit.before;
+    source = replaceUnique(source, before, edit.after);
   }
   const figures = new Map(
     Array.from(source.matchAll(figurePattern), ([block, id]) => [id, block]),

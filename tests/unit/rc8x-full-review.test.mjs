@@ -26,6 +26,14 @@ const patch = {
 };
 
 test('a pinned legacy Web paragraph may differ from the canonical before text', () => {
+  assert.throws(() =>
+    applySystemSettingsReview(source, {
+      ...patch,
+      text_edits: [
+        { before: '共通の説明', web_before: null, after: '原典の共通説明' },
+      ],
+    }),
+  );
   const data = {
     text_edits: [
       {
