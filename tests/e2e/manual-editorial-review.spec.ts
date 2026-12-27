@@ -8,6 +8,42 @@ test.skip(
   'Requires the locally generated, unpublished W4 packages',
 );
 
+test('HR3 source cells stay distinct in readable scrollable columns', async ({
+  page,
+}, info) => {
+  await page.goto(`${at10}/part-5/#at10ii-p74-body`);
+  const table = page.locator('table:has(#at10ii-p74-body)');
+  await expect(table).toHaveCount(1);
+  const rows = table.locator('tbody tr');
+  await expect(table.locator('tr')).toHaveCount(8);
+  await expect(rows).toHaveCount(7);
+  await expect(rows.nth(0).locator('td').nth(1)).toHaveText('原典空欄');
+  await expect(rows.nth(1).locator('td').nth(1)).toContainText('右に傾く');
+  await expect(rows.nth(2).locator('td').nth(1)).toHaveText('原典空欄');
+  const metrics = await table.evaluate((element) => {
+    const cells = [...element.querySelectorAll('th')];
+    return {
+      client: element.clientWidth,
+      scroll: element.scrollWidth,
+      widths: cells.map((cell) => cell.getBoundingClientRect().width),
+    };
+  });
+  expect(Math.min(...metrics.widths)).toBeGreaterThanOrEqual(140);
+  if (info.project.name === 'mobile')
+    expect(metrics.scroll).toBeGreaterThan(metrics.client);
+  await table.evaluate((element) => {
+    element.scrollLeft = element.scrollWidth;
+  });
+  const edge = await table.boundingBox();
+  const last = await rows.nth(0).locator('td').last().boundingBox();
+  expect(last!.x + last!.width).toBeLessThanOrEqual(edge!.x + edge!.width + 2);
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth + 1,
+    ),
+  ).toBe(true);
+});
+
 test('AT10 II preserves an old source anchor and the current chapter', async ({
   page,
 }, info) => {

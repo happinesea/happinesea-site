@@ -162,3 +162,8 @@
   :is(th, td):first-child {
   min-width: 8em;
 }
+
+/* Keep the source comparison columns readable while preserving the in-table anchor. */
+.sl-markdown-content table:has(#at10ii-p74-body) :is(th, td) {
+  min-width: 10em;
+}

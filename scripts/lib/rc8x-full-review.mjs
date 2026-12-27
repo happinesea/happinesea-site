@@ -41,7 +41,7 @@ const chapter2Editions = [
   },
   {
     file: 'manuals/rc8x/ja/full-mixing-timers-reaudit-r1.json',
-    sha256: 'd33cce583fc47943ffbfc8adcc12a272bfa97bce8aa239b441f40621da938180',
+    sha256: 'ac7e4354a13a699bc02f2269094287c2d46fb3e6f54a1a4931d88533ecd39ad0',
   },
   {
     file: 'manuals/rc8x/ja/full-programmable-mixing-reaudit-r1.json',
