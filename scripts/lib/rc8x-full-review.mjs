@@ -31,6 +31,10 @@ const chapter2Editions = [
     file: 'manuals/rc8x/ja/full-telemetry-curves-reaudit-r1.json',
     sha256: '08b92d4ac5737c50e7472ed1e6b20955e8e3f642e89e8166fe0fd2e2c41c8e67',
   },
+  {
+    file: 'manuals/rc8x/ja/full-curve-speed-reaudit-r1.json',
+    sha256: 'a5e3d67c0bc56db6dddc1ffebdde6fd2631132c86cf2c903ee7f5bb19b4dc95a',
+  },
 ];
 const manuscripts = {
   'full-electrical-holds-reaudit-r1.md':
@@ -57,8 +61,6 @@ const revisedSections = new Set([
   '1.3.3.3',
   '1.3.4',
   '1.3.5',
-  '2.4.6',
-  '2.4.9',
   '2.5.2',
   '2.5.3',
   '2.9.4',
@@ -108,7 +110,7 @@ function applyDraftSections(sections, text) {
   const headings = Array.from(body.matchAll(/^#{2,6} (\d+(?:\.\d+)+) (.+)$/gm));
   for (const [index, match] of headings.entries()) {
     const [, id, label] = match;
-    if (!revisedSections.has(id)) continue;
+    if (!revisedSections.has(id) && !['2.4.6', '2.4.9'].includes(id)) continue;
     assert.ok(
       !sections.has(id),
       `Duplicate RC8X Full manuscript section: ${id}`,
@@ -397,6 +399,11 @@ function normalizeLegacyAdmonitions(source) {
     ['注意：', '1. この機能はステアリングサーボ', '<span id="section-2.4.6">'],
     [
       '注意：',
+      '<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-137.webp"',
+      '<span id="section-2.4.7">',
+    ],
+    [
+      '注意：',
       '<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-147.webp"',
       '- Mode switch:',
     ],
@@ -613,6 +620,13 @@ export async function buildRc8xFullReview(upstream, includeQuick) {
     );
     editorSources.push({ file, sha256: hash });
   }
+  // These two legacy summaries are superseded by the pinned full-text edition.
+  // Keep their historical manuscripts and require both expected sections.
+  const restoredSections = new Map();
+  for (const id of ['2.4.6', '2.4.9']) {
+    restoredSections.set(id, replacements.get(id));
+    assert.ok(replacements.delete(id), 'Missing legacy RC8X hold: ' + id);
+  }
   assert.deepEqual(new Set(replacements.keys()), revisedSections);
   const files = new Map();
   files.set('.superpowers/rc8x-full-chapter-02-edited.md', editedCanonical);
@@ -640,10 +654,10 @@ export async function buildRc8xFullReview(upstream, includeQuick) {
         .replace(/^title: .+$/m, 'title: RC8X 日本語取扱説明書（Full）')
         .replace(
           /\[[^\n\]]+\](\(\.\/chapter-0[12]\/#section-([\d.]+)\))/g,
-          (entry, href, id) =>
-            replacements.has(id)
-              ? `[${replacements.get(id).title}]${href}`
-              : entry,
+          (entry, href, id) => {
+            const section = replacements.get(id) ?? restoredSections.get(id);
+            return section ? `[${section.title}]${href}` : entry;
+          },
         );
       if (includeQuick)
         mdx = mdx.replace(
@@ -662,6 +676,15 @@ export async function buildRc8xFullReview(upstream, includeQuick) {
     } else if (name === 'chapter-02.mdx') {
       for (const patch of chapter2Patches)
         mdx = applySystemSettingsReview(mdx, patch);
+      for (const [id, section] of restoredSections) {
+        const alias = new GithubSlugger().slug(section.title);
+        const anchor = `<span id="section-${id}"></span>`;
+        mdx = replaceUnique(
+          mdx,
+          anchor,
+          `<span id="${alias}"></span>\n${anchor}`,
+        );
+      }
       mdx = referenceVideos(mdx);
       mdx = mdx.replace(
         /「Throttle Setting \(Trigger\)」メニューでRatioをForward 100: Brake 0に設定している場合、ブレーキ側は動作しません。/,
