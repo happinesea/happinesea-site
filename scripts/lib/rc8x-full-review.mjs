@@ -13,6 +13,25 @@ const previousReview =
   'manuals/rc8x/working/independent-rendered-content-reconciliation-dec11.json';
 const previousReviewSha =
   '0b6e5886e0e9c6bbe78423b0e82bff02b3ced591a2a3f8c783a04903eb9abb3a';
+const systemSettingsFile =
+  'manuals/rc8x/ja/full-system-settings-reaudit-r1.json';
+const systemSettingsSha =
+  '8ad7d9db5fd56fc79e32e8f392fcd2e0c96310e546d73d67d1e17aae180e429b';
+const chapter2Editions = [
+  { file: systemSettingsFile, sha256: systemSettingsSha },
+  {
+    file: 'manuals/rc8x/ja/full-basic-menu-reaudit-r1.json',
+    sha256: '78b5108ee14e5dd412b5fa1af2bf8aae34b2130d601f06062958c9203c96d80f',
+  },
+  {
+    file: 'manuals/rc8x/ja/full-failsafe-receiver-reaudit-r1.json',
+    sha256: '32d3a0703e6d785107d0c27fcefee9cab414d22ea8e9836cc3fc896d313d216f',
+  },
+  {
+    file: 'manuals/rc8x/ja/full-telemetry-curves-reaudit-r1.json',
+    sha256: 'ca6acb7671e8eb52b56e7562e8a3770550f51c5ac698c7249dc49efcf1631f21',
+  },
+];
 const manuscripts = {
   'full-electrical-holds-reaudit-r1.md':
     '71cbcf83385d99a695fe5ca7e308f47cc993ab597f894cc20c78760aa57053a3',
@@ -51,6 +70,25 @@ const revisedSections = new Set([
 ]);
 const sha = (bytes) => createHash('sha256').update(bytes).digest('hex');
 const normalize = (text) => text.replaceAll('\r\n', '\n');
+
+export function referenceVideos(source) {
+  const result = source
+    .replace(
+      /<ManualVideo youtubeId="([^"]+)" title="([^"]+)" \/>/g,
+      (_, videoId, title) =>
+        '[原典参考動画：' +
+        title +
+        '](https://www.youtube.com/watch?v=' +
+        videoId +
+        ')（内容未確認。操作や正常判定には使用しないでください。）',
+    )
+    .replace(/^import ManualVideo[^\n]+\n/m, '');
+  assert.ok(
+    !/<ManualVideo\b/.test(result),
+    'Unsupported RC8X review video markup',
+  );
+  return result;
+}
 
 async function fixedText(path, digest, reviewedCrLf = false) {
   const text = normalize(await readFile(path, 'utf8'));
@@ -92,9 +130,199 @@ function collectHeadings(source) {
 }
 
 function labelFigure(figure, label) {
+  assert.equal(
+    (figure.match(/\salt="[^"]*"/g) ?? []).length,
+    1,
+    'Missing or ambiguous RC8X figure alt',
+  );
+  assert.equal(
+    (figure.match(/\scaption="[^"]*"/g) ?? []).length,
+    1,
+    'Missing or ambiguous RC8X figure caption',
+  );
   return figure
-    .replace(/alt="[^"]*"/, 'alt="' + label + '"')
-    .replace(/caption="[^"]*"/, 'caption="' + label + '"');
+    .replace(/(\s)alt="[^"]*"/, (_, space) => space + 'alt="' + label + '"')
+    .replace(
+      /(\s)caption="[^"]*"/,
+      (_, space) => space + 'caption="' + label + '"',
+    );
+}
+
+function replaceUnique(source, before, after) {
+  assert.ok(
+    typeof before === 'string' && before.length,
+    'Empty RC8X edit boundary',
+  );
+  assert.equal(
+    source.split(before).length,
+    2,
+    'Missing or ambiguous RC8X edit boundary: ' + before.slice(0, 60),
+  );
+  return source.replace(before, () => after);
+}
+
+function blockSpan(source, text, headingLabel = false) {
+  assert.ok(typeof text === 'string' && text.length, 'Empty RC8X block');
+  assert.equal(source.split(text).length, 2, 'Missing or ambiguous RC8X block');
+  const position = source.indexOf(text);
+  const start = source.lastIndexOf('\n', position - 1) + 1;
+  const prefix = source.slice(start, position);
+  assert.ok(
+    prefix === '' || (headingLabel && /^#{1,6} $/.test(prefix)),
+    'RC8X target must start a block',
+  );
+  const end = position + text.length;
+  const listItem = /^(?:[-*+] |\d+\. )/.test(source.slice(start));
+  const previousLine =
+    source
+      .slice(0, Math.max(0, start - 1))
+      .split('\n')
+      .at(-1) ?? '';
+  assert.ok(
+    start === 0 ||
+      source.slice(Math.max(0, start - 2), start) === '\n\n' ||
+      /^:::\S/.test(previousLine) ||
+      (listItem && source[start - 1] === '\n'),
+    'RC8X target must start a standalone block',
+  );
+  const nextLine = source.slice(end + 1).split('\n')[0];
+  assert.ok(
+    end === source.length ||
+      source.slice(end) === '\n' ||
+      (source[end] === '\n' &&
+        (source[end + 1] === '\n' ||
+          /^:::(?:\s*$|\S)/.test(nextLine) ||
+          /^#{1,6} /.test(nextLine) ||
+          (listItem && /^(?:[-*+] |\d+\. )/.test(nextLine)))),
+    'RC8X target must end a block',
+  );
+  return { start, end };
+}
+
+function afterEnclosingNote(source, position) {
+  let depth = 0;
+  const fences = Array.from(source.matchAll(/^:::([^\n]*)$/gm));
+  for (const fence of fences) {
+    if (fence.index >= position) break;
+    depth += fence[1].trim() ? 1 : -1;
+    assert.ok(depth >= 0, 'Unmatched RC8X note closing');
+  }
+  if (!depth) return position;
+  for (const fence of fences) {
+    if (fence.index < position) continue;
+    depth += fence[1].trim() ? 1 : -1;
+    if (!depth) return fence.index + fence[0].length;
+  }
+  assert.fail('Unclosed RC8X note around figure target');
+}
+
+function moveReviewedText(source, moves = []) {
+  assert.ok(Array.isArray(moves), 'Invalid RC8X text moves');
+  for (const move of moves) {
+    assert.ok(
+      typeof move.text === 'string' && move.text.length,
+      'Empty RC8X text move',
+    );
+    assert.ok(
+      typeof move.before_text === 'string' && move.before_text.length,
+      'Empty RC8X text target',
+    );
+    blockSpan(source, move.text);
+    source = replaceUnique(source, move.text, '');
+    const { start } = blockSpan(source, move.before_text, true);
+    source = source.slice(0, start) + move.text + '\n\n' + source.slice(start);
+  }
+  return source;
+}
+
+export function applySystemSettingsReview(source, patch) {
+  const originalIds = Array.from(
+    source.matchAll(/\bid="([^"]+)"/g),
+    ([, id]) => id,
+  ).sort();
+  const figurePattern = /^<ManualFigure[^\n]+figureId="([^"]+)"[^\n]*\/>$/gm;
+  const originalFigures = Array.from(
+    source.matchAll(figurePattern),
+    ([, id]) => id,
+  ).sort();
+  assert.equal(
+    new Set(originalFigures).size,
+    originalFigures.length,
+    'Duplicate RC8X figure ID',
+  );
+  source = moveReviewedText(source, patch.text_moves);
+  for (const edit of patch.text_edits) {
+    assert.ok(
+      typeof edit.after === 'string' && edit.after.length,
+      'Empty RC8X revised text',
+    );
+    source = replaceUnique(source, edit.web_before ?? edit.before, edit.after);
+  }
+  const figures = new Map(
+    Array.from(source.matchAll(figurePattern), ([block, id]) => [id, block]),
+  );
+  const pendingMoves = [];
+  const moved = new Set();
+  for (const move of patch.figure_moves) {
+    assert.ok(
+      figures.has(move.figure_id) && !moved.has(move.figure_id),
+      'Unknown or duplicate RC8X figure move: ' + move.figure_id,
+    );
+    assert.ok(
+      typeof move.after_text === 'string' && move.after_text.length,
+      'Empty RC8X figure target',
+    );
+    assert.ok(
+      typeof move.caption === 'string' && !/["<>\r\n]/.test(move.caption),
+      'Invalid RC8X figure caption',
+    );
+    const block = figures.get(move.figure_id);
+    source = replaceUnique(source, block, '');
+    let target = move.after_text;
+    for (const edit of patch.text_edits)
+      if (target === edit.before) target = edit.after;
+    pendingMoves.push({ target, block: labelFigure(block, move.caption) });
+    moved.add(move.figure_id);
+  }
+  const insertions = new Map();
+  for (const { target, block } of pendingMoves) {
+    const end = afterEnclosingNote(source, blockSpan(source, target).end);
+    insertions.set(end, [...(insertions.get(end) ?? []), block]);
+  }
+  for (const [end, blocks] of [...insertions].sort(([a], [b]) => b - a)) {
+    source =
+      source.slice(0, end) +
+      '\n\n' +
+      blocks.join('\n\n') +
+      '\n' +
+      source.slice(end);
+  }
+  for (const [id, caption] of Object.entries(patch.figure_captions)) {
+    assert.ok(
+      !moved.has(id) && figures.has(id),
+      'Unknown or duplicate RC8X figure caption: ' + id,
+    );
+    assert.ok(
+      typeof caption === 'string' && !/["<>\r\n]/.test(caption),
+      'Invalid RC8X figure caption',
+    );
+    source = replaceUnique(
+      source,
+      figures.get(id),
+      labelFigure(figures.get(id), caption),
+    );
+  }
+  assert.deepEqual(
+    Array.from(source.matchAll(/\bid="([^"]+)"/g), ([, id]) => id).sort(),
+    originalIds,
+    'RC8X source IDs changed',
+  );
+  assert.deepEqual(
+    Array.from(source.matchAll(figurePattern), ([, id]) => id).sort(),
+    originalFigures,
+    'RC8X source figures changed',
+  );
+  return source;
 }
 
 function reviewIconTable(original, body) {
@@ -341,8 +569,39 @@ export async function buildRc8xFullReview(upstream, includeQuick) {
   for (const [file, hash] of Object.entries(review.canonical_files)) {
     await fixedText(join(upstream, file), hash, true);
   }
-  const replacements = new Map();
+  const chapter2Patches = [];
   const editorSources = [];
+  let editedCanonical = null;
+  let baseCanonical = null;
+  for (const edition of chapter2Editions) {
+    const patch = JSON.parse(
+      await fixedText(join(upstream, edition.file), edition.sha256),
+    );
+    assert.equal(
+      patch.source_sha256,
+      originalSha,
+      'RC8X editorial source changed',
+    );
+    assert.equal(patch.base_canonical_file, 'manuals/rc8x/ja/chapter-02.md');
+    const original = await fixedText(
+      join(upstream, patch.base_canonical_file),
+      patch.base_canonical_sha256,
+      true,
+    );
+    if (baseCanonical === null) {
+      baseCanonical = original;
+      editedCanonical = original;
+    } else assert.equal(original, baseCanonical, 'RC8X editorial bases differ');
+    editedCanonical = moveReviewedText(editedCanonical, patch.text_moves);
+    for (const edit of patch.text_edits)
+      editedCanonical = replaceUnique(editedCanonical, edit.before, edit.after);
+    chapter2Patches.push(patch);
+    editorSources.push({
+      ...edition,
+      edited_canonical_lf_sha256: sha(editedCanonical),
+    });
+  }
+  const replacements = new Map();
   for (const [name, hash] of Object.entries(manuscripts)) {
     const file = `manuals/rc8x/ja/${name}`;
     applyDraftSections(
@@ -353,6 +612,7 @@ export async function buildRc8xFullReview(upstream, includeQuick) {
   }
   assert.deepEqual(new Set(replacements.keys()), revisedSections);
   const files = new Map();
+  files.set('.superpowers/rc8x-full-chapter-02-edited.md', editedCanonical);
   const items = [];
   const pages = [];
   const applied = new Set();
@@ -370,10 +630,6 @@ export async function buildRc8xFullReview(upstream, includeQuick) {
       .replace(
         /^((?:import [^\n]+\n)+)\n/m,
         '$1\n:::caution[レビュー用・操作案内の公開保留]\n版と条件が未確認のため、この候補を根拠に送信機や受信機を設定・操作しないでください。\n:::\n\n',
-      )
-      .replaceAll(
-        /RSSI値が0から-30dBmの範囲であれば正常です。値が0に近いほど信号は強くなります(?:（下図参照）)?。/g,
-        rssiCrossReference,
       );
     if (name === 'index.mdx') {
       mdx = mdx
@@ -392,29 +648,27 @@ export async function buildRc8xFullReview(upstream, includeQuick) {
           '[RC8X Quickへ](../rc8x-quick-reference/)\n\n## ',
         );
     } else if (name === 'chapter-01.mdx') {
-      mdx = mdx
-        .replace(
+      mdx = referenceVideos(
+        mdx.replace(
           /^(import ManualFigure[^\n]+\n)/m,
           "$1import ManualIcon from '../../../../../components/manuals/ManualIcon.astro';\n",
-        )
-        .replace(
-          /<ManualVideo youtubeId="([^"]+)" title="([^"]+)" \/>/g,
-          (_, videoId, title) =>
-            '[原典参考動画：' +
-            title +
-            '](https://www.youtube.com/watch?v=' +
-            videoId +
-            ')（内容未確認。操作や正常判定には使用しないでください。）',
-        )
-        .replace(/^import ManualVideo[^\n]+\n/m, '');
+        ),
+      );
     } else if (name === 'back-matter.mdx') {
       mdx = mdx.replace(/^status: draft$/m, 'status: draft\nnext: false');
     } else if (name === 'chapter-02.mdx') {
+      for (const patch of chapter2Patches)
+        mdx = applySystemSettingsReview(mdx, patch);
+      mdx = referenceVideos(mdx);
       mdx = mdx.replace(
         /「Throttle Setting \(Trigger\)」メニューでRatioをForward 100: Brake 0に設定している場合、ブレーキ側は動作しません。/,
         'Forward 100: Brake 0の制動条件は、この節と2.4.9の記載が一致していないため保留します。',
       );
     }
+    mdx = mdx.replaceAll(
+      /RSSI値が0から-30dBmの範囲であれば正常です。値が0に近いほど信号は強くなります(?:（下図参照）)?。/g,
+      rssiCrossReference,
+    );
     assert.ok(
       mdx.includes('status: draft\n') &&
         mdx.includes('content: noindex, nofollow'),

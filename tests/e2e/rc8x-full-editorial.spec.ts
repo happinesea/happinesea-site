@@ -82,6 +82,14 @@ test('Full keeps the review holds with working edition and section links', async
   ).toHaveCount(1);
 
   await page.goto(`${full}/chapter-02/#section-2.11.2`);
+  await expect(page.locator('main iframe')).toHaveCount(0);
+  await expect(page.locator('main')).toContainText(
+    '原典がヘッドトラッキング機能付きFPVゴーグルのDSC接続に挙げるモード',
+  );
+  const chapterText = await page.locator('main').innerText();
+  expect(
+    chapterText.indexOf('以下は原典の接続モードと表示例の説明です'),
+  ).toBeLessThan(chapterText.indexOf('PPM_IN は'));
   await expect(page.locator('main')).not.toContainText('::: note');
   await expect(page.locator('main')).not.toContainText('::: caution');
   await expect(page.locator('main #section-2\\.11\\.2')).toHaveCount(1);
