@@ -25,7 +25,7 @@ const chapter2Editions = [
   },
   {
     file: 'manuals/rc8x/ja/full-failsafe-receiver-reaudit-r1.json',
-    sha256: '32d3a0703e6d785107d0c27fcefee9cab414d22ea8e9836cc3fc896d313d216f',
+    sha256: '43e0d94641829fb5d927979390e55c8a836ab054d189c40f9e9cecd70f6d0371',
   },
   {
     file: 'manuals/rc8x/ja/full-telemetry-curves-reaudit-r1.json',
