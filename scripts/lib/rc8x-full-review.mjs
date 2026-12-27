@@ -33,7 +33,7 @@ const chapter2Editions = [
   },
   {
     file: 'manuals/rc8x/ja/full-curve-speed-reaudit-r1.json',
-    sha256: 'a5e3d67c0bc56db6dddc1ffebdde6fd2631132c86cf2c903ee7f5bb19b4dc95a',
+    sha256: '7438481337e0b1949eb875ea7ecf8d2c3e6b5ceb866fc7744b8d231437c31550',
   },
 ];
 const manuscripts = {
