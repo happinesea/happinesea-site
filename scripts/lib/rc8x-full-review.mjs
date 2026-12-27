@@ -49,7 +49,7 @@ const chapter2Editions = [
   },
   {
     file: 'manuals/rc8x/ja/full-auxiliary-tools-reaudit-r1.json',
-    sha256: '2019af6ecd03dcf41e3f58b18206e67e22d51da85b03732556f2cc7bf2cd9045',
+    sha256: '483c7b7906de9815bab712edd55cb0e0f4d35fc07d2df89dfb4146cf8afbc84b',
   },
 ];
 const restoredSectionIds = ['2.4.6', '2.4.9', '2.5.2', '2.5.3'];
