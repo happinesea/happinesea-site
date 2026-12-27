@@ -35,7 +35,12 @@ const chapter2Editions = [
     file: 'manuals/rc8x/ja/full-curve-speed-reaudit-r1.json',
     sha256: '7438481337e0b1949eb875ea7ecf8d2c3e6b5ceb866fc7744b8d231437c31550',
   },
+  {
+    file: 'manuals/rc8x/ja/full-mixing-reaudit-r1.json',
+    sha256: '60dd0342ba7fdd9bb3ed33c267631c8005ecb195614037752ae7fced2a336bb4',
+  },
 ];
+const restoredSectionIds = ['2.4.6', '2.4.9', '2.5.2', '2.5.3'];
 const manuscripts = {
   'full-electrical-holds-reaudit-r1.md':
     '71cbcf83385d99a695fe5ca7e308f47cc993ab597f894cc20c78760aa57053a3',
@@ -61,8 +66,6 @@ const revisedSections = new Set([
   '1.3.3.3',
   '1.3.4',
   '1.3.5',
-  '2.5.2',
-  '2.5.3',
   '2.9.4',
   '2.10.1',
   '2.10.2',
@@ -110,7 +113,7 @@ function applyDraftSections(sections, text) {
   const headings = Array.from(body.matchAll(/^#{2,6} (\d+(?:\.\d+)+) (.+)$/gm));
   for (const [index, match] of headings.entries()) {
     const [, id, label] = match;
-    if (!revisedSections.has(id) && !['2.4.6', '2.4.9'].includes(id)) continue;
+    if (!revisedSections.has(id) && !restoredSectionIds.includes(id)) continue;
     assert.ok(
       !sections.has(id),
       `Duplicate RC8X Full manuscript section: ${id}`,
@@ -620,10 +623,10 @@ export async function buildRc8xFullReview(upstream, includeQuick) {
     );
     editorSources.push({ file, sha256: hash });
   }
-  // These two legacy summaries are superseded by the pinned full-text edition.
-  // Keep their historical manuscripts and require both expected sections.
+  // These legacy summaries are superseded by the pinned full-text editions.
+  // Keep their historical manuscripts and require every expected section.
   const restoredSections = new Map();
-  for (const id of ['2.4.6', '2.4.9']) {
+  for (const id of restoredSectionIds) {
     restoredSections.set(id, replacements.get(id));
     assert.ok(replacements.delete(id), 'Missing legacy RC8X hold: ' + id);
   }
