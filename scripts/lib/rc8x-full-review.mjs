@@ -29,7 +29,7 @@ const chapter2Editions = [
   },
   {
     file: 'manuals/rc8x/ja/full-telemetry-curves-reaudit-r1.json',
-    sha256: 'ca6acb7671e8eb52b56e7562e8a3770550f51c5ac698c7249dc49efcf1631f21',
+    sha256: '08b92d4ac5737c50e7472ed1e6b20955e8e3f642e89e8166fe0fd2e2c41c8e67',
   },
 ];
 const manuscripts = {
