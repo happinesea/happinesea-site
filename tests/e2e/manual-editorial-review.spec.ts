@@ -31,6 +31,7 @@ test('HR3 source cells stay distinct in readable scrollable columns', async ({
   expect(Math.min(...metrics.widths)).toBeGreaterThanOrEqual(140);
   if (info.project.name === 'mobile')
     expect(metrics.scroll).toBeGreaterThan(metrics.client);
+  else expect(metrics.scroll).toBeLessThanOrEqual(metrics.client + 1);
   await table.evaluate((element) => {
     element.scrollLeft = element.scrollWidth;
   });
