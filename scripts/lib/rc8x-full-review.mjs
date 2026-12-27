@@ -47,6 +47,10 @@ const chapter2Editions = [
     file: 'manuals/rc8x/ja/full-programmable-mixing-reaudit-r1.json',
     sha256: '977b693813f2822ab1b4cef9ff5cf99090b8628ebf0cb9651528b94ee8a2233d',
   },
+  {
+    file: 'manuals/rc8x/ja/full-auxiliary-tools-reaudit-r1.json',
+    sha256: '2019af6ecd03dcf41e3f58b18206e67e22d51da85b03732556f2cc7bf2cd9045',
+  },
 ];
 const restoredSectionIds = ['2.4.6', '2.4.9', '2.5.2', '2.5.3'];
 const manuscripts = {
