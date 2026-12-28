@@ -3,7 +3,31 @@ import test from 'node:test';
 import {
   applySystemSettingsReview,
   referenceVideos,
+  normalizeReviewedFigures,
 } from '../../scripts/lib/rc8x-full-review.mjs';
+
+test('legacy multiline figures keep their attributes when normalized for editing', () => {
+  const original =
+    '<ManualFigure\n  src="/cover.webp"\n  width={563}\n  height={134}\n  alt="原図"\n  caption="原図"\n  figureId="cover"\n/>';
+  const compact = normalizeReviewedFigures(original);
+  assert.equal(
+    compact,
+    '<ManualFigure src="/cover.webp" width={563} height={134} alt="原図" caption="原図" figureId="cover" />',
+  );
+  assert.equal(normalizeReviewedFigures(compact), compact);
+  assert.throws(
+    () =>
+      normalizeReviewedFigures(
+        original.replace('height={134}', 'height={unknown}'),
+      ),
+    /properties/,
+  );
+  assert.throws(
+    () =>
+      normalizeReviewedFigures(original.replace('height={134}', 'width={134}')),
+    /properties/,
+  );
+});
 
 const figure = (id) =>
   `<ManualFigure src="/sample.webp" figureId="${id}" alt="旧図注" caption="旧図注" />`;
@@ -58,6 +82,36 @@ test('a pinned legacy Web paragraph may differ from the canonical before text', 
   assert.throws(
     () => applySystemSettingsReview(source, data),
     /ambiguous RC8X edit boundary/,
+  );
+});
+
+test('a canonical correction retains an explicit held Web projection', () => {
+  const edit = {
+    before: '正本の旧操作',
+    after: '正本の修正操作',
+    web_before: '共通の説明',
+    web_after: '原典の説明。操作は保留します。',
+  };
+  const data = { ...patch, text_edits: [edit], figure_moves: [] };
+  const result = applySystemSettingsReview(source, data);
+  assert.ok(result.includes(edit.web_after));
+  assert.ok(!result.includes(edit.after));
+  assert.throws(() =>
+    applySystemSettingsReview(source, {
+      ...data,
+      text_edits: [{ ...edit, web_after: null }],
+    }),
+  );
+  const { web_before, ...unpaired } = edit;
+  assert.equal(web_before, '共通の説明');
+  assert.throws(() =>
+    applySystemSettingsReview(source, { ...data, text_edits: [unpaired] }),
+  );
+  assert.throws(() =>
+    applySystemSettingsReview(source, {
+      ...data,
+      text_edits: [{ ...edit, web_before: '不一致の保留稿' }],
+    }),
   );
 });
 

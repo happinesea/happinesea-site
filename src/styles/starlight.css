@@ -173,3 +173,38 @@
     min-width: 8.75em;
   }
 }
+
+/* Keep the source cover marks and package photos beside their own captions. */
+.sl-markdown-content
+  [data-source-figure^='RC8X-P001-']:is(
+    [data-figure-role='certification-mark'],
+    [data-figure-role='age-mark']
+  ),
+.sl-markdown-content
+  [data-source-figure^='RC8X-P008-'][data-figure-role='photo'] {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  vertical-align: top;
+  width: calc(50% - 0.75rem);
+  margin: 0.75rem 0.25rem;
+}
+
+.sl-markdown-content
+  [data-source-figure^='RC8X-P008-'][data-figure-role='photo']
+  img {
+  height: 8rem;
+  width: 100%;
+}
+
+@media (min-width: 50rem) {
+  .sl-markdown-content
+    [data-source-figure^='RC8X-P001-']:is(
+      [data-figure-role='certification-mark'],
+      [data-figure-role='age-mark']
+    ),
+  .sl-markdown-content
+    [data-source-figure^='RC8X-P008-'][data-figure-role='photo'] {
+    width: calc(33.333% - 0.75rem);
+  }
+}

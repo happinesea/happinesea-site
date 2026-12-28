@@ -56,6 +56,27 @@ test('SD folder entries retain all source mappings in two readable columns', asy
   ).toBe(true);
 });
 
+test('legacy fixed links show their local hold on first navigation', async ({
+  page,
+}) => {
+  for (const section of ['1.2.6', '1.2.7', '1.3.7']) {
+    await page.goto(`${full}/chapter-01/#section-${section}`);
+    const target = page.locator(`[id="section-${section}"]`);
+    const notice = target.locator('xpath=following-sibling::aside').first();
+    await expect(notice).toContainText(/確認待ち/);
+    await expect
+      .poll(async () => {
+        const box = await notice.boundingBox();
+        return Boolean(
+          box &&
+          box.y >= 0 &&
+          box.y + box.height <= page.viewportSize()!.height,
+        );
+      })
+      .toBe(true);
+  }
+});
+
 test('Full keeps the review holds with working edition and section links', async ({
   page,
 }) => {
@@ -141,11 +162,33 @@ test('Full keeps the review holds with working edition and section links', async
   await expect(page.locator('main')).not.toContainText('::: caution');
   await expect(page.locator('main #section-2\\.11\\.2')).toHaveCount(1);
   await expect(page.locator('main')).toContainText(
-    '更新モードへの入り方と画面の操作手順を保留',
+    '給電・起動状態と接続順は確認待ちです',
   );
-  await expect(page.locator('main')).not.toContainText(
-    'DT1とDT2 TRIMボタンを中央位置へ押しながら',
+  const modes = page
+    .locator('main h4')
+    .filter({ hasText: /「(?:Update the latest|Upgrade the specified)」Mode/ });
+  await expect(modes).toHaveCount(2);
+  const modeIds = await modes.evaluateAll((headings) =>
+    headings.map((h) => h.id),
   );
+  for (const id of modeIds) {
+    await page.goto(`${full}/chapter-02/#${id}`);
+    const mode = page.locator(`[id="${id}"]`);
+    const warning = mode
+      .locator('..')
+      .locator('xpath=following-sibling::p')
+      .filter({ hasText: 'このモードの更新操作は保留です' })
+      .first();
+    const steps = mode
+      .locator('..')
+      .locator('xpath=following-sibling::ol')
+      .first();
+    await expect(warning).toBeVisible();
+    await expect(steps).toContainText('給電・起動状態と接続順は確認待ちです');
+    expect(
+      await warning.evaluate((notice) => notice.nextElementSibling?.tagName),
+    ).toBe('OL');
+  }
   await expect(page.locator('main')).toContainText('firmware reads fail!');
   await page.goto(`${full}/back-matter/`);
   await expect(page.locator('.pagination-links a')).toHaveCount(1);

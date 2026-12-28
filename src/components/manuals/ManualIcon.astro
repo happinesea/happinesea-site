@@ -11,6 +11,7 @@ interface Props {
 }
 
 const { src, alt, caption, width, height, figureId } = Astro.props;
+const displayScale = Math.min(1, 40 / width, 40 / height);
 ---
 
 <figure data-manual-figure data-source-figure={figureId} class="manual-icon">
@@ -19,6 +20,10 @@ const { src, alt, caption, width, height, figureId } = Astro.props;
     alt={alt}
     width={width}
     height={height}
+    style={{
+      width: `${width * displayScale}px`,
+      height: `${height * displayScale}px`,
+    }}
     loading="lazy"
     decoding="async"
   />

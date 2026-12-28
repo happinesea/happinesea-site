@@ -61,11 +61,43 @@ const chapter2Editions = [
   },
   {
     file: 'manuals/rc8x/ja/full-left-hand-reaudit-r1.json',
-    sha256: 'e5f94988bf635254ad7ed8ed122cd52c0e4993c7520e1fc4044e0328d00c78a3',
+    sha256: '1ff73819e2f75b1f6b27a67df70878fd799d6b52110093ed85f90b1384995363',
   },
   {
     file: 'manuals/rc8x/ja/full-mechanical-fulltext-reaudit-r1.json',
     sha256: 'e80d4285a28bc902dad6ed8aea89b84b1df2c1ddd9f9f2b0edfcf3d954476f2e',
+  },
+  {
+    file: 'manuals/rc8x/ja/full-firmware-reaudit-r1.json',
+    sha256: '34a88d38ed52f26080bedbd6f83f2def014662d16d80c8320017ddc0cb1c631c',
+  },
+  {
+    file: 'manuals/rc8x/ja/full-voice-reaudit-r1.json',
+    sha256: '1d495f18cc111b82cf54f1b947fd766aadc8a580397c95d7fb72dba3160a89b2',
+  },
+];
+const chapter1Editions = [
+  {
+    file: 'manuals/rc8x/ja/full-intro-controls-reaudit-r1.json',
+    sha256: '3578f05fcf6451e559a8309c2334dc318880765c35aa5913a33343d2be8bd517',
+  },
+  {
+    file: 'manuals/rc8x/ja/full-receiver-guide-reaudit-r1.json',
+    sha256: 'e62c1120b267b701ba82bce338ab83a7945266ea2527e852489ac79d2d8e483f',
+  },
+  {
+    file: 'manuals/rc8x/ja/full-receiver-detail-reaudit-r1.json',
+    sha256: '790eaa99dd29786c5e536f9b3fd5ada6f56eb214498e261392126a1c414cd7de',
+  },
+  {
+    file: 'manuals/rc8x/ja/full-controls-detail-reaudit-r1.json',
+    sha256: '1de6099fe3c1b902d1952051ca5b67b275e17f3bf0e3e5bdb72523cd665e88e3',
+  },
+];
+const frontEditions = [
+  {
+    file: 'manuals/rc8x/ja/full-front-reaudit-r1.json',
+    sha256: 'da70771fac54f3db9d2d214c0e150430889700c607b53183d4d9011e091d2a97',
   },
 ];
 const restoredSectionIds = [
@@ -78,6 +110,7 @@ const restoredSectionIds = [
   '2.10.2',
   '2.10.3',
   '2.10.4',
+  '2.11.2',
 ];
 const manuscripts = {
   'full-electrical-holds-reaudit-r1.md':
@@ -104,7 +137,6 @@ const revisedSections = new Set([
   '1.3.3.3',
   '1.3.4',
   '1.3.5',
-  '2.11.2',
 ]);
 const sha = (bytes) => createHash('sha256').update(bytes).digest('hex');
 const normalize = (text) => text.replaceAll('\r\n', '\n');
@@ -126,6 +158,31 @@ export function referenceVideos(source) {
     'Unsupported RC8X review video markup',
   );
   return result;
+}
+
+export function normalizeReviewedFigures(source) {
+  return source.replace(
+    /^<ManualFigure\n([\s\S]*?)^\/>$/gm,
+    (_, attributes) => {
+      const props = attributes
+        .trim()
+        .split('\n')
+        .map((line) => line.trim())
+        .filter(Boolean);
+      const allowed =
+        /^(src|alt|caption|figureId)="[^"\r\n]*"$|^(width|height)=\{\d+\}$/;
+      assert.ok(
+        props.every((prop) => allowed.test(prop)),
+        'Unsupported reviewed figure properties',
+      );
+      assert.deepEqual(
+        props.map((prop) => prop.split('=')[0]).sort(),
+        ['alt', 'caption', 'figureId', 'height', 'src', 'width'],
+        'Missing or duplicate reviewed figure properties',
+      );
+      return `<ManualFigure ${props.join(' ')} />`;
+    },
+  );
 }
 
 async function fixedText(path, digest, reviewedCrLf = false) {
@@ -297,7 +354,17 @@ export function applySystemSettingsReview(source, patch) {
     const before = Object.hasOwn(edit, 'web_before')
       ? edit.web_before
       : edit.before;
-    source = replaceUnique(source, before, edit.after);
+    const after = Object.hasOwn(edit, 'web_after')
+      ? edit.web_after
+      : edit.after;
+    assert.ok(
+      !Object.hasOwn(edit, 'web_after') ||
+        (Object.hasOwn(edit, 'web_before') &&
+          typeof after === 'string' &&
+          after.length),
+      'Web projection requires explicit nonempty before and after text',
+    );
+    source = replaceUnique(source, before, after);
   }
   const figures = new Map(
     Array.from(source.matchAll(figurePattern), ([block, id]) => [id, block]),
@@ -321,7 +388,8 @@ export function applySystemSettingsReview(source, patch) {
     source = replaceUnique(source, block, '');
     let target = move.after_text;
     for (const edit of patch.text_edits)
-      if (target === edit.before) target = edit.after;
+      if (target === edit.before)
+        target = Object.hasOwn(edit, 'web_after') ? edit.web_after : edit.after;
     pendingMoves.push({ target, block: labelFigure(block, move.caption) });
     moved.add(move.figure_id);
   }
@@ -606,20 +674,12 @@ function moveHeldSections(source, replacements, applied) {
 const rssiCrossReference =
   '原典のこの試験は0〜−30 dBmを挙げています。ホーム画面の説明にある0〜30 dBmと符号が一致しないため、この値による正常判定は保留します。';
 
-export async function buildRc8xFullReview(upstream, includeQuick) {
-  const source = await readFile(join(upstream, originalPdf));
-  assert.equal(sha(source), originalSha, 'RC8X Full original PDF changed');
-  const review = JSON.parse(
-    await fixedText(join(upstream, previousReview), previousReviewSha, true),
-  );
-  for (const [file, hash] of Object.entries(review.canonical_files)) {
-    await fixedText(join(upstream, file), hash, true);
-  }
-  const chapter2Patches = [];
+async function loadEditorialEditions(upstream, editions, canonicalFile) {
+  const patches = [];
   const editorSources = [];
   let editedCanonical = null;
   let baseCanonical = null;
-  for (const edition of chapter2Editions) {
+  for (const edition of editions) {
     const patch = JSON.parse(
       await fixedText(join(upstream, edition.file), edition.sha256),
     );
@@ -628,7 +688,7 @@ export async function buildRc8xFullReview(upstream, includeQuick) {
       originalSha,
       'RC8X editorial source changed',
     );
-    assert.equal(patch.base_canonical_file, 'manuals/rc8x/ja/chapter-02.md');
+    assert.equal(patch.base_canonical_file, canonicalFile);
     const original = await fixedText(
       join(upstream, patch.base_canonical_file),
       patch.base_canonical_sha256,
@@ -641,11 +701,57 @@ export async function buildRc8xFullReview(upstream, includeQuick) {
     editedCanonical = moveReviewedText(editedCanonical, patch.text_moves);
     for (const edit of patch.text_edits)
       editedCanonical = replaceUnique(editedCanonical, edit.before, edit.after);
-    chapter2Patches.push(patch);
+    patches.push(patch);
     editorSources.push({
       ...edition,
       edited_canonical_lf_sha256: sha(editedCanonical),
     });
+  }
+  return { patches, editorSources, editedCanonical };
+}
+
+export async function buildRc8xFullReview(upstream, includeQuick) {
+  const source = await readFile(join(upstream, originalPdf));
+  assert.equal(sha(source), originalSha, 'RC8X Full original PDF changed');
+  const review = JSON.parse(
+    await fixedText(join(upstream, previousReview), previousReviewSha, true),
+  );
+  for (const [file, hash] of Object.entries(review.canonical_files)) {
+    await fixedText(join(upstream, file), hash, true);
+  }
+  const patchesByDocument = new Map();
+  const editorSources = [];
+  const editorialOutputs = [];
+  const groups = [
+    {
+      name: 'chapter-02.mdx',
+      canonicalFile: 'manuals/rc8x/ja/chapter-02.md',
+      editions: chapter2Editions,
+      output: '.superpowers/rc8x-full-chapter-02-edited.md',
+    },
+    {
+      name: 'chapter-01.mdx',
+      canonicalFile: 'manuals/rc8x/ja/chapter-01.md',
+      editions: chapter1Editions,
+      output: '.superpowers/rc8x-full-chapter-01-edited.md',
+    },
+    {
+      name: 'index.mdx',
+      canonicalFile: 'manuals/rc8x/ja/front-matter.md',
+      editions: frontEditions,
+      output: '.superpowers/rc8x-full-front-matter-edited.md',
+    },
+  ];
+  for (const group of groups) {
+    if (!group.editions.length) continue;
+    const loaded = await loadEditorialEditions(
+      upstream,
+      group.editions,
+      group.canonicalFile,
+    );
+    patchesByDocument.set(group.name, loaded.patches);
+    editorSources.push(...loaded.editorSources);
+    editorialOutputs.push([group.output, loaded.editedCanonical]);
   }
   const replacements = new Map();
   for (const [name, hash] of Object.entries(manuscripts)) {
@@ -664,8 +770,7 @@ export async function buildRc8xFullReview(upstream, includeQuick) {
     assert.ok(replacements.delete(id), 'Missing legacy RC8X hold: ' + id);
   }
   assert.deepEqual(new Set(replacements.keys()), revisedSections);
-  const files = new Map();
-  files.set('.superpowers/rc8x-full-chapter-02-edited.md', editedCanonical);
+  const files = new Map(editorialOutputs);
   const items = [];
   const pages = [];
   const applied = new Set();
@@ -684,6 +789,10 @@ export async function buildRc8xFullReview(upstream, includeQuick) {
         /^((?:import [^\n]+\n)+)\n/m,
         '$1\n:::caution[レビュー用・操作案内の公開保留]\n版と条件が未確認のため、この候補を根拠に送信機や受信機を設定・操作しないでください。\n:::\n\n',
       );
+    const documentPatches = patchesByDocument.get(name) ?? [];
+    if (documentPatches.length) mdx = normalizeReviewedFigures(mdx);
+    for (const patch of documentPatches)
+      mdx = applySystemSettingsReview(mdx, patch);
     if (name === 'index.mdx') {
       mdx = mdx
         .replace(/^status: draft$/m, 'status: draft\nprev: false')
@@ -708,10 +817,13 @@ export async function buildRc8xFullReview(upstream, includeQuick) {
         ),
       );
     } else if (name === 'back-matter.mdx') {
-      mdx = mdx.replace(/^status: draft$/m, 'status: draft\nnext: false');
+      mdx = mdx
+        .replace(/^status: draft$/m, 'status: draft\nnext: false')
+        .replace(
+          /^description: .+$/m,
+          'description: RC8X Fullの謝辞、注意事項、サポート連絡先。',
+        );
     } else if (name === 'chapter-02.mdx') {
-      for (const patch of chapter2Patches)
-        mdx = applySystemSettingsReview(mdx, patch);
       for (const [id, section] of restoredSections) {
         const alias = new GithubSlugger().slug(section.title);
         const anchor = `<span id="section-${id}"></span>`;
