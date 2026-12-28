@@ -8,6 +8,54 @@ test.skip(
   'Requires the locally generated, unpublished W4 packages',
 );
 
+test('AT10 II withholds the conflicting wet-weather operation instruction', async ({
+  page,
+}) => {
+  await page.goto(`${at10}/#at10ii-p2-body-wet-weather`);
+  await expect(page.locator('main')).toContainText(
+    '雨天時の操作や覆い方の案内は保留します',
+  );
+  await expect(page.locator('main')).not.toContainText(
+    '必ずビニール袋または防水布で送信機を覆ってください',
+  );
+});
+
+test('AT10 II tutorial references retain the source query parameters', async ({
+  page,
+}) => {
+  await page.goto(`${at10}/part-6/`);
+  const urls = [
+    'https://www.youtube.com/watch?v=rhdB6KgVsMw',
+    'https://www.youtube.com/watch?v=uWSxWrYUwAg',
+    'https://www.youtube.com/watch?v=SU-AclRNwWY&t=47s',
+    'https://www.youtube.com/watch?v=nxU8RnwjTs4&t=372s',
+    'https://www.youtube.com/watch?v=3jtOA4m1csA&t=26s',
+    'https://www.youtube.com/watch?v=iPna6LhoBZ8&t=19s',
+    'https://www.youtube.com/watch?v=S7DdYLgSZ7E&t=12s',
+  ];
+  for (const url of urls) {
+    const link = page.locator('main a').filter({ hasText: url });
+    await expect(link).toHaveCount(1);
+    await expect(link).toHaveAttribute('href', url);
+    await expect(link).toHaveText(url);
+  }
+  await expect(page.locator('main iframe')).toHaveCount(0);
+});
+
+test('AT10 II setting screens remain visible outside operation-symbol disclosures', async ({
+  page,
+}) => {
+  await page.goto(`${at10}/part-6/`);
+  for (const id of ['at10ii-p87-f1', 'at10ii-p88-f1']) {
+    const figure = page.locator(`[data-source-figure="${id}"]`);
+    await expect(figure).toHaveAttribute('data-figure-role', 'screen');
+    expect(
+      await figure.evaluate((element) => element.closest('details')),
+    ).toBeNull();
+    await expect(figure.locator('img')).toBeVisible();
+  }
+});
+
 test('HR3 source cells stay distinct in readable scrollable columns', async ({
   page,
 }, info) => {
