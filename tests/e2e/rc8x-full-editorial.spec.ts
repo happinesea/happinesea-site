@@ -9,6 +9,53 @@ test.skip(
   'Requires both local RC8X review editions',
 );
 
+test('SD folder entries retain all source mappings in two readable columns', async ({
+  page,
+}) => {
+  await page.goto(`${full}/chapter-02/#section-2.8.1`);
+  const table = page
+    .locator('table')
+    .filter({ hasText: 'フォルダー名（原典表記）' });
+  await expect(table).toHaveCount(1);
+  await expect(table.locator('thead th')).toHaveCount(2);
+  await expect(table.locator('tbody tr')).toHaveCount(18);
+  for (const name of [
+    'Debug Info',
+    'Firmware',
+    'FONT',
+    'SIF',
+    'Icon',
+    'Signal',
+    'setting',
+    'receiver',
+    'file',
+    'ESC',
+    'Desktop',
+    'Cache file',
+    'Battery',
+    '4WS',
+    'Screenshot',
+    'Sounds',
+    'SYSTEM',
+    'USER',
+  ]) {
+    await expect(table.getByRole('cell', { name, exact: true })).toHaveCount(1);
+  }
+  await expect(table.locator('strong')).toContainText(
+    'SIFフォルダーを削除するとRC8Xの電源が入らなくなる',
+  );
+  const width = await table.evaluate((element) => ({
+    client: element.clientWidth,
+    scroll: element.scrollWidth,
+  }));
+  expect(width.scroll).toBeLessThanOrEqual(width.client + 1);
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth + 1,
+    ),
+  ).toBe(true);
+});
+
 test('Full keeps the review holds with working edition and section links', async ({
   page,
 }) => {

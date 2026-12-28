@@ -51,6 +51,14 @@ const chapter2Editions = [
     file: 'manuals/rc8x/ja/full-auxiliary-tools-reaudit-r1.json',
     sha256: '483c7b7906de9815bab712edd55cb0e0f4d35fc07d2df89dfb4146cf8afbc84b',
   },
+  {
+    file: 'manuals/rc8x/ja/full-models-reaudit-r1.json',
+    sha256: 'a255825af5df2b50ed2ed54c596b083fe31e77ceadd60bda499935bfe10fe97c',
+  },
+  {
+    file: 'manuals/rc8x/ja/full-sd-card-reaudit-r1.json',
+    sha256: '707849c607f336a781642bcbf4b9501c451bc38f7ee7267bcb62685ae61222a6',
+  },
 ];
 const restoredSectionIds = ['2.4.6', '2.4.9', '2.5.2', '2.5.3'];
 const manuscripts = {
