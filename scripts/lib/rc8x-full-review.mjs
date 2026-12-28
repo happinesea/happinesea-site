@@ -53,14 +53,32 @@ const chapter2Editions = [
   },
   {
     file: 'manuals/rc8x/ja/full-models-reaudit-r1.json',
-    sha256: 'a255825af5df2b50ed2ed54c596b083fe31e77ceadd60bda499935bfe10fe97c',
+    sha256: '38b3e2b1f370272ad83d78600175cf7bcfa154ad0a9c337786266d20b28e86ef',
   },
   {
     file: 'manuals/rc8x/ja/full-sd-card-reaudit-r1.json',
-    sha256: '707849c607f336a781642bcbf4b9501c451bc38f7ee7267bcb62685ae61222a6',
+    sha256: '5acbf94111c9984bdbd4d6a4c629439ebe57417abc4fd13412f0e9b33e6de36f',
+  },
+  {
+    file: 'manuals/rc8x/ja/full-left-hand-reaudit-r1.json',
+    sha256: 'e5f94988bf635254ad7ed8ed122cd52c0e4993c7520e1fc4044e0328d00c78a3',
+  },
+  {
+    file: 'manuals/rc8x/ja/full-mechanical-fulltext-reaudit-r1.json',
+    sha256: 'e80d4285a28bc902dad6ed8aea89b84b1df2c1ddd9f9f2b0edfcf3d954476f2e',
   },
 ];
-const restoredSectionIds = ['2.4.6', '2.4.9', '2.5.2', '2.5.3'];
+const restoredSectionIds = [
+  '2.4.6',
+  '2.4.9',
+  '2.5.2',
+  '2.5.3',
+  '2.9.4',
+  '2.10.1',
+  '2.10.2',
+  '2.10.3',
+  '2.10.4',
+];
 const manuscripts = {
   'full-electrical-holds-reaudit-r1.md':
     '71cbcf83385d99a695fe5ca7e308f47cc993ab597f894cc20c78760aa57053a3',
@@ -86,11 +104,6 @@ const revisedSections = new Set([
   '1.3.3.3',
   '1.3.4',
   '1.3.5',
-  '2.9.4',
-  '2.10.1',
-  '2.10.2',
-  '2.10.3',
-  '2.10.4',
   '2.11.2',
 ]);
 const sha = (bytes) => createHash('sha256').update(bytes).digest('hex');
