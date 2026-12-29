@@ -566,7 +566,7 @@ test('sitemap lists only self-canonical generated public URLs and excludes defer
   }
 });
 
-test('every public page receives exactly one enabled Google bootstrap, including Starlight and legacy aliases', async () => {
+test('every public page receives its Google gates, excluding Auto Ads from manual documents', async () => {
   const dist = fileURLToPath(new URL('../dist/', import.meta.url));
   const production = process.env.PUBLICATION_MODE === 'production';
   const analytics = production && process.env.ANALYTICS_ENABLED === 'true';
@@ -574,6 +574,8 @@ test('every public page receives exactly one enabled Google bootstrap, including
   for (const path of await readdir(dist, { recursive: true })) {
     if (!path.endsWith('.html')) continue;
     const html = await readFile(join(dist, path), 'utf8');
+    const manualDocument = /class="[^"]*\bsl-markdown-content\b/.test(html);
+    const pageAdsense = adsense && !manualDocument;
     assert.equal(
       html.split('G-R5SC3Z7WHL').length - 1,
       Number(analytics),
@@ -581,12 +583,12 @@ test('every public page receives exactly one enabled Google bootstrap, including
     );
     assert.equal(
       html.split('ca-pub-9916217226323909').length - 1,
-      Number(adsense),
+      Number(pageAdsense),
       path,
     );
     assert.equal(
       (html.match(/<script\b[^>]*data-google-publication/g) ?? []).length,
-      Number(analytics || adsense),
+      Number(analytics || pageAdsense),
       path,
     );
     assert.doesNotMatch(
@@ -594,7 +596,7 @@ test('every public page receives exactly one enabled Google bootstrap, including
       /<script\b[^>]*src="https:\/\/(?:www\.googletagmanager|pagead2\.googlesyndication)\.com/,
       path,
     );
-    if (!analytics && !adsense)
+    if (!analytics && !pageAdsense)
       assert.doesNotMatch(
         html,
         /googletagmanager|pagead2\.googlesyndication/,
