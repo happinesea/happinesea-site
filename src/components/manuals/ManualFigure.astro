@@ -38,7 +38,7 @@ const figureRole = role ?? reviewedRole;
   data-source-figure={figureId}
   data-figure-role={figureRole}
   style={
-    width && height
+    figureRole && width && height
       ? {
           '--manual-figure-width': `${width}px`,
           '--manual-figure-aspect-ratio': width / height,
@@ -64,16 +64,20 @@ const figureRole = role ?? reviewedRole;
   }
 
   img {
-    --manual-figure-max-height: 44rem;
     width: auto;
     height: auto;
-    max-inline-size: 100%;
-    max-block-size: var(--manual-figure-max-height);
+    max-height: 44rem;
     margin-inline: auto;
     object-fit: contain;
   }
 
-  img[width][height] {
+  [data-figure-role] img {
+    --manual-figure-max-height: 44rem;
+    max-inline-size: 100%;
+    max-block-size: var(--manual-figure-max-height);
+  }
+
+  [data-figure-role] img[width][height] {
     width: min(
       var(--manual-figure-width),
       calc(var(--manual-figure-aspect-ratio) * var(--manual-figure-max-height))

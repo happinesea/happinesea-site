@@ -1116,10 +1116,10 @@
         "version": null,
         "page_count": 12
       },
-      "canonical_revision": "web-ja-v1",
-      "canonical_sha256": "1ed9554b1eba09ae0e3f89f8af4a95fb354335829b4e4345fc9f19d5e2f46a43",
-      "mdx_sha256": "a4a8291f4d6bebe42ed9982fda9dd336c52f5b2fa5db32150bcacd5a94153796",
-      "translation_qa_sha256": "bbf459e1c9576417cfc5a5fb15ff32415390cb70d8012c77defcfaa43881df84",
+      "canonical_revision": "web-ja-v1-reaudit-r2",
+      "canonical_sha256": "1c6e09f96d734001b3b0e39780454fe3f42df3cf0ca98a569f2ce967389c11ce",
+      "mdx_sha256": "bfe0b2271c2d317a4405a24600c5c11ee0445f506babb134b6bc6cfc037ec566",
+      "translation_qa_sha256": "a7f693549bb14673fc5e0ea1e0c2d7b9548db307db9ce00d666f1a20e6080f4a",
       "unit_ids": [
         "r8fg-w001",
         "r8fg-w002",
@@ -1322,7 +1322,8 @@
           "width": 800,
           "height": 800,
           "path": "assets/r8fg-p1-f1.jpeg",
-          "sha256": "e0dde0fab6cc3bf8fff630059d9f90e18be3cae1a529110bbc5ef245889fb103"
+          "sha256": "e0dde0fab6cc3bf8fff630059d9f90e18be3cae1a529110bbc5ef245889fb103",
+          "web_role": "cover-photo"
         },
         {
           "figure_id": "r8fg-p2-f1",
@@ -1337,7 +1338,8 @@
           "width": 289,
           "height": 58,
           "path": "assets/r8fg-p2-f1.jpeg",
-          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b",
+          "web_role": "logo"
         },
         {
           "figure_id": "r8fg-p2-f2",
@@ -1352,7 +1354,8 @@
           "width": 300,
           "height": 300,
           "path": "assets/r8fg-p2-f2.jpeg",
-          "sha256": "42b71b4c0554218bc053ec64dbb7371fc4a13b757919da13acbcc988ffdde536"
+          "sha256": "42b71b4c0554218bc053ec64dbb7371fc4a13b757919da13acbcc988ffdde536",
+          "web_role": "qr-code"
         },
         {
           "figure_id": "r8fg-p2-f3",
@@ -1367,37 +1370,8 @@
           "width": 300,
           "height": 300,
           "path": "assets/r8fg-p2-f3.jpeg",
-          "sha256": "fee87f3b29fc48d0d9e00e17985a3fd3a84c90f19c458d876ddf3cb659d5a1a7"
-        },
-        {
-          "figure_id": "r8fg-p3-f1",
-          "source_page": 3,
-          "source_bbox": [
-            71.76000213623047,
-            41.040000915527344,
-            217.55999755859375,
-            70.31999969482422
-          ],
-          "source_xref": 27,
-          "width": 289,
-          "height": 58,
-          "path": "assets/r8fg-p3-f1.jpeg",
-          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
-        },
-        {
-          "figure_id": "r8fg-p4-f1",
-          "source_page": 4,
-          "source_bbox": [
-            71.76000213623047,
-            41.040000915527344,
-            217.55999755859375,
-            70.31999969482422
-          ],
-          "source_xref": 27,
-          "width": 289,
-          "height": 58,
-          "path": "assets/r8fg-p4-f1.jpeg",
-          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+          "sha256": "fee87f3b29fc48d0d9e00e17985a3fd3a84c90f19c458d876ddf3cb659d5a1a7",
+          "web_role": "qr-code"
         },
         {
           "figure_id": "r8fg-p4-f2",
@@ -1412,7 +1386,8 @@
           "width": 1000,
           "height": 500,
           "path": "assets/r8fg-p4-f2.jpeg",
-          "sha256": "ae734d2728680c3ba40d5a8af9ed6590c6a57fd656e383431fcada196b5a1045"
+          "sha256": "ae734d2728680c3ba40d5a8af9ed6590c6a57fd656e383431fcada196b5a1045",
+          "web_role": "parts-diagram"
         },
         {
           "figure_id": "r8fg-p4-f3",
@@ -1427,7 +1402,8 @@
           "width": 402,
           "height": 465,
           "path": "assets/r8fg-p4-f3.jpeg",
-          "sha256": "f7ba0f67982b5f14a41ff59f721435249780275d898bbf0b10128de5e0a340ae"
+          "sha256": "f7ba0f67982b5f14a41ff59f721435249780275d898bbf0b10128de5e0a340ae",
+          "web_role": "screen"
         },
         {
           "figure_id": "r8fg-p4-f4",
@@ -1442,22 +1418,8 @@
           "width": 392,
           "height": 461,
           "path": "assets/r8fg-p4-f4.jpeg",
-          "sha256": "c2a10fcd555d7560545d9db6e5cf4065cea18359d01d46c569ea21d1ce4f4dd1"
-        },
-        {
-          "figure_id": "r8fg-p5-f1",
-          "source_page": 5,
-          "source_bbox": [
-            71.76000213623047,
-            41.040000915527344,
-            217.55999755859375,
-            70.31999969482422
-          ],
-          "source_xref": 27,
-          "width": 289,
-          "height": 58,
-          "path": "assets/r8fg-p5-f1.jpeg",
-          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+          "sha256": "c2a10fcd555d7560545d9db6e5cf4065cea18359d01d46c569ea21d1ce4f4dd1",
+          "web_role": "screen"
         },
         {
           "figure_id": "r8fg-p5-f2",
@@ -1472,7 +1434,8 @@
           "width": 389,
           "height": 420,
           "path": "assets/r8fg-p5-f2.jpeg",
-          "sha256": "b6d3f5bfdba9238308bc5df560d18d21242a9110f9513b314886cce9db8d7dcf"
+          "sha256": "b6d3f5bfdba9238308bc5df560d18d21242a9110f9513b314886cce9db8d7dcf",
+          "web_role": "screen"
         },
         {
           "figure_id": "r8fg-p5-f3",
@@ -1487,22 +1450,8 @@
           "width": 770,
           "height": 300,
           "path": "assets/r8fg-p5-f3.jpeg",
-          "sha256": "47dc26907da30836cc0d5533ff297be07a088774fb74097af230966b6333fc48"
-        },
-        {
-          "figure_id": "r8fg-p6-f1",
-          "source_page": 6,
-          "source_bbox": [
-            71.76000213623047,
-            41.040000915527344,
-            217.55999755859375,
-            70.31999969482422
-          ],
-          "source_xref": 27,
-          "width": 289,
-          "height": 58,
-          "path": "assets/r8fg-p6-f1.jpeg",
-          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+          "sha256": "47dc26907da30836cc0d5533ff297be07a088774fb74097af230966b6333fc48",
+          "web_role": "screen"
         },
         {
           "figure_id": "r8fg-p6-f2",
@@ -1517,22 +1466,8 @@
           "width": 347,
           "height": 521,
           "path": "assets/r8fg-p6-f2.jpeg",
-          "sha256": "b8b73eab80365a11577bdd6a3fb2118fb48486f2c63d00b8a749019e1c1c1724"
-        },
-        {
-          "figure_id": "r8fg-p7-f1",
-          "source_page": 7,
-          "source_bbox": [
-            71.76000213623047,
-            41.040000915527344,
-            217.55999755859375,
-            70.31999969482422
-          ],
-          "source_xref": 27,
-          "width": 289,
-          "height": 58,
-          "path": "assets/r8fg-p7-f1.jpeg",
-          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+          "sha256": "b8b73eab80365a11577bdd6a3fb2118fb48486f2c63d00b8a749019e1c1c1724",
+          "web_role": "screen"
         },
         {
           "figure_id": "r8fg-p7-f2",
@@ -1547,7 +1482,8 @@
           "width": 347,
           "height": 373,
           "path": "assets/r8fg-p7-f2.jpeg",
-          "sha256": "172a4a80fd61f4c1618546ce3b214c6cbdfb56f194a02df8648fd7ca9dd6d8a6"
+          "sha256": "172a4a80fd61f4c1618546ce3b214c6cbdfb56f194a02df8648fd7ca9dd6d8a6",
+          "web_role": "screen"
         },
         {
           "figure_id": "r8fg-p7-f3",
@@ -1562,22 +1498,8 @@
           "width": 471,
           "height": 448,
           "path": "assets/r8fg-p7-f3.jpeg",
-          "sha256": "aff2c9f95ea3410b917d848805bcd07307650b5967a2ab1be04f6c9d6e67a553"
-        },
-        {
-          "figure_id": "r8fg-p8-f1",
-          "source_page": 8,
-          "source_bbox": [
-            71.76000213623047,
-            41.040000915527344,
-            217.55999755859375,
-            70.31999969482422
-          ],
-          "source_xref": 27,
-          "width": 289,
-          "height": 58,
-          "path": "assets/r8fg-p8-f1.jpeg",
-          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+          "sha256": "aff2c9f95ea3410b917d848805bcd07307650b5967a2ab1be04f6c9d6e67a553",
+          "web_role": "screen"
         },
         {
           "figure_id": "r8fg-p8-f2",
@@ -1592,7 +1514,8 @@
           "width": 476,
           "height": 439,
           "path": "assets/r8fg-p8-f2.jpeg",
-          "sha256": "2320489ca36c91923cd5aed8da62afb6bd9554c26ee041343e40a09c87396678"
+          "sha256": "2320489ca36c91923cd5aed8da62afb6bd9554c26ee041343e40a09c87396678",
+          "web_role": "screen"
         },
         {
           "figure_id": "r8fg-p8-f3",
@@ -1607,22 +1530,8 @@
           "width": 1000,
           "height": 550,
           "path": "assets/r8fg-p8-f3.jpeg",
-          "sha256": "5e7c2952f1fc01fcc27ca4419c8b929247192a7037538c57357dee40401e61d7"
-        },
-        {
-          "figure_id": "r8fg-p9-f1",
-          "source_page": 9,
-          "source_bbox": [
-            71.76000213623047,
-            41.040000915527344,
-            217.55999755859375,
-            70.31999969482422
-          ],
-          "source_xref": 27,
-          "width": 289,
-          "height": 58,
-          "path": "assets/r8fg-p9-f1.jpeg",
-          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+          "sha256": "5e7c2952f1fc01fcc27ca4419c8b929247192a7037538c57357dee40401e61d7",
+          "web_role": "wiring-diagram"
         },
         {
           "figure_id": "r8fg-p9-f2",
@@ -1637,7 +1546,8 @@
           "width": 385,
           "height": 159,
           "path": "assets/r8fg-p9-f2.jpeg",
-          "sha256": "3a4640412eadbec677706ab38dcb03b7eb5ff2c5eb9c6ea6b668c288d4d6122f"
+          "sha256": "3a4640412eadbec677706ab38dcb03b7eb5ff2c5eb9c6ea6b668c288d4d6122f",
+          "web_role": "screen"
         },
         {
           "figure_id": "r8fg-p9-f3",
@@ -1652,37 +1562,8 @@
           "width": 471,
           "height": 177,
           "path": "assets/r8fg-p9-f3.jpeg",
-          "sha256": "6eca67c7ac5581632921c70f00e6875c98822b7f55820d9e94ce1103d99f6593"
-        },
-        {
-          "figure_id": "r8fg-p10-f1",
-          "source_page": 10,
-          "source_bbox": [
-            71.76000213623047,
-            41.040000915527344,
-            217.55999755859375,
-            70.31999969482422
-          ],
-          "source_xref": 27,
-          "width": 289,
-          "height": 58,
-          "path": "assets/r8fg-p10-f1.jpeg",
-          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
-        },
-        {
-          "figure_id": "r8fg-p11-f1",
-          "source_page": 11,
-          "source_bbox": [
-            71.76000213623047,
-            41.040000915527344,
-            217.55999755859375,
-            70.31999969482422
-          ],
-          "source_xref": 27,
-          "width": 289,
-          "height": 58,
-          "path": "assets/r8fg-p11-f1.jpeg",
-          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+          "sha256": "6eca67c7ac5581632921c70f00e6875c98822b7f55820d9e94ce1103d99f6593",
+          "web_role": "screen"
         },
         {
           "figure_id": "r8fg-p11-f2",
@@ -1697,22 +1578,8 @@
           "width": 393,
           "height": 399,
           "path": "assets/r8fg-p11-f2.jpeg",
-          "sha256": "86c98c22d7b3385ba1d7349cc3b2075c90b42c31adf9c620d9ea09bdd89b5eeb"
-        },
-        {
-          "figure_id": "r8fg-p12-f1",
-          "source_page": 12,
-          "source_bbox": [
-            71.76000213623047,
-            41.040000915527344,
-            217.55999755859375,
-            70.31999969482422
-          ],
-          "source_xref": 27,
-          "width": 289,
-          "height": 58,
-          "path": "assets/r8fg-p12-f1.jpeg",
-          "sha256": "68940be0201e0292cb958e75b7d62e32f26b4f9a7530534b897fbd9015f5068b"
+          "sha256": "86c98c22d7b3385ba1d7349cc3b2075c90b42c31adf9c620d9ea09bdd89b5eeb",
+          "web_role": "screen"
         },
         {
           "figure_id": "r8fg-p12-f2",
@@ -1727,7 +1594,8 @@
           "width": 700,
           "height": 383,
           "path": "assets/r8fg-p12-f2.jpeg",
-          "sha256": "2cf43984c569ff8def9728d88ca21004b85d7d14179931c007083bab65d83b44"
+          "sha256": "2cf43984c569ff8def9728d88ca21004b85d7d14179931c007083bab65d83b44",
+          "web_role": "technical-diagram"
         }
       ],
       "publication_readiness": "WEB_READY",
@@ -1742,7 +1610,20 @@
       "english_figure_count": 26,
       "english_figure_count_unknown": 0,
       "untranslated_figure_string_count": null,
-      "web_qa_status": "PASS_RENDERED_SCOPE"
+      "web_qa_status": "PASS_RENDERED_SCOPE",
+      "omitted_repeated_logo_ids": [
+        "r8fg-p10-f1",
+        "r8fg-p11-f1",
+        "r8fg-p12-f1",
+        "r8fg-p3-f1",
+        "r8fg-p4-f1",
+        "r8fg-p5-f1",
+        "r8fg-p6-f1",
+        "r8fg-p7-f1",
+        "r8fg-p8-f1",
+        "r8fg-p9-f1"
+      ],
+      "layout_sha256": "027e53c6c800ef60464bdc78c6b63b7b365dff46b3ef44964c1599c695ed6b6b"
     },
     {
       "product_id": "ts100-m8n",

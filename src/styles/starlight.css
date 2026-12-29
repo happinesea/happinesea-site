@@ -208,3 +208,8 @@
     width: calc(33.333% - 0.75rem);
   }
 }
+
+/* Keep every protocol column readable, including the telemetry safety note. */
+.sl-markdown-content:has([data-translation-unit^='r8fg-']) table :is(th, td) {
+  min-width: 8em;
+}
