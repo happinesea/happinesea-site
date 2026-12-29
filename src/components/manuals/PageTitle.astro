@@ -2,6 +2,7 @@
 import DefaultPageTitle from '@astrojs/starlight/components/PageTitle.astro';
 import manuals from '../../lib/receiver-manuals.mjs';
 import { isInitialManualRelease } from '../../lib/manual-release.mjs';
+import { withBase } from '../../lib/urls';
 
 const { entry } = Astro.locals.starlightRoute;
 const manual = manuals.manuals.find(
@@ -11,6 +12,13 @@ const showEdition = manual && isInitialManualRelease(manual);
 ---
 
 <DefaultPageTitle />
+{entry.data.slug === 'manuals/rc8x' && (
+  <p class="mt-3 text-sm">
+    <a href={withBase('/manuals/rc8x-quick-reference/')}>
+      RC8X クイックリファレンス
+    </a>
+  </p>
+)}
 {showEdition && (
   <aside aria-label="日本語版と原典" class="mt-3 text-sm">
     <p>

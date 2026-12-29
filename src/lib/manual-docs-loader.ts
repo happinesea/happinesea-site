@@ -10,7 +10,9 @@ import {
 
 export function manualDocsLoader(): ReturnType<typeof docsLoader> {
   const loader = docsLoader();
-  if (process.env.PUBLICATION_MODE !== 'production') return loader;
+  const production = process.env.PUBLICATION_MODE === 'production';
+  const fidelityPreview = process.env.MANUAL_FIDELITY_PREVIEW === '1';
+  if (!production && !fidelityPreview) return loader;
   const known = new Map(
     receiverManuals.manuals.map((entry) => [entry.route, entry]),
   );
@@ -21,6 +23,15 @@ export function manualDocsLoader(): ReturnType<typeof docsLoader> {
       const seen = new Set<string>();
       for (const [id, entry] of context.store.entries()) {
         const route = `/${entry.data.slug}/`;
+        if (fidelityPreview && route.startsWith('/manuals/fidelity-preview/')) {
+          context.store.set({
+            ...entry,
+            digest: `${entry.digest}:fidelity-preview-no-search`,
+            data: { ...entry.data, pagefind: false },
+          });
+          continue;
+        }
+        if (!production) continue;
         const manual = known.get(route);
         if (!manual) continue;
         if (!isInitialManualRelease(manual)) {
@@ -52,6 +63,7 @@ export function manualDocsLoader(): ReturnType<typeof docsLoader> {
         });
       }
       for (const release of initialManualReleaseEntries) {
+        if (!production) break;
         if (!seen.has(release.route))
           throw new Error(
             `Initial release route missing or not bound to manifest: ${release.route}`,

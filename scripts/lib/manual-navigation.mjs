@@ -73,12 +73,30 @@ export function catalogueManualSidebar({
     Object.keys(categoryIds).map((category) => [category, []]),
   );
   const routes = new Set();
+  const quickEditions = new Map(
+    existing
+      .filter(
+        (entry) =>
+          entry.publication_status === 'publication_copy' &&
+          entry.route.endsWith('-quick-reference/'),
+      )
+      .map((entry) => [entry.route.replace(/-quick-reference\/$/, '/'), entry]),
+  );
   function add(productSlug, route, item) {
     if (routes.has(route)) throw new Error(`Duplicate manual route: ${route}`);
     const product = products.get(productSlug);
     if (!product)
       throw new Error(`Manual missing catalogue product: ${productSlug}`);
     routes.add(route);
+    const quick = quickEditions.get(`/${route}/`);
+    if (item.items && quick)
+      item = {
+        ...item,
+        items: [
+          ...item.items,
+          { ...manualSidebar(quick), label: 'クイックリファレンス' },
+        ],
+      };
     groups.get(product.category).push(item);
   }
   for (const entry of legacy) {
