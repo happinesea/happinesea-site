@@ -134,3 +134,8 @@
   :is(th, td):first-child {
   min-width: 8em;
 }
+
+/* Keep every protocol column readable, including the telemetry safety note. */
+.sl-markdown-content:has([data-translation-unit^='r8fg-']) table :is(th, td) {
+  min-width: 8em;
+}
