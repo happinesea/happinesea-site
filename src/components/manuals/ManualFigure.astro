@@ -1,6 +1,20 @@
 ---
 import { withBase } from '../../lib/urls';
 
+type FigureRole =
+  | 'cover-photo'
+  | 'photo'
+  | 'logo'
+  | 'age-mark'
+  | 'certification-mark'
+  | 'warning-icon'
+  | 'support-icon'
+  | 'qr-code'
+  | 'parts-diagram'
+  | 'wiring-diagram'
+  | 'screen'
+  | 'technical-diagram';
+
 interface Props {
   src: string;
   alt: string;
@@ -8,12 +22,26 @@ interface Props {
   width?: number;
   height?: number;
   figureId?: string;
+  role?: FigureRole;
 }
 
-const { src, alt, caption, width, height, figureId } = Astro.props;
+const { src, alt, caption, width, height, figureId, role } = Astro.props;
 ---
 
-<figure data-manual-figure data-source-figure={figureId} class="manual-figure">
+<figure
+  data-manual-figure
+  data-source-figure={figureId}
+  data-figure-role={role}
+  style={
+    role && width && height
+      ? {
+          '--manual-figure-width': `${width}px`,
+          '--manual-figure-aspect-ratio': width / height,
+        }
+      : undefined
+  }
+  class="manual-figure"
+>
   <img
     src={withBase(src)}
     alt={alt}
@@ -36,6 +64,41 @@ const { src, alt, caption, width, height, figureId } = Astro.props;
     max-height: 44rem;
     margin-inline: auto;
     object-fit: contain;
+  }
+
+  [data-figure-role] img {
+    --manual-figure-max-height: 44rem;
+    max-inline-size: 100%;
+    max-block-size: var(--manual-figure-max-height);
+  }
+
+  [data-figure-role] img[width][height] {
+    width: min(
+      var(--manual-figure-width),
+      calc(var(--manual-figure-aspect-ratio) * var(--manual-figure-max-height))
+    );
+  }
+
+  [data-figure-role='cover-photo'] img,
+  [data-figure-role='photo'] img {
+    max-inline-size: min(100%, 22rem);
+  }
+
+  [data-figure-role='logo'] img {
+    --manual-figure-max-height: 3rem;
+    max-inline-size: min(100%, 9rem);
+  }
+
+  [data-figure-role='age-mark'] img,
+  [data-figure-role='certification-mark'] img,
+  [data-figure-role='warning-icon'] img,
+  [data-figure-role='support-icon'] img {
+    --manual-figure-max-height: 2.5rem;
+    max-inline-size: min(100%, 3.5rem);
+  }
+
+  [data-figure-role='qr-code'] img {
+    max-inline-size: min(100%, 10rem);
   }
 
   figcaption {
