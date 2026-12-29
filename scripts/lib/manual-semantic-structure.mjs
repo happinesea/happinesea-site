@@ -1,5 +1,8 @@
 import assert from 'node:assert/strict';
 
+export const continuationHeading =
+  /[（(][^）)]*(?:続き|つづき)[^）)]*[）)]|前[頁ページ]+からの続き|次[頁ページ]+に続く/;
+
 export const pageHeading =
   /原資料.*ページ|[（(]\s*\d+\s*ページ\s*[）)]\s*$|^\s*ページ\s*\d+\s*$/;
 

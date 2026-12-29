@@ -18,6 +18,34 @@
   border-bottom-color: var(--site-border);
 }
 
+/* Product links and disclosure labels occupy the same menu level. */
+.sidebar-content .top-level > li > details > ul > li > a,
+.sidebar-content .top-level > li > details > ul > li > details > summary {
+  padding-block: 0.35em;
+  font-size: var(--sl-text-sm);
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.sidebar-content
+  .top-level
+  > li
+  > details
+  > ul
+  > li
+  > details
+  > summary
+  .large {
+  font-size: inherit;
+  font-weight: inherit;
+  overflow-wrap: anywhere;
+}
+
+.sidebar-content :is(summary, a):focus-visible {
+  outline: 2px solid var(--sl-color-accent-high);
+  outline-offset: 2px;
+}
+
 .sl-markdown-content table {
   display: block;
   max-width: 100%;
@@ -133,6 +161,52 @@
   table
   :is(th, td):first-child {
   min-width: 8em;
+}
+
+/* Keep the source comparison columns readable while preserving the in-table anchor. */
+.sl-markdown-content table:has(#at10ii-p74-body) :is(th, td) {
+  min-width: 10em;
+}
+
+@media (min-width: 50rem) {
+  .sl-markdown-content table:has(#at10ii-p74-body) :is(th, td) {
+    min-width: 8.75em;
+  }
+}
+
+/* Keep the source cover marks and package photos beside their own captions. */
+.sl-markdown-content
+  [data-source-figure^='RC8X-P001-']:is(
+    [data-figure-role='certification-mark'],
+    [data-figure-role='age-mark']
+  ),
+.sl-markdown-content
+  [data-source-figure^='RC8X-P008-'][data-figure-role='photo'] {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  vertical-align: top;
+  width: calc(50% - 0.75rem);
+  margin: 0.75rem 0.25rem;
+}
+
+.sl-markdown-content
+  [data-source-figure^='RC8X-P008-'][data-figure-role='photo']
+  img {
+  height: 8rem;
+  width: 100%;
+}
+
+@media (min-width: 50rem) {
+  .sl-markdown-content
+    [data-source-figure^='RC8X-P001-']:is(
+      [data-figure-role='certification-mark'],
+      [data-figure-role='age-mark']
+    ),
+  .sl-markdown-content
+    [data-source-figure^='RC8X-P008-'][data-figure-role='photo'] {
+    width: calc(33.333% - 0.75rem);
+  }
 }
 
 /* Keep every protocol column readable, including the telemetry safety note. */
