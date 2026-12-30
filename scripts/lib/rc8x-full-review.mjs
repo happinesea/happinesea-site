@@ -217,7 +217,7 @@ function applyDraftSections(sections, text) {
   }
 }
 
-function collectHeadings(source) {
+export function collectHeadings(source) {
   const slugger = new GithubSlugger();
   return Array.from(source.matchAll(/^#{1,6} (.+)$/gm), (match) => ({
     id: slugger.slug(match[1].replace(/[*`]/g, '').trim()),
