@@ -1,0 +1,1087 @@
+---
+title: 第3部 ACROの詳細メニュー機能
+description: Radiolink AT10 II の公式英語取扱説明書に対応する日本語版です。
+product: at10-ii
+slug: manuals/at10-ii/part-3
+status: draft
+tableOfContents:
+  maxHeadingLevel: 4
+source:
+  kind: publication_contract
+  url: https://www.radiolink.com/download/d1091bd8c3326e95cdfabab65e73d5cf.pdf
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, nofollow
+---
+
+import ManualFigure from '../../../../../components/manuals/ManualFigure.astro';
+import { withBase } from '../../../../../lib/urls';
+
+<a href={withBase("/manuals/at10-ii/")}>AT10 IIの章一覧へ</a>
+
+<span id="at10ii-p40-body" data-translation-unit="at10ii-p40-body"></span>
+
+<span id="第3部-acroの詳細メニュー機能"></span>
+## 3.1 飛行機の主翼タイプ（ACRO／GLID）
+
+**原典の適用確認待ち**　見出しはACRO／GLIDですが、原典の本文は「MULTIROTOR」モデルと記しています。以下の主翼・尾翼の説明やCH5／CH6／CH7の割り当てを、対象モデルタイプや受信機で確認するまで、配線・設定操作は保留します。
+
+原典が挙げる主翼タイプは3種類です。
+
+- **標準**　エルロンサーボ1個、またはYハーネスで1つの受信機チャンネルを共用する複数のサーボと、尾翼を使う標準構成です。原典の既定で、主翼用の特別な設定は不要とされています。
+- **エルロンサーボ2個**　エルロンサーボ2個と尾翼を使う構成です。
+- **無尾翼機（全翼機）**　主翼サーボ2個が連動してロールとピッチを制御する構成です。原典は関連機能にELEVONを挙げています。
+
+#### エルロンサーボ2個（尾翼あり、ACRO／GLID）
+
+原典は、受信機の別々のチャンネルを使うエルロンサーボ2個の構成と、独立したエレベーターのない全翼機のELEVONを区別しています。
+
+#### エルロンサーボを2個にする利点
+
+原典は、各サーボの中立とエンドポイントを独立して調整できること、サーボ故障や空中接触への冗長性、1個のサーボで2舵面を動かすトルクロッドが不要なこと、組み立てやすさと舵面ごとのトルクを利点に挙げています。上向き舵角を下向きより大きくするエルロンディファレンシャルは、ロールをより直線的にするための機能と説明しています。割合が負のとき一方のサーボの動作を反転できるとの記載もあります。
+
+#### 使用するチャンネルと機能
+
+- 原典では、5チャンネル受信機でFLAPERONまたはAIL-DIFFを使う場合の前提としてAILE-2が挙げられています。
+- FLAPERONは2個目のサーボにCH6を使い、エルロンにフラップの働きも持たせる説明です。水平飛行時の中立にはFLAP-TRIM、AIL-DIFFの有効化を伴わない独自のディファレンシャル設定も挙げられています。
+- 続く記載には2個目のサーボがCH7（AIL-2でCH5を使用する場合は別節）と、CH5・CH6をフラップ用に空けてAIRBRAKEでフラップとFLAPERONを組み合わせる構成があります。CH5～7の割り当てと各構成への適用は確認待ちです。
+
+<span id="at10ii-p41-body" data-translation-unit="at10ii-p41-body"></span>
+
+原典は、エルロンをフラップとしても使う機体の例にFLAPERON、エルロンサーボ2個と別のフラップを持つ機体の例にAIL-DIFFを挙げています。上向きエルロン舵角を下向きより大きくすることで、ロールがより直線的になるという説明です。
+
+**注意**　FLAPERON、AIL-DIFF、ELEVONは、原典によると同時に1種類だけが有効です。既に有効な主翼機能が残ったまま、別の主翼機能を併用することはできません。切り替え操作は保留します。
+
+## 3.2 エルロンサーボ2個（5チャンネル受信機、AILE-2、ACRO／GLID）
+
+AILE-2は5チャンネル受信機でもFLAPERONやAIL-DIFFを使うための設定項目です。原典は2個目のサーボの対応として、FLAPERONではCH6の代わりにCH5・CH6、AIL-DIFFではCH7の代わりにCH5・CH7を挙げています。FLAPERON／AIL-DIFF自体が有効で、設定されていることは別の前提です。
+
+原典は、5チャンネルを超える受信機でCH6&amp;5やCH7&amp;5を選んでも、CH6やCH7が他機能用に空くわけではないとしています。一方「5と6はFLAPERONまたはAIL-DIFF専用」という記載もあります。4個のエルロンサーボにそれぞれエンドポイント・サブトリムが必要な例では、CH1・CH5・CH6をエルロン、反対側の2個目のサーボをCH7またはCH8としてミキシングを挙げています。チャンネルの割り当ては確認待ちです。
+
+#### 原典のAILE-2設定例
+
+原典例の目的は、2個目のエルロンサーボ用チャンネルがCH6またはCH7の構成から、5チャンネル受信機で2サーボが使える構成へ変えることです。例の値はCH6&amp;5です。対応機器、割り当てと設定操作は保留します。
+
+#### 尾翼の構成
+
+このACRO／GLIDの節でも、原典本文は機体を「MULTIROTOR」と呼び、尾翼を次の4種類に分類しています。
+
+- **標準**　エレベーターとラダーに各1個のサーボ、またはYハーネスで複数のサーボを使う既定構成です。
+- **エレベーターサーボ2個**　エレベーターを2個のサーボで操作する構成です。
+- **無尾翼機**　主翼の2個のサーボでロールとピッチを制御します。関連機能はELEVON（ACRO／GLID 1A+1F）です。
+- **V-TAIL**　傾けた2つの舵面が連動してヨーとピッチを制御します。原典はACRO／GLIDを示しています。
+
+**注意**　AILEVATOR、V-TAIL、ELEVONのうち有効にできるのは1種類だけです。原典は既存機能が有効なまま別の種類を選ぶと「OTHER WING MIXING IS ON」が表示されるとしています。警告の意味と対象機器を確認するまで、機能の切り替えは保留します。
+
+ELEVONはデルタ翼・全翼機などでエルロンとエレベーターを兼用する機能です。左右のエレボンに各1個のサーボがあり、エルロンとエレベーターへの応答は各サーボで独立しています。原典は地上模型の例として、左右のモーターが同方向で前進、逆方向で旋回する戦車模型も挙げています。
+
+## 3.3 ACRO詳細機能メニュー
+
+ミキシングは、スティックやスライダー、つまみなどの1つの入力に1つ以上のチャンネルを連動させる機能です。
+
+#### リニアミキシング
+
+原典では、100%のリニアミキシングでスレーブはマスターに比例し、自身の全可動範囲を使います。FLAPERONでエルロンスティックとフラップサーボが同じ割合で連動する例を挙げています。また50%の例では、マスターが100%動くとスレーブは自身の可動範囲の50%動きます。値は機能の説明例です。
+
+<span id="at10ii-p41-f1-unit" data-translation-unit="at10ii-p41-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p41-f2-unit" data-translation-unit="at10ii-p41-f2-unit"></span>
+
+<span id="at10ii-p41-f3-unit" data-translation-unit="at10ii-p41-f3-unit"></span>
+
+<span id="at10ii-p41-f4-unit" data-translation-unit="at10ii-p41-f4-unit"></span>
+
+<span id="at10ii-p41-f5-unit" data-translation-unit="at10ii-p41-f5-unit"></span>
+
+<span id="at10ii-p41-f6-unit" data-translation-unit="at10ii-p41-f6-unit"></span>
+
+<span id="at10ii-p41-f7-unit" data-translation-unit="at10ii-p41-f7-unit"></span>
+
+<span id="at10ii-p41-f8-unit" data-translation-unit="at10ii-p41-f8-unit"></span>
+
+<span id="at10ii-p41-f9-unit" data-translation-unit="at10ii-p41-f9-unit"></span>
+
+<span id="at10ii-p42-body" data-translation-unit="at10ii-p42-body"></span>
+
+#### オフセットミキシング
+
+オフセットはリニアミキシングの一種です。原典では通常、スイッチなどで作動するとスレーブサーボが設定した割合だけ動く機能です。AIRBRAKEはフラップ、FLAPERON、エレベーターが所定位置へ移る例です。
+
+#### カーブミキシング
+
+原典では主にヘリコプターで用い、飛行機・グライダーにも適用例があります。例えばTHROTTLE-NEEDLEはスロットルサーボに連動してニードルサーボが動き、混合比が変わる機能です。
+
+#### ディレイミキシング
+
+サーボが指定位置に達するまでの時間を長くする機能です。原典は、タービン動力の模擬に使うTHROTTLE DELAY、AIRBRAKEのエレベーターディレイ、他のコンディションのトリム位置への移動を遅くするHELIのDELAYを例に挙げています。
+
+原典は多くの既定機能を、設定・割り当て済みのミキシングと説明しています。自由に設定可能なミキシングの原典の機能数はACROとGLIDが各リニア4種・カーブ4種、HELIがリニア4種・カーブ2種です。
+
+#### 各機能とミキシングの関係
+
+**注意**　EXPの符号と中立付近の感度の関係は、原典のD/R・EXP節と使用機器への適用を確認する必要があります。以下の符号を操作の根拠にはできません。
+
+- 原典のこの節のEXPは、中央付近の感度を上げる（＋）または下げる（−）既定のカーブミキシングです。原典では、総動作量を変えるリニアミキシングのデュアルレートと組み合わせる機能です。
+- IDLE-DOWNとTHR-CUTはオフセットミキシングの例です。原典は一定のスロットル位置より下で、スロットルサーボが所定の割合だけ低速側に動き、キャブレターが閉じる向きになると説明しています。
+- ELEV-TO-FLAPはリニアミキシングです。フラップがエレベーターの操作量に比例して動き、エレベーターだけのときより小さいループを目的とします。
+- THROTTLE-NEEDLEはPROG.MIX 5～8と同類のカーブミキシング、THROTTLE DELAYはCH3のサーボ応答を遅らせるディレイミキシングの例です。
+
+<span id="331-program-mix"></span>
+
+### 3.3.1 プログラムミキシング（Program MIX）
+
+原典は独立した4つのリニアミキシングを挙げています。RATEを5点カーブで扱うのはミキサー5～8（HELIは5～6）です。
+
+PROG.MIX一覧の原図では、1～4がnormal、5～8がcurveで、いずれもINHです。PROG.MIX1の表示例にはRATE両方向0%、OFFSET 0%（括弧内−0%）、MASTER CH1、SLAVE CH4、MIX INH、TRIM OFF、LINK OFF、SW SwB、POST NULLがあります。これらは図の表示例です。ミキシングの有効化・設定・サーボによる動作試験は保留します。
+
+<span id="at10ii-p42-f1-unit" data-translation-unit="at10ii-p42-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p42-f2-unit" data-translation-unit="at10ii-p42-f2-unit"></span>
+
+<span id="at10ii-p43-body" data-translation-unit="at10ii-p43-body"></span>
+
+**リニアプログラムミキシングの用途例**
+
+原典は、ラダー入力に伴うロールなどの連動補正、1軸に複数のサーボを使う構成、フラップを下げたときのエレベーター補正、スモークが有効なときのスロットルに応じた増量、特定条件で主操作への応答を止める用途を挙げています。「MULTIROTOR」表記とACRO／GLIDへの適用関係は確認待ちです。
+
+**設定できる項目**
+
+原典が挙げるリニア4種の既定の組み合わせは、PROG.MIX1がエルロン→ラダー（協調旋回）、2がエレベーター→フラップ（小さなループ）、3がフラップ→エレベーター（フラップによるピッチ補正）、4がスロットル→ラダー（地上走行の補正）です。HELIの既定は2がELEV→ピッチ、3がピッチ→ELEVと記載されています。CH1～8が組み合わせの対象で、CH9～10は非比例でミキシング対象外との記載です。
+
+マスターは動きを指令する入力、スレーブはその入力に連動するチャンネルです。原典ではマスターは別の操縦チャンネル、OFST、ダイヤルの場合があります。原典表では、RUDD→AILEに25%（ロール連動の補正）、OFST→FLAPに20%（フラッペロンのフラップ動作）、VR(D)→THROに5%（左スライダーでの第2スロットルトリム）が例示されています。これらの表のOFFSETは0です。OFSTの例にはSWITCH Cの下位置が記載されています。
+
+**警告**　原典は、V尾翼機でフラップ下降時の浮き上がりを補正する場合、LINKなしではフラップ入力がCH2にしか作用せず、危険なヨーとロールを招くと記載しています。LINK ONの説明ではCH2とCH4の両方に作用します。付属するFLAP→ELEV表のRATE表示は「5」、OFFSETは0です。LINKは他のミキシングとの連動を表します。機体別の配線・チャンネルとLINKの実行設定は保留します。
+
+TRIMはマスターのトリムをスレーブへ反映する項目です。原典はマスターがCH1～4以外ではTRIMが表示されず、理由として「5-9 have no trim」と記載しています。ラダーサーボ2個の例では、TRIMがOFFの場合にラダートリムで干渉が起き、ONの場合にそれを解消すると説明しています。実際のチャンネル、ミキシング、トリムへの適用は確認待ちです。
+
+<span id="at10ii-p44-body" data-translation-unit="at10ii-p44-body"></span>
+
+原典では8個のSWITCHの各位置がミキシングの作動条件になり、3位置スイッチのUp&amp;CntrまたはCntr&amp;Dnでは3位置のうち2位置で作動します。NULLではスイッチでOFFにできず常時作動します。LOGIC SWはLsw1～3が候補です。STK-THRはスロットル位置でオン・オフが変わる機能で、作動点と方向の考え方を原典は説明しています。ギアドアの例ではアイドル側の作動とスロットル半分未満の条件、表にはRATE 100%とOFFSET 0が記載されています。作動点の登録と動作試験は保留します。
+
+RATEはマスターの最大入力に対するスレーブの全可動範囲の割合です。原典例はRUDD→AILEの50%、エルロン全範囲1インチに対してラダー右端で0.5インチの動作です。OFFSETはスレーブの中立をマスターに対してずらす項目です。原典のスモーク用の例はTHRO→AUX2、RATE 100%で、OFFSET欄の原典表記は100です。スロットルに対するスモーク用サーボの中立が中央から下端側に移ると説明しています。これらは原典の例で、機体や機器の設定値を指定するものではありません。
+
+**FLAP-ELEVの原典例**　SWITCH Cの下位置を作動条件とし、フラップ上げ時にはエレベーター動作なし、下げ時には5%の動作を目標とする例です。エレベーターサーボ2個の場合はLINK ON、その他はOFFと目標欄にあります。チャンネル欄の例はCH6→CH2です。LINK入力欄は「DWON」で、ON／OFFとの対応は確認待ちです。配線、割り当て、キー操作、作動点の登録は保留します。
+
+<span id="at10ii-p44-f1-unit" data-translation-unit="at10ii-p44-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p44-f2-unit" data-translation-unit="at10ii-p44-f2-unit"></span>
+
+<span id="at10ii-p44-f3-unit" data-translation-unit="at10ii-p44-f3-unit"></span>
+
+<span id="at10ii-p44-f4-unit" data-translation-unit="at10ii-p44-f4-unit"></span>
+
+<span id="at10ii-p44-f5-unit" data-translation-unit="at10ii-p44-f5-unit"></span>
+
+<span id="at10ii-p44-f6-unit" data-translation-unit="at10ii-p44-f6-unit"></span>
+
+<span id="at10ii-p44-f7-unit" data-translation-unit="at10ii-p44-f7-unit"></span>
+
+<span id="at10ii-p44-f8-unit" data-translation-unit="at10ii-p44-f8-unit"></span>
+
+<span id="at10ii-p44-f9-unit" data-translation-unit="at10ii-p44-f9-unit"></span>
+
+<span id="at10ii-p44-f10-unit" data-translation-unit="at10ii-p44-f10-unit"></span>
+
+<span id="at10ii-p44-f11-unit" data-translation-unit="at10ii-p44-f11-unit"></span>
+
+<span id="at10ii-p44-f12-unit" data-translation-unit="at10ii-p44-f12-unit"></span>
+
+<span id="at10ii-p44-f13-unit" data-translation-unit="at10ii-p44-f13-unit"></span>
+
+<span id="at10ii-p44-f14-unit" data-translation-unit="at10ii-p44-f14-unit"></span>
+
+<span id="at10ii-p44-f15-unit" data-translation-unit="at10ii-p44-f15-unit"></span>
+
+<span id="at10ii-p44-f16-unit" data-translation-unit="at10ii-p44-f16-unit"></span>
+
+<span id="at10ii-p44-f17-unit" data-translation-unit="at10ii-p44-f17-unit"></span>
+
+<span id="at10ii-p44-f18-unit" data-translation-unit="at10ii-p44-f18-unit"></span>
+
+<span id="at10ii-p45-body" data-translation-unit="at10ii-p45-body"></span>
+
+前のFLAP-ELEVの原典例では低側0%、高側5%、OFFSET 0の値が示されています。常時有効のNULLとSTK-THRについて「Not complete with STK-THR」とあり、意味と併用条件は確認待ちです。値の設定操作は保留します。
+
+**その他の例**
+
+RUD-ELEV（ACRO／GLID）はラダー入力時のピッチ補正、AIL-RUDはエルロンに応じたラダーで協調旋回、ELEV-PIT（HELI）は機体の傾斜時の揚力低下の補正に使う例です。AIL-RUDの原典はACROの表記に加え「All model types」とも記しています。対象機種への適用は確認待ちです。
+
+### 3.3.2 カーブプログラムミキシング（PROG.MIX5〜8、HELI：PROG.MIX5〜6）
+
+原典ではACRO／GLIDに4つ、HELIに2つのカーブミキシングがあります。動作範囲のすべてでリニアの応答が合わない場合に使う説明で、THROTTLE-NEEDLEは回転数範囲の5点で混合比を調整できる例です。ナイフエッジでラダー入力のロールを抑える補正が水平飛行では過大になる例も挙げられています。
+
+原図のPROG.MIX一覧では1～4がnormal、5～8がcurve、すべてINHです。カーブ5の原図はMIX：INH、5点すべて0%、MAS：CH1、SLV：CH2、SW：SwF、POST：NULLの表示例です。実機に使う設定値とスイッチの割り当ては確認待ちです。
+
+**調整項目（カーブ）**
+
+| 番号 | ACROの原典既定 | GLIDの原典既定 | HELIの原典既定 |
+| --- | --- | --- | --- |
+| PROG.MIX5・6 | ラダー→エルロン（ロール連動補正） | エルロン→エレベーター | エルロン→エレベーター（協調旋回） |
+| PROG.MIX7・8 | ラダー→エレベーター（ピッチ連動補正） | エレベーター→エアブレーキ | — |
+
+ACRO／GLIDはチャンネルの設定変更が可能と原典は説明しています。カーブのマスターはチャンネルのみで、オフセットやダイヤルではありません。設定経路と実機の調整・試験は保留します。
+
+<span id="at10ii-p45-f1-unit" data-translation-unit="at10ii-p45-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p45-f2-unit" data-translation-unit="at10ii-p45-f2-unit"></span>
+
+<span id="at10ii-p45-f3-unit" data-translation-unit="at10ii-p45-f3-unit"></span>
+
+<span id="at10ii-p45-f4-unit" data-translation-unit="at10ii-p45-f4-unit"></span>
+
+<span id="at10ii-p45-f5-unit" data-translation-unit="at10ii-p45-f5-unit"></span>
+
+<span id="at10ii-p45-f6-unit" data-translation-unit="at10ii-p45-f6-unit"></span>
+
+<span id="at10ii-p45-f7-unit" data-translation-unit="at10ii-p45-f7-unit"></span>
+
+<span id="at10ii-p45-f8-unit" data-translation-unit="at10ii-p45-f8-unit"></span>
+
+<span id="at10ii-p45-f9-unit" data-translation-unit="at10ii-p45-f9-unit"></span>
+
+<span id="at10ii-p45-f10-unit" data-translation-unit="at10ii-p45-f10-unit"></span>
+
+<span id="at10ii-p45-f11-unit" data-translation-unit="at10ii-p45-f11-unit"></span>
+
+<span id="at10ii-p45-f12-unit" data-translation-unit="at10ii-p45-f12-unit"></span>
+
+<span id="at10ii-p45-f13-unit" data-translation-unit="at10ii-p45-f13-unit"></span>
+
+<span id="at10ii-p46-body" data-translation-unit="at10ii-p46-body"></span>
+
+原典ではカーブミキシングのTRIMとOFFSETは利用できません。
+
+原典のRUDD→ELEVの例は、ラダーの入力が小さいときはピッチ変化がなく、いっぱいのときに大きく機首が下がり、左より右ラダー側で影響が大きい模型の補正です。例の5点は25%、8%、0%、10%、28%で、中央の0%はラダー入力なしでエレベーターのトリムが変わるのを避ける条件です。目標欄にはSWITCH Cの下位置、エレベーターサーボ2個の場合はLINK ON、それ以外ではOFFが記載されています。STK-THRとNULLの選択肢もありますが、「Not complete with STK-THR」の意味と適用は確認待ちです。
+
+**原典の表記の差**　例表には、PROG.MIX7を「FLAP-ELEVATOR設定済み」とする説明と、入力欄の「RUDD」「ELEV」が併記されています。対象機能・入力・スイッチ割り当てを推測で統一せず、設定と作動点の登録は保留します。
+
+### 3.3.3 FLAPERON（ACRO／GLID 1A+1F）
+
+左右のエルロンに各1個のサーボを使い、フラップとして動くときは左右同方向、エルロンとして動くときは左右逆方向になります。原典では、FLAPERONが有効なとき、CH6によるフラップ操作やELEVATORミキシングによるフラップ入力に両サーボが連動します。フラップとしての各サーボの動作量は個別に扱います。原典では、FLAP-TRIMは両サーボの中立位置をまとめて調整し、直線水平飛行を保つ場合やフラップ角をわずかに増減する場合に使う機能です。
+
+原図のMIXはACRO・GLIDともINHで、AIL1とAIL2の左右はすべて+100%です。FLP2は両方とも+100%、FLP1はACROで+100%、GLIDで−100%です。GLIDのB.FLY-ADJは25%の表示例です。
+
+**注意**　原典は、GLIDのレート極性変更時に「change rate dir?」が表示されると記載しています。機種への適用と警告解除を含む設定操作は保留します。
+
+<span id="at10ii-p46-f1-unit" data-translation-unit="at10ii-p46-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p46-f2-unit" data-translation-unit="at10ii-p46-f2-unit"></span>
+
+<span id="at10ii-p46-f3-unit" data-translation-unit="at10ii-p46-f3-unit"></span>
+
+<span id="at10ii-p46-f4-unit" data-translation-unit="at10ii-p46-f4-unit"></span>
+
+<span id="at10ii-p46-f5-unit" data-translation-unit="at10ii-p46-f5-unit"></span>
+
+<span id="at10ii-p46-f6-unit" data-translation-unit="at10ii-p46-f6-unit"></span>
+
+<span id="at10ii-p46-f7-unit" data-translation-unit="at10ii-p46-f7-unit"></span>
+
+<span id="at10ii-p46-f8-unit" data-translation-unit="at10ii-p46-f8-unit"></span>
+
+<span id="at10ii-p46-f9-unit" data-translation-unit="at10ii-p46-f9-unit"></span>
+
+<span id="at10ii-p46-f10-unit" data-translation-unit="at10ii-p46-f10-unit"></span>
+
+<span id="at10ii-p46-f11-unit" data-translation-unit="at10ii-p46-f11-unit"></span>
+
+<span id="at10ii-p46-f12-unit" data-translation-unit="at10ii-p46-f12-unit"></span>
+
+<span id="at10ii-p46-f13-unit" data-translation-unit="at10ii-p46-f13-unit"></span>
+
+<span id="at10ii-p46-f14-unit" data-translation-unit="at10ii-p46-f14-unit"></span>
+
+<span id="at10ii-p46-f15-unit" data-translation-unit="at10ii-p46-f15-unit"></span>
+
+<span id="at10ii-p46-f16-unit" data-translation-unit="at10ii-p46-f16-unit"></span>
+
+<span id="at10ii-p46-f17-unit" data-translation-unit="at10ii-p46-f17-unit"></span>
+
+<span id="at10ii-p46-f18-unit" data-translation-unit="at10ii-p46-f18-unit"></span>
+
+<span id="at10ii-p46-f19-unit" data-translation-unit="at10ii-p46-f19-unit"></span>
+
+<span id="at10ii-p46-f20-unit" data-translation-unit="at10ii-p46-f20-unit"></span>
+
+<span id="at10ii-p46-f21-unit" data-translation-unit="at10ii-p46-f21-unit"></span>
+
+<span id="at10ii-p46-f22-unit" data-translation-unit="at10ii-p46-f22-unit"></span>
+
+<span id="at10ii-p46-f23-unit" data-translation-unit="at10ii-p46-f23-unit"></span>
+
+<span id="at10ii-p46-f24-unit" data-translation-unit="at10ii-p46-f24-unit"></span>
+
+<span id="at10ii-p47-body" data-translation-unit="at10ii-p47-body"></span>
+
+END POINTとSUB-TRIMはサーボごとに作用します。原典では上下のエルロン動作量と、各サーボのフラップ動作量をそれぞれ扱い、GLIDではコンディションごとのFLAPERON設定も可能と説明しています。
+
+5チャンネル受信機でAILE-2を使う原典例では、CH5はエルロンと主フラップ操作に連動します。6チャンネル以上の受信機でCH6を使う場合の全フラップ機能は得られないとされています。
+
+**注意**　原典では、FLAPERONを有効化してもそれだけではフラップ動作は始まらず、別のフラップ入力が必要です。FLAP-TRIMはCH6に応じたフラップの中立調整で、フラップの全範囲の操作に使う場合もあります。ELEVATOR-FLAPは、FLAP-TRIMが有効な場合にフラップへのエレベーター連動を加える例です。
+
+原典表の舵角例は、左右の下向き動作量を上向きより10%減らす各90%と、総フラップ量50%です。入力欄の例はFLP2 +50%、FLP1 −50%、フラップの主入力CH6です。実機の舵角とチャンネルへの適用が確認できるまで設定操作は保留します。
+
+**排他条件**　原典は、AIL-DIFFまたはELEVONとの排他に関する警告の表示を「OTHER WING MIXING IS ON」と記載しています。機能の切り替えは保留します。
+
+### 3.3.4 FLAP-TRIM
+
+FLAPERONを調整する機能です（ACRO／GLID）。原図の表示例はACRO／GLIDともMIX：INH、RATE 0%で、GLIDでは上下それぞれ0%と「VrA」が表示されています。
+
+<span id="at10ii-p47-f1-unit" data-translation-unit="at10ii-p47-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p47-f2-unit" data-translation-unit="at10ii-p47-f2-unit"></span>
+
+<span id="at10ii-p47-f3-unit" data-translation-unit="at10ii-p47-f3-unit"></span>
+
+<span id="at10ii-p47-f4-unit" data-translation-unit="at10ii-p47-f4-unit"></span>
+
+<span id="at10ii-p47-f5-unit" data-translation-unit="at10ii-p47-f5-unit"></span>
+
+<span id="at10ii-p47-f6-unit" data-translation-unit="at10ii-p47-f6-unit"></span>
+
+<span id="at10ii-p47-f7-unit" data-translation-unit="at10ii-p47-f7-unit"></span>
+
+<span id="at10ii-p47-f8-unit" data-translation-unit="at10ii-p47-f8-unit"></span>
+
+<span id="at10ii-p47-f9-unit" data-translation-unit="at10ii-p47-f9-unit"></span>
+
+<span id="at10ii-p47-f10-unit" data-translation-unit="at10ii-p47-f10-unit"></span>
+
+<span id="at10ii-p47-f11-unit" data-translation-unit="at10ii-p47-f11-unit"></span>
+
+<span id="at10ii-p47-f12-unit" data-translation-unit="at10ii-p47-f12-unit"></span>
+
+<span id="at10ii-p47-f13-unit" data-translation-unit="at10ii-p47-f13-unit"></span>
+
+<span id="at10ii-p47-f14-unit" data-translation-unit="at10ii-p47-f14-unit"></span>
+
+<span id="at10ii-p47-f15-unit" data-translation-unit="at10ii-p47-f15-unit"></span>
+
+<span id="at10ii-p47-f16-unit" data-translation-unit="at10ii-p47-f16-unit"></span>
+
+<span id="at10ii-p47-f17-unit" data-translation-unit="at10ii-p47-f17-unit"></span>
+
+<span id="at10ii-p47-f18-unit" data-translation-unit="at10ii-p47-f18-unit"></span>
+
+<span id="at10ii-p47-f19-unit" data-translation-unit="at10ii-p47-f19-unit"></span>
+
+<span id="at10ii-p47-f20-unit" data-translation-unit="at10ii-p47-f20-unit"></span>
+
+<span id="at10ii-p48-body" data-translation-unit="at10ii-p48-body"></span>
+
+FLAP-TRIMはFLAPERONの主操作を割り当てる機能です。原典の既定はVR(A)で、飛行中のフラップ動作のトリムに使えると説明しています。主フラップ操作にも利用でき、CH6の3位置の例はSPOILERON、中立、FLAPERONです。原典はFLAPERONとともに自動的に有効になると説明する一方、初期の動作量は0、トリム用の例はFLAPERONの総フラップ動作量の5%を上限としています。
+
+**注意**　AIL-DIFFに対してFLAP-TRIMは効果がありません。AIL-DIFFの構成でエルロンをフラップとして動かす機能はAIRBRAKEと原典は説明しています。指定位置へフラップを動かす方法にはAIRBRAKEやプログラムミキシングも挙げられています。実機での割り当てと調整は保留します。
+
+### 3.3.5 AILE-DIFF（ACRO／GLID 2A+1F／GLID 2A+2F）
+
+主に3～4サーボの主翼に関する機能です。原典の例は内側フラップがCH6、またはCH5とCH6、左右のエルロンがCH1とCH7です。FLAPは1個または2個のサーボを使う説明で、GLIDではコンディションごとにAILE-DIFFの設定を分けられます。AILE-DIFFではAIRBRAKEを使う場合を除き、エルロンにフラップ動作を持たせられません。
+
+原図のAIL1・AIL2の左右表示はACROとGLIDとも各+100%です。ACROの原図はMIX：INHとFLAP：CH6、GLIDはB.FLY-ADJ：25%と表示しています。原典表の上下舵角の既定値は同じで、左右を別々に扱う例に下向き90%があります。
+
+**注意**　GLIDの原典は「camber-flap」の極性変更時に「change rate dir?」の警告を表示すると記載しています。AILE-DIFFの操作例はSteps欄がFLAPERON、Inputs欄がAILE-DIFFで、対象機能の記載が一致していません。警告解除、機能の選択、配線・舵角の調整は保留します。
+
+<span id="at10ii-p48-f1-unit" data-translation-unit="at10ii-p48-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p48-f2-unit" data-translation-unit="at10ii-p48-f2-unit"></span>
+
+<span id="at10ii-p48-f3-unit" data-translation-unit="at10ii-p48-f3-unit"></span>
+
+<span id="at10ii-p48-f4-unit" data-translation-unit="at10ii-p48-f4-unit"></span>
+
+<span id="at10ii-p48-f5-unit" data-translation-unit="at10ii-p48-f5-unit"></span>
+
+<span id="at10ii-p48-f6-unit" data-translation-unit="at10ii-p48-f6-unit"></span>
+
+<span id="at10ii-p48-f7-unit" data-translation-unit="at10ii-p48-f7-unit"></span>
+
+<span id="at10ii-p48-f8-unit" data-translation-unit="at10ii-p48-f8-unit"></span>
+
+<span id="at10ii-p48-f9-unit" data-translation-unit="at10ii-p48-f9-unit"></span>
+
+<span id="at10ii-p48-f10-unit" data-translation-unit="at10ii-p48-f10-unit"></span>
+
+<span id="at10ii-p48-f11-unit" data-translation-unit="at10ii-p48-f11-unit"></span>
+
+<span id="at10ii-p48-f12-unit" data-translation-unit="at10ii-p48-f12-unit"></span>
+
+<span id="at10ii-p48-f13-unit" data-translation-unit="at10ii-p48-f13-unit"></span>
+
+<span id="at10ii-p48-f14-unit" data-translation-unit="at10ii-p48-f14-unit"></span>
+
+<span id="at10ii-p48-f15-unit" data-translation-unit="at10ii-p48-f15-unit"></span>
+
+<span id="at10ii-p48-f16-unit" data-translation-unit="at10ii-p48-f16-unit"></span>
+
+<span id="at10ii-p48-f17-unit" data-translation-unit="at10ii-p48-f17-unit"></span>
+
+<span id="at10ii-p48-f18-unit" data-translation-unit="at10ii-p48-f18-unit"></span>
+
+<span id="at10ii-p48-f19-unit" data-translation-unit="at10ii-p48-f19-unit"></span>
+
+<span id="at10ii-p48-f20-unit" data-translation-unit="at10ii-p48-f20-unit"></span>
+
+<span id="at10ii-p48-f21-unit" data-translation-unit="at10ii-p48-f21-unit"></span>
+
+<span id="at10ii-p49-body" data-translation-unit="at10ii-p49-body"></span>
+
+原典は「OTHER WING MIXING IS ON」が表示される場合、ELEVONまたはFLAPERONの無効化が条件だと説明しています。機体構成ごとにどの機能が対象かは確認待ちで、切り替え操作は保留します。
+
+### 3.3.6 AIRBRAKE（ACRO／GLID）
+
+AIRBRAKEはFLAPERONやAILEVATORと同様、複数の既定ミキシングをまとめた機能で、「crow」「BUTTERFLY」とも呼ばれます。原典では、フラップと左右のエルロン（それぞれ装備している場合）、エレベーターを同時に動かす機能とされています。用途は、急降下を行う場合や、ダイブ中の対気速度の上昇を抑える場合です。フラップがない機体でFLAPERONとFLAP-ELEVATORを併用する例もあります。
+
+- 原典の作動方式はリニアとオフセットです。ロジックスイッチLsw1～3も割り当て候補とされています。
+- リニアでは割り当てたスイッチがONで、スロットルを下げるほど動作量が増え、作動開始位置も選べると原典は説明しています。直接比例させる例にあるTHR-REVの反転は、送信機内の全モデルのスロットルスティック方向に影響します。
+- オフセットでは作動時に有効なチャンネルが設定済みの位置へ移ります。この方式の説明には飛行中の調整手段がありません。作動時のエレベーターの動作量は起動画面のエレベータートリム欄に表示されます。
+- 既定機能のdelay-ELEV（GLIDではB.FLY-ELEV）はエレベーターの応答を遅らせて急な姿勢変化を抑え、フラップ・エルロン・エレベーターの到達時点をそろえる説明です。100%の例では所定の距離を移動するのに約1秒かかると記載されています。
+- ACROの飛行中の調整について、原典はエレベーターのトリムレバーと、AILE-DIFFまたはFLAPERONが有効な場合のエルロンのトリムレバーを、AIRBRAKEでの浮き上がり（ballooning）の補正に使えるとしています。AIRBRAKEがOFFの場合は、エレベータートリムに対する通常の作用に戻ります。
+- エレベーター、左右エルロン、フラップの動作量は個別で、0では影響がありません。原典の個別調整の説明はFLAPERONでCH1とCH6、AIL-DIFFでCH1とCH7です。フラップ選択はFLAPERONに影響しないとも記載されています。
+- 原典は左右エルロンが同じ量だけ上がり、エレベーターがトリムを維持する例を通常として、トルク反作用等の機体特性に応じて左右差がある例も挙げています。
+
+原図のACRO表示例はMIX：INH、SwC：DOWN、MODE：offset、FLAP +50%、ELEV −10%、delay ELEV 0%です。GLID表示例はMIX：INH、SwA：DOWN、AIL1・AIL2・FLAPが各0%、CRI 1、PRESET 15%（99%）です。表示値と原典説明は機種・機体への適用確認が必要です。THR-REVの反転、チャンネル設定、飛行中の調整・試験は保留します。
+
+<span id="at10ii-p49-f1-unit" data-translation-unit="at10ii-p49-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p49-f2-unit" data-translation-unit="at10ii-p49-f2-unit"></span>
+
+<span id="at10ii-p49-f3-unit" data-translation-unit="at10ii-p49-f3-unit"></span>
+
+<span id="at10ii-p49-f4-unit" data-translation-unit="at10ii-p49-f4-unit"></span>
+
+<span id="at10ii-p49-f5-unit" data-translation-unit="at10ii-p49-f5-unit"></span>
+
+<span id="at10ii-p50-body" data-translation-unit="at10ii-p50-body"></span>
+
+**原典の警告**　AIRBRAKE／BUTTERFLYでエルロンを下げると大きな抗力が生じ、特定地点への着陸に役立つと原典は説明しています。同時に、エルロン付近の迎角が増す「wash-in」が生じ、翼端失速を起こしやすくなります。急停止を目的としない曲技飛行については、上向きのエルロンと下向きのフラップを組み合わせる別例が挙げられています。機体への適用と飛行試験は保留します。
+
+AIRBRAKEのFLAPERON使用例は、エルロン左右各+75%、押し側のエレベーター−25%です。任意の追加例にはdelay-ELEV 25%、Linear（0%）とスロットルの0位置が記載されています。原典表では有効化の行にSW Cの上位置とMIX欄のOFFが併記されており、その対応は確認待ちです。
+
+### 3.3.7 ELEV-FLAPミキシング（ACRO／GLID）
+
+エレベータースティックの入力に連動してフラップが上下する既定のミキシングです。主な用途はパイロンターンの旋回半径を小さくすることや、曲技のコーナーをより角張らせることです。原典では多くの場合、アップエレベーターに対してフラップが下がります。
+
+ACROの原図ではMIX：INH、上下RATE各+50%、SwC・上位置です。GLIDの原図ではMIX：INH、FLP1/2とAIL1/2の上下各+30%、各欄に（0%）、RANGE：0%（0%）、SwC・上位置と表示されています。これらは画面例です。機体・ファームウェアへの適用が確認できるまで、設定や作動確認は保留します。
+
+<span id="at10ii-p50-f1-unit" data-translation-unit="at10ii-p50-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p50-f2-unit" data-translation-unit="at10ii-p50-f2-unit"></span>
+
+<span id="at10ii-p50-f3-unit" data-translation-unit="at10ii-p50-f3-unit"></span>
+
+<span id="at10ii-p50-f4-unit" data-translation-unit="at10ii-p50-f4-unit"></span>
+
+<span id="at10ii-p50-f5-unit" data-translation-unit="at10ii-p50-f5-unit"></span>
+
+<span id="at10ii-p50-f6-unit" data-translation-unit="at10ii-p50-f6-unit"></span>
+
+<span id="at10ii-p50-f7-unit" data-translation-unit="at10ii-p50-f7-unit"></span>
+
+<span id="at10ii-p50-f8-unit" data-translation-unit="at10ii-p50-f8-unit"></span>
+
+<span id="at10ii-p50-f9-unit" data-translation-unit="at10ii-p50-f9-unit"></span>
+
+<span id="at10ii-p50-f10-unit" data-translation-unit="at10ii-p50-f10-unit"></span>
+
+<span id="at10ii-p50-f11-unit" data-translation-unit="at10ii-p50-f11-unit"></span>
+
+<span id="at10ii-p50-f12-unit" data-translation-unit="at10ii-p50-f12-unit"></span>
+
+<span id="at10ii-p50-f13-unit" data-translation-unit="at10ii-p50-f13-unit"></span>
+
+<span id="at10ii-p50-f14-unit" data-translation-unit="at10ii-p50-f14-unit"></span>
+
+<span id="at10ii-p50-f15-unit" data-translation-unit="at10ii-p50-f15-unit"></span>
+
+<span id="at10ii-p50-f16-unit" data-translation-unit="at10ii-p50-f16-unit"></span>
+
+<span id="at10ii-p50-f17-unit" data-translation-unit="at10ii-p50-f17-unit"></span>
+
+<span id="at10ii-p50-f18-unit" data-translation-unit="at10ii-p50-f18-unit"></span>
+
+<span id="at10ii-p50-f19-unit" data-translation-unit="at10ii-p50-f19-unit"></span>
+
+<span id="at10ii-p50-f20-unit" data-translation-unit="at10ii-p50-f20-unit"></span>
+
+<span id="at10ii-p50-f21-unit" data-translation-unit="at10ii-p50-f21-unit"></span>
+
+<span id="at10ii-p50-f22-unit" data-translation-unit="at10ii-p50-f22-unit"></span>
+
+<span id="at10ii-p50-f23-unit" data-translation-unit="at10ii-p50-f23-unit"></span>
+
+<span id="at10ii-p51-body" data-translation-unit="at10ii-p51-body"></span>
+
+ELEV-FLAPのレート範囲は−100%（フラップ全上げ）〜+100%（フラップ全下げ）です。既定の+50%は、エレベータースティックを引き側いっぱいにしたとき、フラップの可動範囲の半分に相当すると原典は説明しています。スイッチの割当ては任意で、Lsw1〜3も候補です。ACROではNULLの場合に作動しません。GLIDではエレベータースティックの中立付近にミキシングが作動しない範囲があり、上側・下側の境界とコンディション別の設定を扱えます。原典の舵角例は押し側0%、引き側+45%です。範囲の登録や舵角の調整は保留します。
+
+### 3.3.8 エレベーターサーボ2個（ラダーあり、AILEVATOR、ACRO）
+
+左右のエレベーターを別々の受信機チャンネルとサーボで動かす機体向けの機能です。原典は独立したエルロンのない全翼機にはELEVON、V尾翼機にはV-TAILを挙げています。
+
+- サーボごとに中立点とエンドポイントを調整して動作量をそろえられます。1個のサーボで2舵面を動かすトルクロッドが不要で、組み立てやすくなることも利点です。
+- 曲技飛行やジェット機らしい動きを再現するため、エレベーターをエルロンとしても使う任意機能があります。原典はサーボ故障や空中接触に対する冗長性も利点に挙げています。
+- 使用チャンネルはCH2とCH8で、2個目のエレベーターサーボにプログラムミキシングでCH5を使用する別例もあります。THROTTLE-NEEDLEはCH8を使うため、同時に有効にできません。
+- 左右サーボのエレベーター動作は方向と動作量を個別に扱えます。サーボ方向について原典はREVERSEと設定値の符号を挙げています。エルロン動作の既定は50%で、飛行中の有効・無効の切り替えはできません。原典本文ではAIL1・2が0の場合にエルロン動作が無効です。
+
+原図の表示名はAILVATORで、MIX：INH、AIL3・AIL4は各−50%、ELE2：−100%、ELE1：+100%です。本文のAIL1・2と画面のAIL3・4が同じ項目を指すかは確認待ちです。接続・方向・動作量の設定は保留します。
+
+<span id="at10ii-p51-f1-unit" data-translation-unit="at10ii-p51-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p51-f2-unit" data-translation-unit="at10ii-p51-f2-unit"></span>
+
+<span id="at10ii-p51-f3-unit" data-translation-unit="at10ii-p51-f3-unit"></span>
+
+<span id="at10ii-p51-f4-unit" data-translation-unit="at10ii-p51-f4-unit"></span>
+
+<span id="at10ii-p51-f5-unit" data-translation-unit="at10ii-p51-f5-unit"></span>
+
+<span id="at10ii-p51-f6-unit" data-translation-unit="at10ii-p51-f6-unit"></span>
+
+<span id="at10ii-p51-f7-unit" data-translation-unit="at10ii-p51-f7-unit"></span>
+
+<span id="at10ii-p51-f8-unit" data-translation-unit="at10ii-p51-f8-unit"></span>
+
+<span id="at10ii-p51-f9-unit" data-translation-unit="at10ii-p51-f9-unit"></span>
+
+<span id="at10ii-p51-f10-unit" data-translation-unit="at10ii-p51-f10-unit"></span>
+
+<span id="at10ii-p51-f11-unit" data-translation-unit="at10ii-p51-f11-unit"></span>
+
+<span id="at10ii-p51-f12-unit" data-translation-unit="at10ii-p51-f12-unit"></span>
+
+<span id="at10ii-p51-f13-unit" data-translation-unit="at10ii-p51-f13-unit"></span>
+
+<span id="at10ii-p51-f14-unit" data-translation-unit="at10ii-p51-f14-unit"></span>
+
+<span id="at10ii-p51-f15-unit" data-translation-unit="at10ii-p51-f15-unit"></span>
+
+<span id="at10ii-p52-body" data-translation-unit="at10ii-p52-body"></span>
+
+AILEVATORでエルロン動作を任意のスイッチに連動させる原典例では、本文のAIL1・2が0で、AIL→AUX2のミキシングが2つ、LINK／TRIMがOFFです。割り当てたスイッチがONのとき、エレベーターサーボがエルロンとしても作動する例です。
+
+左右のエレベーターは、エルロンとして作動するときに互いに逆方向へ動きます。スティック入力に加え、RUDDER-AILERONなどの既定ミキシングでエルロンが動いた場合も両サーボが連動します。エルロン動作量が0なら、エレベーターとしてのみ作動します。
+
+原典の表は、エルロン動作量0、右エレベーター（ELE2）98%、左（ELE1）96%を例示しています。機体の形状によっては片側サーボの方向反転や負の割合が必要とされています。本文のAIL1・2と入力欄のAIL3・4、表示名AILVATORの関係は確認待ちです。実機での接続、反転、割当てや舵角設定は保留します。
+
+### 3.3.9 SNAP-ROLL（ACRO）
+
+指定されたスイッチに連動し、スナップロールに同じ3舵の入力を与える機能です。原典では、デュアルレートやスナップ中に保持した入力に関係なく、サーボは毎回同じ位置に移ります。
+
+**原典の注意**　原典の機体呼称は「MULTIROTOR」です。重心・舵角・モーメントなどで機体ごとの挙動が異なり、エルロンなしやエレベーターだけで動く例があります。多くの機体では3舵を組み合わせた方が正確で、速度や加速度も挙動に影響するとしています。回りすぎを抑えたスナップやスピンについて、原典は飛行機でのジャイロの使用にも言及しています。章見出しのACROと本文の機体呼称の対応は確認待ちです。
+
+エレベーター・エルロン・ラダーの各範囲は原典表記で−120〜+120、既定は各可動範囲の100%です。最大4種類のスナップで3舵それぞれの方向と動作量を扱えます。原典の正のアップエレベーターに対応するU／UPは、正・内側のスナップです。画面例の1：R/UはAIL1／ELEV／RUDD各+100%、MIX：INH、SAFE-MODE：FREE、DIR-SW1／2は「NUL」と表示されています。スナップ実行や動作試験は保留します。
+
+<span id="at10ii-p52-f1-unit" data-translation-unit="at10ii-p52-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p52-f2-unit" data-translation-unit="at10ii-p52-f2-unit"></span>
+
+<span id="at10ii-p52-f3-unit" data-translation-unit="at10ii-p52-f3-unit"></span>
+
+<span id="at10ii-p52-f4-unit" data-translation-unit="at10ii-p52-f4-unit"></span>
+
+<span id="at10ii-p52-f5-unit" data-translation-unit="at10ii-p52-f5-unit"></span>
+
+<span id="at10ii-p52-f6-unit" data-translation-unit="at10ii-p52-f6-unit"></span>
+
+<span id="at10ii-p52-f7-unit" data-translation-unit="at10ii-p52-f7-unit"></span>
+
+<span id="at10ii-p52-f8-unit" data-translation-unit="at10ii-p52-f8-unit"></span>
+
+<span id="at10ii-p52-f9-unit" data-translation-unit="at10ii-p52-f9-unit"></span>
+
+<span id="at10ii-p52-f10-unit" data-translation-unit="at10ii-p52-f10-unit"></span>
+
+<span id="at10ii-p52-f11-unit" data-translation-unit="at10ii-p52-f11-unit"></span>
+
+<span id="at10ii-p52-f12-unit" data-translation-unit="at10ii-p52-f12-unit"></span>
+
+<span id="at10ii-p52-f13-unit" data-translation-unit="at10ii-p52-f13-unit"></span>
+
+<span id="at10ii-p52-f14-unit" data-translation-unit="at10ii-p52-f14-unit"></span>
+
+<span id="at10ii-p52-f15-unit" data-translation-unit="at10ii-p52-f15-unit"></span>
+
+<span id="at10ii-p52-f16-unit" data-translation-unit="at10ii-p52-f16-unit"></span>
+
+<span id="at10ii-p52-f17-unit" data-translation-unit="at10ii-p52-f17-unit"></span>
+
+<span id="at10ii-p52-f18-unit" data-translation-unit="at10ii-p52-f18-unit"></span>
+
+<span id="at10ii-p52-f19-unit" data-translation-unit="at10ii-p52-f19-unit"></span>
+
+<span id="at10ii-p52-f20-unit" data-translation-unit="at10ii-p52-f20-unit"></span>
+
+<span id="at10ii-p52-f21-unit" data-translation-unit="at10ii-p52-f21-unit"></span>
+
+<span id="at10ii-p52-f22-unit" data-translation-unit="at10ii-p52-f22-unit"></span>
+
+<span id="at10ii-p52-f23-unit" data-translation-unit="at10ii-p52-f23-unit"></span>
+
+<span id="at10ii-p52-f24-unit" data-translation-unit="at10ii-p52-f24-unit"></span>
+
+<span id="at10ii-p53-body" data-translation-unit="at10ii-p53-body"></span>
+
+D／DOWNは負・外側のスナップです。R/Uは右・正、R/Dは右・負、L/Uは左・正、L/Dは左・負を表します。DIR-SW1／2は任意に割り当てられ、1種類だけの場合の原典条件はNULLです。割当てがある場合はSW1が上下、SW2が左右を担当する説明です。
+
+**セーフティ機能（SAFE-MOD）**　原典は、ランディングギア用スイッチに連動し、脚が下がっている間の意図しないスナップを防ぐ機能としています。
+
+| 表示 | 原典の機能説明 |
+| --- | --- |
+| ON | この機能をONに設定した時点と同じギアスイッチ位置では安全機構が働き、スナップ用スイッチがONでもスナップは作動しません。反対位置では作動する場合があります。 |
+| OFF | ONの場合と反対のギアスイッチ位置で安全機構が働きます。 |
+| FREE | 安全機構が無効になり、ギアスイッチの位置に関係なくスナップが作動し得ます。 |
+
+セーフティ用スイッチはCH5の割当てに従います。原典の例ではCH5の割当てがCの場合、Cが対象です。CH5がNULL、または2個目のエルロンサーボ用の場合には安全機構を使えません。トレーナー機能が有効な間、SNAP-ROLLは自動的に無効になります。
+
+原典の舵角例は右・上でエレベーター55%とラダー120%、左・下でラダー105%です。負の割合による方向変更例ではエレベーター−100%です。原典の方向スイッチ例はSwA／SwBで、左・下の例は両方が下位置です。安全機構の例では、目標・説明欄に脚下げ時またはE／G下位置でのスナップ禁止が示されていますが、入力欄には上位置側でMIX OFF、下位置側でMIX ONと記載されています。この例の対応が確認できるまで、CH5やスイッチの割当て、設定やスナップ実行は保留します。
+
+### 3.3.10 V-TAIL（ACRO／GLID）
+
+2枚のV尾翼でエレベーターとラダーの機能を兼用するミキシングです。各尾翼のエレベーター動作量とラダー動作量を別々に扱えます。原典本文の機体呼称「MULTIROTOR」と、見出しのACRO／GLIDの対応は確認待ちです。
+
+<span id="at10ii-p53-f1-unit" data-translation-unit="at10ii-p53-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p53-f2-unit" data-translation-unit="at10ii-p53-f2-unit"></span>
+
+<span id="at10ii-p53-f3-unit" data-translation-unit="at10ii-p53-f3-unit"></span>
+
+<span id="at10ii-p53-f4-unit" data-translation-unit="at10ii-p53-f4-unit"></span>
+
+<span id="at10ii-p53-f5-unit" data-translation-unit="at10ii-p53-f5-unit"></span>
+
+<span id="at10ii-p53-f6-unit" data-translation-unit="at10ii-p53-f6-unit"></span>
+
+<span id="at10ii-p53-f7-unit" data-translation-unit="at10ii-p53-f7-unit"></span>
+
+<span id="at10ii-p53-f8-unit" data-translation-unit="at10ii-p53-f8-unit"></span>
+
+<span id="at10ii-p53-f9-unit" data-translation-unit="at10ii-p53-f9-unit"></span>
+
+<span id="at10ii-p53-f10-unit" data-translation-unit="at10ii-p53-f10-unit"></span>
+
+<span id="at10ii-p53-f11-unit" data-translation-unit="at10ii-p53-f11-unit"></span>
+
+<span id="at10ii-p53-f12-unit" data-translation-unit="at10ii-p53-f12-unit"></span>
+
+<span id="at10ii-p53-f13-unit" data-translation-unit="at10ii-p53-f13-unit"></span>
+
+<span id="at10ii-p53-f14-unit" data-translation-unit="at10ii-p53-f14-unit"></span>
+
+<span id="at10ii-p53-f15-unit" data-translation-unit="at10ii-p53-f15-unit"></span>
+
+<span id="at10ii-p53-f16-unit" data-translation-unit="at10ii-p53-f16-unit"></span>
+
+<span id="at10ii-p53-f17-unit" data-translation-unit="at10ii-p53-f17-unit"></span>
+
+<span id="at10ii-p53-f18-unit" data-translation-unit="at10ii-p53-f18-unit"></span>
+
+<span id="at10ii-p53-f19-unit" data-translation-unit="at10ii-p53-f19-unit"></span>
+
+<span id="at10ii-p53-f20-unit" data-translation-unit="at10ii-p53-f20-unit"></span>
+
+<span id="at10ii-p53-f21-unit" data-translation-unit="at10ii-p53-f21-unit"></span>
+
+<span id="at10ii-p53-f22-unit" data-translation-unit="at10ii-p53-f22-unit"></span>
+
+<span id="at10ii-p53-f23-unit" data-translation-unit="at10ii-p53-f23-unit"></span>
+
+<span id="at10ii-p53-f24-unit" data-translation-unit="at10ii-p53-f24-unit"></span>
+
+<span id="at10ii-p53-f25-unit" data-translation-unit="at10ii-p53-f25-unit"></span>
+
+<span id="at10ii-p53-f26-unit" data-translation-unit="at10ii-p53-f26-unit"></span>
+
+<span id="at10ii-p53-f27-unit" data-translation-unit="at10ii-p53-f27-unit"></span>
+
+<span id="at10ii-p53-f28-unit" data-translation-unit="at10ii-p53-f28-unit"></span>
+
+<span id="at10ii-p53-f29-unit" data-translation-unit="at10ii-p53-f29-unit"></span>
+
+<span id="at10ii-p54-body" data-translation-unit="at10ii-p54-body"></span>
+
+**原典の警告**　V-TAILが有効な場合はELEVONまたはAILEVATORを有効にできず、併用の条件に抵触するとエラーが表示されると原典は説明しています。その後の切替説明は「ELEVONを有効にする前」と記しており、対象機能を確認できるまで切り替えは保留します。
+
+**リンケージの干渉**　エレベーターとラダーの動作量が大きいと、同時に動かした際にリンケージが干渉したり、可動範囲を超えたりする危険があります。原典は、繰り返しのサーボ動作確認と、干渉しない範囲への制限が必要だとしています。動作試験は保留します。
+
+V-TAILはCH2・CH4を使い、サーボごとの動作量を独立して扱います。この機能にはラダーディファレンシャルがありません。原典の別例はRUD1・2が0の条件と、RUD-ELEおよびRUD-RUDの2つのプログラムミキシングを用いる場合の上下別の割合を示しています。不意のラダー無効化を避ける原典例の条件は、TRIM／LINKがOFF、スイッチ割当てがNULLです。
+
+V-TAILの原図はMIX：INH、ELE1：+50%、ELE2：−50%、RUD2・RUD1：各+50%です。機体・受信機・ファームウェアへの適用、接続や調整は確認待ちです。
+
+### 3.3.11 ELEVON
+
+CH1とCH2を使用する機能です。エルロンの動作量を個別に扱うことでディファレンシャルが得られ、エレベーターの上向き・下向きの動作量も別々に扱えます。GLIDではコンディションごとに異なる設定が可能です。原図はMIX：INH、AIL1・AIL2が左右各+100%、ELE2：−100%、ELE1：+100%です。
+
+**原典の注意**　GLIDではレートの極性変更時に「change rate dir?」が表示されます。原典は、設定時の確認範囲にエレベーターとエルロンの両スティックの端を含めています。また、大きな動作量で両舵を同時に動かすと、リンケージが干渉したり可動範囲を超えたりする危険を挙げています。極性変更、警告解除、機体での動作確認は保留します。
+
+| 原典のELEVON設定例 | 記載値と条件 |
+| --- | --- |
+| エルロンのディファレンシャル | 下向き舵角は上向き舵角の90%。表のMIXの例はACT。 |
+| エルロンの動作量 | AIL1・AIL2の下向き舵角はそれぞれ90%。 |
+| エレベーターの動作量 | 右サーボELE2が98%、左サーボELE1が105%。 |
+
+<span id="at10ii-p54-f1-unit" data-translation-unit="at10ii-p54-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p54-f2-unit" data-translation-unit="at10ii-p54-f2-unit"></span>
+
+<span id="at10ii-p54-f3-unit" data-translation-unit="at10ii-p54-f3-unit"></span>
+
+<span id="at10ii-p54-f4-unit" data-translation-unit="at10ii-p54-f4-unit"></span>
+
+<span id="at10ii-p54-f5-unit" data-translation-unit="at10ii-p54-f5-unit"></span>
+
+<span id="at10ii-p54-f6-unit" data-translation-unit="at10ii-p54-f6-unit"></span>
+
+<span id="at10ii-p54-f7-unit" data-translation-unit="at10ii-p54-f7-unit"></span>
+
+<span id="at10ii-p54-f8-unit" data-translation-unit="at10ii-p54-f8-unit"></span>
+
+<span id="at10ii-p54-f9-unit" data-translation-unit="at10ii-p54-f9-unit"></span>
+
+<span id="at10ii-p54-f10-unit" data-translation-unit="at10ii-p54-f10-unit"></span>
+
+<span id="at10ii-p54-f11-unit" data-translation-unit="at10ii-p54-f11-unit"></span>
+
+<span id="at10ii-p54-f12-unit" data-translation-unit="at10ii-p54-f12-unit"></span>
+
+<span id="at10ii-p54-f13-unit" data-translation-unit="at10ii-p54-f13-unit"></span>
+
+<span id="at10ii-p55-body" data-translation-unit="at10ii-p55-body"></span>
+
+### 3.3.12 GYRO SENSE
+
+原典はSTDとGYの2モードを挙げています。
+
+| モード | 原典の機能説明 |
+| --- | --- |
+| STD | 比例制御です。原典は、横風などで「MULTIROTOR」の姿勢が変化すると、その変化を打ち消す例を挙げています。 |
+| GY | 比例制御と積分制御を行います。原典の比較ではNormalモードが姿勢の変化を打ち消すのに対し、GYは変化を打ち消しながら元の制御量に戻します。ナイフエッジ時のエルロンとエレベーターの「meeting rudder」について、GYではジャイロが補正を自動で行うと記載されています。対象舵面や機体への適用は確認待ちです。 |
+
+原典に挙がる感度調整端子の受信機側チャンネルはCH5・CH7・CH8で、割当て候補はスイッチA〜Hです。MIX-1／2では2舵面の感度を独立して扱います。感度範囲は0〜NOR100%または0〜AVC100%で、割合が大きいほど応答性が高くなります。原典本文の対応は「NOR：GYの感度、AVC：STDの感度」です。離着陸警告に出てくるNormalとの対応を名称だけで判断せず、搭載ジャイロとファームウェアの確認まで配線や設定は保留します。
+
+原図の表示例は、MIX-1／2：INH、UP／CNTR／DOWNは両方とも0%、CH5／CH8、スイッチは両方SwGです。次のGYA設定表にある値・割当ては別の例です。
+
+サーボのハンチング（細かな振動）は感度が高すぎる状態とされています。原典はハンチングが始まる直前の感度を最良とし、飛行を繰り返して調整する例を挙げています。現在の機体への感度調整や試験飛行は保留します。
+
+**原典の安全上の注意**　離着陸時はNormalモードが必須で、GYモードでの離着陸は危険とされています。ラダー用ジャイロもNormalが推奨です。原典によるとGYでは風見安定効果が失われ、旋回時にはラダー操作が必要になるため、熟練者以外にはNormalが推奨されています。安全用のOFF（0%）位置を用意する推奨もあります。
+
+<span id="at10ii-p55-f1-unit" data-translation-unit="at10ii-p55-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p55-f2-unit" data-translation-unit="at10ii-p55-f2-unit"></span>
+
+<span id="at10ii-p55-f3-unit" data-translation-unit="at10ii-p55-f3-unit"></span>
+
+<span id="at10ii-p55-f4-unit" data-translation-unit="at10ii-p55-f4-unit"></span>
+
+<span id="at10ii-p55-f5-unit" data-translation-unit="at10ii-p55-f5-unit"></span>
+
+<span id="at10ii-p55-f6-unit" data-translation-unit="at10ii-p55-f6-unit"></span>
+
+<span id="at10ii-p55-f7-unit" data-translation-unit="at10ii-p55-f7-unit"></span>
+
+<span id="at10ii-p55-f8-unit" data-translation-unit="at10ii-p55-f8-unit"></span>
+
+<span id="at10ii-p55-f9-unit" data-translation-unit="at10ii-p55-f9-unit"></span>
+
+<span id="at10ii-p55-f10-unit" data-translation-unit="at10ii-p55-f10-unit"></span>
+
+<span id="at10ii-p55-f11-unit" data-translation-unit="at10ii-p55-f11-unit"></span>
+
+<span id="at10ii-p55-f12-unit" data-translation-unit="at10ii-p55-f12-unit"></span>
+
+<span id="at10ii-p55-f13-unit" data-translation-unit="at10ii-p55-f13-unit"></span>
+
+<span id="at10ii-p55-f14-unit" data-translation-unit="at10ii-p55-f14-unit"></span>
+
+<span id="at10ii-p55-f15-unit" data-translation-unit="at10ii-p55-f15-unit"></span>
+
+<span id="at10ii-p55-f16-unit" data-translation-unit="at10ii-p55-f16-unit"></span>
+
+<span id="at10ii-p55-f17-unit" data-translation-unit="at10ii-p55-f17-unit"></span>
+
+<span id="at10ii-p55-f18-unit" data-translation-unit="at10ii-p55-f18-unit"></span>
+
+<span id="at10ii-p56-body" data-translation-unit="at10ii-p56-body"></span>
+
+原典のGYAジャイロの例では、対象はMIX-1でON、任意のスイッチ例はEです。初期レートの例は上位置NOR70%、中央0%（OFF）、下位置AVC70%です。前ページの画面例と、この数値・割当ての例は別です。実機のモード対応と適用条件を確認できるまで、配線・設定・試験は保留します。
+
+### 3.3.13 THR-DELAY（ACRO）
+
+スロットルサーボの応答を遅らせ、タービンエンジンの遅い応答を模擬します。原典の目安は40%で約1秒、100%で約8秒です。画面例はMIX：INH、RATE：0%です。
+
+スロットル以外のサーボを遅らせる例では、対象サーボ（ギアドアなど）のチャンネルがCH3（THR）、スロットルのチャンネルがCH8などの補助チャンネルとされ、ミキシングを併用します。この例の配線とチャンネルの適用は確認待ちです。
+
+原典表は、タービン動力の「MULTIROTOR」を模したダクテッドファン模型について、MIX：ACT、RATE：40%で約1秒の応答遅れを目標としています。原典の機体呼称の適用や、配線、通電、設定、作動試験は保留します。
+
+### 3.3.14 THR CURVE（ACRO）
+
+スロットルスティックの動きに応じたエンジン回転数を調整するカーブです。**スロットルEXPが有効な場合、THR-CURVEは併用できません。** エンジンや機体への適用と設定操作は保留します。
+
+<span id="at10ii-p56-f1-unit" data-translation-unit="at10ii-p56-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p56-f2-unit" data-translation-unit="at10ii-p56-f2-unit"></span>
+
+<span id="at10ii-p56-f3-unit" data-translation-unit="at10ii-p56-f3-unit"></span>
+
+<span id="at10ii-p56-f4-unit" data-translation-unit="at10ii-p56-f4-unit"></span>
+
+<span id="at10ii-p56-f5-unit" data-translation-unit="at10ii-p56-f5-unit"></span>
+
+<span id="at10ii-p56-f6-unit" data-translation-unit="at10ii-p56-f6-unit"></span>
+
+<span id="at10ii-p56-f7-unit" data-translation-unit="at10ii-p56-f7-unit"></span>
+
+<span id="at10ii-p56-f8-unit" data-translation-unit="at10ii-p56-f8-unit"></span>
+
+<span id="at10ii-p56-f9-unit" data-translation-unit="at10ii-p56-f9-unit"></span>
+
+<span id="at10ii-p56-f10-unit" data-translation-unit="at10ii-p56-f10-unit"></span>
+
+<span id="at10ii-p56-f11-unit" data-translation-unit="at10ii-p56-f11-unit"></span>
+
+<span id="at10ii-p56-f12-unit" data-translation-unit="at10ii-p56-f12-unit"></span>
+
+<span id="at10ii-p56-f13-unit" data-translation-unit="at10ii-p56-f13-unit"></span>
+
+<span id="at10ii-p56-f14-unit" data-translation-unit="at10ii-p56-f14-unit"></span>
+
+<span id="at10ii-p56-f15-unit" data-translation-unit="at10ii-p56-f15-unit"></span>
+
+<span id="at10ii-p56-f16-unit" data-translation-unit="at10ii-p56-f16-unit"></span>
+
+<span id="at10ii-p56-f17-unit" data-translation-unit="at10ii-p56-f17-unit"></span>
+
+<span id="at10ii-p56-f18-unit" data-translation-unit="at10ii-p56-f18-unit"></span>
+
+<span id="at10ii-p56-f19-unit" data-translation-unit="at10ii-p56-f19-unit"></span>
+
+<span id="at10ii-p56-f20-unit" data-translation-unit="at10ii-p56-f20-unit"></span>
+
+<span id="at10ii-p56-f21-unit" data-translation-unit="at10ii-p56-f21-unit"></span>
+
+<span id="at10ii-p56-f22-unit" data-translation-unit="at10ii-p56-f22-unit"></span>
+
+<span id="at10ii-p56-f23-unit" data-translation-unit="at10ii-p56-f23-unit"></span>
+
+<span id="at10ii-p56-f24-unit" data-translation-unit="at10ii-p56-f24-unit"></span>
+
+<span id="at10ii-p56-f25-unit" data-translation-unit="at10ii-p56-f25-unit"></span>
+
+<span id="at10ii-p56-f26-unit" data-translation-unit="at10ii-p56-f26-unit"></span>
+
+<span id="at10ii-p56-f27-unit" data-translation-unit="at10ii-p56-f27-unit"></span>
+
+<span id="at10ii-p56-f28-unit" data-translation-unit="at10ii-p56-f28-unit"></span>
+
+<span id="at10ii-p56-f29-unit" data-translation-unit="at10ii-p56-f29-unit"></span>
+
+<span id="at10ii-p56-f30-unit" data-translation-unit="at10ii-p56-f30-unit"></span>
+
+<span id="at10ii-p56-f31-unit" data-translation-unit="at10ii-p56-f31-unit"></span>
+
+<span id="at10ii-p56-f32-unit" data-translation-unit="at10ii-p56-f32-unit"></span>
+
+<span id="at10ii-p56-f33-unit" data-translation-unit="at10ii-p56-f33-unit"></span>
+
+<span id="at10ii-p57-body" data-translation-unit="at10ii-p57-body"></span>
+
+THR-CURVEは、スイッチ位置ごとに別のカーブを使える機能です。原典では、基点P1の目的はエンジンを安定してアイドリングさせることで、-OUT-はサーボの出力位置、-STK-はカーブ点のスティック位置です。カーブ点は左右へ移動でき、範囲は原典表記で「隣接する点の手前2%まで」です。点3は移動・削除・復帰の例に挙げられています。画面名はTHR-CURVE、原典の表の入力欄はTHE-CURVEと記載されています。
+
+原図ではMIX：INH、SW：SwE（UP）で、7つのカーブ点のP-outと-stk-に、点1から順に0、25、37、50、62、75、100が表示されています。選択されている点は5です。これらは画面例です。スロットルEXPが有効な場合はTHR-CURVEを併用できません。対象エンジン・機器を確認するまで、設定、エンジン運転中の編集、試験は保留します。
+
+### 3.3.15 THROTTLE-NEEDLEミキシング（ACRO／HELI）
+
+原図の画面名はTHR-NEEDLEで、ACRO・HELIともMIX：INH、P1〜P5は0%、25%、50%、75%、100%の表示例です。ACRO側はACCE：0%、HELI側はCOND：NORML（NORM）と表示されています。HELIでは編集中と現在有効なコンディションは別々に表示されます。
+
+<span id="at10ii-p57-f1-unit" data-translation-unit="at10ii-p57-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p57-f2-unit" data-translation-unit="at10ii-p57-f2-unit"></span>
+
+<span id="at10ii-p57-f3-unit" data-translation-unit="at10ii-p57-f3-unit"></span>
+
+<span id="at10ii-p57-f4-unit" data-translation-unit="at10ii-p57-f4-unit"></span>
+
+<span id="at10ii-p57-f5-unit" data-translation-unit="at10ii-p57-f5-unit"></span>
+
+<span id="at10ii-p57-f6-unit" data-translation-unit="at10ii-p57-f6-unit"></span>
+
+<span id="at10ii-p57-f7-unit" data-translation-unit="at10ii-p57-f7-unit"></span>
+
+<span id="at10ii-p57-f8-unit" data-translation-unit="at10ii-p57-f8-unit"></span>
+
+<span id="at10ii-p57-f9-unit" data-translation-unit="at10ii-p57-f9-unit"></span>
+
+<span id="at10ii-p57-f10-unit" data-translation-unit="at10ii-p57-f10-unit"></span>
+
+<span id="at10ii-p57-f11-unit" data-translation-unit="at10ii-p57-f11-unit"></span>
+
+<span id="at10ii-p57-f12-unit" data-translation-unit="at10ii-p57-f12-unit"></span>
+
+<span id="at10ii-p57-f13-unit" data-translation-unit="at10ii-p57-f13-unit"></span>
+
+<span id="at10ii-p57-f14-unit" data-translation-unit="at10ii-p57-f14-unit"></span>
+
+<span id="at10ii-p57-f15-unit" data-translation-unit="at10ii-p57-f15-unit"></span>
+
+<span id="at10ii-p57-f16-unit" data-translation-unit="at10ii-p57-f16-unit"></span>
+
+<span id="at10ii-p57-f17-unit" data-translation-unit="at10ii-p57-f17-unit"></span>
+
+<span id="at10ii-p57-f18-unit" data-translation-unit="at10ii-p57-f18-unit"></span>
+
+<span id="at10ii-p57-f19-unit" data-translation-unit="at10ii-p57-f19-unit"></span>
+
+<span id="at10ii-p57-f20-unit" data-translation-unit="at10ii-p57-f20-unit"></span>
+
+<span id="at10ii-p57-f21-unit" data-translation-unit="at10ii-p57-f21-unit"></span>
+
+<span id="at10ii-p57-f22-unit" data-translation-unit="at10ii-p57-f22-unit"></span>
+
+<span id="at10ii-p58-body" data-translation-unit="at10ii-p58-body"></span>
+
+THROTTLE-NEEDLEは、スロットルスティックの入力に応じ、飛行中に混合気を調整するサーボ（CH8）を自動で動かすミキシングです。原典は、競技の飛行場所に合わせたエンジン調整、演技中やスロットル位置が変わった際の応答維持、倒立エンジンやタンク位置が高い機体でアイドリング時に燃料がかぶるのを抑える用途を挙げています。燃料噴射式エンジンは混合気を自動調整するため不要としています。
+
+| 項目 | 原典の機能・条件 |
+| --- | --- |
+| カーブとサーボ | 5点カーブでスロットル位置に応じた混合気を扱います。調整サーボのチャンネルはCH8です。双発機の2つ目の調整サーボにも使用できると説明されています。 |
+| スロットルカット | 飛行中のニードル調整サーボも作動します。 |
+| CH8の調整つまみ | スロットル開度が大きいときの混合気に作用します。AUX-CHに無効化の記載があります。 |
+| 併用制限 | AILEVATORもCH8を使うため、同時に使用できません。 |
+| ACCE（ACROのみ） | 大きなスロットル入力が急に加わったとき、混合気を一時的に濃くし、そのスロットル位置に応じた混合比へ徐々に戻します。原典の調整目標は、急入力でも応答がもたつかないことです。 |
+| HELIの条件別カーブ | ノーマル、IDL1／2共通、IDL3です。MIXのすぐ下で「>」の後の名前（例：NORML）が編集中のカーブ、括弧内（例：ID1/2）が現在有効なコンディションです。編集対象は現在有効なコンディションと異なる場合があります。 |
+
+**原典の注意**　編集対象を示すのは「>」の後の名前です。原典にはエンジンを停止せずに別コンディションのカーブを編集する説明もあります。対象エンジン・機体・受信機・ファームウェアの安全条件が確認できるまで、接続、通電、エンジン運転中の編集、混合気・ACCEの調整と試験は保留します。
+
+中速域で混合気がやや薄い場合の原典の例は、P1からP5まで順に40%、45%、65%、55%、40%です。点を示す入力欄は原典の綴りでPIONTです。これらは適用が確認された設定値ではありません。
+
+<span id="at10ii-p58-f1-unit" data-translation-unit="at10ii-p58-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p58-f2-unit" data-translation-unit="at10ii-p58-f2-unit"></span>
+
+<span id="at10ii-p58-f3-unit" data-translation-unit="at10ii-p58-f3-unit"></span>
+
+<span id="at10ii-p58-f4-unit" data-translation-unit="at10ii-p58-f4-unit"></span>
+
+<span id="at10ii-p58-f5-unit" data-translation-unit="at10ii-p58-f5-unit"></span>
+
+<span id="at10ii-p58-f6-unit" data-translation-unit="at10ii-p58-f6-unit"></span>
+
+<span id="at10ii-p58-f7-unit" data-translation-unit="at10ii-p58-f7-unit"></span>
+
+<span id="at10ii-p58-f8-unit" data-translation-unit="at10ii-p58-f8-unit"></span>
+
+<span id="at10ii-p58-f9-unit" data-translation-unit="at10ii-p58-f9-unit"></span>
+
+<span id="at10ii-p58-f10-unit" data-translation-unit="at10ii-p58-f10-unit"></span>
+
+<span id="at10ii-p58-f11-unit" data-translation-unit="at10ii-p58-f11-unit"></span>
+
+<span id="at10ii-p58-f12-unit" data-translation-unit="at10ii-p58-f12-unit"></span>
+
+<span id="at10ii-p58-f13-unit" data-translation-unit="at10ii-p58-f13-unit"></span>
+
+<span id="at10ii-p58-f14-unit" data-translation-unit="at10ii-p58-f14-unit"></span>
+
+<span id="at10ii-p58-f15-unit" data-translation-unit="at10ii-p58-f15-unit"></span>
+
+<span id="at10ii-p58-f16-unit" data-translation-unit="at10ii-p58-f16-unit"></span>
+
+<span id="at10ii-p58-f17-unit" data-translation-unit="at10ii-p58-f17-unit"></span>
+
+<span id="at10ii-p58-f18-unit" data-translation-unit="at10ii-p58-f18-unit"></span>
+
+<span id="at10ii-p58-f19-unit" data-translation-unit="at10ii-p58-f19-unit"></span>
+
+<span id="at10ii-p58-f20-unit" data-translation-unit="at10ii-p58-f20-unit"></span>
+
+<span id="at10ii-p58-f21-unit" data-translation-unit="at10ii-p58-f21-unit"></span>
+
+<span id="at10ii-p58-f22-unit" data-translation-unit="at10ii-p58-f22-unit"></span>
+
+<span id="at10ii-p58-f23-unit" data-translation-unit="at10ii-p58-f23-unit"></span>
+
+<span id="at10ii-p58-f24-unit" data-translation-unit="at10ii-p58-f24-unit"></span>
+
+<span id="at10ii-p58-f25-unit" data-translation-unit="at10ii-p58-f25-unit"></span>
+
+<span id="at10ii-p58-f26-unit" data-translation-unit="at10ii-p58-f26-unit"></span>
+
+<span id="at10ii-p58-f27-unit" data-translation-unit="at10ii-p58-f27-unit"></span>
+
+<span id="at10ii-p58-f28-unit" data-translation-unit="at10ii-p58-f28-unit"></span>
+
+<span id="at10ii-p58-f29-unit" data-translation-unit="at10ii-p58-f29-unit"></span>
+
+<span id="at10ii-p58-f30-unit" data-translation-unit="at10ii-p58-f30-unit"></span>
+
+<span id="at10ii-p58-f31-unit" data-translation-unit="at10ii-p58-f31-unit"></span>
+
+<span id="at10ii-p58-f32-unit" data-translation-unit="at10ii-p58-f32-unit"></span>

@@ -1,0 +1,56 @@
+{
+  "scope": "AT10_II_WITHHELD_OPERATIONS_PUBLICATION_CANDIDATE",
+  "source_sha256": "744c382ddb18ae368e126728e3c6af04ad2a2b5bface354802f920cbba30bb02",
+  "canonical_sha256": "bd4fa7f0546d5dcba95d6311c84faad217cab3de98383649817f5854a80612f8",
+  "layout_sha256": "d3b5948ec9c60e406f547cf179b02115c2c0dc9688db5f70bbac05a48c652221",
+  "whole_source_qa_sha256": "a8d8f8de9a906aa52e4de047fbd5bf0ebafef0cc15e8d09c017ebe39bef4ddaf",
+  "packet_sha256": "914b63be71410f875c57da8e992c535f70998f89c57ea7b7e27e75ec3553cb24",
+  "release_before": {
+    "route": "/manuals/at10-ii/",
+    "canonical_sha256": "1aec35e72b50e8d43cb912ee7631597aca3d06d7f5a20403d8becb422aa53b64",
+    "mdx_sha256": "117ff9949e5a062601119328ec730054b40105d5299d34b7f1667aaef7bdcdea"
+  },
+  "release_after": [
+    {
+      "route": "/manuals/at10-ii/",
+      "canonical_sha256": "bd4fa7f0546d5dcba95d6311c84faad217cab3de98383649817f5854a80612f8",
+      "mdx_sha256": "8d3e32ccb44b0d297f8ad89d864f9d5df40f82e9e16d58dd34e7f4563ab28004"
+    },
+    {
+      "route": "/manuals/at10-ii/part-1/",
+      "canonical_sha256": "bd4fa7f0546d5dcba95d6311c84faad217cab3de98383649817f5854a80612f8",
+      "mdx_sha256": "058c063e350cc1a32dfd32f6be25bf8525da4901a28f5c510adc4bceb595addd"
+    },
+    {
+      "route": "/manuals/at10-ii/part-2/",
+      "canonical_sha256": "bd4fa7f0546d5dcba95d6311c84faad217cab3de98383649817f5854a80612f8",
+      "mdx_sha256": "ac0bd84f3afe5507ab9f147e6124ffcb77d278db5fe3baa1d82d47a65519995c"
+    },
+    {
+      "route": "/manuals/at10-ii/part-3/",
+      "canonical_sha256": "bd4fa7f0546d5dcba95d6311c84faad217cab3de98383649817f5854a80612f8",
+      "mdx_sha256": "0105fbe2509b95263732af0e440279ea5d9eec9e2765c11a7f22fdbf42c8df0a"
+    },
+    {
+      "route": "/manuals/at10-ii/part-4/",
+      "canonical_sha256": "bd4fa7f0546d5dcba95d6311c84faad217cab3de98383649817f5854a80612f8",
+      "mdx_sha256": "1d2acd8fa0a9f4bda0de336aaee0a5c4f1826da339ecbd808eb9e2434fe5bb7e"
+    },
+    {
+      "route": "/manuals/at10-ii/part-5/",
+      "canonical_sha256": "bd4fa7f0546d5dcba95d6311c84faad217cab3de98383649817f5854a80612f8",
+      "mdx_sha256": "f1948b7776275135fd7a73055dcae043f005c85a731e639c46b976b64f320ea5"
+    },
+    {
+      "route": "/manuals/at10-ii/part-6/",
+      "canonical_sha256": "bd4fa7f0546d5dcba95d6311c84faad217cab3de98383649817f5854a80612f8",
+      "mdx_sha256": "fd841ccecab5714919fed1a1eab26bf7f5a94bc30324a182215000237d94c684"
+    }
+  ],
+  "legacy_redirects": 1496,
+  "retained_figures": 3,
+  "removed_public_figure_paths": 1332,
+  "technical_holds": 21,
+  "production_w5": "PENDING_INDEPENDENT",
+  "publication_approval": "NOT_GRANTED"
+}
