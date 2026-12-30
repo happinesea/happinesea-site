@@ -60,6 +60,64 @@
           "mdx_sha256": "fd841ccecab5714919fed1a1eab26bf7f5a94bc30324a182215000237d94c684"
         }
       ]
+    },
+    {
+      "product_id": "r6dsm",
+      "model": "R6DSM",
+      "route": "/manuals/r6dsm/",
+      "product_route": "/radiolink/r6dsm/",
+      "source": {
+        "document_id": "r6dsm_manual",
+        "repository_path": "sources/en/r6dsm_manual.pdf",
+        "sha256": "fa81d941364cae6f8745964152d825efabba21889b0225e6613434751c0104d1",
+        "source_url": "https://www.radiolink.com/download/8fdcaf19b0a889b91cc22f7c46cccb0f.pdf",
+        "version": null,
+        "page_count": 2
+      },
+      "canonical_revision": "web-ja-v1-reaudit-r1",
+      "canonical_sha256": "8606ca5b814e44568d71bc3dff3481135efe6347461ef177f6af482cdb171f3c",
+      "mdx_sha256": "3f504165b876b81300f3ee6b70bd83f14b42f0052fb4ab67c2af449f77a0042b",
+      "translation_qa_sha256": "63a5fd5ab27c5031634565f6e5cd13cf0eb00e12e29c2d497b014f216402a725",
+      "publication_status": "UNPUBLISHED",
+      "publication_readiness": "WEB_QA_REQUIRED",
+      "web_qa_status": "PENDING_INDEPENDENT_PRODUCTION_W5",
+      "projection": "WITHHELD_OPERATIONS",
+      "release_pages": [
+        {
+          "route": "/manuals/r6dsm/",
+          "title": "R6DSM 日本語取扱説明書",
+          "mdx_sha256": "3f504165b876b81300f3ee6b70bd83f14b42f0052fb4ab67c2af449f77a0042b"
+        }
+      ]
+    },
+    {
+      "product_id": "r8fm",
+      "model": "R8FM",
+      "route": "/manuals/r8fm/",
+      "product_route": "/radiolink/r8fm/",
+      "source": {
+        "document_id": "r8fm_manual",
+        "repository_path": "sources/en/r8fm_manual.pdf",
+        "sha256": "56a0929d328b676d266afcda3fc3b68c2a8fdb7078cc7ffb9929e6cc08548d46",
+        "source_url": "https://www.radiolink.com/download/838fba1fc9716a81eaebbb53159bf286.pdf",
+        "version": null,
+        "page_count": 2
+      },
+      "canonical_revision": "web-ja-v1-reaudit-r1",
+      "canonical_sha256": "46edd9bbbf44f589ae43919e337b52997711bd70403352551e4c8c199571f5b2",
+      "mdx_sha256": "d7c716f0fa975877968c2def22e36006334055d32983faded907083dcc96fee3",
+      "translation_qa_sha256": "7554df32cb86081fceb652ed0a50c18503e9b4c6fcbef204cdb25a374296a814",
+      "publication_status": "UNPUBLISHED",
+      "publication_readiness": "WEB_QA_REQUIRED",
+      "web_qa_status": "PENDING_INDEPENDENT_PRODUCTION_W5",
+      "projection": "WITHHELD_OPERATIONS",
+      "release_pages": [
+        {
+          "route": "/manuals/r8fm/",
+          "title": "R8FM 日本語取扱説明書",
+          "mdx_sha256": "d7c716f0fa975877968c2def22e36006334055d32983faded907083dcc96fee3"
+        }
+      ]
     }
   ]
 }
