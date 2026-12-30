@@ -1,8 +1,11 @@
 // Validate the registry itself: adapters are not the only way JSON can change.
 export function validateGuardedRegistry(originals, guarded) {
-  const owners = new Map(
-    originals.map((entry) => [entry.route, entry.product_id]),
-  );
+  const owners = new Map();
+  for (const entry of originals) {
+    if (owners.has(entry.route))
+      throw new Error(`Duplicate original route: ${entry.route}`);
+    owners.set(entry.route, entry.product_id);
+  }
   const products = new Set();
   const routes = new Set();
   for (const manual of guarded) {

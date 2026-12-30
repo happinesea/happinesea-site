@@ -52,10 +52,22 @@ export function guardedAnchorTargets(originalMdx, pages) {
   for (const id of new Set(matches(originalMdx, /\bid="([^"]+)"/g)))
     attach(id, exact.get(id));
   const positions = new Map();
-  for (const old of headings(originalMdx.replaceAll('\r\n', '\n'))) {
+  const oldHeadings = headings(originalMdx.replaceAll('\r\n', '\n'));
+  const oldCounts = new Map();
+  for (const heading of oldHeadings)
+    oldCounts.set(heading.label, (oldCounts.get(heading.label) ?? 0) + 1);
+  for (const old of oldHeadings) {
     const n = positions.get(old.label) ?? 0;
     positions.set(old.label, n + 1);
-    attach(old.id, exact.get(old.id) ?? byLabel.get(old.label)?.[n]);
+    const explicit = exact.get(old.id);
+    const candidates = byLabel.get(old.label) ?? [];
+    const natural = candidates[n];
+    if (
+      (!explicit && candidates.length !== oldCounts.get(old.label)) ||
+      (explicit && natural && explicit.route !== natural.route)
+    )
+      throw new Error(`Ambiguous destination for old heading: ${old.label}`);
+    attach(old.id, explicit ?? natural);
   }
   return targets;
 }

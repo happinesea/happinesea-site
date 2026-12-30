@@ -68,7 +68,7 @@ test('root heading cannot shadow a legacy redirect to a child explicit id', () =
         { route: root, mdx: '## One\n' },
         { route: root + 'part-1/', mdx: '<span id="one"></span>\n' },
       ]),
-    /collides with root/,
+    /collides with root|Ambiguous destination/,
   );
   assert.throws(
     () =>
@@ -77,15 +77,42 @@ test('root heading cannot shadow a legacy redirect to a child explicit id', () =
       ]),
     /Ambiguous/,
   );
-  // Equal heading ids on different URLs remain valid when no redirect shadows them.
-  assert.deepEqual(
-    Object.keys(
+  assert.throws(
+    () =>
       guardedAnchorTargets('## One\n', [
         { route: root, mdx: '## One\n' },
         { route: root + 'part-1/', mdx: '## One\n' },
       ]),
-    ),
-    [],
+    /Ambiguous destination/,
+  );
+  assert.throws(
+    () =>
+      guardedAnchorTargets('## One\n', [
+        { route: root, mdx: '' },
+        { route: root + 'part-1/', mdx: '<span id="one"></span>' },
+        { route: root + 'part-2/', mdx: '## One\n' },
+      ]),
+    /Ambiguous destination/,
+  );
+});
+
+test('duplicate source owners cannot hide an earlier conflicting route', () => {
+  assert.throws(
+    () =>
+      validateGuardedRegistry(
+        [
+          { product_id: 'other', route: root },
+          { product_id: 'test-radio', route: root },
+        ],
+        [
+          {
+            product_id: 'test-radio',
+            route: root,
+            release_pages: [{ route: root }],
+          },
+        ],
+      ),
+    /Duplicate original route/,
   );
 });
 
