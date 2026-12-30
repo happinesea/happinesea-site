@@ -105,6 +105,19 @@ test('critical restoration updates no unrelated metadata records or release memb
   for (const snapshot of batch.metadata_preservation) {
     const parsed = JSON.parse(readFileSync(snapshot.path, 'utf8'));
     const records = Array.isArray(parsed) ? parsed : parsed.manuals;
+    if (snapshot.path === 'src/data/manuals/initial-release.json') {
+      const proof = JSON.parse(
+        readFileSync('docs/at10ii-guarded-release-dec30.json', 'utf8'),
+      );
+      const index = records.findIndex(
+        (entry) => entry.route === proof.release_before.route,
+      );
+      assert.deepEqual(
+        records.slice(index, index + proof.release_after.length),
+        proof.release_after,
+      );
+      records.splice(index, proof.release_after.length, proof.release_before);
+    }
     const vdsProof = JSON.parse(
       readFileSync(
         'docs/vds200-single-instruction-isolation-dec13.json',

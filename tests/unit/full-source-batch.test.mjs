@@ -213,6 +213,18 @@ test('full-source batch preserves complete unit bodies and all figures with only
 
   for (const receipt of batch.products) {
     const manual = data.manuals.find((m) => m.route === receipt.route);
+    if (receipt.route === '/manuals/at10-ii/') {
+      // The historical full-source receipt remains intact. The public edition
+      // is now the separately pinned guarded projection of that same PDF.
+      const proof = JSON.parse(
+        readFileSync('docs/at10ii-guarded-release-dec30.json', 'utf8'),
+      );
+      assert.equal(receipt.source_sha256, proof.source_sha256);
+      assert.equal(manual.source.sha256, proof.source_sha256);
+      assert.equal(manual.canonical_sha256, proof.canonical_sha256);
+      assert.equal(manual.projection, 'WITHHELD_OPERATIONS');
+      continue;
+    }
     assert.equal(manual.canonical_sha256, receipt.canonical_sha256);
     assert.equal(manual.source.sha256, receipt.source_sha256);
     const bytes = readFileSync(`src/content/docs${receipt.route}index.mdx`);
