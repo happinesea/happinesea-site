@@ -22,30 +22,52 @@ function headings(text) {
 export function guardedAnchorTargets(originalMdx, pages) {
   const exact = new Map();
   const byLabel = new Map();
+  const rootIds = new Set();
   for (const page of pages) {
+    const localIds = new Set();
     for (const id of matches(page.mdx, /\bid="([^"]+)"/g)) {
       if (exact.has(id)) throw new Error(`Duplicate explicit manual id: ${id}`);
       exact.set(id, { route: page.route, id });
+      localIds.add(id);
     }
     for (const heading of headings(page.mdx)) {
+      if (localIds.has(heading.id))
+        throw new Error(`Ambiguous heading/manual id: ${heading.id}`);
+      localIds.add(heading.id);
       if (!byLabel.has(heading.label)) byLabel.set(heading.label, []);
       byLabel.get(heading.label).push({ route: page.route, id: heading.id });
     }
+    if (page === pages[0]) for (const id of localIds) rootIds.add(id);
   }
   const targets = Object.create(null);
   function attach(id, target) {
     if (!target)
       throw new Error(`Missing destination for old manual anchor: ${id}`);
-    if (target.route !== pages[0].route || target.id !== id)
+    if (target.route !== pages[0].route || target.id !== id) {
+      if (rootIds.has(id))
+        throw new Error(`Compatibility anchor collides with root id: ${id}`);
       targets[id] = `${target.route}#${encodeURIComponent(target.id)}`;
+    }
   }
   for (const id of new Set(matches(originalMdx, /\bid="([^"]+)"/g)))
     attach(id, exact.get(id));
   const positions = new Map();
-  for (const old of headings(originalMdx.replaceAll('\r\n', '\n'))) {
+  const oldHeadings = headings(originalMdx.replaceAll('\r\n', '\n'));
+  const oldCounts = new Map();
+  for (const heading of oldHeadings)
+    oldCounts.set(heading.label, (oldCounts.get(heading.label) ?? 0) + 1);
+  for (const old of oldHeadings) {
     const n = positions.get(old.label) ?? 0;
     positions.set(old.label, n + 1);
-    attach(old.id, exact.get(old.id) ?? byLabel.get(old.label)?.[n]);
+    const explicit = exact.get(old.id);
+    const candidates = byLabel.get(old.label) ?? [];
+    const natural = candidates[n];
+    if (
+      (!explicit && candidates.length !== oldCounts.get(old.label)) ||
+      (explicit && natural && explicit.route !== natural.route)
+    )
+      throw new Error(`Ambiguous destination for old heading: ${old.label}`);
+    attach(old.id, explicit ?? natural);
   }
   return targets;
 }
