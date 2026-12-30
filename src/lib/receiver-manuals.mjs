@@ -15,6 +15,7 @@ import remaining from '../data/manuals/remaining-web.json' with { type: 'json' }
 
 import guarded from '../data/manuals/guarded-manual-releases.json' with { type: 'json' };
 import continuation from '../data/manuals/continuation-web.json' with { type: 'json' };
+import { validateGuardedRegistry } from './guarded-release-registry.mjs';
 
 const originals = [
   ...pilot.manuals,
@@ -28,6 +29,7 @@ const originals = [
   ...continuation.manuals,
 ];
 const overrides = new Map(guarded.manuals.map((m) => [m.product_id, m]));
+validateGuardedRegistry(originals, guarded.manuals);
 if (
   overrides.size !== guarded.manuals.length ||
   guarded.manuals.some(

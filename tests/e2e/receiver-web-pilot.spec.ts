@@ -9,7 +9,7 @@ test.use({
 });
 
 for (const manual of data.manuals) {
-  // Multi-page editions have a separate source/route contract and product QA.
+  // Guarded multi-page editions have their own projection and navigation tests.
   if ('release_pages' in manual) continue;
   test(`${manual.model}: source units, figures, anchors and product navigation`, async ({
     page,

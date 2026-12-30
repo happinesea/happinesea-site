@@ -33,8 +33,10 @@ const showEdition = manual && isInitialManualRelease(manual);
         原典に記載された機能・仕様を説明しています。適用条件が未確認のため、本書を根拠とした機器の設定・操作は保留しています。
       </p>
     ) : (
-      'withheld_unit_ids' in manual &&
-      manual.withheld_unit_ids.length > 0 && (
+      (('projection' in manual &&
+        manual.projection === 'WITHHELD_OPERATIONS') ||
+        ('withheld_unit_ids' in manual &&
+          manual.withheld_unit_ids.length > 0)) && (
         <p>
           この日本語Web版は原典の一部を掲載しています。掲載していない箇所は、お使いの機器に対応するメーカーの説明書をご参照ください。
         </p>
