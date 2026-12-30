@@ -43,7 +43,11 @@ for (const receipt of batch.products) {
         [...text.matchAll(/data-translation-unit="([^"]+)"/g)].map((m) => m[1]),
         receipt.unit_ids,
       );
-      assert(manual.withheld_unit_ids.every((id) => guarded.withheld_unit_ids.includes(id)));
+      assert(
+        manual.withheld_unit_ids.every((id) =>
+          guarded.withheld_unit_ids.includes(id),
+        ),
+      );
       return;
     }
     assert.equal(sha(bytes), receipt.candidate_mdx_sha256);
