@@ -1,3 +1,66 @@
 {
-  "manuals": []
+  "manuals": [
+    {
+      "source": {
+        "byte_size": 5435127,
+        "document_id": "repo-rc8x-2024.5.17",
+        "language": "en",
+        "manual_type": "instruction_manual",
+        "page_count": 82,
+        "product": [
+          "RC8X"
+        ],
+        "repository_path": "sources/en/RC8X+User+Manual2024.5.17.pdf",
+        "retrieved_at": null,
+        "sha256": "b72b03b2975f30e4b0e421ed8aefbe4913a5cacab289ececca4cfd066b306368",
+        "source_url": null,
+        "status": "PRE_EXISTING_REPOSITORY_SOURCE",
+        "version": "2024.5.17"
+      },
+      "publication_status": "UNPUBLISHED",
+      "withheld_unit_ids": [],
+      "operational_scope_hold": true,
+      "edition_label": "原典2024.5.17版に対応する日本語Web版",
+      "canonical_sha256": "88052e8c07f70cd86f3147e499d6649d7f8dd01c2beee270b4bd50f652d3f6cb",
+      "canonical_identity": "generated composite canonical snapshot; four source documents",
+      "source_sha256": "b72b03b2975f30e4b0e421ed8aefbe4913a5cacab289ececca4cfd066b306368",
+      "source_review_record_sha256": "61896b26669834fac217da73f6e6810f9bbaa10e3bbfe6e0db5bb1c68369f101",
+      "reviewed_receipt_sha256": "9d3918d055927dc3b3b7b885ec33d00bc7bc8ab4993f5fd2acbad568e1ff343e",
+      "publication_readiness": "WEB_HOLD",
+      "production_candidate_qa": "NOT_EXECUTED",
+      "publication_authorization": "NOT_GRANTED",
+      "product_id": "rc8x",
+      "route": "/manuals/rc8x/",
+      "product_route": "/radiolink/rc8x/",
+      "model": "RC8X",
+      "title": "RC8X 日本語取扱説明書（Full）",
+      "mdx_sha256": "034e24e4d29ac7afa91a5399b00bb94cfd0a1f509056363e3b007c9e1016c1c2",
+      "release_pages": [
+        {
+          "route": "/manuals/rc8x/",
+          "canonical_sha256": "88052e8c07f70cd86f3147e499d6649d7f8dd01c2beee270b4bd50f652d3f6cb",
+          "mdx_sha256": "034e24e4d29ac7afa91a5399b00bb94cfd0a1f509056363e3b007c9e1016c1c2",
+          "title": "RC8X 日本語取扱説明書（Full）"
+        },
+        {
+          "route": "/manuals/rc8x/chapter-01/",
+          "canonical_sha256": "88052e8c07f70cd86f3147e499d6649d7f8dd01c2beee270b4bd50f652d3f6cb",
+          "mdx_sha256": "4a592d0c96687f005ce6597edf430643eb96bfbeef3056d3fb59a63a35e400c2",
+          "title": "第1章 RC8X 送信機とR8FG受信機"
+        },
+        {
+          "route": "/manuals/rc8x/chapter-02/",
+          "canonical_sha256": "88052e8c07f70cd86f3147e499d6649d7f8dd01c2beee270b4bd50f652d3f6cb",
+          "mdx_sha256": "80cc59e69842d150bf07d651fd203f96bbe57b8f24c68f7c8fc2512bf870530d",
+          "title": "第2章 RC8X 基本機能"
+        },
+        {
+          "route": "/manuals/rc8x/back-matter/",
+          "canonical_sha256": "88052e8c07f70cd86f3147e499d6649d7f8dd01c2beee270b4bd50f652d3f6cb",
+          "mdx_sha256": "d09c0f9e822d88e6b7ef1ed62fa42bc6bae8259ada7be6e62d9dbd58cec8a269",
+          "title": "RC8X サポート・ご購入のお礼"
+        }
+      ]
+    }
+  ]
 }

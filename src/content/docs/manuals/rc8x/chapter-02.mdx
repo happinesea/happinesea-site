@@ -3,7 +3,7 @@ title: 第2章 RC8X 基本機能
 description: 第2章 RC8X 基本機能の操作方法と設定
 product: rc8x
 slug: manuals/rc8x/chapter-02
-status: manufacturer_review
+status: draft
 tableOfContents:
   maxHeadingLevel: 4
 source:
@@ -16,7 +16,10 @@ head:
 ---
 
 import ManualFigure from "../../../../components/manuals/ManualFigure.astro";
-import ManualVideo from "../../../../components/manuals/ManualVideo.astro";
+
+:::caution[操作・設定に関する注意]
+適用する版と条件が未確認のため、本書を根拠に送信機や受信機を設定・操作しないでください。
+:::
 
 <span id="section-2.1"></span>
 
@@ -44,9 +47,9 @@ import ManualVideo from "../../../../components/manuals/ManualVideo.astro";
 
 - Model interaction: 「ON」でモデル連動を有効、「OFF」で無効にします。初期設定はOFFです。有効時はモデルごとに異なるテーマを設定でき、モデル切替に合わせてテーマも切り替わります。無効時は全モデルで同じ現在テーマを使用します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-069.webp" width={339} height={387} alt="RC8X 2.1.2" caption="RC8X 2.1.2" figureId="RC8X-P023-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-069.webp" width={339} height={387} alt="原典のSecondary colorの画面。Red、Green、BlueのスライダーとConfirm／Cancelを示します。選んだ色を対象項目へ適用するのはCustom theme側のSETです。" caption="原典のSecondary colorの画面。Red、Green、BlueのスライダーとConfirm／Cancelを示します。選んだ色を対象項目へ適用するのはCustom theme側のSETです。" figureId="RC8X-P023-I01" />
 
-設定手順：「System theme setting」メニュー内の「Custom theme」に属する「Theme」「Background」「Font」をクリックし、好みの色を設定します。スケールをドラッグして色を選択します。「Theme」「Background」「Font」の色を確認したら「SET」をクリックし、選択した色へ変更します。「Theme1」から「Theme5」右側の「SET」ボタンをクリックすると、設定を1秒でリセットできます。
+「System theme setting」の「Custom theme」で「Theme」「Background」「Font」から対象を選びます。原典の「Secondary color」画面では、赤・緑・青のスライダーで適用する色を選び、「Confirm」で確定します。「Custom theme」の「SET」で、選んだ「Secondary color」を対象項目に適用します。原典は「Theme1」〜「Theme5」右側の「SET」についても、設定を1秒でリセットできると説明しています。
 
 <span id="section-2.1.3"></span>
 
@@ -88,7 +91,7 @@ Voice mode:
 
 - Duration: 1回の通知音の長さです。L\*1が最短、L\*4が最長です。
 
-- Frequency+: 通知音の柔らかさを示します。初期値はF+0Hz、最大はF+200です。値が低いほど柔らかい音になり、値が高いほど鋭い音になります。
+- Frequency+ は通知音の柔らかさに関わる項目です。F+0Hzが初期値かつ最小値で、最大はF+200です。値が低いほど柔らかい音に、高いほど鋭い音になります。
 
 Press button to broadcast:
 
@@ -118,14 +121,14 @@ Press button to broadcast:
 
 - Alarm sound: 設定したアラーム電圧より送信機バッテリー電圧が低い場合、音声または効果音で警告します。アラーム音は調整できます。「NULL」は無音、「Sound」は音声または20種類の効果音、「Warning1-20」は20種類の警告タイプを示します。
 
-- Interval: アラーム間隔の初期値は10秒です。設定範囲は10秒から3600秒です。
+- Interval は低電圧警告を繰り返す間隔です。送信機バッテリー電圧が設定したアラーム電圧を下回っている間、原典の初期設定では10秒ごとに警告します。設定範囲は10〜3600秒です。
 
-- Auto OFF: 「ON」はAuto OFFが動作することを示します。ONの場合、送信機バッテリー電圧が設定した電源OFF電圧を下回ると、送信機は自動的に電源OFFになります。
+- Auto OFF が「ON」のとき、原典のこの欄では、送信機バッテリー電圧が設定した電源OFF電圧を「下回る」と自動で電源が切れると説明しています。
 
-- Voltage: 送信機バッテリー電圧がこの値に達し、Auto OFFがONの場合、送信機は自動的に電源OFFになります。自動OFF電圧の初期値は6.6Vで、5Vから17Vまで調整できます。
+- Voltage は自動電源OFFの電圧です。原典のこの欄では、Auto OFFがONで設定電圧に「達した」ときに電源が切れると説明しています。初期値は6.6 Vで、設定範囲は5〜17 Vです。Auto OFF欄の「下回る」とは判定の記載が異なります。対象機器・FWと電池の条件を確認するまで、境界での動作判定と設定操作は保留します。
 
-::: caution
-注意：自動OFF電圧は使用するバッテリーに合わせて設定してください。高すぎるとバッテリーを有効に使えず、低すぎると過放電につながります。
+:::caution
+原典は、自動OFF電圧が高すぎるとバッテリーを有効に使えず、低すぎると過放電につながると警告しています。対象電池への適用を確認するまでは、記載値を自動OFF設定の根拠に使用しないでください。
 :::
 
 #### No operation 2/2
@@ -152,7 +155,7 @@ Press button to broadcast:
 
 - Touch sense: 初期値は20%、設定範囲は10%-100%です。10%では振動をほとんど感じません。値が大きいほど振動が強くなります。「-」で値を下げ、「+」で値を上げます。
 
-- Warning sense: 初期値は20%、設定範囲は10%-100%です。値が大きいほど警告時の振動が強くなります。
+- Warning sense の初期値は20%、設定範囲は10〜100%です。10%では警告時の振動をほとんど感じられず、値が大きいほど振動が強くなります。「-」で値を下げ、「+」で値を上げます。
 
 <span id="section-2.1.7"></span>
 
@@ -186,27 +189,29 @@ LEDは送信機左右側面のLEDストリップを指します。
 
 ### 2.1.9 External input output
 
-この機能は主に、DSCマルチプロトコルポート、USBポート、マルチメディアポートの動作モード選択に使用します。対象機器には、シミュレーター、トレーナーケーブル、ヘッドトラック、Crossfire、5.8G映像伝送などがあります。
+原典はDSCマルチプロトコルポート、USBポート、マルチメディアポートの動作モードを説明しています。記載される接続機器は、シミュレーター、トレーナーケーブル、ヘッドトラック、Crossfire、5.8G映像伝送などです。
+
+**適用条件の確認待ち**：以下は原典の接続モードと表示例の説明です。対象機器・FW・端子・給電条件を確認するまで、モード選択、接続、給電および関連する設定の実行手順として使用しないでください。
 
 <ManualFigure src="/assets/radiolink/rc8x/full-manual/image-077.webp" width={362} height={593} alt="RC8X 2.1.9" caption="RC8X 2.1.9" figureId="RC8X-P027-I03" />
 
 #### External input output 1/2
 
-- Multi-protocol output switch: マルチプロトコル出力をON/OFFするスイッチを割り当てます。PS1、PS2、PS3、PS4、PS5を設定できます。「NULL」は制御スイッチなしを示します。
+- Multi-protocol output switch は、原典では出力ON／OFFのスイッチを割り当てる項目です。記載される選択肢はPS1〜PS5で、NULLは制御スイッチなしを示します。
 
-- Multi-protocol output mode: 送信機DSCポートに接続する機器が必要とする信号タイプを設定します。
+- Multi-protocol output mode は、原典ではDSCポートの接続機器が必要とする信号タイプです。
 
-- PPM_IN: DSCポートにヘッドトラッキング機能付きFPVゴーグルを接続する場合に選択します。RC8Xは2軸と3軸のヘッドトラックに対応します。
+- PPM_IN は、原典がヘッドトラッキング機能付きFPVゴーグルのDSC接続に挙げるモードです。原典は2軸・3軸のヘッドトラックに対応すると説明しています。
 
 <ManualFigure src="/assets/radiolink/rc8x/full-manual/image-078.webp" width={472} height={617} alt="RC8X 2.1.9" caption="RC8X 2.1.9" figureId="RC8X-P027-I01" />
 
-- PPM_OUT: DSCポートにシミュレーターまたはトレーナーケーブルを接続する場合に選択します。
+- PPM_OUT は、原典がシミュレーターまたはトレーナーケーブルのDSC接続に挙げるモードです。
 
-- SBUS: DSCポートにSBUS信号で制御する機器を接続する場合に選択します。
+- SBUS は、原典がSBUS信号で制御する機器のDSC接続に挙げるモードです。
 
-- CRSF: DSCポートにTBS Crossfire/ELRSモジュールを接続する場合に選択します。
+- CRSF は、原典がTBS Crossfire／ELRSモジュールのDSC接続に挙げるモードです。
 
-<ManualVideo youtubeId="m00C4pvAyfI" title="DJIゴーグル接続チュートリアル" />
+[原典参考動画：DJIゴーグル接続チュートリアル](https://www.youtube.com/watch?v=m00C4pvAyfI)（内容未確認。操作や正常判定には使用しないでください。）
 
 RC8Xでヘッドトラック機能を使用する場合の注意：
 
@@ -216,49 +221,61 @@ RC8Xでヘッドトラック機能を使用する場合の注意：
 
 <ManualFigure src="/assets/radiolink/rc8x/full-manual/image-080.webp" width={388} height={251} alt="RC8X 2.1.9" caption="RC8X 2.1.9" figureId="RC8X-P028-I03" />
 
-2. ヘッドトラック機器ごとの互換性により、ゴーグル接続成功後に各チャンネルへトリム値が加わる場合があります。「External input output」でPPM値を調整し、互換性要件に合わせてください。まず中央値を調整してトリムを0付近にし、次に最小値を調整して最大舵角を-100%付近にし、最後に最大値を調整して最大舵角を+100%付近にします。対象チャンネルの最大舵角が+100%を超える場合は、「Channel limiter」のMAX値を100%に設定できます。
+2. 原典は、ヘッドトラック機器との互換性により、ゴーグル接続後に各チャンネルにトリム値が付く場合があると説明しています。「External input output」のPPM調整例では、まずMedian（中央値）でトリムを0付近、次にMinimum（最小値）で負側端点を−100%付近、最後にMaximum（最大値）で正側端点を+100%付近に合わせます。+100%を超える場合は「Channel limiter」のMAXを100%にする例もあります。原図のMIN／MAX 120%は画面表示例です。機器とチャンネルへの適用を確認するまで、接続・設定の操作は保留します。
 
-<ManualVideo youtubeId="W_5y_OxVn2o" title="TBS Crossfire接続チュートリアル" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-081.webp" width={478} height={640} alt="原典のChannel limiter画面。CH1〜CH8のMIN／MAXは120%の表示例です。本文のMAX 100%は動作範囲が+100%を超える場合の原典例です。" caption="原典のChannel limiter画面。CH1〜CH8のMIN／MAXは120%の表示例です。本文のMAX 100%は動作範囲が+100%を超える場合の原典例です。" figureId="RC8X-P028-I01" />
 
-ELRSモジュール接続手順：
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-081.webp" width={478} height={640} alt="RC8X 2.1.9" caption="RC8X 2.1.9" figureId="RC8X-P028-I01" />
+[原典参考動画：TBS Crossfire接続チュートリアル](https://www.youtube.com/watch?v=W_5y_OxVn2o)（内容未確認。操作や正常判定には使用しないでください。）
 
-1. 「External input output」でプロトコル出力モードを「CRSF」に設定します。
+原典のELRSモジュール接続例（設定・接続・給電は確認待ち）
 
-2. 「USB power output」を「Open」に設定します。
 
-3. ELRSの信号線をRC8XのDSCポートへ接続します。
 
-4. ELRSモジュールへ給電します。
+1. 原典の「External input output」のプロトコル出力モード例は「CRSF」です。
 
-::: note
+2. 同じ画面の「USB power output」は「Open」の表示例です。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-082.webp" width={368} height={376} alt="原典のExternal input output 1/2の画面例。protocol output modeのCRSFとUSB power outputのOpenが囲まれています。対象機器への設定操作は保留します。" caption="原典のExternal input output 1/2の画面例。protocol output modeのCRSFとUSB power outputのOpenが囲まれています。対象機器への設定操作は保留します。" figureId="RC8X-P029-I02" />
+
+
+3. 原典はELRSの信号線の接続先としてRC8XのDSCポートを挙げています。
+
+4. 原典はELRSモジュールへの給電にも言及しています。給電経路と適用条件は下の注記のとおり確認待ちです。
+
+:::note
 注：
+
+1. 原典によると、RC8XのType-C出力（5 V）でELRSモジュールへ給電する場合は、別途5 V昇圧モジュールが必要です。昇圧モジュールの入力・出力と接続構成、対象ELRSモジュールの適用は未確認です。端子と給電条件が確認できるまで、この説明や原図を使った給電・接続操作は保留します。
+
+2. 原典は、RC8XからELRSモジュールへ給電する場合、RC8Xの電圧が7 V未満なら給電を続けないよう警告しています。対応機器と給電条件は確認待ちです。
 :::
 
-1. RC8XのType-Cポート（5V出力）でELRSモジュールへ給電する場合は、別途5V昇圧モジュールを購入してELRSモジュールへ給電する必要があります。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-083.webp" width={814} height={444} alt="原典の端子写真。DSCのCRSF信号出力とType-Cの5 V出力の表示です。対象ELRSモジュールへの接続・給電の図としては使用しないでください。" caption="原典の端子写真。DSCのCRSF信号出力とType-Cの5 V出力の表示です。対象ELRSモジュールへの接続・給電の図としては使用しないでください。" figureId="RC8X-P029-I01" />
 
-2. RC8XからELRSモジュールへ給電する場合、RC8Xの通常動作に影響しないよう、RC8X電圧が7V未満になったらRC8XからELRSモジュールへの給電を続けないでください。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-082.webp" width={368} height={376} alt="RC8X 2.1.9" caption="RC8X 2.1.9" figureId="RC8X-P029-I02" />
+
 
 - Multimedia Mode: RC8Xのヘッドホンジャックの動作モード設定です。
 
-- Audio output: ヘッドホンジャックにヘッドホンを接続する場合に選択します。
+- Audio output は、原典がヘッドホンジャックへのヘッドホン接続時に挙げる動作モードです。
 
-- Video input: ヘッドホンジャックに5.8G映像伝送モジュール、または他のAVアナログ映像信号機器を接続する場合に選択します。
+- Video input は、原典がヘッドホンジャックへの5.8G映像伝送モジュールや他のAVアナログ映像信号機器の接続時に挙げる動作モードです。対象機器と給電条件を確認するまで、モード選択と接続の操作は保留します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-083.webp" width={814} height={444} alt="RC8X 2.1.9" caption="RC8X 2.1.9" figureId="RC8X-P029-I01" />
 
-<ManualVideo youtubeId="fIBKCq7quLY" title="FPV設定チュートリアル" />
 
-::: note
-注：5.8G映像伝送モジュールのケーブルをヘッドホンジャックとUSBポートへ正常に接続し、映像伝送モジュールと5.8G映像伝送モジュールのカメラとのペアリングに成功すると、RC8X画面は上下に自動分割されます。上画面は送信機のメニュー画面、下画面はFPVカメラの撮影画面です。1画面を2用途で使い、互いに干渉しません。詳細は右図を参照してください。
+[原典参考動画：FPV設定チュートリアル](https://www.youtube.com/watch?v=fIBKCq7quLY)（内容未確認。操作や正常判定には使用しないでください。）
+
+:::note
+原典では、5.8G映像伝送モジュールがヘッドホンジャックとUSBポートの両方に接続され、カメラとのペアリングが成立すると、RC8Xの画面が自動で上下に分かれると説明しています。上側は送信機のメニュー、下側はFPVカメラの映像で、原典は両表示が互いに干渉しないとしています。対象機器への接続・給電の案内は保留します。
 :::
 
-- USB power output: 初期設定は自動です。送信機のUSBポートをUSBデータケーブルで接続してファームウェア更新またはデータコピーを行う場合は、通常のUSBモードです。ヘッドホンジャックに5.8G映像伝送受信機を接続すると、USBポートは5V出力をONにし、5.8G映像伝送モジュールへ給電できます。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-084.webp" width={337} height={561} alt="原典の上下分割画面例。上側は送信機のメニュー、下側はFPVカメラの映像です。" caption="原典の上下分割画面例。上側は送信機のメニュー、下側はFPVカメラの映像です。" figureId="RC8X-P030-I01" />
 
-- pop-up window: ヘッドホンジャックにヘッドホンなどを接続すると、送信機画面にポップアップウィンドウが表示されます。実際の必要に応じて、マルチプロトコルモード（PPMなど）またはマルチメディアモード（audio output / video input）を選択します。
+
+- USB power output の初期設定は自動です。原典はUSBデータケーブルによるFW更新・データコピーでは通常のUSBモード、ヘッドホンジャックに5.8G映像伝送受信機が接続された場合は映像伝送モジュール用の5 V出力になると説明しています。対象機器と給電条件の確認まで、接続・給電の案内は保留します。
+
+- pop-up window は、原典ではヘッドホンジャックへヘッドホンなどを接続すると表示されるウィンドウです。機器に応じてマルチプロトコルモード（PPMなど）またはマルチメディアモード（audio output／video input）を選ぶ説明があります。現在の機器への適用を確認するまで、選択・接続手順としては案内しません。
 
 - PPM: PPM信号入力/出力のパルス幅調整です。
 
@@ -266,7 +283,10 @@ ELRSモジュール接続手順：
 
 Video input settings: RC8Xを映像伝送モジュールへ接続している場合、画面に表示される映像パラメーターを調整できます。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-084.webp" width={337} height={561} alt="RC8X 2.1.9" caption="RC8X 2.1.9" figureId="RC8X-P030-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-085.webp" width={396} height={317} alt="原典のVideo input Settings 2/2画面。Luminance、Contrast、Saturability、Hueの4項目を示します。表示値は画面例です。" caption="原典のVideo input Settings 2/2画面。Luminance、Contrast、Saturability、Hueの4項目を示します。表示値は画面例です。" figureId="RC8X-P030-I02" />
+
+
+
 
 - Luminance: 映像の輝度。
 
@@ -274,7 +294,7 @@ Video input settings: RC8Xを映像伝送モジュールへ接続している場
 
 - Saturability: 映像の彩度。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-085.webp" width={396} height={317} alt="RC8X 2.1.9" caption="RC8X 2.1.9" figureId="RC8X-P030-I02" />
+
 
 - Hue: 映像の色相。
 
@@ -282,33 +302,49 @@ Video input settings: RC8Xを映像伝送モジュールへ接続している場
 
 ### 2.1.10 校正（Calibration）
 
-機械的なずれが発生した場合、ホイール、トリガー、Rotary knobを補正できます。
+原典は、機械的なずれに対してホイール、トリガー、Rotary knobを校正する機能を説明しています。
 
-<ManualVideo youtubeId="pRnrocA0kKI" title="RC8Xキャリブレーションチュートリアル" />
+**適用条件の確認待ち**：以下の画面・値・動作は原典の説明です。対象機器と安全条件を確認するまで、校正の開始、操作部の移動、確定の手順として使用しないでください。
 
-- Wheel: ステアリング補正。「Wheel」の「End point」をタップしてステアリングキャリブレーションメニューに入り、送信機のステアリングホイールを時計回りの端まで回し、次に反時計回りの端まで回します。その後、自動的にニュートラルへ戻し、minimum/neutral/maximum値の変化が止まるまで待ってから「Calibration finished」をクリックします。送信機が自動的に「Calibration menu」へ戻れば、ステアリングキャリブレーション成功です。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-087.webp" width={389} height={592} alt="原典のCalibrationメニュー。Wheel、Trigger、Rotary knobそれぞれのEnd pointとTouch testの表示例です。" caption="原典のCalibrationメニュー。Wheel、Trigger、Rotary knobそれぞれのEnd pointとTouch testの表示例です。" figureId="RC8X-P031-I04" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-086.webp" width={406} height={591} alt="RC8X 2.1.10" caption="RC8X 2.1.10" figureId="RC8X-P031-I05" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-086.webp" width={406} height={591} alt="原典の共通校正画面。Minimum、Neutral、MaximumとCalibration finishedの表示例です。表示値を校正の基準には使用しないでください。" caption="原典の共通校正画面。Minimum、Neutral、MaximumとCalibration finishedの表示例です。表示値を校正の基準には使用しないでください。" figureId="RC8X-P031-I05" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-087.webp" width={389} height={592} alt="RC8X 2.1.10" caption="RC8X 2.1.10" figureId="RC8X-P031-I04" />
 
-- Trigger: スロットル補正。「Trigger」の「End point」をタップしてスロットルキャリブレーションメニューに入り、スロットルトリガーをフルスロットル位置とブレーキ位置まで操作します。その後、自動的にニュートラルへ戻し、minimum/neutral/maximum値の変化が止まるまで待ってから「Calibration finished」をクリックします。
+[原典参考動画：RC8Xキャリブレーションチュートリアル](https://www.youtube.com/watch?v=pRnrocA0kKI)（内容未確認。操作や正常判定には使用しないでください。）
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-088.webp" width={476} height={476} alt="RC8X 2.1.10" caption="RC8X 2.1.10" figureId="RC8X-P031-I01" />
+- Wheel はステアリングの校正です。原典は「End point」の校正画面でホイールを時計回りの端、次に反時計回りの端まで動かした後、手を離すと自然に中立へ戻ると説明しています。Minimum／Neutral／Maximumが安定した後の「Calibration finished」と、「Calibration menu」への画面復帰も記載されています。
 
-- Rotary knob: VRボタン補正。「Rotary knob」の「End point」をタップしてVRボタンキャリブレーションメニューに入り、Rotary knobを時計回りの端、反時計回りの端まで回した後、ニュートラル位置へ戻します。値の変化が止まったら「Calibration finished」をクリックします。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-088.webp" width={476} height={476} alt="原典のWheelの写真。ステアリングホイールの両端を示します。中立へは手を離すと自然に戻ると原典は説明しています。" caption="原典のWheelの写真。ステアリングホイールの両端を示します。中立へは手を離すと自然に戻ると原典は説明しています。" figureId="RC8X-P031-I01" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-089.webp" width={481} height={481} alt="RC8X 2.1.10" caption="RC8X 2.1.10" figureId="RC8X-P031-I02" />
 
-TriggerとRotary knobでも、送信機が自動的に「Calibration menu」へ戻れば、対応するキャリブレーションが成功したことを示します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-090.webp" width={485} height={485} alt="RC8X 2.1.10" caption="RC8X 2.1.10" figureId="RC8X-P031-I03" />
 
-- Check if calibrate success: ステアリングホイールまたはRotary knobを時計回り/反時計回りの端まで回し、サーボ値が-100%および+100%に達するか確認します。スロットルトリガーをフルスロットル位置とブレーキ位置へ操作し、値が-100%および+100%に達するか確認します。到達すれば成功、到達しない場合は失敗を示すため、再キャリブレーションしてください。
+
+
+- Trigger はスロットルの校正です。原典は「End point」の校正画面でトリガーをフルスロットル位置とブレーキ位置まで動かした後、手を離すと自然に中立へ戻ると説明しています。Minimum／Neutral／Maximumが安定した後の「Calibration finished」と、「Calibration menu」への画面復帰も記載されています。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-089.webp" width={481} height={481} alt="原典のTriggerの写真。スロットルトリガーのフルスロットル位置とブレーキ位置を示します。中立へは手を離すと自然に戻ると原典は説明しています。" caption="原典のTriggerの写真。スロットルトリガーのフルスロットル位置とブレーキ位置を示します。中立へは手を離すと自然に戻ると原典は説明しています。" figureId="RC8X-P031-I02" />
+
+
+
+
+- Rotary knob はVRボタンの校正です。原典は「End point」の校正画面でノブを時計回りの端、次に反時計回りの端まで回した後、手で中立位置へ戻すと説明しています。Minimum／Neutral／Maximumが安定した後の「Calibration finished」と、「Calibration menu」への画面復帰も記載されています。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-090.webp" width={485} height={485} alt="原典のRotary knobの写真。VRノブの両方向を示します。中立へは手で戻すと原典は説明しています。" caption="原典のRotary knobの写真。VRノブの両方向を示します。中立へは手で戻すと原典は説明しています。" figureId="RC8X-P031-I03" />
+
+
+
+
+原典では、各項目で送信機が自動で「Calibration menu」に戻れば、画面上の校正が完了したと説明しています。対象機器と安全条件を確認するまで、校正を実行する案内は保留します。
+
+
+
+- Check if calibrate success では、WheelまたはRotary knobを時計回りと反時計回りの端まで動かしたとき、サーボ値が−100%と+100%に達するかが原典の確認項目です。Triggerはフルスロットル位置とブレーキ位置で値が−100%と+100%に達するかを確認します。両端に達すれば成功し、達しない場合は再校正の対象と説明されています。
 
 - Touch test: 送信機タッチスクリーンの異常を検出します。画面上の一部をクリックできない場合、タッチテスト画面に入り、クリックできない領域で指先をゆっくり滑らせます。赤い点が指に追従しない場合、タッチスクリーン異常を示します。クリックできない/感度が悪い場所でも赤い点が正常に表示される場合、空気が乾燥している可能性があるため、指先を湿らせてください。テスト完了後、画面中央の「Click here to exit the test」をクリックしてキャリブレーションメニューへ戻ります。
 
-::: caution
+:::caution
 注意：キャリブレーション中に変化する数値は対応スイッチの機械量であり、送信機ごとにわずかに異なります。無視してください。
 :::
 
@@ -316,17 +352,17 @@ TriggerとRotary knobでも、送信機が自動的に「Calibration menu」へ�
 
 ### 2.1.11 Information
 
-- User name: ユーザー名の初期値はRADIOLINKで、変更できます。「RADIOLINK」ボタンをクリックするとキーボードが表示されます。「Delete」で元の名前を削除し、「←」「→」でカーソルを移動し、設定または変更したいモデル名の文字を選択します。画面下部の「Confirm」をクリックして設定を保存します。
+- User name について、原典本文は初期値を「RADIOLINK」としていますが、Information画面例には「RADIO LINK」と表示されています。原典は「RADIOLINK」ボタンでキーボードが表示され、「Delete」で旧名を削除し、←／→でカーソルを移動して文字を選び、「Confirm」で保存すると説明しています。一方、文字選択の説明では対象を「model name」と記しています。初期表示の表記と変更対象は推測せず、対象FWと入力欄の適用を確認するまで名称変更の操作は保留します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-091.webp" width={409} height={694} alt="RC8X 2.1.11" caption="RC8X 2.1.11" figureId="RC8X-P032-I02" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-091.webp" width={409} height={694} alt="原典の言語一覧1/2の画面例。簡体字中国語、繁体字中国語、英語、日本語、スペイン語、ドイツ語、ロシア語の表示です。" caption="原典の言語一覧1/2の画面例。簡体字中国語、繁体字中国語、英語、日本語、スペイン語、ドイツ語、ロシア語の表示です。" figureId="RC8X-P032-I02" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-092.webp" width={411} height={607} alt="RC8X 2.1.11" caption="RC8X 2.1.11" figureId="RC8X-P032-I03" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-092.webp" width={411} height={607} alt="原典のInformation画面例。User nameはRADIO LINK、LanguageはEnglish、Hardware versionsはV1.0.0、Software versionsはV1.1.5と表示されています。対象機器の適用版は確認待ちです。" caption="原典のInformation画面例。User nameはRADIO LINK、LanguageはEnglish、Hardware versionsはV1.0.0、Software versionsはV1.1.5と表示されています。対象機器の適用版は確認待ちです。" figureId="RC8X-P032-I03" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-093.webp" width={415} height={690} alt="RC8X 2.1.11" caption="RC8X 2.1.11" figureId="RC8X-P032-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-093.webp" width={415} height={690} alt="原典の言語一覧2/2の画面例。フランス語、韓国語、ポーランド語の表示です。" caption="原典の言語一覧2/2の画面例。フランス語、韓国語、ポーランド語の表示です。" figureId="RC8X-P032-I01" />
 
-- Language: メニュー画面は複数言語に対応します。言語選択方法は1.2.8.3「Language Select」を参照してください。
+- Language は表示言語です。原典は当時の最新FWの対応言語として、簡体字中国語、繁体字中国語、英語、日本語、スペイン語、ドイツ語、ロシア語、フランス語、韓国語、ポーランド語の10言語を挙げ、初期言語を英語としています。Information画面のHardware versions V1.0.0とSoftware versions V1.1.5は表示例です。対象FWでの対応や選択経路の適用は確認待ちです。原典の参照先は1.2.8.3「Language Select」です。
 
-- Reset system settings: システム設定リセット機能は、「Language」と「calibrate」を除くすべてのシステム設定を工場出荷時設定に戻します。「Reset system settings」ボタンをクリックし、「Are you sure to reset system settings?」が表示されたら「Confirm」をクリックしてリセットします。
+- Reset system settings は、「Language」と「calibrate」を除くすべてのシステム設定を工場出荷時の状態へ戻す機能です。原典には同名のボタンと、「Are you sure to reset system settings?」の確認画面で使う「Confirm」が記載されています。初期化を実行する案内は保留します。
 
 <span id="section-2.2"></span>
 
@@ -338,17 +374,17 @@ TriggerとRotary knobでも、送信機が自動的に「Calibration menu」へ�
 
 送信機のステアリング、スロットル、チャンネル3-8操作に関係するサーボの動作方向を反転します。CH1-CH8の初期設定はNです。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-094.webp" width={415} height={660} alt="RC8X 2.2.1" caption="RC8X 2.2.1" figureId="RC8X-P033-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-094.webp" width={415} height={660} alt="原典のChannel reverse画面。CH1〜CH8はいずれもNで、バーの横には0%が表示されています。反転や応答方向の判断には使用しないでください。" caption="原典のChannel reverse画面。CH1〜CH8はいずれもNで、バーの横には0%が表示されています。反転や応答方向の判断には使用しないでください。" figureId="RC8X-P033-I01" />
 
-::: caution
-注意：「R」はREVERSE、「N」はNormalを示します。チャンネルをリバースにした場合、モデル上の対応チャンネル制御を確認し、接続機器の応答方向が正しいか確認してください。
+:::caution
+注意。「R」はREVERSE、「N」はNormalです。原典は、方向を反転する場合、機体側の該当チャンネルと接続機器の応答方向の確認が必要としています。
 :::
 
-::: caution
-注意：受信機をESCへ接続した後は、ESCマニュアルに従ってESCと送信機をキャリブレーションしてください。その後スロットルトリガーを操作しても反応がない場合は、Channel 2を「N」から「R」へ変更し、スロットルチャンネル機器が反応するか確認してください。
+:::caution
+注意。原典は、受信機とESCを接続した後、ESCの説明書に従ったESCと送信機の校正を前提としています。校正後のスロットルトリガーに反応がない場合の例として、Channel 2を「N」から「R」へ変更した状態で、トリガーに対するスロットルチャンネル機器の応答を再確認する説明があります。対象受信機・ESC、校正と応答方向の安全条件を確認するまで、接続・通電・校正・反転の操作は保留します。
 :::
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-095.webp" width={480} height={800} alt="RC8X 2.2.1" caption="RC8X 2.2.1" figureId="RC8X-P033-I03" />
+
 
 <span id="section-2.2.2"></span>
 
@@ -356,11 +392,14 @@ TriggerとRotary knobでも、送信機が自動的に「Calibration menu」へ�
 
 8チャンネルすべてにディレイを設定する機能です。各チャンネルのディレイは個別に設定できます。初期値は「NULL」で、ディレイなしを示します。画面下部の「+」ボタンでディレイ時間を設定できます。チャンネルディレイは最大10秒まで設定できます。
 
-::: note
+:::note
 注：Throttle delayまたはSteering delay機能がONの場合、Channel Delay機能は無効になります。
 :::
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-096.webp" width={417} height={649} alt="RC8X 2.2.2" caption="RC8X 2.2.2" figureId="RC8X-P033-I02" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-095.webp" width={480} height={800} alt="原典のChannel Delay画面。CH1は10.00 S、CH2〜CH8はNULLの表示例です。原典本文の初期値はNULLで、10秒は設定の上限です。" caption="原典のChannel Delay画面。CH1は10.00 S、CH2〜CH8はNULLの表示例です。原典本文の初期値はNULLで、10秒は設定の上限です。" figureId="RC8X-P033-I03" />
+
+
+
 
 <span id="section-2.2.3"></span>
 
@@ -368,17 +407,25 @@ TriggerとRotary knobでも、送信機が自動的に「Calibration menu」へ�
 
 各チャンネルの最大動作量を調整します。各チャンネルの左右側を個別に調整でき、初期値は100、設定範囲は0-120です。
 
-- End point switch: エンドポイントを切り替えるスイッチです。PS1、PS2、PS3、PS4、PS5、steering switch（SS）、trigger switch（TS）、DT1、DT2、DT3、DT4、DL1を割り当てられます。「NULL」は制御スイッチなしで現在のエンドポイントを直接実行することを示します。
+- End point switch はエンドポイントの切替に使うスイッチです。PS1、PS2、PS3、PS4、PS5、Steering switch（SS）、Trigger switch（TS）、DT1、DT2、DT3、DT4、DL1を割り当てられます。「NULL」では切替スイッチを割り当てず、現在のエンドポイントが適用されます。
 
-<ManualVideo youtubeId="m00C4pvAyfI" title="EPAチュートリアル" />
+原典がEPAチュートリアルとして挙げるURLは、2.1.9のDJIゴーグル接続の案内にも使われています。EPAの動画としての内容と適用条件は確認待ちです。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-097.webp" width={405} height={640} alt="RC8X 2.2.3" caption="RC8X 2.2.3" figureId="RC8X-P034-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-096.webp" width={417} height={649} alt="原典のEnd point adjustment画面。End point switchはNULL、CH1〜CH8の左右のMAXは100の表示例です。" caption="原典のEnd point adjustment画面。End point switchはNULL、CH1〜CH8の左右のMAXは100の表示例です。" figureId="RC8X-P033-I02" />
+
+
+[原典参考動画：EPAチュートリアル](https://www.youtube.com/watch?v=m00C4pvAyfI)（内容未確認。操作や正常判定には使用しないでください。）
+
+
 
 <span id="section-2.2.4"></span>
 
 ### 2.2.4 サブトリム（Sub trim）
 
-機械的な誤差を補正し、チャンネル1からチャンネル8のニュートラル位置を調整します。各チャンネルのサブトリム初期値は0%、設定範囲は-200%-200%です。
+機械的な誤差を補正し、CH1〜CH8の中立位置を調整します。原典本文での初期値は各チャンネル0%、設定範囲は−200%〜+200%です。原図はバー上に0%、右欄に100%を表示しています。右欄の意味と本文の初期値との関係は確認待ちです。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-097.webp" width={405} height={640} alt="原典のSub trim画面。CH1〜CH8のバー上に0%、右欄に100%を表示しています。本文の初期値は0%で、右欄の意味は確認待ちです。" caption="原典のSub trim画面。CH1〜CH8のバー上に0%、右欄に100%を表示しています。本文の初期値は0%で、右欄の意味は確認待ちです。" figureId="RC8X-P034-I01" />
+
 
 <span id="section-2.2.5"></span>
 
@@ -386,19 +433,19 @@ TriggerとRotary knobでも、送信機が自動的に「Calibration menu」へ�
 
 チャンネル1からチャンネル8はカスタマイズできます。8チャンネルすべてについて、Steering、Throttle、Rotary knob、DT1、DT2、DT3、DT4、DL1、PS1、PS2、PS3、PS4、PS5、Steering switch、Trigger switchによる制御を設定できます。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-098.webp" width={380} height={587} alt="RC8X 2.2.5" caption="RC8X 2.2.5" figureId="RC8X-P034-I02" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-098.webp" width={380} height={587} alt="原典のChannel setting画面。CH1はSteering、CH2はThrottle、CH3はRotary knob、CH4〜CH7は順にPS1・PS2・PS4・PS5、CH8はGyro mixingの表示例です。" caption="原典のChannel setting画面。CH1はSteering、CH2はThrottle、CH3はRotary knob、CH4〜CH7は順にPS1・PS2・PS4・PS5、CH8はGyro mixingの表示例です。" figureId="RC8X-P034-I02" />
 
-- Channel 1: 初期設定ではステアリングホイールを制御します。
+- Channel 1 の初期割当てはステアリングホイールです。
 
-- Channel 2: 初期設定ではスロットルトリガーを制御します。
+- Channel 2 の初期割当てはスロットルトリガーです。
 
-- Channel 3: 初期設定ではRotary knobで制御します。
+- Channel 3 の初期割当てはRotary knobです。
 
-- Channel 4-7: 初期設定ではPS1/PS2/PS4/PS5で制御します。設定方法はChannel 3と同じです。
+- Channel 4〜7 の初期割当ては順にPS1、PS2、PS4、PS5です。設定方法はChannel 3と共通です。
 
-- Channel 8: 初期設定ではPS3で制御し、Gyro mixing（ジャイロ感度）を調整します。PS3ノブスイッチを時計回りに回すと感度が上がり、反時計回りに回すと下がります。操作時は画面上部に黄色背景のツールチップが表示され、チャンネル値も変化します。値が+100に近いほど感度は高くなります。値が0の場合、ジャイロ機能はOFFです。
+- Channel 8 について、原典本文はCH8の初期割当てをPS3とし、そのノブの回転でGyro mixing（ジャイロ感度）を調整すると記載しています。この例では時計回りで感度が上がり、反時計回りで下がります。回転中は画面上部に黄色いツールチップが出て、チャンネル値も変化します。原典は+100に近いほど感度が高く、0はジャイロOFFと説明しています。一方、2.2.8はPS3を押下、DL1を回転と区別しています。物理34頁のChannel settingではCH8が「Gyro mixing」、物理35頁のTrim/Dial selectではDL1が「Gyro gain」と表示されます。対象機器・FW・初期割当てを確認するまで、感度調整操作とジャイロの状態判定は保留します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-099.webp" width={413} height={610} alt="RC8X 2.2.5" caption="RC8X 2.2.5" figureId="RC8X-P034-I03" />
+
 
 <span id="section-2.2.6"></span>
 
@@ -406,37 +453,46 @@ TriggerとRotary knobでも、送信機が自動的に「Calibration menu」へ�
 
 サーボ動作の最小値と最大値を制限する機能です。初期値は120%、設定範囲は0%-120%です。
 
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-099.webp" width={413} height={610} alt="原典のChannel limiter画面。CH1〜CH8のMINとMAXはいずれも120%の表示例です。原典の設定範囲は0〜120%です。" caption="原典のChannel limiter画面。CH1〜CH8のMINとMAXはいずれも120%の表示例です。原典の設定範囲は0〜120%です。" figureId="RC8X-P034-I03" />
+
+
 <span id="section-2.2.7"></span>
 
 ### 2.2.7 Trim/Dial select
 
 Trim/Dial function selectは、送信機のデジタルトリマーボタンDT1、DT2、DT3、DT4、およびダイヤルボタンDL1に機能を割り当てます。右上の1/2をクリックして設定メニューを切り替えます。
 
-- Button: DT1/DT2/DT3/DT4は、ホイール左側にある4つのデジタルトリマーボタンです。
+- Button のDT1、DT2、DT3、DT4は、ホイール左側にある4つのデジタルトリマーボタンです。各ボタンの詳細は1.2.5「ボタンの概要」を参照してください。
 
-- Dir.: 4つのデジタルトリマーボタンとダイヤルボタンの方向です。normalまたはreverseを選択できます。「Nor.」では時計回り操作で値が増え、「Rev.」では反時計回り操作で値が減ります。
+- Dir. は4つのDTボタンとDL1の操作方向です。原典の「Nor.」の説明では、DTの時計回り側の押下、またはDL1の時計回りの回転で値が増えます。「Rev.」の説明では、DTの反時計回り側の押下、またはDL1の反時計回りの回転で値が減ります。それぞれの反対側での動きと、対象機器での実際の動作は確認待ちです。
 
-- Step: ボタンを押すたびに変化する数値の間隔です。例：Stepを6にすると、DT1を押すたびに値が6ずつ増減します。初期値は2です。
+- Step は、操作1回当たりの値の変化量です。原典では初期値2、設定値6の例ではDT1を押すたびに6ずつ増減します。一方、原図のStep欄には0が並んでいます。原図が本文と同じ初期状態を示すかは確認待ちです。
 
-- Return: DT1、DT2、DT3、DT4にリターン機能を設定し、モーメンタリースイッチとして使用できます。トリムボタンをチェックすると、自動的にセンターへ戻ります。DTボタンを3ポジションスイッチとして使う場合によく使用します。
+- Return はDT1〜DT4をモーメンタリースイッチとして使う機能です。Return欄で対象DTのチェックボックスを選ぶと、中央に自動で戻ると原典は説明しています。原典は、DTを3ポジションスイッチとして使う場合によく用いる機能と説明しています。
 
-- Function 1: DT1/DT2/DT3/DT4/DL1に、Steering trim、throttle trim、rotary knob trim、flap、dual rate、sub trim channel1/2/3/4/5/6/7/8、acceleration forward/brake1/brake2/brake3、steering curve、throttle curve、steering delay turn/return、steering delay turn(high/middle/low)、steering delay return(high/middle/low)、ABS (return brake1/2/3)、ABS (delay brake1/2/3)、ABS (cycle brake1/2/3)、traction control (return/delay/cycle)、brake1/2/3 rate、brake EXP(brake1/2/3)、brake delay(brake1/2/3)、tilt mixing(RUD to FLP)、tilt mixing(FLP to RUD)、idle up、programmable mixing1/2/3/4/5/6/7/8 A/B、4WS front rate、4WS rear rate、dual ESC、dual ESC ratio、gyro gain、Ackermann、conditionを割り当てられます。
+- Function 1 では、DT1、DT2、DT3、DT4、DL1の各操作部に次のいずれか1つの機能を割り当てられます。Steering trim、throttle trim、rotary knob trim、flap、dual rate、sub trim channel1/2/3/4/5/6/7/8、acceleration forward/brake1/brake2/brake3、steering curve、throttle curve、steering delay turn/return、steering delay turn(high/middle/low)、steering delay return(high/middle/low)、ABS (return brake1/2/3)、ABS (delay brake1/2/3)、ABS (cycle brake1/2/3)、traction control (return/delay/cycle)、brake1/2/3 rate、brake EXP(brake1/2/3)、brake delay(brake1/2/3)、tilt mixing(RUD to FLP)、tilt mixing(FLP to RUD)、idle up、programmable mixing1/2/3/4/5/6/7/8 A/B、4WS front rate、4WS rear rate、dual ESC、dual ESC ratio、gyro gain、Ackermann、condition。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-100.webp" width={415} height={597} alt="RC8X 2.2.7" caption="RC8X 2.2.7" figureId="RC8X-P035-I02" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-100.webp" width={415} height={597} alt="原典のTrim/Dial select 1/2。Function、Dir.、StepとReturn欄を示します。DL1はGyro gain、Stepは0の表示例です。本文にあるStepの初期値2とは区別します。" caption="原典のTrim/Dial select 1/2。Function、Dir.、StepとReturn欄を示します。DL1はGyro gain、Stepは0の表示例です。本文にあるStepの初期値2とは区別します。" figureId="RC8X-P035-I02" />
 
 - Function 2: 4つのDTボタンは設定により4つの3ポジションスイッチとして使用できます。設定方法は1.2.7を参照してください。
 
 - 「NULL」: 機能が有効でないことを示します。
 
-::: note
-注：このメニューで各トリムに機能を割り当てた後、別機能の設定時に同じトリムボタンを再度選択すると、「Do you want to replace it?」が表示されます。元の機能を維持する場合は「NO」、新しい機能で制御する場合は「YES」をクリックします。例：DT1は初期設定でステアリングトリムを制御します。Idle up設定時にDT1を再度選択し「YES」をクリックすると、DT1はIdle upを制御し、ステアリングトリムは制御しなくなります。「NO」をクリックすると、DT1はステアリングトリムを維持し、Idle upは制御しません。
+:::note
+原典は、別機能の設定中に割当て済みのDTを選ぶと「Do you want to replace it?」が表示されると説明しています。「NO」は既存の割当てを維持し、「YES」は新しい機能へ置き換えます。原典例では、初期設定でステアリングトリムに割り当てられたDT1をIdle upで選んだ場合、「YES」ではIdle upに切り替わってステアリングトリムの割当てが外れます。「NO」ではステアリングトリムの割当てが残り、Idle upの割当ては成立しません。対象機器と割当て状態を確認するまで、機能の置換操作は保留します。
 :::
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-101.webp" width={380} height={464} alt="原典のIdle up画面で、DT1を既存のSteering trimから付け替える例。「Steering trim occupies this button!」「Do you want to replace it?」とYES／NOを表示しています。" caption="原典のIdle up画面で、DT1を既存のSteering trimから付け替える例。「Steering trim occupies this button!」「Do you want to replace it?」とYES／NOを表示しています。" figureId="RC8X-P035-I01" />
+
 
 Trim/Dial sound select:
 
-右上の1/2をクリックして設定メニューを切り替えます。このメニューではDT1/DT2/DT3/DT4/DL1のボタン音を設定できます。
+原典は右上の「1/2」によるメニューの切替を説明しています。音設定の原図は「Key tone setting 2/2」で、DT1〜DT4とDL1のボタン音を扱います。画面の版と切替経路の適用は確認待ちです。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-101.webp" width={380} height={464} alt="RC8X 2.2.7" caption="RC8X 2.2.7" figureId="RC8X-P035-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-102.webp" width={404} height={705} alt="原典のKey tone setting 2/2。DTxA、DTxB、DT1〜DT4とDL1のAuto表示、AuditionのON、Audio sourceのBuzzer、Stop auditionの表示例です。" caption="原典のKey tone setting 2/2。DTxA、DTxB、DT1〜DT4とDL1のAuto表示、AuditionのON、Audio sourceのBuzzer、Stop auditionの表示例です。" figureId="RC8X-P036-I01" />
+
+
+
 
 - DTxA: ボタンを前方へ押したときの音です。
 
@@ -444,97 +500,105 @@ Trim/Dial sound select:
 
 - Auto: 工場出荷時設定の音タイプです。
 
-- NONE: ボタン押下時に無音であることを示します。8種類のビープ音を選択できます。
+- NONE はボタン押下時の無音を示します。原典が挙げる8種類のビープ音は、別項目のBeep1〜8です。
 
-- Audition: ONでは音を選択した後に試聴が自動再生され、OFFでは再生されません。
+- Audition について、原典ではONで音の選択直後に自動試聴し、OFFでは自動試聴を行いません。原図には「Audition」と「Stop audition」が別に表示されています。
 
 - Audio source: 「Buzzer」「Warning voice」「System voice」「Customized voice」を選択できます。
 
 - Beep1-8: 8種類のブザーです。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-102.webp" width={404} height={705} alt="RC8X 2.2.7" caption="RC8X 2.2.7" figureId="RC8X-P036-I01" />
+
 
 - Warning1-20: 20種類の警告タイプです。
 
 - System voice: 初期状態で55種類の機能音声通知があります。ボタン機能とここでの音声機能を一致させると、対応する音声通知を選択できます。
 
-- 例：DT1で4輪ステアリングを制御する場合、「4wd double」を選択すると、送信機がその音声を読み上げます。
+- 原典例の「4wd double」は、DT1の機能が4輪ステアリングの場合に対応する音声です。原典は選択後の読み上げを説明しています。実際の通知は、対象FW、ボタンの割当て、音声設定を確認するまで判断を保留します。
 
 - Customized voice: ユーザーはテキスト読み上げソフトでカスタム音声を作成し、音声ファイルを送信機へコピーして選択できます。詳細は2.12「Customized Voice Production」を参照してください。
 
-- Stop audition: 画面下部のボタンがOFFで選択ボックス背景がグレーの場合、ブザーまたは警告音声を選択すると送信機が選択音を再生します。ONで背景が青の場合、選択音は再生されません。この機能はKey tone-settingメニューだけに適用されます。
+- Stop audition について、原典の本文は、画面下部のボタンがOFFで背景がグレーのとき、選択したブザー・警告音声を再生し、ONで背景が青のときは再生しないと説明しています。この説明の適用先はKey tone-settingメニューに限られます。画面上の操作対象と試聴状態は、対象FWと設定を確認するまで判断を保留します。
 
 <span id="section-2.2.8"></span>
 
 ### 2.2.8 Switch select
 
-PSボタン、ステアリングホイール、スロットルトリガーすべての機能設定です。右上の1/2をクリックして設定メニューを切り替えます。
+Switch select は、PSボタン、ステアリングホイールとスロットルトリガーのスイッチ機能を割り当てるメニューです。原典は右上の「1/2」による設定メニューの切替を説明しています。各ボタンの詳細は1.2.5「ボタンの概要」を参照してください。
 
-- Function: PS1、PS2、PS3、PS4、PS5、Steering switch、Trigger switchには、Condition1/2、Condition1、Condition2、Condition3、Condition4、Program. Mixing1/2/3/4/5/6/7/8、A.B.S(brake1/2/3)、Traction control、4WS type switching、4WS type1(front)、4WS type2(reverse)、4WS type3(same)、4WS type4(rear)、Dual ESC (front/4WD/rear)、Gyro mixing、Gyro gain、Gyro gain group、CPS mixing1/2/3/4、Brake、Start、Engine cut、Idle up、Neutral brake、Timer start、Timer reset、Screen capture、Backlight、Telemetry speech、Stop speechを割り当てられます。「NULL」はボタンを押しても初期機能以外をトリガーしないことを示します。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-103.webp" width={415} height={638} alt="原典のSwitch select 1/2。Function欄はPS1にCH4 occupied、PS2にCH5 occupied、PS4にCH6 occupied、PS5にCH7 occupied、PS3にBacklightを表示しています。Steering switch（SS）とTrigger switch（TS）はFunctionがNULL、Dir.がNor.、Typeがjogです。画面のFunction欄と本文のSS／TSの初期割当てCH1／CH2は区別します。" caption="原典のSwitch select 1/2。Function欄はPS1にCH4 occupied、PS2にCH5 occupied、PS4にCH6 occupied、PS5にCH7 occupied、PS3にBacklightを表示しています。Steering switch（SS）とTrigger switch（TS）はFunctionがNULL、Dir.がNor.、Typeがjogです。画面のFunction欄と本文のSS／TSの初期割当てCH1／CH2は区別します。" figureId="RC8X-P037-I01" />
+
+
+- Function: PS1、PS2、PS3、PS4、PS5、Steering switch、Trigger switchには、Condition1/2、Condition1、Condition2、Condition3、Condition4、Program. Mixing1/2/3/4/5/6/7/8、A.B.S(brake1/2/3)、Traction control、4WS type switching、4WS type1(front)、4WS type2(reverse)、4WS type3(same)、4WS type4(rear)、Dual ESC (front/4WD/rear)、Gyro mixing、Gyro gain、Gyro gain group、CPS mixing1/2/3/4、Brake、Start、Engine cut、Idle up、Neutral brake、Timer start、Timer reset、Screen capture、Backlight、Telemetry speech、Stop speechを割り当てられます。「NULL」では、ボタンを押したときに初期機能だけが働きます。
 
 - PS1: ステアリングホイール下のボタンで、初期設定ではCH4を制御します。
 
 - PS2: ハンドル左右側の2つのボタンで、初期設定ではCH5を制御します。左右どちらのユーザーにも使いやすいよう、2つのPS2ボタンは同じ機能です。
 
-- PS3: ステアリングホイール前方のロータリーノブで、プッシュボタンPS3はロータリーノブDL1と一体です。PS3として設定すると押下で機能をトリガーし、回転ではトリガーしません。DL1として設定すると回転で機能をトリガーし、押下ではトリガーしません。PS3は初期設定で送信機バックライトを制御し、1回押すとOFF、もう一度押すとONになります。
+- PS3 の押しボタンは、ステアリングホイール前方のロータリーノブDL1と一体です。原典は、PS3への割当ては押下だけで働き、DL1への割当ては回転だけで働くと説明しています。この節でのPS3の初期押下機能はBacklightで、原典例では1回押すと消灯し、もう一度押すと点灯します。CH8のGyro mixingについては2.2.5のPS3／DL1の記載差を参照してください。
 
 - PS4: 送信機ベース部にあるボタンで、初期設定ではCH6を制御します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-103.webp" width={415} height={638} alt="RC8X 2.2.8" caption="RC8X 2.2.8" figureId="RC8X-P037-I01" />
+
 
 - PS5: ハンドル上部左右の2つのボタンで、初期設定ではCH7を制御します。2つのPS5ボタンは同じ機能です。
 
-- Steering switch (SS): 初期設定ではCH1、すなわちステアリングホイールの回転を制御します。ホイール回転時に他機能をON/OFFするようカスタマイズできます。
+- Steering switch (SS) は、原典での初期割当てはCH1のステアリング操作です。ホイールの回転に連動して他の機能をON／OFFする割当ても扱います。
 
-- Trigger switch (TS): 初期設定ではCH2、すなわちスロットルの前進/ブレーキ/後退を制御します。スロットル操作時に他機能をON/OFFするようカスタマイズできます。
+- Trigger switch (TS) は、原典での初期割当てはCH2のスロットル操作（前進、ブレーキ、後退）です。トリガーの操作に連動して他の機能をON／OFFする割当ても扱います。
 
-::: caution
+:::caution
 注意：(SS)はSteering Switch、(TS)はThrottle Switchを示します。送信機上のスイッチ位置は1.2.5を参照してください。
 :::
 
-- Dir.: ボタン方向です。normalまたはreverseを選択できます。青い選択ボックスをタップして「Nor.」または「Rev.」を設定すると、対応するサーボ表示は+100または-100になります。
+- Dir. はボタンの方向で、原典は青い欄の「Nor.」または「Rev.」を挙げています。対応するサーボ値の表示は+100または−100と説明されています。
 
-- Type: lockまたはjogを選択できます。lockは2ポジションスイッチとして使用でき、1回押すと一方の位置、もう一度押すともう一方の位置になります。jogは押している間だけ最大値（または最小値）になり、離すと元の値に戻ります。
+- Type は「lock」または「jog」です。原典の一般説明では、lockは押すたびに2つの位置を切り替えます。jogは押下時に最大値または最小値となり、解放時に「元の値」に戻るとしています。一方、同じ頁のPS1の「Nor.」＋「jog」例では押下+100、解放−100で、次頁の例は開始値を0としています。初回の出力、解放時や次回押下時の値は、対象機器・FWと割当て条件を確認するまで操作や動作判定に使用しないでください。
 
-- Nor.+jog: 初期値0から、押している間は+100になり、離すと-100になります。
+- Nor.+jog の原典例は開始0、押下+100、解放−100です。
 
-- Rev.+jog: 初期値0から、押している間は-100になり、離すと+100になります。
+- Rev.+jog の原典例は開始0、押下−100、解放+100です。
 
-- Nor.+lock: 初期値0から、1回押すと+100になり、もう一度押すと-100になります。
+- Nor.+lock の原典例は開始0、初回押下+100、次の押下−100です。
 
-- Rev.+lock: 初期値0から、1回押すと-100になり、もう一度押すと+100になります。
+- Rev.+lock の原典例は開始0、初回押下−100、次の押下+100です。
 
-::: note
-注：このメニューで各スイッチに機能を割り当てた後、別機能設定時に同じスイッチを再度選択すると、「Do you want to replace it?」が表示されます。元機能を維持する場合は「NO」、新機能へ置き換える場合は「YES」をクリックします。
+:::note
+原典は、別機能の設定で割当て済みのスイッチを選ぶと「Do you want to replace it?」が表示されると説明しています。「NO」は既存の割当てを維持し、「YES」は新しい機能へ置き換えます。対象機器と割当て状態を確認するまで、機能の置換操作は保留します。
 :::
+
+PS1の再割当ての原典例では、初期設定でCH4を制御するPS1をスクリーンショット用として選んだとき、「Do you want to replace it?」が表示されます。「YES」では新しいスクリーンショット機能に置き換わってCH4の割当てが外れます。「NO」ではCH4の割当てを維持し、スクリーンショット用には変更されません。対象機器と割当て状態を確認するまで切替操作は保留します。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-104.webp" width={394} height={460} alt="原典のScreenshot select画面。PS1で使用中のCH4について「CH4 occupies this button!」「Do you want to replace it?」とYES／NOを表示する例です。" caption="原典のScreenshot select画面。PS1で使用中のCH4について「CH4 occupies this button!」「Do you want to replace it?」とYES／NOを表示する例です。" figureId="RC8X-P038-I01" />
+
 
 PS buttons sound setting:
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-104.webp" width={394} height={460} alt="RC8X 2.2.8" caption="RC8X 2.2.8" figureId="RC8X-P038-I01" />
 
-右上の2/2をクリックしてSound setting menuに切り替えます。このメニューではPS1、PS2、PS3、PS4、PS5、PSS、PTSの音を設定できます。Auto、NONE、Audio source、Beep1-8、Warning1-20、System voice、Customized voice、Stop auditionを選択できます。PSSはsteering switchのプッシュ、PTSはthrottle switchのプッシュを示します。PSxUPはPS1-PS5を離したときの音、PSxDOWNは押したときの音です。
 
-初期設定の青い「Auto」選択ボックスをクリックしてサウンド一覧に入り、通知音を選択します。選択時に試聴でき、設定後はボタンを押すたびにその通知音が鳴ります。
+原典本文は右上の「2/2」によるSound settingへの切替を記載しています。原図の「Sound setting 2/2」はPS1〜PS5、PSS、PTSの音の設定例です。切替経路と適用FWは確認待ちです。Auto、NONE、Audio source、Beep1-8、Warning1-20、System voice、Customized voice、Stop auditionを選択できます。PSSはsteering switchのプッシュ、PTSはthrottle switchのプッシュを示します。PSxUPはPS1-PS5を離したときの音、PSxDOWNは押したときの音です。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-105.webp" width={416} height={710} alt="RC8X 2.2.8" caption="RC8X 2.2.8" figureId="RC8X-P038-I02" />
+原典では、工場出荷時の音として「Auto」を表示し、青い選択欄からサウンド一覧に入ると説明しています。音の選択時の試聴と、設定後にボタンを押すたびに鳴る通知音も記載されています。選択時の試聴と設定後の音は、対象FW、機能の割当てと音設定の適用確認まで判断を保留します。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-105.webp" width={416} height={710} alt="原典のSound setting 2/2。PSxUP、PSxDOWN、PS1〜PS5とPSS・PTSのAuto、AuditionのON、Audio sourceのBuzzer、Stop auditionの表示例です。" caption="原典のSound setting 2/2。PSxUP、PSxDOWN、PS1〜PS5とPSS・PTSのAuto、AuditionのON、Audio sourceのBuzzer、Stop auditionの表示例です。" figureId="RC8X-P038-I02" />
 
 - Auto: 工場出荷時設定の音です。
 
-- NONE: ボタンを押したときの音を鳴らしません。原文には続けて8種類のビープ音を選択できると記載されています。
+- NONE はボタン押下時に無音であることを示します。原典は同じ箇所で8種類のビープ音にも言及しています。
 
-- Audio source: 音の種類です。「Buzzer」と「Warning voice」を選択できます。
+- Audio source の原典の選択肢は「Buzzer」と「Warning voice」です。同じPSボタン音の節にはSystem voiceとCustomized voiceの説明も併記されています。対象FWの画面との対応を確認するまで、音源設定の操作案内は保留します。
 
 - Beep1-8: 8種類のブザー音です。
 
 - Warning1-20: 20種類の警告音です。
 
-- System voice: 初期状態で55種類の機能音声があります。ボタンの機能に合う音声を選択できます。例：DT1で4輪ステアリングを制御する場合、「4wd double」を選択すると送信機がその音声を読み上げます。
+- System voice は、原典では初期状態で55種類の機能音声があり、ボタンの機能に合う音声を選択する説明です。原典の例はDT1で4輪ステアリングを制御し、「4wd double」を選ぶと送信機がその音声を読み上げるというものです。対象FW、選択と読み上げ動作の適用確認まで操作案内は保留します。
 
-- Customized voice: テキスト読み上げソフトウェアで作成した音声を送信機へコピーし、選択できます。作成方法は2.12を参照してください。
+- Customized voice は、原典ではテキスト読み上げソフトウェアで作成した音声を送信機へコピーし、選択する説明です。作成方法の参照先は原典2.12です。対象FW、音声の転送・選択・読み上げの適用を確認するまで、これらの操作案内は保留します。
 
-- Stop audition: 画面下部のボタンがOFFで背景がグレーの場合、選択したブザー音や警告音を試聴します。ONで背景が青の場合、試聴しません。この機能はKey tone-settingメニューだけに適用されます。
+- Stop audition について、原典は灰色のOFFで選択したブザー音・警告音を試聴し、青色のONでは試聴しないと説明しています。原典の適用先はKey tone-settingメニューだけです。PSボタン音設定のこの説明と対象FWの画面との対応が確認できるまで、試聴や設定の案内は保留します。
 
-例：PS1は初期状態でチャンネル4を制御します。スクリーンショット用スイッチとしてPS1を再選択すると「Do you want to replace it?」と表示されます。「YES」を選択するとPS1はスクリーンショットを制御し、チャンネル4を制御しなくなります。「NO」ではチャンネル4の制御を維持し、スクリーンショットを制御しません。
+
 
 <span id="section-2.2.9"></span>
 
@@ -542,79 +606,84 @@ PS buttons sound setting:
 
 Double Ratioは各チャンネルのサーボ動作量を減らす機能です。動作量を増やすことはできません。左右別々に設定するEnd pointとは異なり、Double Ratioは左右両側の動作量に同時に影響します。スロットル比率を下げると、モデルの前進側およびブレーキ側の制御比率も下がります。設定範囲は0-100、初期値は100です。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-106.webp" width={409} height={641} alt="RC8X 2.2.9" caption="RC8X 2.2.9" figureId="RC8X-P039-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-106.webp" width={409} height={641} alt="原典のDouble Ratio画面例。Ratio switchはDT3、CH1〜CH8のMAXは100%と表示されています。本文の設定範囲・初期値とは区別します。" caption="原典のDouble Ratio画面例。Ratio switchはDT3、CH1〜CH8のMAXは100%と表示されています。本文の設定範囲・初期値とは区別します。" figureId="RC8X-P039-I01" />
 
-- Ratio switch: エンドポイントを切り替えるスイッチです。PS1、PS2、PS3、PS4、PS5、steering switch（SS）、trigger switch（TS）、DT1、DT2、DT3、DT4、DL1を割り当てられます。「NULL」は制御スイッチなしで現在の比率を直接実行することを示します。
+- Ratio switch の説明は、原典では「エンドポイントを切り替えるスイッチ」と記載されています。一方、NULLの説明は「切替スイッチなしで現在の比率が適用される」です。原典の割当て候補はPS1、PS2、PS3、PS4、PS5、Steering switch（SS）、Trigger switch（TS）、DT1、DT2、DT3、DT4、DL1です。エンドポイントと比率という表記の関係を確認するまで、切替・割当て操作の案内は保留します。
 
-<ManualVideo youtubeId="m00C4pvAyfI" title="Double Ratioチュートリアル" />
+[原典参考動画：Double Ratioチュートリアル](https://www.youtube.com/watch?v=m00C4pvAyfI)（内容未確認。操作や正常判定には使用しないでください。）
 
 <span id="section-2.2.10"></span>
 
 ### 2.2.10 フェイルセーフ（Fail-safe）
 
-何らかの理由で受信機が送信機信号を受信できなくなった場合のサーボ動作位置を設定します。初期値は0%です。この場合、受信できなくなるとスロットル出力は停止し、サーボは受信喪失直前の位置を保持します。
+受信機が送信機の信号を受信できなくなった場合のサーボ動作位置を設定する機能です。原典本文は初期値を0%とし、その場合は受信喪失時にスロットル出力が停止し、サーボは受信喪失直前の位置を保持すると説明しています。原図はCH1〜CH8をすべて100%とした画面例です。本文の初期値と画面の状態を同一視せず、対象受信機・ESC・モデルでの動作を確認するまで、停止・保持の保証と設定操作は保留します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-107.webp" width={375} height={585} alt="RC8X 2.2.10" caption="RC8X 2.2.10" figureId="RC8X-P040-I03" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-107.webp" width={375} height={585} alt="原典のFail-safe画面例。CH1〜CH8はすべて100%と表示。本文の初期値0%と現在機器の設定値を同一視しないでください。" caption="原典のFail-safe画面例。CH1〜CH8はすべて100%と表示。本文の初期値0%と現在機器の設定値を同一視しないでください。" figureId="RC8X-P040-I03" />
 
-モデルに応じて、フェイルセーフ作動時にサーボを任意の設定位置へ動かす値を設定できます。ガソリンエンジンカーでは、安全のため、スロットルチャンネルをブレーキがかかる方向に設定することを推奨します。
+原典は車両やボートに応じて、フェイルセーフ作動時のサーボ位置をあらかじめ設定する機能を説明しています。ガソリンエンジンカーでは、スロットルチャンネルをブレーキがかかる方向に設定することを安全上の推奨として挙げています。対象機器での作動条件を確認するまで、設定・試験操作の案内は保留します。
 
 <span id="section-2.2.11"></span>
 
 ### 2.2.11 Receiver setting
 
-RC8Xには標準でR8FG受信機が付属し、初期状態でバインド済みです。新しい対応受信機を購入した場合は、使用前にバインドが必要です。手順は1.3.2「Binding」を参照してください。
+原典は、RC8Xに標準付属するR8FGは初期状態でバインド済みで、新しい対応受信機には使用前のバインドが必要と説明しています。原典の参照先は1.3.2「Binding」です。対象受信機の版・生産日・FWを確認するまで、プロトコル選択、バインド、サーボスピード変更の操作案内は保留します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-108.webp" width={402} height={465} alt="RC8X 2.2.11" caption="RC8X 2.2.11" figureId="RC8X-P040-I02" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-108.webp" width={402} height={465} alt="原典のReceiver setting画面例。FHSS V1が選択され、PWM分解能2048の説明があります。R8FG V1.0はFHSS V2非対応という注記も表示されています。" caption="原典のReceiver setting画面例。FHSS V1が選択され、PWM分解能2048の説明があります。R8FG V1.0はFHSS V2非対応という注記も表示されています。" figureId="RC8X-P040-I02" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-109.webp" width={392} height={461} alt="RC8X 2.2.11" caption="RC8X 2.2.11" figureId="RC8X-P040-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-109.webp" width={392} height={461} alt="原典のReceiver setting画面例。FHSS V2が選択され、Servo Speedは14 ms、PWM分解能4096の説明があります。R8FG V1.0のFHSS V2非対応注記は原典の記載です。" caption="原典のReceiver setting画面例。FHSS V2が選択され、Servo Speedは14 ms、PWM分解能4096の説明があります。R8FG V1.0のFHSS V2非対応注記は原典の記載です。" figureId="RC8X-P040-I01" />
 
-- Receiver select: FHSS V1受信機のPWM出力分解能は2048、FHSS V2受信機のPWM出力分解能は4096です。分解能が高いほど、サーボ動作角度はより細かくなります。
+- Receiver select では、原典はFHSS V1のPWM出力分解能を2048、FHSS V2を4096とし、分解能が高いほどサーボ動作角度を細かくできると説明しています。これらは原典の仕様説明であり、現在の受信機への適用確認とは分けて扱います。
 
-- 「Receivers List」をクリックして、現在使用している受信機がリストに属するか確認できます。該当する場合は右側のボックスをクリックして現在の受信機タイプを確定します。該当しない場合、このリストは選択しないでください。
+- 「Receivers List」は、原典では使用する受信機モデルが該当一覧に含まれるか確認するための表示です。含まれる場合に右側のボックスでタイプを確定する説明があり、含まれない一覧は選択しないよう注意されています。現在の受信機での選択操作は確認待ちです。
 
-ここで選択した受信機リストに実際の受信機モデルが含まれていない場合、バインドに成功しないことがあります。例：RC8XでR7FG受信機を使用する場合、コードを一致させるにはFHSS V1を選択する必要があります。FHSS V2を選択するとバインドに成功しません。
+原典は、選択した一覧に実際の受信機モデルが含まれていないとバインドに成功しない場合があると説明しています。R7FGの例はFHSS V1で、FHSS V2ではバインドしないという記載です。受信機の版・生産日と対象FWへの適用確認まで、この例を選択手順としては使用しないでください。
 
-原図のリスト表示：FHSS V1にはR4F、R4FGM V1.1、R6F、R6FG、R7FG、R8EF、R8F、R8FG V1.0、R8FM、R8SM、R8XM、R8FGHが掲載されています。FHSS V2にはR8FG V2.0、R4FGM V2.0、R8FG V2.1、R4FGM V2.1、R8FGH、R8XMが掲載されています。これは原図時点の表示です。リビジョン・生産日の条件は以下の本文を参照してください。
+原図（公式英語PDF 41ページ）のリスト表示：FHSS V1にはR4F、R4FGM V1.1、R6F、R6FG、R7FG、R8EF、R8F、R8FG V1.0、R8FM、R8SM、R8XM、R8FGHが掲載されています。FHSS V2にはR8FG V2.0、R4FGM V2.0、R8FG V2.1、R4FGM V2.1、R8FGH、R8XMが掲載されています。これは原図時点の表示です。リビジョン・生産日の条件は以下の本文を参照してください。 R8FGHとR8XMは両一覧に掲載されています。同じ機種名の掲載だけで、現在の受信機の版や対応プロトコルを確定することはできません。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-110.webp" width={366} height={431} alt="原典のFHSS V1 Receivers List。本文に列挙したモデル名の原図です。受信機の版や現在の対応をこの図だけでは確定しません。" caption="原典のFHSS V1 Receivers List。本文に列挙したモデル名の原図です。受信機の版や現在の対応をこの図だけでは確定しません。" figureId="RC8X-P041-I01" />
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-111.webp" width={358} height={247} alt="原典のFHSS V2 Receivers List。R8FGHとR8XMはV1側にも掲載されています。対応世代は原典本文の版・日付条件と分けて確認する必要があります。" caption="原典のFHSS V2 Receivers List。R8FGHとR8XMはV1側にも掲載されています。対応世代は原典本文の版・日付条件と分けて確認する必要があります。" figureId="RC8X-P041-I02" />
+
 
 Servo Speed:
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-110.webp" width={366} height={431} alt="RC8X 2.2.11" caption="RC8X 2.2.11" figureId="RC8X-P041-I01" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-111.webp" width={358} height={247} alt="RC8X 2.2.11" caption="RC8X 2.2.11" figureId="RC8X-P041-I02" />
 
-1. Transmitter: RC8XのファームウェアをV1.1.5以上へ更新し、FHSS V2プロトコルを選択するとこのオプションが表示されます。サーボスピードは14ms、4ms、3msから選択できます。工場出荷時のサーボスピードは14ms（アナログサーボ速度）で、4msと3msはデジタルサーボ速度です。
 
-2. Receiver: デジタルサーボを使用する場合、4msまたは3msのサーボスピードを選択する必要があります。使用している受信機がデジタルサーボに対応しているか確認してください。原文時点でデジタルサーボに対応するRadioLink受信機は、R8FG V2.1、R4FGM V2.1、工場出荷日が2023/4/26以降のR8FGおよびR4FGMです。他バージョンのRadioLink受信機はデジタルサーボに対応していません。それらで4msまたは3msを選択しても、初期サーボスピードは14msです。RadioLinkは今後、デジタルサーボ対応受信機モデルを追加予定です。RadioLink公式Webサイトを確認してください。
 
-3. Status indication: サーボスピード切替時に受信機の緑LEDが2回点滅すると、サーボスピード切替成功を示します。点滅しない場合は、切替失敗または現在の受信機がデジタルサーボ非対応であることを示します。
+1. Transmitter：原典がServo Speedの表示条件として挙げるのは、RC8XのFW V1.1.5以上とFHSS V2です。選択肢は14 ms、4 ms、3 msで、工場出荷時の初期値は14 ms（アナログサーボ用）、4 msと3 msはデジタルサーボ用と説明されています。更新・選択・切替の操作案内は適用確認まで保留します。
 
-::: caution
+2. Receiver：原典は、デジタルサーボには4 msまたは3 msを選ぶ説明と、受信機の対応確認を求めています。原典が挙げる対応受信機はR8FG V2.1、R4FGM V2.1、および原典の「factory date」が2023年4月26日以降のR8FG・R4FGMです。他の版では4 msまたは3 msを選んでも、原典では14 msになると記載されています。「factory date」の語を工場出荷日と断定せず、FHSS世代の2月6日の条件とも区別します。今後の対応機種追加と公式サイトでの確認も原典の案内です。現在の機器の対応と設定操作は確認待ちです。
+
+3. Status indication：原典は、サーボスピードの切替時に受信機の緑LEDが2回点滅すれば切替成功を示すと説明しています。点滅しない場合の記載は、切替失敗、または現在の受信機がデジタルサーボに非対応という二つの可能性です。現在の機器での操作と成功判定は適用確認まで保留します。
+
+:::caution
 注意：
+
+1. 原典の注意では、R8FG V1.0は生産日が2023年2月6日より前でFHSS V1のみ、R8FG V2.0以降は生産日が同日以降でFHSS V2のみと記載されています。モデル操作前に正しいプロトコルを確認し、誤選択では一部機能が正常に動作しないという警告も保持します。この世代の境界と、デジタルサーボ対応のfactory date条件は別の記載です。対象の版を確認するまで選択操作は保留します。
+
+2. このページはRC8X対応受信機の機種を表示するためのものと原典は説明しています。原典は、RC8Xの対応受信機が更新されるため、[Radiolink公式サイト](https://www.radiolink.com/)で新しい受信機とFWを確認するよう案内しています。この原典の一覧は掲載時点の表示であり、現在の対応を保証するものではありません。
 :::
-
-1. RC8XにはR8FG受信機が付属します。R8FG V1.0（生産日が2023年2月6日より前）はFHSS V1プロトコルのみ対応し、FHSS V2には対応しません。R8FG V2.0以降（生産日が2023年2月6日以降）はFHSS V2プロトコルのみ対応します。モデル操作前に受信機プロトコルが正しく選択されていることを確認してください。正しくない場合、一部機能が正常に動作しません。
-
-2. RC8X対応受信機は継続的に更新されます。新発売の受信機確認や最新ファームウェア取得のため、RadioLink公式Webサイト www.radiolink.com を確認してください。このページはRC8X対応受信機モデルを表示するためのものです。
 
 <span id="section-2.2.12"></span>
 
 ### 2.2.12 Subsidiary ID mode
 
-RC8Xは複数受信機とバインドできます。RC8Xと複数受信機のバインドが成功し、RC8Xとすべてのペアリング済み機器を同時にONにした場合、使用方法は2通りあります。
+原典は、RC8Xと複数受信機がバインド済みで、すべての機器が同時に通電されている場合の二つの使用方法を説明しています。見出しと画面は「Subsidiary ID」、本文は「Subsidary ID」と表記されているため、それぞれ原典の表記として保持します。対象機器とバインド・IDの適用条件を確認するまで、バインド、通電、切替、走行の操作案内は保留します。
 
-1. Subsidary ID機能がOFFの場合、RC8Xは複数機器を同時に制御できます。
+1. 原典は、Subsidary IDがOFFの場合、RC8Xが複数の機器を同時に制御できると説明しています。
 
-2. Subsidary ID機能がONの場合、選択したSubsidary IDに応じて指定機器を制御できます。RC8Xには16グループのSubsidary ID機能があり、各IDは1台の受信機に対応します。先にSubsidary IDを設定してください。すべての機器をONにした状態で、Subsidary ID機能によりそのうち1台を制御できます。このとき他の機器は待機状態です。
+2. 原典のON時の説明は、16グループのIDに各1台の受信機を対応させ、先にIDを設定したうえで、すべての機器が通電されていても選択したIDの1台を制御し、ほかは待機するというものです。これは原典の機能説明であり、現在の機器の動作保証や設定指示ではありません。
 
-例：RC8Xをトラックと車にバインドして両方をONにします。まずRC8Xで車をトラックの荷台まで走らせ、その後トラック側の受信機IDへ切り替えて、車を目的地まで運びます。
+原典のデモは、RC8Xとトラック・車をバインドして両方を通電し、車をトラックの荷台へ移動した後、トラック側の受信機IDへ切り替えて車を目的地まで運ぶ例です。この例の条件を現在の機器へ適用した走行手順は保留します。
 
 Subsidary ID mode設定手順：
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-112.webp" width={389} height={168} alt="RC8X 2.2.12" caption="RC8X 2.2.12" figureId="RC8X-P042-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-112.webp" width={389} height={168} alt="原典のSubsidiary ID mode画面例。モードはOFF、IDはID_0と表示されています。本文の設定例と現在のバインド状態の保証ではありません。" caption="原典のSubsidiary ID mode画面例。モードはOFF、IDはID_0と表示されています。本文の設定例と現在のバインド状態の保証ではありません。" figureId="RC8X-P042-I01" />
 
-1. 「Subsidary ID mode」右側のボタンをタップし、「OFF」から「ON」に変更します。車両またはボートに応じてID番号を設定し、各受信機のバインドとパラメーター設定を完了します。
+1. 原典の設定例では、「Subsidary ID mode」右側のボタンでOFFからONへ変更し、車両・ボートに応じたID番号と各受信機のバインド・パラメーター設定を扱います。適用が未確認のため、この例を現在の機器での実行手順としては案内しません。
 
-2. Subsidary ID mode設定が完了すると、対応するID番号がRC8Xメイン画面に表示されます（例：ID_1）。「-」または「+」でID番号を変更し、「Reset」をクリックするとID番号はID_0へ戻ります。
+2. 原典は、設定後のメイン画面のID表示例をID_1とし、−／＋でID番号を変更、ResetでID_0へ戻すと説明しています。原図の表示はOFFとID_0です。設定・切替と待機状態への適用は確認待ちです。
 
 <span id="section-2.3"></span>
 
@@ -624,29 +693,29 @@ Subsidary ID mode設定手順：
 
 ### 2.3.1 Receiver signal
 
-このメニューでは、受信機の現在の信号強度（RSSI）を表示し、低RSSI値のアラームモード、バイブレーションモード、アラームしきい値、アラーム間隔を設定できます。
+原典のこのメニューは、受信機の現在の信号強度（RSSI）の表示と、低RSSIのアラームモード、振動モード、しきい値、警告間隔の設定を説明しています。対象受信機・FWと警告条件を確認するまで、設定と値に基づく動作判定の案内は保留します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-113.webp" width={385} height={429} alt="RC8X 2.3.1" caption="RC8X 2.3.1" figureId="RC8X-P042-I02" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-113.webp" width={385} height={429} alt="原典のReceiver signal画面例。Current signalは0 dbm、Alarm sound typeはNULL、Vibration typeはInhibit、Alarm limitは−40 dbm、Alarm intervalは10 S。表示例と本文の初期値・項目名を区別してください。" caption="原典のReceiver signal画面例。Current signalは0 dbm、Alarm sound typeはNULL、Vibration typeはInhibit、Alarm limitは−40 dbm、Alarm intervalは10 S。表示例と本文の初期値・項目名を区別してください。" figureId="RC8X-P042-I02" />
 
-- Current signal: 初期値はNULLです。信号強度テレメトリー機能を持つ受信機とRC8Xのバインド後、RSSI値が表示され、受信機と送信機の距離に応じて変化します。
+- Current signal の初期値は原典本文ではNULLです。原典は信号強度テレメトリー機能のある受信機とのバインド後にRSSIを表示し、送受信機間の距離に応じて値が変わると説明しています。原図のCurrent signalは0 dbmという表示例です。本文の初期値と同一状態とは扱いません。
 
-- Alarm mode type: 初期値は「NULL」です。現在信号値が設定したアラームしきい値を下回ると送信機が警告します。音声および20種類の警告を設定できます。
+- Alarm mode type は原典本文では初期値NULLとされ、現在信号が設定しきい値を下回ると送信機が警告し、音や20種類の警告を設定できると記載されています。原図の項目名はAlarm sound typeで、表示はNULLです。NULLと警告動作の関係を推測で確定せず、対象FWの条件確認まで設定と警告の保証は保留します。
 
-- Vibration mode: 初期値は「Inhibit」です。「Mode1」「Mode2」「Mode3」を選択できます。
+- Vibration mode の初期値は原典ではInhibitで、Mode1、Mode2、Mode3が選択肢です。原図にもInhibitが表示されています。
 
-- Alarm limit: 低RSSIアラーム値の初期値は-40dBmです。現在信号が-40dBm未満になると、送信機が音声または警告で通知します。低RSSIアラーム値は0dBmから-100dBmまで設定でき、最適値は操作距離試験に依存します。
+- Alarm limit の初期値は原典では−40 dBmです。現在信号が−40 dBm未満の場合に送信機が音または警告で通知すると説明されています。原典の設定範囲は0〜−100 dBmで、最適値は操作距離試験に依存すると記載されています。対象機器での値・通知条件と距離試験の適用は確認待ちです。
 
-- Alarm interval: アラーム間隔です。低RSSI値が設定したアラーム値より低い場合、初期設定では10秒ごとに1回警告します。間隔はカスタマイズできます。
+- Alarm interval はRSSIの警報間隔です。原典本文では「低RSSIの警報値」が設定値を下回る場合、初期設定で10秒ごとに1回警報を出すと説明しています。間隔は変更できます。ここでの「低RSSIの警報値」と前頁の「現在の信号値」の関係は、原典の用語差があるため確認待ちです。
 
-::: caution
+:::caution
 注意：
+
+1. 原典は、設定後も送信機と受信機が正しく接続されていない場合にも送信機が警報を出すと説明しています。
+
+2. この箇所の原典は送受信機を60 cm離したときの正常範囲を0〜−30 dBmとし、値が0に近いほど信号が強いと説明しています。ホーム画面の説明にある0〜30 dBmとは符号が一致しません。対象受信機と測定条件を確認するまで、数値による正常判定は保留します。
+
+3. 原典は、受信機の信号が弱い場合の警報と、送信機・受信機が通信しているかの試験を用途に挙げています。原典の試験方法は1.3.7を参照してください。対象機器と測定条件の確認まで、試験値の適用と通電を伴う操作は保留します。
 :::
-
-1. 設定が完了していても、送信機と受信機が正しく接続されていない場合、送信機はアラームを出します。
-
-2. 送信機と受信機の距離が60cmのとき、RSSI値が0から-30dBmの範囲であれば正常です。値が0に近いほど信号は強くなります。
-
-3. この機能は受信機信号が弱い場合の警告だけでなく、送信機と受信機が正常に通信しているかの試験にも使用できます。RSSI試験方法は1.3.7を参照してください。
 
 <span id="section-2.3.2"></span>
 
@@ -660,17 +729,17 @@ Subsidary ID mode設定手順：
 
 受信機の入力電圧です。
 
-- Current voltage: 初期値は0.0Vです。受信機とRC8Xのバインドに成功すると、受信機の現在入力電圧が表示されます。
+- Current voltage の初期表示は0.0 Vです。受信機とRC8Xのバインドに成功すると、受信機の現在の入力電圧を表示すると原典は説明しています。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-114.webp" width={381} height={431} alt="RC8X 2.3.3" caption="RC8X 2.3.3" figureId="RC8X-P043-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-114.webp" width={381} height={431} alt="原典のReceiver voltage画面。Current voltageは0.0 V、Minimum欄のAlarm sound typeはNULL、Vibration typeはInhibit、Alarm voltageは0.0 V、Alarm intervalは10 Sの表示例です。本文のAlarm voltage初期値4.5 Vと区別します。" caption="原典のReceiver voltage画面。Current voltageは0.0 V、Minimum欄のAlarm sound typeはNULL、Vibration typeはInhibit、Alarm voltageは0.0 V、Alarm intervalは10 Sの表示例です。本文のAlarm voltage初期値4.5 Vと区別します。" figureId="RC8X-P043-I01" />
 
-- Alarm sound type: 初期値は「NULL」です。現在の受信機入力電圧が設定したアラーム電圧を下回ると、送信機が警告します。音声および20種類の警告を選択できます。
+- Alarm sound type の初期値は「NULL」です。原典は、受信機の入力電圧が設定しきい値を下回ると送信機が警報を出し、音と20種類の警告を選べると説明しています。初期値「NULL」での実際の警報音と通知の条件は、対象FWと音設定の確認待ちです。
 
 - Vibration type: 初期値は「Inhibit」です。「Mode1」「Mode2」「Mode3」を選択できます。
 
-- Alarm voltage: 初期値は4.5Vです。現在の受信機入力電圧が4.5V未満になると送信機が警告します。3.3Vから12Vまで選択できます。
+- Alarm voltage は警報しきい値です。原典本文の初期値は4.5 Vで、設定範囲は3.3〜12 Vです。本文は、受信機入力電圧が初期しきい値4.5 Vを下回ると送信機が警報を出すと説明しています。一方、原図のAlarm voltage欄は0.0 Vで、Current voltage欄も0.0 Vです。両欄と本文の初期値を区別し、対象受信機に使えるしきい値と電源条件、警報音・振動の動作は確認待ちとします。
 
-- Alarm interval: 現在の受信機入力電圧が設定したアラーム電圧を下回る場合、初期設定では10秒ごとに1回警告します。間隔はカスタマイズできます。
+- Alarm interval は受信機電圧警報の間隔です。受信機入力電圧が設定しきい値を下回る間、原典の初期設定は10秒ごとに1回の警報です。間隔は変更できます。しきい値と実際の通知の適用確認まで、設定・接続・通電試験の案内は保留します。
 
 <span id="section-2.3.4"></span>
 
@@ -678,19 +747,22 @@ Subsidary ID mode設定手順：
 
 1.3.3「Receiver Connection」を参照してください。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-115.webp" width={380} height={392} alt="RC8X 2.3.4" caption="RC8X 2.3.4" figureId="RC8X-P043-I02" />
+
 
 <span id="section-2.3.5"></span>
 
 ### 2.3.5 Telemetry broadcast
 
-- Auto: 現在の信号強度、現在の受信機入力電圧、現在の送信機電圧、EXT電圧など、センサー状態を音声で自動読み上げします。右側ボタンがOFFで背景がグレーの場合は自動読み上げOFF、ONで背景が青の場合は自動読み上げONです。
+- Auto はセンサーの状態を音声で自動読み上げする機能です。原典は現在の信号強度、受信機入力電圧、送信機電圧、EXT電圧などを挙げています。右側のボタンは、灰色のOFFで自動読み上げ無効、青色のONで有効を示すと説明されています。
 
-- Switch: PS1/PS2/PS3/PS4/PS5/Steering/Triggerを、センサー状態と時間の自動読み上げ機能をONにするスイッチとして設定できます。両方の自動読み上げがONの場合、メニューの順序リストに従って読み上げます。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-115.webp" width={380} height={392} alt="原典のTelemetry broadcast画面。Autoは灰色のOFF、SwitchとStop broadcast buttonはNULL、Broadcast intervalは1 mの表示例です。" caption="原典のTelemetry broadcast画面。Autoは灰色のOFF、SwitchとStop broadcast buttonはNULL、Broadcast intervalは1 mの表示例です。" figureId="RC8X-P043-I02" />
 
-- Stop broadcast button: PS1/PS2/PS3/PS4/PS5/Steering/Triggerを、現在の読み上げを停止するスイッチとして設定できます。
 
-- Broadcast interval: 読み上げ間隔です。センサー状態と時間の自動読み上げ機能がONの場合、初期設定では1分ごとに1回読み上げます。間隔はカスタマイズできます。
+- Switch には、センサー状態と時間の自動読み上げを有効にする操作部としてPS1〜PS5、Steering、Triggerを割り当てられると原典は説明しています。両方の自動読み上げが有効な場合は、メニューの一覧順に読み上げます。
+
+- Stop broadcast button には、現在の読み上げを止める操作部としてPS1〜PS5、Steering、Triggerを割り当てられると原典は説明しています。
+
+- Broadcast interval は自動読み上げの間隔です。原典ではセンサー状態と時間の自動読み上げが有効な場合、初期設定で1分ごとに1回読み上げます。間隔は変更できます。通知内容、音の設定、およびスイッチの割当ての適用は、対象機器・FWと現在の設定の確認待ちです。
 
 <span id="section-2.4"></span>
 
@@ -700,323 +772,389 @@ Subsidary ID mode設定手順：
 
 ### 2.4.1 ステアリングカーブ（Steering curve）
 
-ニュートラル付近のステアリングサーボ感度を変更します。最大サーボ動作量には影響しません。「Fine tune」では左右別々にレートを調整できます。TypeはEXP（Steering Exponential）またはVTRを選択でき、初期設定はEXPです。
+ステアリングカーブは、中立付近のステアリングサーボの感度を調整する機能です。サーボの最大動作量は変わりません。Fine tuneで左右を個別に調整できます。TypeはEXP（Steering Exponential）とVTRから選べ、初期設定はEXPです。原典は、EXPでは中立からエンドポイントまでが曲線、VTRでは中立からハイポイントまでが直線で変化すると説明しています。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-116.webp" width={385} height={644} alt="RC8X 2.4.1" caption="RC8X 2.4.1" figureId="RC8X-P044-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-116.webp" width={385} height={644} alt="原典のSteering curveのEXP画面例。TypeはEXP、Quick/SlowはQuick、EXP rateとFine tune(left)・Fine tune(right)は0%の表示です。" caption="原典のSteering curveのEXP画面例。TypeはEXP、Quick/SlowはQuick、EXP rateとFine tune(left)・Fine tune(right)は0%の表示です。" figureId="RC8X-P044-I01" />
 
-- EXP curve: ニュートラル位置とエンド付近のステアリング感度を調整します。Quick EXPでEXP rateを100%にすると、舵角範囲の前半80%でステアリング加速が完了し、前半の舵角変化が後半より速くなります。Slow EXPはその逆です。
+- EXP curve は中立位置と両端のステアリング感度を調整します。原典のQuick EXP、EXP rate 100%の例では、EXPの中心線を基準に、舵角範囲の最初の80%でステアリングの加速が完了し、舵角の前半の変化が後半より速くなります。Slow EXPの変化は逆と説明されています。
 
-- Quick/Slow: +100はQuick、-100はSlowを示します。縦カーソル線はステアリングホイール操作に連動します。
+- Quick/Slow は+100がQuick、−100がSlowです。縦のカーソル線はステアリングホイールの操作に連動します。
 
-- EXP rate: 初期値は0%、設定範囲は-100%-+100%です。左右ステアリング感度を同じ比率で調整します。
+- EXP rate の初期値は0%、設定範囲は−100%〜+100%です。この値によって左右のステアリング感度を同じ比率で調整します。原典は「+」で値を上げ、「-」で下げ、EXP rateが0%以外の場合にQuickまたはSlowで値をすばやく切り替えると説明しています。
 
-- Fine tune(left/right): 左右ステアリングカーブを別々に設定します。初期値は0%、設定範囲は-200%-+200%です。
+- Fine tune(left)とFine tune(right)は左右のステアリングカーブを個別に調整します。左右とも初期値は0%、設定範囲は−200%〜+200%です。Fine tune(right)の原典説明では「-」で値を下げ、「+」で上げます。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-117.webp" width={393} height={645} alt="RC8X 2.4.1" caption="RC8X 2.4.1" figureId="RC8X-P045-I01" />
 
-- VTR curve: ニュートラルポイントからハイポイントまで直線カーブでステアリング動作を変化させます。VTR rateは-100%-+100%、VTR point初期値は50、設定範囲は0-100です。
 
-VTR rateの初期値は0%です。Quick VTRでVTR rateを100%にすると、VTRの中心線を境に、舵角範囲の前半80%でステアリング加速が完了し、前半の変化が後半より速くなります。Slow VTRは逆です。+100はQuick、-100はSlowを示し、縦カーソル線はステアリングホイール操作に連動します。EXP/VTRとも「+」でレートを上げ、「-」で下げます。レートが0%以外の場合、「Quick」または「Slow」をクリックして値をすばやく切り替えられます。VTRでもFine tune(left/right)を個別に設定でき、初期値は0%、範囲は-200%-+200%です。VTR pointが50の場合、ハイポイントは左右サーボ舵角範囲の半分に達します。
+- VTR curve は中立位置からハイポイントまでを直線で変化させます。原典のQuick VTR、VTR rate 100%の例では、VTRの中心線を基準に、舵角範囲の最初の80%でステアリングの加速が完了し、前半の変化が後半より速くなります。Slow VTRの変化は逆と説明されています。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-117.webp" width={393} height={645} alt="原典のSteering curveのVTR画面例。TypeはVTR、Quick/SlowはQuick、VTR rateと左右のFine tuneは0%、VTR pointは50の表示です。" caption="原典のSteering curveのVTR画面例。TypeはVTR、Quick/SlowはQuick、VTR rateと左右のFine tuneは0%、VTR pointは50の表示です。" figureId="RC8X-P045-I01" />
+
+
+- VTRのQuick/Slowは+100がQuick、−100がSlowです。縦のカーソル線はステアリングホイールの操作に連動します。
+
+- VTR rate の初期値は0%、設定範囲は−100%〜+100%です。左右の感度を同じ比率で調整します。原典は「+」で値を上げ、「-」で下げ、VTR rateが0%以外の場合にQuickまたはSlowですばやく切り替えると説明しています。
+
+- VTRでもFine tune(left)とFine tune(right)で左右を個別に調整します。左右とも初期値は0%、設定範囲は−200%〜+200%です。Fine tune(right)の原典説明では「-」で値を下げ、「+」で上げます。
+
+- VTR point はハイポイント側の舵角範囲を制限する項目です。設定範囲は0〜100、初期値は50です。原典では50の場合、ハイポイントが左または右のステアリングサーボの舵角範囲の半分に達します。
+
+これらの表示と数値は原典のステアリング用の条件です。対象機器、FWと舵角の適用確認まで、設定操作は保留します。
 
 <span id="section-2.4.2"></span>
 
 ### 2.4.2 スロットルカーブ（Throttle curve）
 
-スロットル高側のサーボ動作を速く、または穏やかにします。サーボ最大動作量には影響しません。Throttle curve typeはEXP、VTR、Multiple point curveの3種類を選択できます。
+スロットルカーブは、スロットルを開く側（前進側）のサーボの応答を速くしたり穏やかにしたりする機能です。サーボの最大動作量は変わりません。TypeではEXP、VTR、Multiple pointを選べます。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-118.webp" width={390} height={571} alt="RC8X 2.4.2" caption="RC8X 2.4.2" figureId="RC8X-P045-I02" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-118.webp" width={390} height={571} alt="原典のThrottle curveのEXP画面例。TypeはEXP、Quick/SlowはQuick、EXP rateは0%の表示です。" caption="原典のThrottle curveのEXP画面例。TypeはEXP、Quick/SlowはQuick、EXP rateは0%の表示です。" figureId="RC8X-P045-I02" />
 
-- EXP curve: ニュートラル位置からハイポイントまで曲線でスロットル動作を変化させます。EXP rate初期値は0%、設定範囲は-100%-+100%です。
+- EXP curve は中立からハイポイントまでのスロットル動作を曲線で変化させます。Quick/Slowは+100がQuick、−100がSlowです。縦のカーソル線はスロットルトリガーの操作に連動します。EXP rateの初期値は0%、設定範囲は−100%〜+100%です。原典は「+」で値を上げ、「-」で下げ、EXPの値が0%以外の場合にQuickまたはSlowで値をすばやく切り替えると説明しています。
 
-- VTR curve: ニュートラルポイントからハイポイントまで直線カーブでスロットル動作を変化させます。VTR rate初期値は0%、設定範囲は-100%-+100%です。
+- VTR curve は中立からハイポイントまでのスロットル動作を直線で変化させます。Quick/Slowは+100がQuick、−100がSlowです。縦のカーソル線はスロットルトリガーの操作に連動します。VTR rateの初期値は0%、設定範囲は−100%〜+100%で、原典は「+」で値を上げ、「-」で下げると説明しています。一方、VTR rateの段落でQuickまたはSlowへの切替条件は「EXPの値が0%以外」と記載されています。対象FWでのVTR切替条件は確認待ちです。
 
-- VTR point: ハイポイントの舵角範囲を制限します。初期値は50、設定範囲は0-100です。
+- VTR point は、原典ではハイポイント側の動作範囲を制限する項目です。初期値は50、範囲は0〜100です。このスロットル節の原典は、50の場合にハイポイントが「左右いずれかのステアリングサーボ」の舵角範囲の半分に達すると説明しています。原図の項目名は「Point」です。ステアリングサーボへの言及を、スロットルの挙動に読み替えられるかは確認待ちです。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-119.webp" width={375} height={260} alt="RC8X 2.4.2" caption="RC8X 2.4.2" figureId="RC8X-P046-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-119.webp" width={375} height={260} alt="原典のThrottle curveのVTR画面部分。TypeはVTR、Quick/SlowはQuick、VTR rateは0%、画面のPointは50です。本文のステアリングサーボへの言及をスロットルに適用できるかは確認待ちです。" caption="原典のThrottle curveのVTR画面部分。TypeはVTR、Quick/SlowはQuick、VTR rateは0%、画面のPointは50です。本文のステアリングサーボへの言及をスロットルに適用できるかは確認待ちです。" figureId="RC8X-P046-I01" />
 
-- Point: 路面グリップが良い場合は各カーブをプラス側（quick rate）に、滑りやすく駆動輪がグリップしない場合はマイナス側（slow rate）に設定します。
+- Point の説明で原典は、地形の条件が良く路面にグリップがある場合は各カーブを正側（Quick）、路面が滑りやすく駆動輪がグリップしない場合は各カーブを負側（Slow）にする例を挙げています。機体・路面・設定の適用条件は確認待ちです。
 
-- Multiple point: ニュートラル位置からハイポイントまでに9点を設定できます。Point 1-9の初期値は10、20、30、40、50、60、70、80、90で、各点0-100を選択できます。
+- Multiple point では中立からハイポイントまでの間に9点を設定できます。Point 1〜9の初期値は順に10、20、30、40、50、60、70、80、90です。各点の設定範囲は0〜100です。原典のPoint 9の行には「-」で値を下げ、「+」で上げる説明があります。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-120.webp" width={381} height={622} alt="RC8X 2.4.2" caption="RC8X 2.4.2" figureId="RC8X-P046-I02" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-120.webp" width={381} height={622} alt="原典のThrottle curveのMultiple point画面例。TypeはMultiple pointで、Point 1〜9は順に10、20、30、40、50、60、70、80、90です。" caption="原典のThrottle curveのMultiple point画面例。TypeはMultiple pointで、Point 1〜9は順に10、20、30、40、50、60、70、80、90です。" figureId="RC8X-P046-I02" />
 
-EXP/VTRのQuickは+100、Slowは-100を示します。縦カーソル線はスロットルトリガー操作に連動します。「+」でレートを上げ、「-」で下げます。原文では、EXP rateが0%以外の場合に「Quick」または「Slow」をクリックして値をすばやく切り替えると記載されています。VTR pointが50の場合、ハイポイントは舵角範囲の半分に達します。Multiple pointの各ポイントも「+」「-」で増減します。
+原典が挙げるスロットル側のカーブと各表示は、該当する項目に記載しています。対象機器、FW、車両とブレーキ側との関係を確認するまで、カーブの設定、通電・走行による確認と反応の判定は保留します。
 
 <span id="section-2.4.3"></span>
 
 ### 2.4.3 ブレーキカーブ（Brake curve）
 
-スロットルのブレーキ側サーボ動作を速く、または穏やかにします。サーボ最大動作量には影響しません。Brake curve typeはEXP、VTR、Multiple point curveの3種類を選択できます。
+ブレーキカーブは、スロットルのブレーキ側のサーボ応答を速くしたり穏やかにしたりする機能です。サーボの最大動作量は変わりません。TypeではEXP、VTR、Multiple pointを選べます。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-121.webp" width={394} height={571} alt="RC8X 2.4.3" caption="RC8X 2.4.3" figureId="RC8X-P046-I03" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-121.webp" width={394} height={571} alt="原典のBrake curveのEXP画面例。TypeはEXP、Quick/SlowはQuick、EXP rateは0%の表示です。この画面から制動条件を判断することは保留します。" caption="原典のBrake curveのEXP画面例。TypeはEXP、Quick/SlowはQuick、EXP rateは0%の表示です。この画面から制動条件を判断することは保留します。" figureId="RC8X-P046-I03" />
 
-「Throttle Setting (Trigger)」メニューでRatioをForward 100: Brake 0に設定している場合、ブレーキ側は動作しません。各カーブの設定方法はスロットル前進側カーブと同じため、2.4.2「Throttle curve」を参照してください。
+原典のこの節は、「Throttle Setting (Trigger)」のRatioが「Forward 100: Brake 0」の場合、ブレーキ側が動作しないと説明しています。一方、同じ原典の2.4.9は、同じRatioでトリガーを離すと直ちにブレーキがかかると記載しています。両記載の条件関係は確認待ちです。対象機器・FWと制動条件を確認するまで、この比率による制動の判定、設定と走行操作は保留します。原典では各カーブの設定方法が前進側と共通とされ、参照先は2.4.2「Throttle curve」です。
 
 <span id="section-2.4.4"></span>
 
 ### 2.4.4 Acceleration
 
-- Neutral: ニュートラル位置でのスロットル加速を調整する機能です。ガソリンエンジンカーのエンジン始動時にニュートラル速度を上げることで、始動性能を改善できます。初期値は0%、設定範囲は-50%-50%です。
+- **Neutral**　スロットルがニュートラル位置にあるときの加速を調整します。原典は、ガソリンエンジン車の始動時にニュートラルでの回転を上げ、始動性の改善に使うと説明しています。初期値は0%、範囲は−50〜+50%です。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-122.webp" width={395} height={618} alt="RC8X 2.4.4" caption="RC8X 2.4.4" figureId="RC8X-P047-I02" />
+対象サーボ・ESC・FWへの適用が未確認のため、この節の設定操作と動作の判断は保留します。
 
-- Forward: サーボが可能な最大速度で入力位置へジャンプします。スロットル全体をカーブ化するExponentialとは異なり、Throttle accelerationはニュートラルからジャンプし、その後の応答は直線のままです。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-122.webp" width={395} height={618} alt="原典のAcceleration画面例。Neutral、Forward、Brake1、Brake2、Brake3は各0%。下部のサーボ表示にはTH/BK1、BK2、BK3が並びます。" caption="原典のAcceleration画面例。Neutral、Forward、Brake1、Brake2、Brake3は各0%。下部のサーボ表示にはTH/BK1、BK2、BK3が並びます。" figureId="RC8X-P047-I02" />
 
-- Brake1/Brake2/Brake3: Forwardと同じです。初期値は0%、設定範囲は0%-100%です。0%はブレーキ時の加速なし、100%はブレーキ側最大スロットル角を示します。
+- **Forward**　原典では、サーボが出せる最大速度で入力位置まで一気に動きます。Exponentialはスロットルの全域をカーブにする機能です。Throttle accelerationはニュートラル位置からの立ち上がりを急にし、その後の応答は直線のままです。
 
-Brake1/Brake2/Brake3を100%にすると、スロットルトリガーのニュートラル付近で操作量が急に立ち上がります。
+- **Brake1／Brake2／Brake3**　原典ではForwardと同じ動作です。各項目の初期値は0%、範囲は0〜100%です。0%はブレーキ時の加速なし、100%はブレーキ側の最大スロットル角を示します。
 
-::: caution
-注意：画面下部のサーボ表示でTHはThrottle、BK1はBrake1加速、BK2はBrake2加速、BK3はBrake3加速を示します。
+原典は、Brake1／Brake2／Brake3を100%にした場合、スロットルトリガーのニュートラル付近で操作に対する応答が急に立ち上がると注意しています。
+
+:::caution
+画面下部のサーボ表示では、原典本文のTHはThrottle、BK1／BK2／BK3はそれぞれBrake1／Brake2／Brake3の加速を示します。
 :::
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-123.webp" width={363} height={321} alt="RC8X 2.4.4" caption="RC8X 2.4.4" figureId="RC8X-P047-I06" />
+
 
 <span id="section-2.4.5"></span>
 
 ### 2.4.5 Steering delay
 
-素早いステアリング操作は一時的なアンダーステア、速度低下、スピンを引き起こすことがあります。このような場合、Steering delay機能が有効です。
+原典は、ステアリングを急に操作すると一時的なアンダーステア、速度低下、スピンが生じる場合があり、Steering delayをそうした場合に用いると説明しています。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-124.webp" width={1051} height={573} alt="RC8X 2.4.5" caption="RC8X 2.4.5" figureId="RC8X-P047-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-123.webp" width={363} height={321} alt="原典のSteering delay画面例。Turnは0.16 S、ReturnはNULL。原図の注意ではSteering delayが有効なときChannel Delayが無効になるとしています。" caption="原典のSteering delay画面例。Turnは0.16 S、ReturnはNULL。原図の注意ではSteering delayが有効なときChannel Delayが無効になるとしています。" figureId="RC8X-P047-I06" />
 
-- Turn: 初期値は「NULL」で、ディレイなしを示します。最大10秒まで設定できます。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-124.webp" width={1051} height={573} alt="原典の旋回比較図。図はSteering speedなしのアンダーステア・スピンと、ありの滑らかな旋回を並べています。" caption="原典の旋回比較図。図はSteering speedなしのアンダーステア・スピンと、ありの滑らかな旋回を並べています。" figureId="RC8X-P047-I01" />
 
-- Return: 初期値は「NULL」で、ディレイなしを示します。最大10秒まで設定できます。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-125.webp" width={222} height={206} alt="RC8X 2.4.5" caption="RC8X 2.4.5" figureId="RC8X-P047-I03" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-126.webp" width={242} height={46} alt="RC8X 2.4.5" caption="RC8X 2.4.5" figureId="RC8X-P047-I05" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-127.webp" width={249} height={191} alt="RC8X 2.4.5" caption="RC8X 2.4.5" figureId="RC8X-P047-I04" />
+- **Turn**　ステアリングホイールを切る方向のディレイです。初期値は「NULL」で、ディレイなしを示します。設定上限は10秒です。
 
-::: caution
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-125.webp" width={222} height={206} alt="ステアリングホイールを切るTurn方向を示す原典図。" caption="ステアリングホイールを切るTurn方向を示す原典図。" figureId="RC8X-P047-I03" />
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-126.webp" width={242} height={46} alt="Turnのサーボ動作遅延を説明する原典図。目盛りの両端は1と100で、図中に単位の表示はありません。" caption="Turnのサーボ動作遅延を説明する原典図。目盛りの両端は1と100で、図中に単位の表示はありません。" figureId="RC8X-P047-I05" />
+
+
+- **Return**　ステアリングホイールを戻す方向のディレイです。初期値は「NULL」で、ディレイなしを示します。設定上限は10秒です。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-127.webp" width={249} height={191} alt="ステアリングホイールを戻すReturn方向を示す原典図。" caption="ステアリングホイールを戻すReturn方向を示す原典図。" figureId="RC8X-P047-I04" />
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-128.webp" width={234} height={48} alt="Returnのサーボ動作遅延を説明する原典図。目盛りの両端は1と100で、図中に単位の表示はありません。" caption="Returnのサーボ動作遅延を説明する原典図。目盛りの両端は1と100で、図中に単位の表示はありません。" figureId="RC8X-P048-I03" />
+
+
+
+
+
+
+
+
+:::caution
 注意：
+
+1. 原典では、ステアリングサーボの最高動作速度を制限します。ホイールを切るTurn方向と戻すReturn方向のディレイは個別に設定できます。
+
+2. ステアリングホイールの操作が設定速度より遅い場合、原典ではステアリングサーボの動作に影響しません。
+
+
+
+3. 原典は、Steering delayがONのときChannel Delayが無効になると説明しています。対象の構成とFWを確認するまで設定への適用は保留します。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-129.webp" width={444} height={212} alt="原典のTurn／Return方向比較。切る方向と戻す方向を個別に設定するという注意に対応します。" caption="原典のTurn／Return方向比較。切る方向と戻す方向を個別に設定するという注意に対応します。" figureId="RC8X-P048-I02" />
 :::
 
-1. この機能はステアリングサーボの最大速度を制限します。ステアリングホイール操作時（Turn方向）と戻し時（Return方向）のディレイを個別に設定できます。
-
-2. ステアリングホイールを設定速度より遅く操作した場合、ステアリングサーボは影響を受けません。
-
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-128.webp" width={234} height={48} alt="RC8X 2.4.5" caption="RC8X 2.4.5" figureId="RC8X-P048-I03" />
-
-3. Steering delayがONの場合、Channel Delay機能は無効になります。
-
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-129.webp" width={444} height={212} alt="RC8X 2.4.5" caption="RC8X 2.4.5" figureId="RC8X-P048-I02" />
-
+<span id="246-スロットルディレイthrottle-delay"></span>
 <span id="section-2.4.6"></span>
 
 ### 2.4.6 Throttle delay
 
-滑りやすい路面でスロットルトリガーを急操作すると、ホイールが空転し、車両が滑らかに加速できません。Throttle delay機能を設定すると、無駄なバッテリー消費を抑え、滑らかで扱いやすい操作が可能になります。
+滑りやすい路面でスロットルトリガーを急に操作すると、車輪が空転して滑らかに加速できない場合があります。この節の導入では、無駄なバッテリー消費を抑え、操作を滑らかにする機能を「steering delay」と記載しています。節見出しと設定画面はThrottle delay、比較図はThrottle speedです。この用語差と適用関係は確認待ちです。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-130.webp" width={821} height={148} alt="RC8X 2.4.6" caption="RC8X 2.4.6" figureId="RC8X-P048-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-130.webp" width={821} height={148} alt="原典のThrottle speedあり／なしの比較図。原図は機能なしを遅い発進、機能ありを速い発進とし、どちらにもスリップに起因する旨を記載しています。" caption="原典のThrottle speedあり／なしの比較図。原図は機能なしを遅い発進、機能ありを速い発進とし、どちらにもスリップに起因する旨を記載しています。" figureId="RC8X-P048-I01" />
 
-::: caution
-注意：スロットルトリガーを必要以上に操作しても駆動輪が空転しないよう、スロットルサーボ（ESC）の動作を遅らせます。このディレイ機能は、スロットルトリガーを戻すとき、およびブレーキ操作時には実行されません。
+:::caution
+原典の注意では、スロットルトリガーの操作が必要以上に大きいときの駆動輪の空転を抑えるため、スロットルサーボ（ESC）の動作を遅らせます。同じ注意には、トリガーを戻すときとブレーキ操作時にはこのディレイは働かないとあります。後続のReturn設定との関係は確認待ちです。
 :::
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-131.webp" width={861} height={334} alt="RC8X 2.4.6" caption="RC8X 2.4.6" figureId="RC8X-P048-I05" />
 
-- Mode: All point、High-Low point、Three-pointを選択できます。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-132.webp" width={355} height={266} alt="RC8X 2.4.6" caption="RC8X 2.4.6" figureId="RC8X-P048-I06" />
+- **Mode**　原典はAll point、High-Low point、Three-pointの3種類を挙げています。画面の3範囲モードは「Three point」と表示されています。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-133.webp" width={254} height={75} alt="RC8X 2.4.6" caption="RC8X 2.4.6" figureId="RC8X-P048-I04" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-131.webp" width={861} height={334} alt="3モードのトリガー範囲を示す原典図。All pointは全域、High-Low pointはPoint1で2範囲、Three-pointはPoint1／Point2で3範囲に分かれます。" caption="3モードのトリガー範囲を示す原典図。All pointは全域、High-Low pointはPoint1で2範囲、Three-pointはPoint1／Point2で3範囲に分かれます。" figureId="RC8X-P048-I05" />
 
-- All point: スロットル全域にディレイを設定します。Turn/Returnの初期値は「NULL」で、最大10秒まで設定できます。
 
-- High-Low point: Point 1を境界として2範囲にディレイを設定できます。Low/HighのTurn/Returnディレイを調整します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-134.webp" width={361} height={601} alt="RC8X 2.4.6" caption="RC8X 2.4.6" figureId="RC8X-P049-I06" />
 
-- Three points: Point 1とPoint 2を境界として3範囲にディレイを設定できます。Low/Middle/HighのTurn/Returnディレイを調整します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-135.webp" width={274} height={59} alt="RC8X 2.4.6" caption="RC8X 2.4.6" figureId="RC8X-P049-I01" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-136.webp" width={251} height={64} alt="RC8X 2.4.6" caption="RC8X 2.4.6" figureId="RC8X-P049-I02" />
+- **All point**　スロットル全域が対象です。原典ではTurnとReturnの初期値はそれぞれ「NULL」（ディレイなし）で、設定上限は各10秒です。
 
-- Point1/Point2: 速度切替ポイントです。Point1の初期値は30、Point2の初期値は60です。最大10秒までディレイを設定できます。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-132.webp" width={355} height={266} alt="原典のThrottle delay・All point画面例。High欄にTurn 0.36 S、Return NULLと表示されています。" caption="原典のThrottle delay・All point画面例。High欄にTurn 0.36 S、Return NULLと表示されています。" figureId="RC8X-P048-I06" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-137.webp" width={244} height={67} alt="RC8X 2.4.6" caption="RC8X 2.4.6" figureId="RC8X-P049-I03" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-133.webp" width={254} height={75} alt="All pointのTurnでサーボ動作を遅らせる原典図。目盛りは1と100、下に左向き矢印があります。" caption="All pointのTurnでサーボ動作を遅らせる原典図。目盛りは1と100、下に左向き矢印があります。" figureId="RC8X-P048-I04" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-138.webp" width={356} height={603} alt="RC8X 2.4.6" caption="RC8X 2.4.6" figureId="RC8X-P049-I07" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-135.webp" width={274} height={59} alt="前頁から続くAll pointのReturnでサーボ動作を遅らせる原典図。目盛りは1と100、下に左向き矢印があります。" caption="前頁から続くAll pointのReturnでサーボ動作を遅らせる原典図。目盛りは1と100、下に左向き矢印があります。" figureId="RC8X-P049-I01" />
 
-High-Low pointのLow/High、およびThree pointsのLow/Middle/Highでは、TurnとReturnの初期値はすべて「NULL」（ディレイなし）で、最大10秒です。原文ではHigh-Low pointのPoint1、およびThree pointsのPoint1/Point2にも「NULL」（ディレイなし）、最大10秒という記載があり、Three pointsのポイント初期値30/60の記載と併記されています。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-137.webp" width={244} height={67} alt="RC8X 2.4.6" caption="RC8X 2.4.6" figureId="RC8X-P049-I04" />
+- **High-Low point**　Point 1を境にした2範囲が対象です。LowとHighのTurn方向およびReturn方向のディレイを個別に調整できます。原典では各初期値は「NULL」（ディレイなし）で、設定上限は各10秒です。High-Low point本文のPoint1は速度の切替点として説明されますが、同じ説明に「NULL」（ディレイなし）と最大10秒が付記されています。
 
-::: caution
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-134.webp" width={361} height={601} alt="原典のThrottle delay・High-Low point画面例。TurnはHigh 0.36 S、Low 0.24 S。Returnの2欄は「无」、Point1は30。原図の注意ではThrottle delayが有効なときChannel Delayが無効になるとしています。" caption="原典のThrottle delay・High-Low point画面例。TurnはHigh 0.36 S、Low 0.24 S。Returnの2欄は「无」、Point1は30。原図の注意ではThrottle delayが有効なときChannel Delayが無効になるとしています。" figureId="RC8X-P049-I06" />
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-136.webp" width={251} height={64} alt="High-Low pointのTurnでサーボ動作を遅らせる原典図。目盛りは1と100、下に左向き矢印があります。" caption="High-Low pointのTurnでサーボ動作を遅らせる原典図。目盛りは1と100、下に左向き矢印があります。" figureId="RC8X-P049-I02" />
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-137.webp" width={244} height={67} alt="High-Low pointのReturnでサーボ動作を遅らせる原典図。目盛りは1と100、下に左向き矢印があります。" caption="High-Low pointのReturnでサーボ動作を遅らせる原典図。目盛りは1と100、下に左向き矢印があります。" figureId="RC8X-P049-I03" />
+
+
+
+
+- **Three points**　Point 1とPoint 2を境にした3範囲が対象です。Low、Middle、HighのTurn方向およびReturn方向のディレイを個別に調整できます。原典では各初期値は「NULL」（ディレイなし）で、設定上限は各10秒です。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-138.webp" width={356} height={603} alt="原典のThrottle delay・Three point画面例。TurnはHigh 0.36 S、Middle NULL、Low 0.24 S。Returnは各NULL、Point1は30、Point2は60。原図の注意ではThrottle delayが有効なときChannel Delayが無効になるとしています。" caption="原典のThrottle delay・Three point画面例。TurnはHigh 0.36 S、Middle NULL、Low 0.24 S。Returnは各NULL、Point1は30、Point2は60。原図の注意ではThrottle delayが有効なときChannel Delayが無効になるとしています。" figureId="RC8X-P049-I07" />
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-137.webp" width={244} height={67} alt="Three pointsのTurnでサーボ動作を遅らせる原典図。目盛りは1と100、下に左向き矢印があります。" caption="Three pointsのTurnでサーボ動作を遅らせる原典図。目盛りは1と100、下に左向き矢印があります。" figureId="RC8X-P049-I04" />
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-137.webp" width={244} height={67} alt="Three pointsのReturnでサーボ動作を遅らせる原典図。目盛りは1と100、下に左向き矢印があります。" caption="Three pointsのReturnでサーボ動作を遅らせる原典図。目盛りは1と100、下に左向き矢印があります。" figureId="RC8X-P049-I05" />
+
+
+
+
+
+
+- **Three pointsのPoint1／Point2**　速度の切替点です。原典本文はPoint1の初期値を30、Point2を60とし、同じ説明に「NULL」（ディレイなし）と最大10秒も記載しています。
+
+
+
+
+
+**切替点の設定は保留です。** High-Low pointの画面でPoint1は30、Three pointの画面でPoint1とPoint2は30と60です。切替点の尺度・単位・初期値と、Turn／Returnのディレイ時間との対応は確認待ちです。メーカー確認まで切替点の入力値と設定操作は保留します。 対象機器・FWへの適用、制動・走行の判断と、この節全体の設定操作も確認が済むまで保留します。
+
+
+
+:::caution
 注意：
+
+
+
+1. 原典は、Return方向の速度機能を設定すると車両の減速が遅くなるため慎重に設定するよう警告しています。減速動作と戻し時の適用条件を確認するまでReturn側の設定操作は保留します。
+
+2. この節の原典本文は、Steering delayがONのときChannel Delayが無効になると記載しています。High-Low pointとThree pointの画面は、Throttle delayが有効なときChannel Delayが無効になると記載しています。どちらの機能がその条件に当たるかは確認待ちです。
 :::
-
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-137.webp" width={244} height={67} alt="RC8X 2.4.6" caption="RC8X 2.4.6" figureId="RC8X-P049-I05" />
-
-1. Return方向に速度機能を設定すると車体の減速が遅くなるため、慎重に設定してください。
-
-2. Steering delayがONの場合、Channel Delay機能は無効になります。
 
 <span id="section-2.4.7"></span>
 
 ### 2.4.7 クルーズコントロール（Cruise Control）
 
-クルーズコントロールはスロットル出力を固定値に保持します。有効時は、スロットルトリガーの現在位置に関係なく、スロットル出力が設定値へジャンプします。例：クローラーでRC8Xを使用する場合、1つのスイッチでクルーズコントロールをONにすると、トリガーを引かなくても一定速度を維持できます。
+Cruise Controlはスロットル出力を固定値に保持する機能です。原典は、有効にするとトリガーの現在位置に関係なく出力が設定値へ一気に移ると説明しています。RC8Xをクローラーに用いる場合、スイッチ1つで有効にしてトリガーを引かずに一定速度を維持できる例を挙げています。実機での割当てと走行操作は確認待ちです。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-139.webp" width={388} height={410} alt="RC8X 2.4.7" caption="RC8X 2.4.7" figureId="RC8X-P050-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-139.webp" width={388} height={410} alt="原典のCruise control画面例。Throttle rateは0%、Tune ButtonsとSwitchはNULLです。" caption="原典のCruise control画面例。Throttle rateは0%、Tune ButtonsとSwitchはNULLです。" figureId="RC8X-P050-I01" />
 
-- Throttle rate: スロットルの固定出力値です。設定範囲は0-+100%です。
+- **Throttle rate**　固定するスロットル出力の値です。設定範囲は0〜+100%です。
 
-- Tune Buttons: DT1/DT2/DT3/DT4/DL1をスロットルレート調整用に選択できます。
+- **Tune Buttons**　Throttle rateの調整用の候補はDT1／DT2／DT3／DT4／DL1です。
 
-- Switch: PS1/PS2/PS3/PS4/PS5/Steering/Triggerを、クルーズコントロール機能のON/OFF用に選択できます。
+- **Switch**　ON／OFF用の候補はPS1／PS2／PS3／PS4／PS5／Steering／Triggerです。
 
 <span id="section-2.4.8"></span>
 
 ### 2.4.8 Idle up
 
-ガソリンカー/ボートのエンジン始動時にアイドリング回転を上げ、始動性能を改善する機能です。
+ガソリンエンジンの車両やボートで、始動時にアイドリング回転数を上げて始動性を改善する機能です。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-140.webp" width={386} height={449} alt="RC8X 2.4.8" caption="RC8X 2.4.8" figureId="RC8X-P050-I02" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-140.webp" width={386} height={449} alt="原典のIdle up画面例。StatusはOFF、Trim switchとFunction switchはNULL、Idle up rateは0%です。" caption="原典のIdle up画面例。StatusはOFF、Trim switchとFunction switchはNULL、Idle up rateは0%です。" figureId="RC8X-P050-I02" />
 
-- Status: Idle up機能をON/OFFします。
+- **Status**　Idle up機能のON／OFFです。
 
-- Trim switch: DT1/DT2/DT3/DT4/DL1をIdle up rate調整用に選択できます。「NULL」は調整スイッチなしを示します。メニュー内のIdle up rate横の値をクリックし、画面下部の「-」「+」で調整することもできます。
+- **Trim switch**　Idle up rateの調整用の候補はDT1／DT2／DT3／DT4／DL1です。「NULL」は割当てなしを示します。原典は、メニューのIdle up rate横の値を選んでから画面下部の［−］または［＋］を押す調整方法も記載しています。
 
-- Function switch: PS1/PS2/PS3/PS4/PS5/Steering/TriggerをIdle up機能のON/OFF用に選択できます。「NULL」はスイッチ未選択です。「Status」がONで「Function switch」が「Null」の場合、送信機は現在のIdle up rateを初期状態で実行し、自動的にはOFFになりません。
+- **Function switch**　ON／OFF用の候補はPS1／PS2／PS3／PS4／PS5／Steering／Triggerです。「NULL」はスイッチ未選択です。原典では、StatusがONでFunction switchが「Null」のとき、送信機は現在のIdle up rateを適用し、自動的にはOFFになりません。
 
-- Idle up rate: 設定範囲は-50%-+50%です。
+- **Idle up rate**　範囲は−50〜+50%です。原典は、割り当てたトリムスイッチで素早く調整する方法と、画面の値を選んでから下部の［＋］／［−］を押す方法を挙げています。動作条件と機器・FWを確認するまで、設定と始動操作は保留します。
 
+<span id="249-スロットルの操作範囲と制動throttle-setting"></span>
 <span id="section-2.4.9"></span>
 
 ### 2.4.9 Throttle Setting (Trigger)
 
-Ratioはサーボニュートラル用の設定機能です。Forward 50: Brake 50、Forward 70: Brake 30、Forward 100: Brake 0の3モードを選択できます。この機能は、スロットルサーボのニュートラル位置を変更し、前進側とブレーキ（後退）側の動作比率を選択します。
+**Ratio**はスロットルサーボのニュートラル位置を変え、前進側とブレーキ（後退）側の操作範囲の比率を選ぶ機能です。原典はForward 50: Brake 50、Forward 70: Brake 30、Forward 100: Brake 0の3種類を示しています。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-141.webp" width={377} height={352} alt="RC8X 2.4.9" caption="RC8X 2.4.9" figureId="RC8X-P050-I03" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-141.webp" width={377} height={352} alt="原典のTrigger setting画面例。RatioはForward 50: Brake 50。Neutral brake欄はBrake rateが0%、Tune ButtonsとSwitchがNULLです。" caption="原典のTrigger setting画面例。RatioはForward 50: Brake 50。Neutral brake欄はBrake rateが0%、Tune ButtonsとSwitchがNULLです。" figureId="RC8X-P050-I03" />
 
-- Forward 50: Brake 50: スロットル全域を100%とし、前進とブレーキが各50%を占めます。ブレーキはスロットル範囲の中間点から始まります。
+- **Forward 50: Brake 50**　スロットル全域を100%として、前進とブレーキがそれぞれ50%です。原典では全域の中間点からブレーキがかかります。
 
-- Forward 70: Brake 30: 前進が70%、ブレーキが30%を占めます。スロットルトリガーを離してもブレーキはかからず、ブレーキ方向へ引き続け、新しい中間点を越えるとブレーキがかかります。
+- **Forward 70: Brake 30**　スロットル全域に対し前進が70%、ブレーキが30%です。原典ではトリガーを離すだけではブレーキがかかりません。トリガーをさらにブレーキ方向へ動かし、全域の70%に当たる新しい中間点を越えるとブレーキがかかると説明しています。
 
-- Forward 100: Brake 0: 前進が100%、ブレーキが0%です。スロットルトリガーを離すと直ちにブレーキがかかります。このRatioを選択すると車両は後退できません。
+- **Forward 100: Brake 0**　スロットル全域に対し前進が100%、ブレーキが0%です。この比率では車両は後退できず、トリガーを離すと直ちにブレーキがかかると本節の原典は説明しています。
 
-::: note
-注：この「離すと直ちにブレーキがかかる」という説明は本節の原文を保持しています。一方、2.4.3と2.5.2の原文はForward 100: Brake 0ではブレーキ側が動作しないと説明しています。これらの記載を同じ動作条件とみなせるかは未確認で、ブレーキの動作をこの記載だけで保証することはできません。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-142.webp" width={666} height={163} alt="スロットルサーボの操作範囲を比較する原典図。Forward 50: Brake 50、Forward 70: Brake 30、Forward 100: Brake 0の3例です。実機の制動判定は保留します。" caption="スロットルサーボの操作範囲を比較する原典図。Forward 50: Brake 50、Forward 70: Brake 30、Forward 100: Brake 0の3例です。実機の制動判定は保留します。" figureId="RC8X-P051-I01" />
+
+
+:::note
+**ブレーキ動作は確認待ちです。** 2.4.3と2.5.2の原典では、Forward 100: Brake 0でブレーキ側が動作しないと説明されています。トリガーを離した場合の制動条件が本節と同じかは確認できていません。この比率による制動の判断と、関連する操作は確認まで保留します。
 :::
 
-Neutral brake:
+#### ニュートラルブレーキ（Neutral brake）
 
-ニュートラルブレーキはスイッチ機能です。ON/OFFするスイッチを指定する必要があります。ブレーキレートは0%-100%で設定できます。スロットルトリガーのニュートラル位置でブレーキをかける設定ができます。Neutral brake機能スイッチをONにする前に、ESCがニュートラル位置であり、セットが動作モードであることを確認してください。
+原典では、スロットルトリガーがニュートラル位置にあるときにブレーキをかける機能です。ON／OFF用にスイッチを指定し、ブレーキレートは0〜100%の範囲で設定できるとしています。原典は、機能スイッチをONにする前にESCがニュートラル位置にあり、セットが動作モードにあることを確認するよう注意しています。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-142.webp" width={666} height={163} alt="RC8X 2.4.9" caption="RC8X 2.4.9" figureId="RC8X-P051-I01" />
 
-- Brake rate: ニュートラルブレーキレートです。初期値は0%、設定範囲は0%-100%です。値はRatio modeに応じて設定する必要があります。
 
-- Tune Buttons: DT1/DT2/DT3/DT4/DL1をBrake rate調整用に選択できます。
+- **Brake rate**　ニュートラルブレーキのレートです。原典に記載された初期値は0%、設定範囲は0〜100%です。設定値はRatio modeに応じます。
 
-- Switch: PS1/PS2/PS3/PS4/PS5/Steering/TriggerをNeutral brake機能のON/OFF用に選択できます。「NULL」は機能無効を示します。
+- **Tune Buttons**　Brake rateの調整用の候補はDT1／DT2／DT3／DT4／DL1です。
 
-ESCのNeutral brake機能とThrottle settingのNeutral brake機能は同時に使用できます。ただし設定がわかりにくい場合は、どちらか一方だけを使用することを推奨します。Neutral brake機能がONの場合、ニュートラルブレーキレート調整は自動的にスロットルトリム（DT1、DT2、DT3、DT4、またはDL1）へ割り当てられます。Throttle側EPA機能、またはATL機能設定もニュートラルブレーキ側の動作に影響します。Idle-upまたはEngine Cut機能が優先されます。
+- **Switch**　Neutral brakeのON／OFF用の候補はPS1／PS2／PS3／PS4／PS5／Steering／Triggerです。「NULL」は機能無効を示します。
+
+ESC側のNeutral brakeとThrottle setting側のNeutral brakeは同時に使えると原典は説明しています。設定が分かりにくい場合、原典はどちらか一方だけの使用を推奨しています。Neutral brakeがONの場合、レート調整はスロットルトリム（DT1／DT2／DT3／DT4またはダイヤルのDL1）に自動で割り当てられます。
+
+スロットル側のEPAまたはATLの設定もNeutral brakeの動作に影響します。原典はIdle-upまたはEngine Cutを優先すると記載しています。原典本文の参照番号は「2.3.11 Idle up」と「2.5.9 Engine cut」で、目次の同名機能の番号2.4.8と2.4.13とは一致しません。
+
+**設定操作は保留です。** Ratio、ESCのニュートラル判定、EPA／ATLと優先される機能の組合せでの制動条件は、対象の機器とFWを確認するまで適用を保留します。
 
 <span id="section-2.4.10"></span>
 
 ### 2.4.10 Traction control (T.R.C)
 
-滑りやすい路面でコーナリング中にトリガー操作を行うと、トラクションを得にくく、滑らかなコーナリングができません。スロットルを断続的に動作させることで、滑らかなライン取りと走行が可能になります。また、ドリフトカーでは、モーターをハイポイント方向に断続動作させることで、擬似的な反響エンジン音を再現できます。
+原典は、滑りやすい路面でコーナリング中にトリガーを操作すると十分なグリップが得にくい場合に、スロットルを断続的に動作させて走行ラインを滑らかに保つ機能と説明しています。ドリフト車でモーターをハイ側へ断続的に動作させ、エンジン音の反響を擬似的に再現する例も挙げています。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-143.webp" width={391} height={643} alt="RC8X 2.4.10" caption="RC8X 2.4.10" figureId="RC8X-P051-I02" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-143.webp" width={391} height={643} alt="原典のTraction control画面例。MixingはOFF、Throttle returnは100、Delayは0、Cycle speedは10、Interval rateは5、Trigger pointは30、Trigger modeはNormal。下の色分けは赤がON、青がOFFです。" caption="原典のTraction control画面例。MixingはOFF、Throttle returnは100、Delayは0、Cycle speedは10、Interval rateは5、Trigger pointは30、Trigger modeはNormal。下の色分けは赤がON、青がOFFです。" figureId="RC8X-P051-I02" />
 
-- Mixing: 右側ボタンがOFFで背景がグレーの場合、Traction control機能はOFFです。ONで背景が青の場合、ONです。
+- **Mixing**　右のボタンがOFFで選択欄の背景が灰色のとき、Traction controlはOFFです。ボタンがONで選択欄の背景が青色のとき、機能はONです。
 
-- Throttle return: トリガー操作に対して、サーボが低速側へ戻る比率を設定します。0%に設定するとTraction control機能は動作しません。50%では、トリガー操作量100%に対して50%（半分）のニュートラル位置まで戻ります。
+- **Throttle return**　原典はトリガー操作量に対してサーボを低速側へ戻す割合と説明しています。0%ではTraction controlは動作しません。50%の説明にはニュートラル位置へ戻る動きと50%（半分）が記され、続けてトリガー操作量の100%に言及しています。50%・100%と戻り位置の対応は原文から確定できないため、値の適用と設定操作は確認待ちです。
 
-- Delay: スロットルを操作してからTraction control動作が始まるまでのディレイを設定します。0%ではディレイなしで動作します。50%では約0.5秒後、100%では約1秒後にTraction control機能が動作します。
+- **Delay**　スロットル操作からTraction controlが始まるまでの時間です。原典では0%で遅れなし、50%で約0.5秒後、100%で約1秒後に作動します。
 
-- Cycle speed: パルス速度（サイクル速度）を設定します。初期値は10、設定範囲は0-30です。値が小さいほどパルス周期は速くなります。
+- **Cycle speed**　パルス（繰り返し）の速さです。初期値は10、範囲は0〜30です。値が小さいほど繰り返しは速くなります。
 
-- Interval rate: ポンピング動作で、ハイ側へ動作する時間と低速側へ動作する時間の比率を設定します。初期比率は0で、+9 - +0 - -9の19段階で設定できます。-9はブレーキ適用時間が最短で、ブレーキがロックしにくいことを示します。9はブレーキ適用時間が最長で、ブレーキがロックしやすいことを示します。
+- **Interval rate**　ポンピング動作でハイ側と低速側に動作する時間の比率です。初期値は0で、原典は＋9から0を経て−9までの19段階と説明しています。同じ説明では−9でブレーキがかかる時間が最短となりロックしにくく、＋9で最長となりロックしやすいとしています。スロットルの説明に制動の表現が併記されるため、ロックの判定は保留します。
 
-- Trigger point: Traction control mixingがONの場合、スロットル操作中にTraction control機能が動作開始する位置を設定します。初期値は30、設定範囲は5-95です。
+- **Trigger point**　Traction controlのMixingがONのとき、原典ではスロットル操作中に機能を開始するトリガー位置です。初期値は30、範囲は5〜95です。原典図ではTrigger pointがBrake sideに示されています。図と本文が示す方向の対応は確認待ちです。
 
-- Trigger mode: NormalまたはReverseを選択できます。「Normal」はトリガーポイントから動作範囲までのハイ側範囲を示します。「Reverse」はニュートラルからトリガーポイントまでの動作範囲を示します。
+- **Trigger mode**　NormalとReverseを選べます。原典ではNormalはTrigger pointから作動範囲のハイ側、ReverseはニュートラルからTrigger pointまでが作動範囲です。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-144.webp" width={372} height={315} alt="RC8X 2.4.10" caption="RC8X 2.4.10" figureId="RC8X-P052-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-144.webp" width={372} height={315} alt="原典のTrigger point図。Servo travel、Neutral、Brake sideとTrigger pointの位置が示されています。本文のスロットル操作と図のBrake sideの対応は確認待ちです。" caption="原典のTrigger point図。Servo travel、Neutral、Brake sideとTrigger pointの位置が示されています。本文のスロットル操作と図のBrake sideの対応は確認待ちです。" figureId="RC8X-P052-I01" />
 
-Traction controlは、PS1、PS2、PS3、PS4、PS5、Steering switch、Trigger switchをON/OFFスイッチとして選択できます。スイッチは「Switch select」メニューで選択します。
+原典では、Switch selectでPS1／PS2／PS3／PS4／PS5／Steering switch／Trigger switchからON／OFF用のスイッチを選べます。適用車両・FWと、図のBrake sideが示す動作範囲を確認するまで、割当て、制動の判断、走行操作は保留します。
 
 <span id="section-2.4.11"></span>
 
 ### 2.4.11 A.B.S
 
-4WD車などでコーナリング中にブレーキをかけると、アンダーステアが発生する場合があります。この機能を使用すると、アンダーステア傾向を抑え、コーナーを滑らかに抜けられます。A.B.Sは3セット設定できます。A.B.S機能は、A.B.SトリガーボタンまたはSteering triggerボタンを押してON/OFFできます。
+原典は、4WD車などで旋回中にブレーキをかけるとアンダーステアが出る場合があり、A.B.Sはそのアンダーステアの傾向を解消でき、コーナーを滑らかに抜けるための機能と説明しています。A.B.Sは3セット設定でき、A.B.SトリガーボタンまたはSteering triggerボタンでON／OFFできると記載しています。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-145.webp" width={240} height={497} alt="RC8X 2.4.11" caption="RC8X 2.4.11" figureId="RC8X-P052-I02" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-145.webp" width={240} height={497} alt="原典の旋回比較図。Without A.B.SとWith A.B.Sの旋回時の軌跡を対比しています。" caption="原典の旋回比較図。Without A.B.SとWith A.B.Sの旋回時の軌跡を対比しています。" figureId="RC8X-P052-I02" />
 
-- A.B.S: 「A.B.S」右側のボタンがONで、選択ボックス背景が青の場合、A.B.S機能はONです。スロットルトリガーを前方へ押すとA.B.S機能がトリガーされます。
+- **A.B.S**　右のボタンがONで選択欄の背景が青色のとき、A.B.Sは有効です。原典は、スロットルトリガーを前方へ押すと作動すると説明しています。
 
-- Steering trigger: 「Steering trigger」右側のボタンがONで、選択ボックス背景が青の場合、ステアリング操作中に車両がブレーキ操作を行い、ステアリング量が「ST trigger to start」の値より大きいとA.B.S機能がトリガーされます。ステアリング量が「ST trigger to start」の値より小さい場合、A.B.S機能はトリガーされません。
+- **Steering trigger**　右のボタンがONで選択欄の背景が青色のとき、原典ではブレーキをかけながらステアリングを操作し、その量が「ST trigger to start」の値を超えるとA.B.Sが作動します。値を下回ると作動しません。しきい値と同じ場合の記載はなく、実機の作動判断は確認待ちです。
 
-- Brake channel: A.B.S.1は初期設定でスロットルチャンネルと同じで、カスタマイズできません。A.B.S.2とA.B.S.3のチャンネルはカスタマイズでき、CH1-CH8を選択できます。
+- **Brake channel**　A.B.S.1はスロットルと同じチャンネルに固定され、変更できません。A.B.S.2とA.B.S.3はCH1〜CH8から選択できると原典は説明しています。実機のブレーキチャンネルと対象機器・FWを確認するまで、チャンネルの設定と制動操作は保留します。
 
 - Brake return: ブレーキ解除時に、トリガー操作に対してサーボが戻る位置の比率を設定します。0%ではA.B.S機能は動作しません。50%ではトリガー操作量の50%（1/2）だけサーボが戻り、100%ではサーボがニュートラル位置へ戻ります。
 
-- Delay: ブレーキ操作からA.B.S動作までのディレイを設定します。0%ではディレイなしでA.B.S機能が動作します。50%では約0.7秒後、100%では約1.4秒後にA.B.S機能が動作します。
+- **Delay**　ブレーキ操作からA.B.Sが作動するまでの時間です。原典では0%で遅れなし、50%で約0.7秒後、100%で約1.4秒後に作動します。
 
-- Cycle speed: パルス速度を設定します。値が小さいほどパルス周期は速くなります。初期値は10、設定範囲は0-30です。
+- **Cycle speed**　パルスの繰り返し速度です。値が小さいほど繰り返しは速くなります。初期値は10、選択範囲は0〜30です。
 
-- Interval rate: パルス動作でブレーキをかける時間と、ブレーキを解除する時間の割合を設定します。初期値は0、設定範囲は-9-9です。
+- **Interval rate**　パルス動作でブレーキをかける時間と、解除する時間の比率です。初期値は0、選択範囲は−9〜+9です。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-146.webp" width={397} height={636} alt="RC8X 2.4.11" caption="RC8X 2.4.11" figureId="RC8X-P053-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-146.webp" width={397} height={636} alt="原典のA.B.S. 1画面例。A.B.SとSteering triggerはOFF、Brake channelはCH2、Brake returnは100、Delayは0、Cycle speedは10、Interval rateは5、2つの開始しきい値はともに30、Trigger modeはNormalです。下部は赤がON、青がOFF。Interval rateの本文初期値は0です。" caption="原典のA.B.S. 1画面例。A.B.SとSteering triggerはOFF、Brake channelはCH2、Brake returnは100、Delayは0、Cycle speedは10、Interval rateは5、2つの開始しきい値はともに30、Trigger modeはNormalです。下部は赤がON、青がOFF。Interval rateの本文初期値は0です。" figureId="RC8X-P053-I01" />
 
-- ST trigger to start: Steering trigger機能がONで、ブレーキ操作中にステアリング操作を行い、ステアリング量が「ST trigger to start」の値より大きい場合、ステアリングホイール操作でA.B.S機能がトリガーされます。
+- **ST trigger to start**　原典では、①「Steering trigger」右のボタンがONで、選択欄の背景が青色、②ステアリング操作とブレーキ操作を同時に行う、③操作したステアリング量が「ST trigger to start」の値を上回る、という3条件でステアリングホイール操作によりA.B.Sが作動します。
 
-- A.B.S trigger to start: A.B.S機能が動作するトリガーポイントを設定します。初期値は30、設定範囲は5-95です。
+- **A.B.S trigger to start**　A.B.Sが作動するトリガー位置です。初期値は30、選択範囲は5〜95です。
 
-- Tigger mode: NormalとReverseを選択できます。「Normal」はニュートラルからトリガーポイントまでを動作範囲として示します。「Reverse」はトリガーポイントからフルブレーキ側までを動作範囲として示します。
+- **Trigger mode**（原典本文では「Tigger mode」）　NormalとReverseの2種類です。原典ではNormalはニュートラルからトリガーポイントまで、Reverseはトリガーポイントからフルブレーキ側までを作動範囲としています。しきい値との関係と実機の作動条件は確認待ちです。 対象機器・FWの確認が済むまで、この節の設定・制動操作は保留します。
 
 <span id="section-2.4.12"></span>
 
 ### 2.4.12 Motor Start
 
-路面が滑りやすい状態でトリガーをフルスロットルまで押して加速を始めると、車輪が空転して滑らかに加速できません。Start機能を有効にすると、スロットルトリガーをゆっくり操作するだけで、スロットルサーボが設定スロットル位置からプリセットポイントへ自動的に切り替わり、タイヤがグリップを失わず、車両が滑らかに加速します。
+原典は、滑りやすい路面でトリガーをフルスロットルまで押して加速を始めると、車輪が空転して滑らかに加速できない場合があると説明しています。原典では、Startが有効なときにトリガーをゆっくり操作すると、スロットルサーボが設定スロットル位置からプリセット位置へ自動で切り替わり、タイヤのグリップを保った発進に使えるとしています。
 
-::: caution
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-147.webp" width={384} height={486} alt="原典のThrottle start画面例。Mode switchはOFF、Switch selectはNULL、Trigger pointは10%、Preset pointは0%、StatusはOFF。凡例の緑はTrigger point、黄はPreset pointです。本文のTrigger point初期値は5%です。" caption="原典のThrottle start画面例。Mode switchはOFF、Switch selectはNULL、Trigger pointは10%、Preset pointは0%、StatusはOFF。凡例の緑はTrigger point、黄はPreset pointです。本文のTrigger point初期値は5%です。" figureId="RC8X-P053-I02" />
+
+
+:::caution
 注意：
+
+
+
+1. 原典の注意では、スロットルトリガーがTrigger pointに達すると、スロットルサーボがPreset pointの位置に移ります。
+
+2. 原典では、発進時の最初のトリガー操作に限って有効で、発進のたびに事前の有効化が必要です。
+
+3. 原典では、トリガーを少し戻すとStartが自動的に解除され、通常のトリガー操作に戻ります。
 :::
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-147.webp" width={384} height={486} alt="RC8X 2.4.12" caption="RC8X 2.4.12" figureId="RC8X-P053-I02" />
+- **Mode switch**　右のボタンがOFFで選択欄の背景が灰色のとき、Throttle startはOFFです。右のボタンがONで選択欄の背景が青色のとき、機能はONです。
 
-1. スロットルトリガーがトリガーポイントへ移動すると、スロットルサーボはプリセットポイント位置へ移動します。
+- **Switch select**　Throttle startのON／OFFに割り当てられる候補はPS1／PS2／PS3／PS4／PS5／Steering／Triggerです。
 
-2. この機能は始動時の最初のスロットルトリガー操作にのみ有効で、スタートごとに有効化する必要があります。
+- **Trigger point**　原典ではスロットルトリガーが設定済みのTrigger pointに達するとThrottle startが作動します。本文の初期値は5%、選択範囲は5〜95%です。画面例の10%とは区別します。
 
-3. スロットルトリガーを少し戻すと、Start機能は自動的に解除され、通常のスロットルトリガー操作へ戻ります。
+- **Preset point**　原典のこの段落では、車輪が空転しないようトリガーをゆっくり操作した後、Preset pointの値までトリガーを引くと、車両が設定速度まで自動で加速すると説明しています。初期値は0%、選択範囲は0〜100%です。同じ段落が挙げる作動の3条件は、①Mode switchがON、②スロットル操作量がTrigger pointの値に達する、③StatusがReadyです。入力位置として記載されたPreset pointとTrigger pointの対応は確認待ちです。
 
-- Mode switch: 「Mode switch」右側のボタンがOFFで、選択ボックス背景がグレーの場合、Throttle start機能はOFFです。ONで背景が青の場合、Throttle start機能はONです。
-
-- Switch select: PS1/PS2/PS3/PS4/PS5/Steering/Triggerを、Throttle start機能のON/OFF用に設定できます。
-
-- Trigger point: スロットルトリガーがプリセット位置（設定済みTrigger point値）へ移動したときに、Throttle start機能をトリガーします。Trigger pointの初期値は5%、設定範囲は5%-95%です。
-
-- Preset point: 車輪が空転しないよう、スロットルトリガーをゆっくり操作した後、スロットルトリガーをPreset pointの値まで引くと、車両は設定速度まで自動的に加速します。Preset pointの初期値は0%、設定範囲は0%-100%です。Throttle triggerがPreset pointを使うには、Throttle start機能がON（Mode switchがON）、スロットル舵角量が「Trigger point」の値に達している、Statusが「Ready」である、という条件が必要です。
-
-- Status: 現在のThrottle start状態を示します。「OFF」と「Ready」を選択でき、「Switch select」で設定したスイッチにより制御されます。「Ready」状態でスロットルトリガーを「Trigger point」の位置まで操作すると、スロットルサーボは設定速度まで自動的に加速します。スロットルトリガーを戻すと解除されます。
+- **Status**　Throttle startの状態を示します。原典は、Switch selectに割り当てたスイッチでOFFとReadyを切り替えられると説明しています。ReadyでトリガーがTrigger pointに達すると、スロットルサーボが自動で動作し、原典の表現では設定速度まで加速します。トリガーを戻すと解除されます。適用車両・機器・FWと自動動作の起点を確認するまで設定と発進の操作は保留します。
 
 <span id="section-2.4.13"></span>
 
 ### 2.4.13 Engine cut
 
-Engine cut機能スイッチを押すと、スロットルトリガー位置に関係なく、スロットルサーボがプリセット位置へ移動します。車両やボートなどのエンジンをカットするときに便利です。
+原典のEngine cutは、機能スイッチを押すとトリガー位置に関係なくスロットルサーボがプリセット位置に移る機能です。車両やボートのエンジンを止める用途が挙げられています。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-148.webp" width={379} height={486} alt="RC8X 2.4.13" caption="RC8X 2.4.13" figureId="RC8X-P054-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-148.webp" width={379} height={486} alt="原典のEngine cut画面例。Mode SwitchはOFF、Switch selectはNULL、Preset pointは0%、StatusはOFF。下部の緑の凡例はPreset pointを示します。" caption="原典のEngine cut画面例。Mode SwitchはOFF、Switch selectはNULL、Preset pointは0%、StatusはOFF。下部の緑の凡例はPreset pointを示します。" figureId="RC8X-P054-I01" />
 
-- Mode Switch: 「Mode Switch」右側のボタンがOFFで、選択ボックス背景がグレーの場合、Engine cut機能はOFFです。ONで背景が青の場合、Engine cut機能はONです。
+- **Mode Switch**　右のボタンがOFFで選択欄の背景が灰色のとき、Engine cutはOFFです。右のボタンがONで選択欄の背景が青色のとき、機能はONです。
 
-- Switch select: PS1/PS2/PS3/PS4/PS5/Steering/Triggerを、Engine cut機能のON/OFF用に設定できます。
+- **Switch select**　Engine cutのON／OFFに割り当てられる候補はPS1／PS2／PS3／PS4／PS5／Steering／Triggerです。
 
-- Preset point: エンジンカット時の舵角量です。Engine cut機能がONの状態でEngine cut機能スイッチを押すと、スロットルサーボ（モーター）値はプリセット位置に固定され、スロットルトリガーを操作しても動作しません。誤った設定でサーボが動作すると、車両/ボートの制御を失うおそれがあります。Preset pointの初期値は0%、設定範囲は0%-100%です。
+- **Preset point**　原典が「舵角量」と呼ぶ、エンジン停止時の値です。機能がONの状態で機能スイッチを押すと、スロットルサーボ（モーター）の値がプリセット位置に固定され、トリガーを操作しても変化しません。初期値は0%、選択範囲は0〜100%です。
 
-- Status: エンジンカット時のスロットル状態を示します。「Ready」と「Trigger」を選択でき、「Switch select」で設定したスイッチにより制御されます。「Trigger」状態でEngine cut機能がONの場合、スロットルサーボ（モーター）値はプリセット位置に固定され、スロットルトリガーを操作しても動作しません。
+**注意**　原典は、誤った設定でサーボが動作すると車両やボートの制御を失うおそれがあると警告しています。
+
+- **Status**　エンジン停止時のスロットルの状態です。原典本文はReadyとTriggerを挙げ、Switch selectで割り当てたスイッチで制御すると説明しています。Trigger状態で機能がONの場合、スロットルサーボ（モーター）の値がプリセット位置に固定され、トリガーを操作しても変化しません。画面例はStatusがOFFです。対象機器・FW、停止時のプリセット値と解除条件を確認するまで、設定と停止操作は保留します。
 
 <span id="section-2.5"></span>
 
@@ -1026,311 +1164,359 @@ Engine cut機能スイッチを押すと、スロットルトリガー位置に�
 
 ### 2.5.1 Steering mixing
 
-このミキシング機能は、2つのサーボを使って左右ステアリングを個別に制御します。左右ステアリングを独立して設定できるため、滑らかなコーナリングが可能になります。「Steering mixing」機能により、ステアリング左右のサーボ動作を同時に調整できます。右側ステアリングサーボまたは左側ステアリングサーボを受信機チャンネル1へ接続し、もう一方を受信機の補助チャンネルへ接続します。
+2つのサーボで左右のステアリングを個別に制御する機能です。原典では左右を別々に設定しながら、Steering mixingで左右サーボの動作量を同時に調整して、滑らかな旋回に使うと説明しています。原典の接続例では左右どちらかのサーボを受信機のCH1、もう片方を補助チャンネルで制御します。
 
-左右両方のサーボ制御チャンネルはカスタマイズできます。左右サーボを個別に調整した後、Ackermann rateでアッカーマンも調整できます。また、スイッチにより左右ステアリングを逆方向に動作させることもできます。ステアリングによる緊急ブレーキ機能も設定できます。
+左右のサーボの制御チャンネルはどちらも変更できます。原典では、各サーボを個別に調整した後にAckermann rateでアッカーマン特性を調整できると説明しています。スイッチで左右のステアリングを逆方向に動かせる機能と、ステアリングを使う緊急ブレーキの設定も挙げています。
 
-::: caution
-注意：舵角量の変化は、このページ下部（Steering mixingメニュー）に表示されます。
+:::caution
+舵角の変化は、Steering mixing画面の下部に表示されます。
 :::
 
-- Mixing: 「Mixing」右側のボタンがOFFで、選択ボックス背景がグレーの場合、Steering mixing機能はOFFです。ONで背景が青の場合、Steering mixing機能はONです。
+- **Mixing**　右のボタンがOFFで選択欄の背景が灰色のとき、Steering mixingはOFFです。右のボタンがONで選択欄の背景が青色のとき、機能はONです。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-149.webp" width={389} height={636} alt="RC8X 2.5.1" caption="RC8X 2.5.1" figureId="RC8X-P055-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-149.webp" width={389} height={636} alt="原典のSteering mixing画面例。MixingはOFF、Ackermannは0%、RateとSteering1／Steering2は左右各0%。ST CH1はCH1、ST CH2とSwitchはNULL、Brake rateは0%。下部にST1／ST2の表示があります。Rateと2個のサーボの舵角は本文初期値と異なります。" caption="原典のSteering mixing画面例。MixingはOFF、Ackermannは0%、RateとSteering1／Steering2は左右各0%。ST CH1はCH1、ST CH2とSwitchはNULL、Brake rateは0%。下部にST1／ST2の表示があります。Rateと2個のサーボの舵角は本文初期値と異なります。" figureId="RC8X-P055-I01" />
 
-- Ackermann: コーナリングをより滑らかにするため、Ackermann rateを設定します。初期値は0%、設定範囲は-100%-100%です。
+- **Ackermann**　旋回を滑らかにするためのアッカーマン調整です。初期値は0%、範囲は−100〜+100%です。
 
-- Rate: 左右ステアリングミキシングレートの調整です。初期値は100%、設定範囲は0%-100%です。
+- **Rate**　左右のステアリングミキシングレートを調整します。本文の初期値は100%、範囲は0〜100%です。原図では左右とも0%です。
 
-- Steering 1: servo1のステアリング角調整です。左右のservo1ステアリング角を別々に設定できます。左右の初期値は100%、設定範囲は0%-120%です。
+- **Steering 1**（画面表記Steering1）　サーボ1の左方向と右方向の舵角を個別に調整します。本文の初期値は左右とも100%、範囲は0〜120%です。
 
-- Steering 2: servo2のステアリング角調整です。左右のservo2ステアリング角を別々に設定できます。左右の初期値は100%、設定範囲は0%-120%です。
+- **Steering 2**（画面表記Steering2）　サーボ2の左方向と右方向の舵角を個別に調整します。本文の初期値は左右とも100%、範囲は0〜120%です。原図ではSteering1とSteering2の両方で、左右とも0%です。
 
-- ST CH1: servo1の制御チャンネル設定です。「NULL」はservo1がどのチャンネルにも制御されないことを示します。チャンネル1-8を選択できます。
+- **ST CH1**　サーボ1の制御チャンネルです。CH1〜CH8を選択でき、「NULL」はどのチャンネルからも制御しないことを示します。
 
-- ST CH2: servo2の制御チャンネル設定です。「NULL」はservo2がどのチャンネルにも制御されないことを示します。チャンネル1-8を選択できます。
+- **ST CH2**　サーボ2の制御チャンネルです。CH1〜CH8を選択でき、「NULL」はどのチャンネルからも制御しないことを示します。
 
-::: caution
-注意：servo1とservo2の制御チャンネルは占有されていてはいけません。チャンネルが占有されている場合は、「Channel setting」メニューで該当チャンネルを「NULL」に設定するか、未占有の別チャンネルを選択してください。
+:::caution
+原典はサーボ1とサーボ2の制御チャンネルに、使用中のチャンネルを割り当てないよう注意しています。すでに使用中の場合の対応として、「Channel setting」で該当チャンネルを「NULL」にする方法と、未使用の別チャンネルを選ぶ方法を挙げています。既存の割当てを確認するまで実機の配線と変更操作は保留します。
 :::
 
-- Switch: PS1/PS2/PS3/PS4/PS5/Steering/Triggerを、Steering brake機能のON/OFF用に設定できます。
+- **Switch**　Steering brakeのON／OFF用に選択できる候補はPS1／PS2／PS3／PS4／PS5／Steering／Triggerです。
 
-- Brake rate: ブレーキ角の調整です。初期値は0%、設定範囲は-120%-120%です。
+- **Brake rate**　ブレーキの舵角の調整です。初期値は0%、範囲は−120〜+120%です。 使用チャンネル、Brake rateの符号、対象機器・FWへの適用を確認するまで、この節の配線・設定・制動操作は保留します。
 
+<span id="252-ブレーキミキシングbrake-mixing"></span>
 <span id="section-2.5.2"></span>
 
 ### 2.5.2 Brake mixing
 
-前後ブレーキを独立して調整する必要がある場合に使用します。例：1/5スケールGPカー。このミキシングはチャンネル2でリアブレーキを制御し、補助チャンネルまたは補助チャンネルサーボでフロントブレーキを制御します。独立スロットルでチャンネル2を制御し、補助チャンネルで前後ブレーキを制御することもできます。ステアリング操作に比例して補助チャンネルのブレーキレートを変えるミキシングも可能です。
+1/5スケールのGPカーなどで、前後のブレーキを独立して調整する機能です。原典は、CH2でリアブレーキを、補助チャンネルまたはそのサーボでフロントブレーキを制御する構成を挙げています。CH2を独立したスロットルに使い、補助チャンネルで前後のブレーキを制御する構成も記載されています。操舵量に比例して補助チャンネルのブレーキレートを変えるミキシングもあります。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-150.webp" width={409} height={633} alt="RC8X 2.5.2" caption="RC8X 2.5.2" figureId="RC8X-P056-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-150.webp" width={409} height={633} alt="原典のBrake mixing画面例。Brake2とBrake3のトグルはOFF、Brake channelはCH2／NULL／NULL。Brake rateは各100%、Brake delayは各0、左右のST mixingは各100%、下部のBrake2/3 rateは100%です。本文と画面のブレーキ番号とST mixing値は区別します。" caption="原典のBrake mixing画面例。Brake2とBrake3のトグルはOFF、Brake channelはCH2／NULL／NULL。Brake rateは各100%、Brake delayは各0、左右のST mixingは各100%、下部のBrake2/3 rateは100%です。本文と画面のブレーキ番号とST mixing値は区別します。" figureId="RC8X-P056-I01" />
 
-- Brake2/Brake3 button: 「Brake1」または「Brake2」下のボタンがOFFで背景がグレーの場合、Brake1/Brake2 mixingはOFFです。ONで背景が青の場合、ONです。
+- **Brake2/Brake3 button**　この項目名に対し、原典本文はBrake1またはBrake2の下のボタンを説明しています。OFFで選択欄の背景が灰色の場合はBrake1／Brake2のミキシングがOFF、ONで背景が青色の場合はONと記載されています。原図ではトグルが表示される列はBrake2とBrake3です。番号とボタンの対応は確認待ちです。
 
-- Brake channel: Brake1は初期設定でチャンネル2により制御されます。Brake2とBrake3はカスタマイズできます。選択可能なチャンネルは原文で「channel 1 and channel 8」と記載されています。
+- **Brake channel**　原典ではBrake1を初期設定でCH2が制御し、Brake2とBrake3の制御チャンネルは変更できます。選択可能なチャンネルについては原典本文に「channel 1 and channel 8」と記載されています。
 
-::: note
-注：既存訳の「チャンネル1-8」という範囲解釈と、原文本文の「channel 1 and channel 8」の適用性は一致が確定していません。範囲と断定せず、確認項目として保持します。
+:::note
+**Brake channelの選択範囲は確認待ちです。** 「channel 1 and channel 8」がCH1〜CH8の全範囲を指すか、CH1とCH8の2つだけを指すかは確認できていません。Brake2／Brake3に割り当てる実機チャンネルは保留します。
 :::
 
-- Brake rate: ブレーキ舵角量の調整です。Brake2とBrake3のブレーキ量を個別に調整できます。Brake1のブレーキレートはスロットルチャンネル（ATL）設定と連動します。初期値は100%、設定範囲は0%-100%です。
+- **Brake rate**　ブレーキの舵角を調整します。Brake2とBrake3は個別に調整でき、Brake1はスロットルチャンネルのATL設定に連動します。本文の初期値は100%、範囲は0〜100%です。
 
-- Brake delay: ディレイ量の調整です。初期値は0でディレイなし、設定範囲は0-100です。すべてのブレーキに同時にディレイをかけると危険なため、Brake1、2、3のBrake delayは同時には適用されません。例：Brake1、2、3がすべてONのとき、Brake2と3にディレイを適用するとBrake1には適用できません。Brake1へディレイを適用する必要がある場合、Brake2またはBrake3のディレイを「0」にしてください。
+- **Brake delay**　ブレーキのディレイを調整します。初期値0はディレイなし、選択範囲は0〜100です。原典は、全ブレーキを同時に遅らせると危険なため、Brake1・2・3すべてにはディレイを同時適用しないと警告しています。3系統がONでBrake2とBrake3にディレイがある場合はBrake1には適用できず、Brake1に適用する場合はBrake2またはBrake3のディレイを0にすると記載しています。実機での排他条件と設定操作は確認待ちです。
 
-- ST mixing(left/right): ステアリング操作時にブレーキを弱めたい場合に使用します。初期値は0%、設定範囲は0%-100%です。値が小さいほどフロントブレーキは弱くなり、100ではステアリングミキシングは行われません。
+- **ST mixing(left)／ST mixing(right)**　操舵時にフロントブレーキを弱めるための左右別の設定です。原典は右側を左側と同じ方法とし、本文の初期値は0%、範囲は0〜100%です。値が小さいほどフロントブレーキが弱くなり、100ではステアリングミキシングは働きません。画面例では左右の各欄が100%です。
 
-- Brake2/3 rate: Brake1とBrake2の量を調整します。
+- **Brake2/3 rate**　原図の欄名はBrake2/3 rateですが、原典本文はBrake1とBrake2の量を調整すると記載しています。対象番号の対応は確認待ちです。
 
-「Throttle Setting (Trigger)」でForward 100: Brake 0を選択している場合、ブレーキ側動作は停止します。Brake mixing使用時はForward 70: Brake 30またはForward 50: Brake 50を設定してください。
+原典は、Throttle Setting (Trigger)でForward 100: Brake 0の場合はブレーキ側が動作しないと説明し、Brake mixing使用時のTrigger modeとしてForward 70: Brake 30またはForward 50: Brake 50を挙げています。
 
+**配線・設定操作は保留です。** 2.4.9の制動説明との整合、チャンネルとボタンの対象、ディレイの排他条件、対象機器・FWへの適用を確認するまで、配線・設定値の選択・実機の制動判断と走行操作は保留します。
+
+<span id="253-ジャイロミキシングgyro-mixing"></span>
 <span id="section-2.5.3"></span>
 
 ### 2.5.3 Gyro mixing
 
-受信機内蔵ジャイロと外部の車用プロフェッショナルジャイロ機能を個別に設定できます。補助チャンネルのスイッチまたはボタンでジャイロ感度を調整できます。
+受信機内蔵ジャイロと車用の外付けプロ仕様ジャイロを個別に設定する機能です。原典では、補助チャンネルのスイッチまたはボタンでジャイロ感度を調整できるとしています。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-151.webp" width={386} height={385} alt="RC8X 2.5.3" caption="RC8X 2.5.3" figureId="RC8X-P056-I02" />
+
 
 #### Gyro mixing 1/2
 
-- Mixing: 右側ボタンがOFFで背景がグレーの場合、内蔵ジャイロ機能はOFFです。ONで背景が青の場合、ONです。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-151.webp" width={386} height={385} alt="原典のGyro mixing 1/2画面例。MixingはOFF、ChannelはCH8、Gyro typeはGyro built-in、Gyro gainは0%です。" caption="原典のGyro mixing 1/2画面例。MixingはOFF、ChannelはCH8、Gyro typeはGyro built-in、Gyro gainは0%です。" figureId="RC8X-P056-I02" />
 
-- Channel: 内蔵ジャイロを制御するチャンネルです。初期設定ではチャンネル8で制御され、チャンネル1-8を選択できます。
 
-- Gyro type: Gyro built-in、Gain1、Gain2、Gain4を選択できます。Gyro built-inは現在動作するジャイロが受信機内蔵ジャイロであることを示します。R8FG受信機のジャイロ有効化は1.3.5を参照してください。Gain1/Gain2/Gain4は外部車用ジャイロのパラメーター設定に使用します。
+- **Mixing**　右のボタンがOFFで選択欄の背景が灰色のとき、内蔵ジャイロはOFFです。右のボタンがONで選択欄の背景が青色のとき、内蔵ジャイロはONです。
 
-- Gain1: ゲイン1つのみです。
+- **Channel**　内蔵ジャイロの制御チャンネルです。原典の初期設定はCH8、選択範囲はCH1〜CH8です。受信機側の出力との対応は未確認のため、実機でのチャンネル変更は保留します。
 
-- Gain2: 1グループのジャイロゲインです。Gain1とGain2を切り替えできます。
+- **Gyro type**　選択肢はGyro built-in、Gain1、Gain2、Gain4です。Gyro built-inは使用中のジャイロが受信機内蔵であることを示します。原典はR8FGのジャイロ有効化について1.3.5を参照しています。Gain1／Gain2／Gain4は車用の外付けプロ仕様ジャイロのパラメーター設定です。原典は補助チャンネルを一つゲイン制御用に選べるとし、取り付けと取り扱いは外付けジャイロの説明書を参照するよう記載しています。
 
-- Gain4: 2グループのジャイロゲインです。1グループに2つのゲインを設定でき、Gain1/Gain2、Gain3/Gain4を切り替えできます。
+- **Gain1**　感度の設定値（ゲイン）は1つです。
 
-- Gain mode: NormalとAVSC modeを選択できます。AVCS modeはNormal modeより直進安定性を高めます。初期モードはAVSC（値0%）です。-120%- -1%はNormal mode、0%-120%はAVSC modeを示します。AVCSはAngular Vector Control Systemです。
+- **Gain2**　ゲインのグループは1つで、Gain1とGain2を切り替えられます。
+
+- **Gain4**　ゲインのグループは2つで、1グループに2つのゲインを設定できます。Group1ではGain1とGain2、Group2ではGain3とGain4を切り替えられます。
+
+- **Gain mode**　原典の選択肢はNormalと「AVSC」です。本文は「AVCS」のほうがNormalより直進安定性を高めると説明し、初期モードをAVSC（値は0%）としています。範囲は−120〜+120%で、−120〜−1%がNormal、0〜+120%がAVSCです。原典注記はAVCSをAngular Vector Control Systemと表記しています。AVSCとAVCSの表記が混在するため、実機のモードと感度の符号の対応は確認待ちです。
 
 #### Gyro mixing 2/2
 
-- Current gain: Group1とGroup2を選択できます。Group1はGain1/Gain2、Group2はGain3/Gain4を含みます。
+原典では右上の1/2を押すと、内蔵ジャイロの設定画面から外付けジャイロの設定画面2/2に切り替わります。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-152.webp" width={381} height={405} alt="RC8X 2.5.3" caption="RC8X 2.5.3" figureId="RC8X-P057-I01" />
+- **Current gain**　Group1またはGroup2を選択できます。Group1にGain1／Gain2、Group2にGain3／Gain4が属します。
 
-- Gain switch: DT1/DT2/DT3/DT4/DL1をジャイロ感度調整用に設定できます。「NULL」の場合、感度はGyro mixing 1/2メニューの「+」「-」クリックでのみ調整できます。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-152.webp" width={381} height={405} alt="原典のGyro mixing 2/2画面例。Current gainの2欄はNULL、Gain switchはDL1、Gain group type switch、Gain type switch、Gyro mixing switchはNULLです。" caption="原典のGyro mixing 2/2画面例。Current gainの2欄はNULL、Gain switchはDL1、Gain group type switch、Gain type switch、Gyro mixing switchはNULLです。" figureId="RC8X-P057-I01" />
 
-- Gain group type switch: Gyro group typeがGain4の場合、Group 1とGroup 2を切り替えるスイッチを設定します。
+- **Gain switch**　感度調整用の候補はDT1／DT2／DT3／DT4／DL1です。原典では、「NULL」のときはGyro mixing 1/2画面の［＋］／［−］でのみ感度を調整できます。
 
-- Gain type switch: Gyro typeがGain2またはGain4の場合、Gain1/Gain2またはGain3/Gain4を切り替えるスイッチを設定します。
+- **Gain group type switch**　原典でGyro group typeがGain4の場合に、Group1とGroup2を切り替える項目です。候補はPS1／PS2／PS3／PS4／PS5／Steering／Triggerです。「NULL」のときに一度に選択できるゲイングループは1つです。
 
-- Gyro mixing switch: Gyro mixing 1/2メニューの「Mixing」ボタンと同じ機能です。
+- **Gain type switch**　Gyro typeがGain2またはGain4の場合に、Gain1とGain2、またはGain3とGain4を切り替える項目です。候補はPS1／PS2／PS3／PS4／PS5／Steering／Triggerです。「NULL」のときは、各グループで一度に選択できるゲインは1つです。
 
-Gain group type switchとGain type switchには、PS1/PS2/PS3/PS4/PS5/Steering/Triggerを選択できます。Gain group type switchが「NULL」の場合、一度に選択できる感度グループは1つだけです。Gain type switchが「NULL」の場合、各グループで一度に選択できる感度は1つだけです。右上の1/2をクリックして内蔵ジャイロ設定から2/2の外部ジャイロ設定へ切り替え、2/2をクリックすると1/2へ戻ります。
+- **Gyro mixing switch**　原典ではGyro mixing 1/2のMixingボタンと同じ機能です。
+
+原典では、2/2画面の右上にある2/2を押すと、外付けジャイロの設定画面から内蔵ジャイロの設定画面1/2に戻ります。
+
+**ジャイロの設定操作は保留です。** 対象の受信機・外付けジャイロ・FW、外付けジャイロの接続先と感度の符号、位相、AVSC／AVCSの表記と実機動作の対応は、対象機器の説明書と照合するまで確認待ちです。
 
 <span id="section-2.5.4"></span>
 
 ### 2.5.4 4WS mixing
 
-4WS（4 Wheel Steering）は、クローラーなど4WS車両に使用する機能です。チャンネル1でフロント側ステアリングを制御し、補助チャンネルでリア側ステアリングを制御します。
+#### 4WS mixing 1/2
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-153.webp" width={397} height={653} alt="RC8X 2.5.4" caption="RC8X 2.5.4" figureId="RC8X-P058-I01" />
+4WS（4 Wheel Steering、四輪操舵）は、クローラーなどの4WS車両に使う機能です。原典の構成ではCH1で前輪側のステアリングを制御し、補助チャンネル1つで後輪側を制御します。
 
-- Mixing: 4WS mixing機能のON/OFFです。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-153.webp" width={397} height={653} alt="原典の4WS mixing 1/2の画面例。MixingとMIX modeはOFF、4WS typeはType4、4WS CH1と4WS CH2はNULL、CH1 rateとCH2 rateは100%。下部に前後の操舵状態の模式図とST1／ST2の表示があります。" caption="原典の4WS mixing 1/2の画面例。MixingとMIX modeはOFF、4WS typeはType4、4WS CH1と4WS CH2はNULL、CH1 rateとCH2 rateは100%。下部に前後の操舵状態の模式図とST1／ST2の表示があります。" figureId="RC8X-P058-I01" />
 
-- MIX mode: CH1のEXP機能などの設定をミキシングに含めるかどうかを設定します。
+- **Mixing**　右のボタンがOFFで選択欄の背景が灰色のとき、4WS mixingはOFFです。右のボタンがONで選択欄の背景が青色のとき、機能はONです。
 
-- 4WS type: Type1は機能OFF（フロントのみ）、Type2はフロントのみ/フロント正相・リア逆相、Type3はフロントのみ/逆相/前後同相、Type4はフロントのみ/逆相/同相/リアのみを切り替えます。
+- **MIX mode**　右のボタンがOFFで選択欄の背景が灰色の場合、CH1のEXPなどの設定はミキシングに反映されません。右のボタンがONで選択欄の背景が青色の場合、これらの設定が反映されます。
 
-- 4WS CH1/CH2: 車両のステアリングサーボを制御するチャンネルをCH1-CH8から選択します。
+- **4WS type**　原典は次の4種類を挙げています。
+  - **Type1**　4WS機能はOFFで、前輪側だけが動きます。
+  - **Type2**　前輪側のみと、前輪側を通常方向・後輪側を逆方向に動かす状態を切り替えます。
+  - **Type3**　前輪側のみ、前輪側を通常方向・後輪側を逆方向、前輪側と後輪側を同じ方向に動かす状態を切り替えます。
+  - **Type4**　前輪側のみ、前輪側を通常方向・後輪側を逆方向、前輪側と後輪側を同じ方向、後輪側のみの4状態を切り替えます。
 
-- CH1/CH2 rate: フロントレートまたはリアレートを設定します。初期値は100%、設定範囲は-120%-120%です。CH1とCH2を同符号にすると前後ステアリングは同方向に動き、CH1を正、CH2を負にすると逆方向に動きます。
+- **4WS CH1／4WS CH2**　車両のステアリングサーボを制御するチャンネルを選ぶ項目です。原典の選択範囲はCH1〜CH8です。画面例では両欄ともNULLです。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-154.webp" width={389} height={481} alt="RC8X 2.5.4" caption="RC8X 2.5.4" figureId="RC8X-P058-I02" />
+- **CH1 rate／CH2 rate**　前輪側または後輪側のレートです。初期値は100%、範囲は−120〜+120%です。原典では両方を正、または両方を負にしたとき、前輪側と後輪側は同じ方向に動きます。CH1 rateが正、CH2 rateが負の場合は、前後が逆方向に動くという説明です。符号の組合せと実機の操舵方向は確認待ちです。
+
+
 
 #### 4WS mixing 2/2
 
-右上の1/2をクリックすると、4WS mixing type/rate設定メニューから2/2の4WS mixing switch selectメニューへ切り替わります。
+原典では、画面右上の1/2を押すと、4WSの型式・レートの設定画面からスイッチ選択画面2/2に切り替わります。
 
-- Front rate: DT1/DT2/DT3/DT4/DL1を、front rateの値を増減するために設定できます。「NULL」は機能無効を示します。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-154.webp" width={389} height={481} alt="原典の4WS mixing 2/2の画面例。Switch selectのFront rate、Rear mix rate、Mode change、Front、Reverse、Same、RearはすべてNULLです。" caption="原典の4WS mixing 2/2の画面例。Switch selectのFront rate、Rear mix rate、Mode change、Front、Reverse、Same、RearはすべてNULLです。" figureId="RC8X-P058-I02" />
 
-- Rear mix rate: DT1/DT2/DT3/DT4/DL1を、rear mix rateの値を増減するために設定できます。「NULL」は機能無効を示します。
 
-- Mode change: PS1/PS2/PS3/PS4/PS5/Steering/Triggerを、4つの4WS type（front side only、front side normal but rear side reverse phase、front and rear keep the same phase、rear side only）を切り替えるために選択できます。
+- **Front rate**　前輪側のレートを増減する操作部の候補はDT1／DT2／DT3／DT4／DL1です。原典では「NULL」をこの機能が無効な状態としています。
 
-- Front/Reverse/Same/Rear: PS1/PS2/PS3/PS4/PS5/Steering/Triggerを、4WS typeをトリガーするために選択できます。「NULL」は機能無効を示します。例：Front switchをPS2に設定すると、PS2を押したときに4WS typeが他タイプからfront side onlyのタイプへ切り替わります。
+- **Rear mix rate**　後輪側のミキシングレートを増減する操作部の候補はDT1／DT2／DT3／DT4／DL1です。原典では「NULL」をこの機能が無効な状態としています。
+
+- **Mode change**　割当て候補はPS1／PS2／PS3／PS4／PS5／Steering／Triggerです。原典は、この項目で前輪側のみ、前輪側が通常方向で後輪側が逆方向、前後が同じ方向、後輪側のみの4つの操舵状態を切り替えると説明しています。
+
+- **Front／Reverse／Same／Rear**　原典では、各操舵状態を呼び出す操作部としてPS1／PS2／PS3／PS4／PS5／Steering／Triggerを選べます。「NULL」はその機能が無効な状態です。FrontにPS2を割り当てた例では、PS2を押すと他の状態から前輪側のみへ切り替わります。車両・機器・FWと前後の操舵方向を確認するまで、配線・割当て・走行操作は保留します。
 
 <span id="section-2.5.5"></span>
 
 ### 2.5.5 Dual ESC mixing
 
-クローラーなど4WD車両で2つのESCを使用するためのミキシングです。チャンネル2でリアモーターを制御し、補助チャンネルでフロントモーターを制御します。Trigger ratioはForward 50: Brake 50を推奨します。
+クローラーなど4WD車両の2つのESCを組み合わせる機能です。原典の構成ではCH2が後輪側のモーター、補助チャンネルが前輪側のモーターを制御します。原典の導入では、前輪駆動のみ、後輪駆動のみ、前後の四輪駆動（4WD）の切替用にDT1／DT2／DT3／DT4／DL1、各駆動状態を呼び出す候補にPS1／PS2／PS3／PS4／PS5／Steering／Triggerを挙げています。Trigger ratioはForward 50: Brake 50を推奨しています。対象車両の配線や制動にこの例を適用できるかは確認待ちです。
 
-- Mixing: Dual ESC mixing機能のON/OFFです。
+#### Dual ESC mixing 1/2
 
-- MIX mode: CH2のEXP機能などをミキシングに含めるか設定します。
+- **Mixing**　右のボタンがOFFで選択欄の背景が灰色のとき、Dual ESC mixingはOFFです。右のボタンがONで選択欄の背景が青色のとき、機能はONです。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-155.webp" width={383} height={644} alt="RC8X 2.5.5" caption="RC8X 2.5.5" figureId="RC8X-P059-I01" />
+- **MIX mode**　右のボタンがOFFで選択欄の背景が灰色の場合、CH2のEXPなどの設定はミキシングに反映されません。右のボタンがONで選択欄の背景が青色の場合、これらの設定が反映されます。
 
-- Trim mode: CH2のトリムをミキシングに含めるか設定します。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-155.webp" width={383} height={644} alt="原典のDual ESC mixing 1/2の画面例。Mixing、MIX mode、Trim modeはOFF。ESC1 channelとESC2 channelはNULL、ESC1 rateは100%、ESC2 rateは0%です。本文の初期値は両方100%です。" caption="原典のDual ESC mixing 1/2の画面例。Mixing、MIX mode、Trim modeはOFF。ESC1 channelとESC2 channelはNULL、ESC1 rateは100%、ESC2 rateは0%です。本文の初期値は両方100%です。" figureId="RC8X-P059-I01" />
 
-- ESC1 channel/ESC2 channel: ESC1/ESC2の制御チャンネルをチャンネル1-8から設定します。
+- **Trim mode**　右のボタンがOFFで選択欄の背景が灰色の場合、CH2のトリムはミキシングに反映されません。右のボタンがONで選択欄の背景が青色の場合、CH2のトリムが反映されます。
 
-- ESC1 rate/ESC2 rate: 「+」「-」で前後モーターコントローラーの動作量を調整します。初期値は両方100%で、一方のESCレートだけを100%未満にできます。
+- **ESC1 channel／ESC2 channel**　ESC1とESC2を制御するチャンネルの項目です。原典の選択範囲はCH1〜CH8です。
 
-- Dual ESC switch / Drive rate / Dual ESC (front/4WD/rear): DT/DLまたはPS/Steering/Triggerで駆動タイプや比率調整を割り当てます。
+- **ESC1 rate／ESC2 rate**　前後のモーターコントローラーの動作量を［＋］／［−］で調整します。原典本文では、両方の初期値は100%です。両方が100%の場合、［＋］はESC2側、［−］はESC1側のレートを調整します。同時に100%未満にできるのは一方だけです。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-156.webp" width={385} height={371} alt="RC8X 2.5.5" caption="RC8X 2.5.5" figureId="RC8X-P059-I02" />
+原典の1/2画面例はESC1 rateが100%、ESC2 rateが0%です。両方が100%という本文の初期値とは区別します。
 
-- ESC1 rate/ESC2 rateの詳細: 両方が100%の場合、「+」でESC2のレートを調整し、「-」でESC1のレートを調整します。例：ESC1が90%、ESC2が100%のとき「+」を押すと、まずESC1が100%まで上がり、その後ESC2が下がります。
 
-右上の1/2をクリックすると、モード・レート・チャンネル設定から2/2のスイッチ選択へ切り替わります。
 
-- Dual ESC switch: DT1/DT2/DT3/DT4/DL1でDual ESC (front)とDual ESC (rear)を切り替えます。「NULL」は機能無効です。
+原典ではESC1 rateが90%、ESC2 rateが100%で［＋］を押すと、ESC1 rateが先に100%まで上がり、その後でESC2 rateが下がる例を挙げています。
 
-- Drive rate: 1/2のESC1 rate/ESC2 rateと同じ機能です。DT1/DT2/DT3/DT4/DL1で駆動比率を調整できます。「NULL」は機能無効です。
+#### Dual ESC mixing 2/2
 
-- Dual ESC (front)/Dual ESC (4WD)/Dual ESC (rear): PS1/PS2/PS3/PS4/PS5/Steering/Triggerで各駆動タイプを直接選択できます。「NULL」は機能無効です。
+原典では画面右上の1/2を押すと、モード・レート・チャンネルの設定画面からスイッチ選択画面2/2に切り替わります。
 
-この機能は2つの独立モーターを同時に駆動するため、相互負荷がかかります。モーターを損傷しないよう慎重に使用してください。RadioLinkは、この機能の使用によるモーターコントローラー、モーター、その他車両トラブルについて責任を負いません。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-156.webp" width={385} height={371} alt="原典のDual ESC mixing 2/2の画面例。Dual ESC switch、Drive rate、Dual ESC (front)、Dual ESC (4WD)、Dual ESC (rear)はすべてNULLです。" caption="原典のDual ESC mixing 2/2の画面例。Dual ESC switch、Drive rate、Dual ESC (front)、Dual ESC (4WD)、Dual ESC (rear)はすべてNULLです。" figureId="RC8X-P059-I02" />
+
+
+- **Dual ESC switch**　2/2の原典本文は、DT1／DT2／DT3／DT4／DL1を前輪駆動のDual ESC (front)と後輪駆動のDual ESC (rear)の切替用に挙げています。「NULL」はこの機能が無効な状態です。導入の説明には4WDも含まれるため、この欄で実際に切り替えられる範囲は確認待ちです。
+
+- **Drive rate**　原典では1/2のESC1 rate／ESC2 rateと同じ機能で、駆動比率の調整用にDT1／DT2／DT3／DT4／DL1を選べます。「NULL」はこの機能が無効な状態です。
+
+- **Dual ESC (front)／Dual ESC (4WD)／Dual ESC (rear)**　原典では各駆動状態を直接呼び出す操作部としてPS1／PS2／PS3／PS4／PS5／Steering／Triggerを選べます。「NULL」はこの機能が無効な状態です。
+
+**モーターへの負荷に関する原典の注意**　2つの独立したモーターを同時に駆動するため、互いに負荷がかかります。原典はモーターを損傷しないよう慎重に使用するよう求めています。この機能の使用によるモーターコントローラー、モーター、その他車両の不具合についてRadioLinkは責任を負わないと記載しています。車両・ESC・モーター・FWと負荷条件を確認するまで、配線・設定・通電試験や走行は保留します。
 
 <span id="section-2.5.6"></span>
 
 ### 2.5.6 CPS mixing
 
-スイッチ（ステアリングホイール、スロットルトリガーを含む）でLEDのON/OFFをトリガーする機能です。チャンネル1-8をトリガーチャンネルまたは動作チャンネルとして設定できます。CPS mixing機能をONにし、ステアリングホイールまたはスロットルトリガーをトリガースイッチとして選択すると、ステアリング操作やトリガー操作時にLEDをON、OFF、点滅させることができます。点滅速度とトリガーモードはカスタマイズできます。
+CPS mixingはスイッチでLEDの点灯・消灯を切り替える機能です。原典ではステアリングホイールとスロットルトリガーもスイッチに含め、CH1〜CH8をトリガー側または動作側に割り当てられます。CPS mixingをONにしていずれかをトリガーにした場合、操舵、またはトリガーを押す・引く操作に応じてLEDが点灯、消灯、または点滅すると説明しています。点滅速度とトリガーモードは変更できます。
 
-- Mixing: CPS mixing機能のON/OFFです。
+#### CPS mixing1/2/3/4
 
-- Trigger CH: CPS mixing機能をON/OFFするトリガーチャンネルを設定します。
+- **Mixing**　右のボタンがOFFで選択欄の背景が灰色のとき、CPS mixingはOFFです。右のボタンがONで選択欄の背景が青色のとき、機能はONです。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-157.webp" width={380} height={635} alt="RC8X 2.5.6" caption="RC8X 2.5.6" figureId="RC8X-P060-I01" />
+- **Trigger CH**　CPS mixingをON／OFFするトリガーチャンネルです。原典の選択範囲はCH1〜CH8です。
 
-- Operation CH: ライトを接続するチャンネルです。チャンネル1-8を選択できます。トリガーチャンネルを制御するスイッチを押すとライトがON/OFFします。トリガーチャンネルと同じチャンネルにも設定できます。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-157.webp" width={380} height={635} alt="原典のCPS mixing 1の画面例。MixingはOFF、Trigger CHとOperation CHはNULL、Trigger modeはNeutral。Operation modeはOff till triggered to flash、Cycle speedは50です。上段・下段のPoint1とPoint2は各0で、下段Point2の本文初期値100とは区別します。" caption="原典のCPS mixing 1の画面例。MixingはOFF、Trigger CHとOperation CHはNULL、Trigger modeはNeutral。Operation modeはOff till triggered to flash、Cycle speedは50です。上段・下段のPoint1とPoint2は各0で、下段Point2の本文初期値100とは区別します。" figureId="RC8X-P060-I01" />
 
-- Trigger mode: Neutral、Left、Right、Both sides、PS switchを選択できます。
+- **Operation CH**　ライトを接続するチャンネルの項目です。原典の選択範囲はCH1〜CH8です。原典はトリガーチャンネルを制御するスイッチを押すとライトが点灯または消灯し、動作チャンネルをトリガーチャンネルと同じにできると説明しています。
 
-- Point1/2: ライトをON/OFFするトリガー舵角量です。
+- **Trigger mode**　割り当てたトリガースイッチに応じて、Neutral、Left、Right、Both sides、PS switchを選べると原典は説明しています。
 
-- Operation mode: off till triggered to flash、flash till triggered to off、off till triggered to on、on till triggered to offを選択できます。
+- **Trigger mode下のPoint1／Point2**　ライトの点灯・消灯を作動させる操作量です。原典本文はこの量をrudder amountと表記しています。どの操作部の量を指すかは割当てと合わせて確認待ちです。
 
-- Off till triggered to flash: 設定したポイント値に達するまで消灯し、トリガー後は点滅します。OFFをトリガーするまで点滅を続けます。
+- **Operation mode**　Off till triggered to flash、Flash till triggered to off、Off till triggered to on、On till triggered to offの4種類です。
 
-- Flash till triggered to off: 設定したポイント値に達するまで点滅し、トリガー後は消灯します。
+- **Off till triggered to flash**　設定した点に達するまでは消灯し、達すると点滅します。その後は消灯のトリガーが入るまで点滅を続けます。
 
-- Off till triggered to on: 設定したポイント値に達するまで消灯し、トリガー後は点灯します。OFFをトリガーするまで点灯を続けます。
+- **Flash till triggered to off**　設定した点に達するまでは点滅し、達すると消灯します。
 
-- On till triggered to off: 設定したポイント値に達するまで点灯し、トリガー後は消灯します。
+- **Off till triggered to on**　設定した点に達するまでは消灯し、達すると点灯します。その後は消灯のトリガーが入るまで点灯を続けます。
 
-- Cycle speed: Operation modeがFlashの場合、LED点滅速度を設定します。初期値は50、設定範囲は1-100です。値が小さいほど点滅は速くなります。
+- **On till triggered to off**　設定した点に達するまでは点灯し、達すると消灯します。
 
-- Point1/2: Trigger mode下で設定したポイント値にトリガースイッチが達することに加え、「Cycle speed」下のPoint1とPoint2もLED動作をトリガーするために設定する必要があります。Point1の初期値は0、Point2の初期値は100です。Point1の絶対値とPoint2の絶対値の合計は95未満にしないでください。具体的な値は使用するLEDに依存します。
+- **Cycle speed**　原典は、Operation modeが「Flash」の場合にLEDの点滅速度を設定できると説明しています。初期値は50、範囲は1〜100です。値が小さいほど点滅は速くなります。先に挙げた4候補と、この「Flash」の表記との対応は確認待ちです。
+
+- **Cycle speed下のPoint1／Point2**　原典は、トリガーがTrigger mode下の設定点に達することに加え、Cycle speed下のPoint1とPoint2も両方設定する必要があると記載しています。本文での初期値はPoint1が0、Point2が100です。両方の絶対値の合計は95以上で、具体値は使用するLEDに依存すると記載しています。原図の下段は両方0です。使用するLED・受信機・FWと入力条件を確認するまで、チャンネル選択、Point値・点滅モードを含む設定操作、配線と点灯試験は保留します。
 
 <span id="section-2.5.7"></span>
 
 ### 2.5.7 Tank mixing
 
-タンクなどの車両向け機能です。ステアリングとスロットル操作により、信地旋回または超信地ブレーキ旋回に使用できます。
+戦車型車両などに使う機能です。原典では、ステアリングとスロットルを操作して信地旋回や、原典が「ultra-pivotal brake turn」と呼ぶ旋回に使えると説明しています。対象車両での駆動や制動の詳細は確認待ちです。
 
-- Mixing: Tank mixing機能のON/OFFです。
+- **Mixing**　右のボタンがOFFで選択欄の背景が灰色のとき、Tank mixingはOFFです。右のボタンがONで選択欄の背景が青色のとき、機能はONです。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-158.webp" width={385} height={636} alt="RC8X 2.5.7" caption="RC8X 2.5.7" figureId="RC8X-P061-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-158.webp" width={385} height={636} alt="原典のTank mixing画面例。MixingはOFF、Mixing channelはLeftがCH1、RightがCH2。Mixing rate欄のForward、Back、Left、Rightと、Forward limit、Back limitは各0%です。" caption="原典のTank mixing画面例。MixingはOFF、Mixing channelはLeftがCH1、RightがCH2。Mixing rate欄のForward、Back、Left、Rightと、Forward limit、Back limitは各0%です。" figureId="RC8X-P061-I01" />
 
-- Mixing channel: 左右モーターを接続するチャンネルを選択します。
+- **Mixing channel**　左右のモーターを接続するチャンネルをそれぞれ選ぶ項目です。原図の例はLeftがCH1、RightがCH2です。実機の割当ては確認待ちです。
 
-- Mixing rate (Forward/Back): 前進/後退レート調整です。トリガーをハイ側へ操作すると車体は「Forward rate」で前進し、ブレーキ側へ操作すると「Back rate」で後退します。
+- **Mixing rate (Forward/Back)**　原典ではスロットルとステアリングの両チャンネルが連動して前進・後退レートを調整します。トリガーのハイ側ではForward rateで前進し、ブレーキ側ではBack rateで後退すると説明しています。
 
-- Mixing rate (Left/Right): 左右側レート調整です。ステアリングホイールを右へ操作すると車体は「Right rate」で右へ信地旋回し、左へ操作すると「Left rate」で左へ信地旋回します。
+- **Mixing rate (Left/Right)**　原典ではスロットルとステアリングの両チャンネルが連動して左右のレートを調整します。ステアリングホイールが右側ならRight rateで右へ、左側ならLeft rateで左へ信地旋回するという説明です。
 
-- Forward limit/Back limit: ミキシング量の影響でスロットルチャンネルの最大動作量が制限を超えないようにします。
+- **Forward limit／Back limit**　ミキシング量の影響でスロットルチャンネルの最大動作量が制限を超えないよう、前進側・後退側の上限を設ける項目です。
 
-ステアリングとトリガーを同時に操作した場合：
+原典はステアリングとトリガーを同時に操作した場合の挙動を次のように記載しています。
 
-1. トリガーをハイ側に操作し、ステアリングホイールを右へ操作すると、車体は「forward」と「right」のレートで右へ旋回します。
+1. トリガーがハイ側でステアリングが右側の場合、ForwardとRightのレートで右へ旋回します。
 
-2. トリガーをハイ側に操作し、ステアリングホイールを左へ操作すると、車体は「forward」と「left」のレートで左へ旋回します。
+2. トリガーがハイ側でステアリングが左側の場合、ForwardとLeftのレートで左へ旋回します。
 
-3. トリガーをブレーキ側へ操作しながらステアリングホイールを操作すると、前進側と同じ動作を逆方向に行います。
+3. トリガーがブレーキ側でステアリングも操作される場合、前進側と同じ動作を逆方向に行うという説明です。
+
+車両・モーター・ESC・FWと前後左右の動き、制限値の適用を確認するまで、配線・設定・制動や走行操作は保留します。
 
 <span id="section-2.5.8"></span>
 
 ### 2.5.8 プログラマブルミキシング（Programmable mixing）
 
-ステアリング、スロットル、補助チャンネル間のミキシングを適用できます。8つのProgrammable mixingを選択でき、各Programmable mixingの機能は同じです。
+ステアリング、スロットル、補助チャンネル間の動作を組み合わせる機能です。原典では8つのProgrammable mixingを選択でき、いずれも同じ機能を備えています。以下は原典のProgram. Mixing1の画面と項目です。
 
 #### Program. Mixing1 1/2
 
-- Curve type: EXP curve、VTR curve、Multiple point curveを選択できます。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-159.webp" width={403} height={642} alt="原典のProgram. mixing 1の1/2画面例。Curve typeはEXP、Quick/SlowはQuick、OffsetとEXP rate、Fine tune(L)／Fine tune(R)は各0%。グラフの目盛りは+100、0、−100です。Mixing rateのLeft／Rightは各0%で、本文の初期値50%とは区別します。" caption="原典のProgram. mixing 1の1/2画面例。Curve typeはEXP、Quick/SlowはQuick、OffsetとEXP rate、Fine tune(L)／Fine tune(R)は各0%。グラフの目盛りは+100、0、−100です。Mixing rateのLeft／Rightは各0%で、本文の初期値50%とは区別します。" figureId="RC8X-P062-I01" />
 
-- Quick/Slow: EXP/VTR/Multiple point curveのレートです。0%-100%はquick、-1%- -100%はslowを示します。
 
-- Offset: マスターチャンネルのミキシングセンターポイント（方向が変わる点）をオフセットできます。
+- **Curve type**　原典の選択肢はEXP curve、VTR curve、Multiple point curveです。
 
-- EXP/VTR/Multiple point curve rate: 初期値は0%、設定範囲は-100%-100%です。
+原典では、以下のカーブ項目の説明を「EXP curve」の小見出しの下に掲載しています。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-159.webp" width={403} height={642} alt="RC8X 2.5.8" caption="RC8X 2.5.8" figureId="RC8X-P062-I01" />
+- **Quick/Slow**　EXP／VTR／Multiple point curveのレートに関する項目です。原典では0〜100%がQuick、−1%から−100までがSlowです（負側の終点は原文に%の表記がありません）。原典は、グラフの縦カーソル線がカーブレートの値に連動して移動すると説明しています。
 
-- Fine tune(L)/(R): 左右ステアリングカーブを別々に設定します。初期値は0%、設定範囲は-200%-+200%です。
+- **Offset**　Masterチャンネルのミキシングの中心点（方向が変わる点）をずらす項目です。
 
-- Mixing rate Left/Right: 左/前進/上側、右/ブレーキ/下側のミキシング量を調整します。初期値は50%、設定範囲は-120%-120%です。
+- **EXP／VTR／Multiple point curve rate**　カーブレートの初期値は0%、選択範囲は−100〜+100%です。1/2画面例ではCurve rate欄の項目はEXP rateと表示されています。
 
-縦カーソル線はカーブレート値の変化に連動します。EXP/VTR/Multiple point curveのミキシングはマスターチャンネルからスレーブチャンネルへ設定できます。各カーブの設定方法は2.4.1「Steering curve」と2.4.2「Throttle curve」を参照してください。
+
+
+- **Fine tune(L)／Fine tune(R)**　左側と右側のステアリングカーブを個別に設定する項目です。初期値は0%、選択範囲は−200〜+200%です。
+
+原典では、EXP／VTR／Multiple point curveによるミキシングをMasterチャンネルからSlaveチャンネルへ設定できると説明しています。原典が挙げる各カーブの参照先は2.4.1「Steering curve」と2.4.2「Throttle curve」です。
+
+**Mixing rate**
+
+- **Left**　左、前進、または上側のミキシング量を調整します。本文の初期値は50%、選択範囲は−120〜+120%です。
+- **Right**　右、ブレーキ、または下側のミキシング量を調整します。本文の初期値は50%、選択範囲は−120〜+120%です。
+
+原図のMixing rate欄ではLeftとRightが各0%です。本文の初期値50%とは区別します。適用先と各側の実機での動きは確認待ちです。
 
 #### Program. Mixing1 2/2
 
-右上の1/2をクリックすると、1番目のプログラマブルミキシング設定ページから2番目へ切り替わります。
+原典では画面右上の1/2を押すと、同じプログラマブルミキシングの設定画面1/2から2/2に切り替わります。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-160.webp" width={383} height={521} alt="RC8X 2.5.8" caption="RC8X 2.5.8" figureId="RC8X-P062-I02" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-160.webp" width={383} height={521} alt="原典のProgram. mixing 1の2/2画面例。Switch selectはNULL、Mixing、MIX mode、Trim modeはOFF。Mixing channelのMasterとSlaveはともにNULLです。" caption="原典のProgram. mixing 1の2/2画面例。Switch selectはNULL、Mixing、MIX mode、Trim modeはOFF。Mixing channelのMasterとSlaveはともにNULLです。" figureId="RC8X-P062-I02" />
 
-- Switch select: PS1/PS2/PS3/PS4/PS5/Steering/TriggerをProgrammable mixing機能のON/OFF用に選択できます。「NULL」は機能無効です。
+- **Switch select**　Programmable mixingをON／OFFする操作部としてPS1／PS2／PS3／PS4／PS5／Steering／Triggerを選べると原典は説明しています。「NULL」はこの機能が有効でない状態です。
 
-- Mixing: Program. mixing1機能のON/OFFです。
+- **Mixing**　右のボタンがOFFで選択欄の背景が灰色の場合、Program. mixing1はOFFです。右のボタンがONで選択欄の背景が青色の場合、機能はONです。
 
-- MIX mode: CH2のEXP機能などをミキシングに含めるか設定します。
+- **MIX mode**　右のボタンがOFFで選択欄の背景が灰色の場合、原典ではCH2のEXPなどの設定はミキシングに反映されません。右のボタンがONで選択欄の背景が青色の場合、これらの設定が反映されます。
 
-- Trim mode: CH2のトリムをミキシングに含めるか設定します。ステアリングまたはスロットルチャンネルがMaster channelの場合、トリムデータを加えることができます。
+- **Trim mode**　右のボタンがOFFで選択欄の背景が灰色の場合、原典ではCH2のトリムはミキシングに反映されません。右のボタンがONで背景が青色の場合、CH2のトリムが反映されます。原典には、ステアリングまたはスロットルのチャンネルをMasterにした場合、トリムデータを加えられるという記載もあります。選択したMasterとCH2の設定の対応は確認待ちです。
 
-- Mixing channel: Master channelとSlave channelを設定します。
+- **Mixing channel**　MasterとSlaveのチャンネルを指定する欄です。
 
-- Master: ミキシングを適用するチャンネルです。チャンネル1-8をMaster channelとして選択できます。
+- **Master**　原典ではミキシングを適用するチャンネルで、CH1〜CH8から選べます。
 
-- Slave: チャンネル1-8をSlave channelとして選択できます。Master channel側の動きには、Slave channel側の動きが含まれます。
+- **Slave**　原典ではCH1〜CH8から選べます。この欄の説明には、Master側の動作にSlave側の動作が含まれると記載されています。1/2画面の本文ではカーブのミキシングをMasterからSlaveへ設定できるとしており、実機で動作がどちらの出力にどう反映されるかは確認待ちです。
 
-右上の2/2をクリックすると、2番目のProgrammable mixing設定ページから1番目の設定ページへ戻ります。
+原典では2/2画面の右上にある2/2を押すと、同じプログラマブルミキシングの設定画面1/2に戻ります。
+
+**実機の設定は保留です。** MasterとSlave間の反映方向、CH2のEXP・トリムと選択チャンネルの関係、各レートと符号、スイッチ、対象機器・FWを確認するまで、割当て・配線・通電試験と走行操作は保留します。
 
 <span id="section-2.5.9"></span>
 
 ### 2.5.9 Tilt mixing
 
-Tilt mixingは船外機を使用し、ボートでラダー操作とチルトミキシング操作を2つのサーボで実行できるよう、rudderからflap、およびflapからrudderへの双方向ミキシングを適用します。
+船外機を使うボート向けの機能です。原典では、ラダーからフラップへ、フラップからラダーへと双方向にミキシングし、2個のサーボでラダー操作とチルトミキシングの動作を行うと説明しています。
 
-Tilt mixingは、ラダー操作、ステアリングホイール、flapチャンネルにより実行できます。
+原典では、ラダー操作により、ステアリングホイールとフラップチャンネルを使ってTilt mixingが動作すると説明しています。どの操作部とチャンネルを対応させるかは対象機器で確認待ちです。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-161.webp" width={389} height={647} alt="RC8X 2.5.9" caption="RC8X 2.5.9" figureId="RC8X-P063-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-161.webp" width={389} height={647} alt="原典のTilt mixing 1/2画面例。MixingはOFF、CH1／CH2はNULL、CH1 rate／CH2 rateは各100%、Flapは0%。Rudder to flapとFlap to rudderは各100%で、Flap to rudderの本文初期値は−100%です。" caption="原典のTilt mixing 1/2画面例。MixingはOFF、CH1／CH2はNULL、CH1 rate／CH2 rateは各100%、Flapは0%。Rudder to flapとFlap to rudderは各100%で、Flap to rudderの本文初期値は−100%です。" figureId="RC8X-P063-I01" />
 
-- Mixing: 「Mixing」右側のボタンがOFFで、選択ボックス背景がグレーの場合、Tilt mixing機能はOFFです。ONで背景が青の場合、Tilt mixing機能はONです。
+- **Mixing**　右のボタンがOFFで選択欄の背景が灰色のとき、Tilt mixingはOFFです。右のボタンがONで選択欄の背景が青色のとき、機能はONです。
 
-- CH1: チャンネル1-8を選択し、チルトステアリングを制御できます。
+- **CH1**　チルトステアリングを制御するチャンネルの項目です。原典の選択範囲はCH1〜CH8です。
 
-- CH2: チャンネル1-8を選択し、チルトflapを制御できます。
+- **CH2**　チルトフラップを制御するチャンネルの項目です。原典の選択範囲はCH1〜CH8です。
 
-- CH1 rate/CH2 rate: ミキシング量レートです。初期値は100%、設定範囲は-120%-120%です。CH1とCH2 rateをどちらも正または負の値にすると、チルトステアリングとチルトflapは同じ方向に動きます。CH1 rateを正、CH2 rateを負にすると、チルトステアリングとチルトflapは逆方向に動きます。
+- **CH1 rate／CH2 rate**　ミキシング量のレートです。本文の初期値は100%、範囲は−120〜+120%です。原典では両方が正、または両方が負の場合、チルトステアリングとチルトフラップは同方向に動きます。CH1 rateが正、CH2 rateが負の場合は逆方向に動くとしています。
 
-- Flap: flapレートの確認と調整です。初期値は0%、設定範囲は-100%-100%です。flap値は2つのflap（steeringとflap）の角度に依存します。ステアリングとflapを別々に設定したい場合は、Rudder to flapまたはFlap to rudderの値を設定してください。
+- **Flap**　フラップのレートを確認・調整する項目です。初期値は0%、範囲は−100〜+100%です。原典は設定値が2つのフラップ（原文「steering and flap」）の角度に依存すると説明しています。ステアリングとフラップを個別に調整する項目としてRudder to flapとFlap to rudderを挙げています。
 
-- Rudder to flap: Rudder to Flapのミキシング量を個別に調整できます。初期値は100%、設定範囲は-100%-100%です。-1%- -100%はステアリングと同方向の動作、0%-100%はステアリングと逆方向の動作を示します。
+- **Rudder to flap**　ラダーからフラップへのミキシング量を個別に調整する項目です。本文の初期値は100%、範囲は−100〜+100%です。原典は−1%から−100%までをステアリングと同方向、0〜100%を逆方向と説明しています。
 
-- Flap to rudder: Flap to Rudderのミキシング量を個別に調整できます。初期値は-100%、設定範囲は-100%-100%です。0%-100%は補助チャンネルと同方向の動作、-1%- -100%は補助チャンネルと逆方向の動作を示します。
+- **Flap to rudder**　フラップからラダーへのミキシング量を個別に調整する項目です。本文の初期値は−100%、範囲は−100〜+100%です。原典は0〜100%を補助チャンネルと同方向、−1%から−100%までを逆方向と説明しています。原図ではFlap to rudderが100%で、本文の初期値とは符号が異なります。両項目の原文には0%を含む方向の区分がありますが、0%での実際の動作は確認待ちです。
 
-ステアリングエンドポイント機能、カーブ機能、スピード機能、D/R機能の設定も、flapチャンネル動作に影響します。ただし、ステアリングリバース機能を設定しても、flapチャンネルはリバースしません。
+原典は、ステアリングのエンドポイント、カーブ、スピード、D/Rの設定がフラップチャンネルの動作にも影響すると説明しています。ステアリングのREVERSEはフラップチャンネルを反転しないとの記載です。
 
 #### Tilt Mixing 2/2
 
-右上の1/2をクリックすると、1番目のTilt mixing設定ページから2番目のTilt mixing設定ページへ切り替わります。
+原典では、画面右上の1/2を押すと、Tilt mixingの設定画面1/2からスイッチ選択画面2/2に切り替わります。
 
-- Flap: DT1/DT2/DT3/DT4/DL1を選択し、Flap値を増減できます。選択したボタンを押してflap値を増減すると、rudderからflapへのミキシング量とflapからrudderへのミキシング量が調整されます。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-162.webp" width={380} height={272} alt="原典のTilt mixing 2/2画面例。Switch selectのFlap、RUDからFLP、FLPからRUDの各欄はNULLです。" caption="原典のTilt mixing 2/2画面例。Switch selectのFlap、RUDからFLP、FLPからRUDの各欄はNULLです。" figureId="RC8X-P064-I02" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-162.webp" width={380} height={272} alt="RC8X 2.5.9" caption="RC8X 2.5.9" figureId="RC8X-P064-I02" />
 
-- RUD->FLP: DT1/DT2/DT3/DT4/DL1を選択し、rudderからflapへのミキシング量を調整できます。
+- **Flap**　Flapの値を増減する操作部の候補はDT1／DT2／DT3／DT4／DL1です。原典では割り当てたボタンで値を増減すると、ラダーからフラップとフラップからラダーの両方のミキシング量が変わります。
 
-- FLP->RUD: DT1/DT2/DT3/DT4/DL1を選択し、flapからrudderへのミキシング量を調整できます。
+
+
+- **RUD->FLP**　ラダーからフラップへのミキシング量を調整する候補はDT1／DT2／DT3／DT4／DL1です。
+
+- **FLP->RUD**　フラップからラダーへのミキシング量を調整する候補はDT1／DT2／DT3／DT4／DL1です。
+
+対象のボート・船外機・サーボ・FW、レートの符号と動作方向を確認するまで、配線、割当て、通電試験と操縦操作は保留します。
 
 <span id="section-2.6"></span>
 
@@ -1340,155 +1526,177 @@ Tilt mixingは、ラダー操作、ステアリングホイール、flapチャ�
 
 ### 2.6.1 Screenshot setting
 
-送信機画面のスクリーンショットを撮影します。ユーザーが送信機の表示内容を取得し、共有するのに便利です。
+送信機画面を画像として保存し、画面の内容を確認・共有するための機能です。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-163.webp" width={381} height={170} alt="RC8X 2.6.1" caption="RC8X 2.6.1" figureId="RC8X-P064-I03" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-163.webp" width={381} height={170} alt="原典のScreenshot select画面例。スイッチ割当て欄のSwitchはNULLです。" caption="原典のScreenshot select画面例。スイッチ割当て欄のSwitchはNULLです。" figureId="RC8X-P064-I03" />
 
-- Switch select: PS1、PS2、PS3、PS4、PS5を、スクリーンショット機能のトリガーとして設定できます。
+- **Switch select**　スクリーンショットを撮影するスイッチの候補はPS1／PS2／PS3／PS4／PS5です。原図のScreenshot selectでは、欄名はSwitchです。
 
-スクリーンショットの撮影方法：Screenshot selectメニューで設定したスイッチを押し、約3-5秒待ちます。画面上部に「Snapshot successfully!」が表示されるとスクリーンショット成功です。「Sound」メニューの「Voice mode」で「All」を選択している場合、「Snapshot successfully!」の表示と同時に音声読み上げされます。スクリーンショットファイルはSDカードの「screenshot」フォルダーに保存されます。最初のスクリーンショット画像は初期状態で「Screenshot_0.bmp」と命名され、画像が追加されるたびにファイル名の番号が1つずつ増えます。
+**撮影と保存**　原典では、Screenshot selectで割り当てたスイッチを押して約3〜5秒待つと、成功時に画面上部へ「Snapshot successfully!」と表示されます。SoundメニューのVoice modeでAllを選択している場合、同じ表示に合わせて音声でも通知するとの記載です。画像はSDカードの「screenshot」フォルダーに保存され、原典本文の最初のファイル名は「Screenshot_0.bmp」です。画像が増えるたび、番号が1ずつ増えます。
 
-Screenshots preview：送信機でスクリーンショットを直接プレビューすることはできません。プレビューする場合は、Type-C USBケーブルで送信機とコンピューターを接続し、コンピューター上で確認します。またはSDカードを取り出してカードリーダーに挿入し、カードリーダーをコンピューターのUSBポートへ接続してプレビューします（右図参照）。
+**画像のプレビュー**　原典本文では、送信機で画像を直接プレビューできません。コンピューターで確認する方法として、①送信機をType-C USBケーブルで接続する、②SDカードを取り出してカードリーダーに挿入し、そのリーダーをコンピューターのUSBポートに接続する、という2通りを挙げています。後の注意dは「送信機でプレビューするとき」と記載しており、送信機内の閲覧可否と適用FWは確認待ちです。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-164.webp" width={451} height={135} alt="RC8X 2.6.1" caption="RC8X 2.6.1" figureId="RC8X-P064-I01" />
 
-Screenshots preview手順：
 
-1. Type-C USBケーブルで送信機とコンピューターを接続します。PS1ボタンと電源ボタンを同時に押して送信機の電源を入れると、ツールチップが表示されます。黄色の選択ボックスがUSB MODEにある場合、電源ボタンを押してUSBを接続します。接続に成功するとフラッシュドライブが表示されます。
+**原典のUSBプレビュー手順**
 
-2. フラッシュドライブ内の「screenshot」フォルダーをクリックし、スクリーンショットをプレビューします。
+USBモードの切替とSDカードの取扱いについて、対象機器・FWへの適用を確認するまで、この手順の操作案内は保留します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-165.webp" width={469} height={151} alt="RC8X 2.6.1" caption="RC8X 2.6.1" figureId="RC8X-P065-I01" />
+1. 原典では、送信機とコンピューターをType-C USBケーブルで接続し、PS1と電源ボタンを同時に押して送信機を起動すると、ツールチップが表示されます。黄色の選択枠がUSB MODEにある場合、電源ボタンを押すとUSB接続に進み、接続できるとコンピューターにフラッシュドライブが表示されると説明しています。
 
-3. プレビューしたい画像をクリックします。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-164.webp" width={451} height={135} alt="原典のコンピューター側の画面例。Devices and drivesにUSB Drive (G:)が表示されています。ドライブ名は原図の例です。" caption="原典のコンピューター側の画面例。Devices and drivesにUSB Drive (G:)が表示されています。ドライブ名は原図の例です。" figureId="RC8X-P064-I01" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-166.webp" width={516} height={198} alt="RC8X 2.6.1" caption="RC8X 2.6.1" figureId="RC8X-P065-I02" />
 
-::: caution
+2. 原典では、コンピューターに表示されたドライブ内の「screenshot」フォルダーを開きます。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-165.webp" width={469} height={151} alt="原典のコンピューター側の画面例。USBドライブ内のscreenshotフォルダーが赤枠で示されています。USBプレビュー手順2に対応します。" caption="原典のコンピューター側の画面例。USBドライブ内のscreenshotフォルダーが赤枠で示されています。USBプレビュー手順2に対応します。" figureId="RC8X-P065-I01" />
+
+3. 原典では、そのフォルダー内で確認する画像をクリックします。対象の送信機・FWと接続条件を確認するまで、送信機のUSBモード切替やSDカード操作の適用は保留します。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-166.webp" width={516} height={198} alt="原典のscreenshotフォルダー内のBMP画像一覧です。手順3に対応します。先頭は小文字のscreenshot_0.bmpと表示され、原典本文は先頭をScreenshot_0.bmpと記載しています。" caption="原典のscreenshotフォルダー内のBMP画像一覧です。手順3に対応します。先頭は小文字のscreenshot_0.bmpと表示され、原典本文は先頭をScreenshot_0.bmpと記載しています。" figureId="RC8X-P065-I02" />
+
+:::caution
 注意：
-:::
 
-a. スクリーンショット撮影中はSDカードを抜き差ししないでください。 b. 送信機上でスクリーンショットの名前変更または削除を直接行うことはできません。 c. データ転送機能のない充電専用USBケーブルでは、送信機とコンピューターを正常に接続できません。USBデータケーブルを使用してください。 d. SDカード内のすべてのファイルは英語名のみ対応し、他言語には対応しません。他言語へ変更すると、送信機でスクリーンショットファイルをプレビューするときにファイル名が文字化けします。 e. SDカードを取り出して内容を変更した場合、変更後のSDカード内容を送信機で確認するには、SDカードを送信機へ挿入してから送信機を再起動する必要があります。
+- **a**　スクリーンショット撮影中は、SDカードを抜き差ししないでください。
+
+- **b**　原典は、送信機でスクリーンショットの名前変更や削除を直接行う機能には対応していないと説明しています。
+
+- **c**　データ転送機能のない充電専用USBケーブルでは送信機とコンピューターを接続できません。原典はデータ転送対応のUSBケーブルを使用するよう記載しています。
+
+- **d**　原典の注意では、SDカード内のファイル名は英語だけに対応し、他の言語へ変更すると「送信機でスクリーンショットをプレビューするとき」に文字化けすると説明しています。送信機による直接プレビューを不可とする本文との関係は確認待ちです。
+
+- **e**　原典は、SDカードを取り出して内容を変更した場合、その内容を送信機で確認するには、SDカードを送信機へ戻した後、送信機を再起動する必要があると記載しています。対象機器での操作は確認待ちです。
+:::
 
 <span id="section-2.6.2"></span>
 
 ### 2.6.2 タイマー（Timer）
 
-Timer setupメニューでは、アラーム時間、タイマーモード、アラーム音タイプ、タイマーをトリガーするスイッチ、タイマーをリセットするスイッチ、バイブレータータイプ、スロットルトリガーによるタイマー起動を設定できます。
+Timer setupでは、警報を出す時間、タイマーモード、警報音の種類、開始スイッチ、リセットスイッチ、振動の種類、スロットルトリガーによる開始を設定できます。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-167.webp" width={382} height={628} alt="RC8X 2.6.2" caption="RC8X 2.6.2" figureId="RC8X-P065-I03" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-167.webp" width={382} height={628} alt="原典のTimer setup画面例。Current timeは00:00.00、Alarm timeは5 M 5 S、ModeはUp timer。Voice、Start、Reset、VibratorはNULL、throttle triggerとDesktop click timerはOFFです。本文初期値は5分0秒です。" caption="原典のTimer setup画面例。Current timeは00:00.00、Alarm timeは5 M 5 S、ModeはUp timer。Voice、Start、Reset、VibratorはNULL、throttle triggerとDesktop click timerはOFFです。本文初期値は5分0秒です。" figureId="RC8X-P065-I03" />
 
-- Alarm time: アラームをトリガーする時間です。現在時間がアラーム時間に達すると、送信機が警告します。初期設定では5分0秒で警告し、カスタマイズできます。M左側の値は分、S左側の値は秒を示します。注意：MはMinute、SはSecondsを示します。
+- **Alarm time**　原典はCurrent timeが設定したAlarm timeに達すると送信機が警報を出すと説明しています。本文の初期値は5分0秒で変更できます。M（Minute）の左の値が分、S（Seconds）の左の値が秒です。画面例には「5 M 5 S」と表示され、本文の初期値とは異なります。
 
-- Mode: タイマーモードです。「Up timer」と「Fuel down timer」を選択できます。Mode右側の青い選択ボックスをクリックして設定します。
+- **Mode**　原典では、右側の青い選択欄を押してUp timerとFuel down timerを選びます。
 
-- Up timer: 0から開始し、経過時間を99分59秒まで表示します。
+- **Up timer**　0から計時を始め、経過時間を99分59秒まで表示します。
 
-- Fuel down timer: 選択した時間から開始し、残り時間を表示し、0で停止します。
+- **Fuel down timer**　選んだ時間から計時を始め、残り時間を表示して0で停止します。
 
-- Voice Type1: 計時時間が設定したアラーム時間に達すると、送信機が2秒間振動します。
+- **VoiceのType1**　原典は、計時が設定したAlarm timeに達すると送信機が2秒間振動すると説明しています。
 
-- Voice Type 2: タイマー機能がONの場合、毎秒音で通知します。また、計時時間が設定したアラーム時間に達すると、送信機が2秒間振動します。
+- **VoiceのType 2**　原典では、タイマー機能がONのとき音で毎秒通知し、設定したAlarm timeに達すると送信機が2秒間振動します。
 
-- Start: タイマーをトリガーするスイッチです。PS1、PS2、PS3、PS4、PS5、Steering、Triggerを選択できます。Steering switchまたはTrigger switchをstart switchに設定した場合、SSを回す、またはTSスイッチを端まで押すとタイマー機能が開始します。
+- **Start**　タイマーの開始用スイッチです。原典の候補はPS1／PS2／PS3／PS4／PS5／Steering／Triggerです。開始スイッチにSteeringまたはTriggerを割り当てた場合、SSを回すかTSスイッチを端まで押すと計時を開始するという記載です。
 
-- Reset: リセットスイッチは、計時の一時停止とタイマー時間のリセットに使用します。タイマー開始後にリセットボタンを1回押すとタイマーを一時停止し、もう一度押すとタイマー時間をリセットして00:00.00へ戻します。
+- **Reset**　原典では、リセットスイッチを計時の一時停止とリセットに使います。計時開始後にリセットボタンを1回押すと一時停止し、次の入力で00:00.00に戻すとの説明です。2回目について原典は「press the timer again」と記載しており、その操作部と初期状態への戻り方は対象機器で確認待ちです。
 
-- Vibrator「NULL」: バイブレーション機能が無効であることを示します。
+- **VibratorのNULL**　原典では、Vibratorの振動機能が有効でない状態です。
 
-- Vibrator Type 1: タイマー終了時に送信機が約1秒振動します。
+- **VibratorのType 1**　原典は、タイマー終了時に送信機が約1秒振動すると説明しています。
 
-- Vibrator Type 2: タイマー機能がONの場合、送信機が毎秒振動します。また、タイマー終了時に約1秒振動します。
+- **VibratorのType 2**　原典はタイマー機能がONのとき送信機が毎秒振動し、タイマー終了時にも約1秒振動すると説明しています。Voice欄の2秒間の振動とVibrator欄の約1秒の振動について、同時設定時の通知は確認待ちです。
 
-- Throttle trigger: 初期設定ではOFFです。画面下部のボタンがOFFで選択ボックス背景がグレーの場合、トリガーを引いても押してもタイマー機能はONになりません。ONで背景が青の場合、トリガーを引く、または押すとタイマー機能がONになります。
+- **Throttle trigger**　原典の初期設定はOFFです。画面下部のボタンがOFFで選択欄の背景が灰色の場合、トリガーを引いても押してもタイマーは始まりません。同じ画面下部のボタンがONで背景が青色の場合、引くか押すとタイマーが始まると説明しています。
 
-- Desktop click timer: ONの場合、ホーム画面で1回タップすると計時の開始/停止/リセットを行います。OFFの場合、ホーム画面を何回タップしてもフィードバックはありません。
+**原典の注意**　StartでTriggerを選び、Throttle triggerもONの場合、原典ではThrottle triggerが優先されます。
 
-::: caution
-注意：Timer start機能でTriggerをトリガーボタンとして選択し、Throttle trigger機能もONの場合、Throttle trigger機能が優先されます。
+- **Desktop click timer**　原典は、ONの場合にホーム画面を1回タップして計時の開始・停止・リセットを行うと説明しています。OFFでは何回タップしても反応しません。ホーム画面と対応するFW、開始・停止・リセットの各状態でのタップ動作は確認待ちです。
+
+:::caution
+**適用保留**　SS／TS、通知の組合せや適用FWを確認するまで、通知・開始・停止・リセットへの適用と、タイマーの設定操作・動作判定・運転判断への利用は保留します。
 :::
 
 <span id="section-2.6.3"></span>
 
 ### 2.6.3 Roll out chart
 
-この機能はパンカー用です。Roll out chartは、スパーギア歯数、ピニオンギア歯数、タイヤ径の入力値から計算され、表として表示されます。
+パンカー向けの機能です。原典では、スパーギアとピニオンギアの歯数、タイヤ径を入力するとロールアウトを計算し、表に表示します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-168.webp" width={422} height={631} alt="RC8X 2.6.3" caption="RC8X 2.6.3" figureId="RC8X-P066-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-168.webp" width={422} height={631} alt="原典のRoll out chart画面例。PinionとSpurは0、DiameterとStepは0.0で、下部には表が表示され、セルには「−1.$」と読める表示が並んでいます。この表示の意味は原典で説明されておらず、計算結果としての適用は確認待ちです。入力値は図の例です。本文に入力欄の初期値は記載されていません。" caption="原典のRoll out chart画面例。PinionとSpurは0、DiameterとStepは0.0で、下部には表が表示され、セルには「−1.$」と読める表示が並んでいます。この表示の意味は原典で説明されておらず、計算結果としての適用は確認待ちです。入力値は図の例です。本文に入力欄の初期値は記載されていません。" figureId="RC8X-P066-I01" />
 
-- Pinion: Pinion下の青い選択ボックスをタップしてピニオンギアの値を選択します。「-」で値を下げ、「+」で値を上げます。設定範囲は6-60です。
+- **Pinion**　ピニオンギアの歯数です。原典の入力方法は、Pinionの下の青い欄をタップして値を選び、［−］で減らし、［＋］で増やします。選択範囲は6〜60です。
 
-- Spur: Spur下の青い選択ボックスをタップしてスパーギア歯数を選択します。「-」で値を下げ、「+」で値を上げます。設定範囲は6-130です。
+- **Spur**　スパーギアの歯数です。原典の入力方法は、Spurの下の青い欄をタップして値を選び、［−］で減らし、［＋］で増やします。選択範囲は6〜130です。
 
-- Diameter: Diameter下の青い選択ボックスをタップしてタイヤ径の値を選択します。「-」で値を下げ、「+」で値を上げます。設定範囲は40.0-100.0です。
+- **Diameter**　タイヤ径です。原典の入力方法は、Diameterの下の青い欄をタップして値を選び、［−］で減らし、［＋］で増やします。選択範囲は40.0〜100.0です。このDiameterの範囲に原典は単位を記していません。
 
-- Step: Step下の青い選択ボックスをタップして、タイヤ径入力数値のステップを設定します。「-」で値を下げ、「+」で値を上げます。設定範囲は0.1 mm-1.0 mmです。
+- **Step**　タイヤ径の入力値を変えるときの刻み幅です。原典の入力方法は、Stepの下の青い欄をタップして値を選び、［−］で減らし、［＋］で増やします。選択範囲は0.1〜1.0 mmです。
+
+原図の入力欄にある0／0.0は表示例です。単位や対象機器・FWでの計算条件を確認するまで、表示値の実車設定への適用は保留します。
 
 <span id="section-2.6.4"></span>
 
 ### 2.6.4 Gear ratio chart
 
-Gear Ratio Chartは、スパーギア歯数、ピニオンギア歯数、2nd gear ratioの入力値から計算され、表として表示されます。
+原典のGear ratio chartは、スパーギアとピニオンギアの歯数、および「2nd gear ratio」の入力値から計算して表を表示する機能です。「2nd gear ratio」の対象を変速段と断定せず、原典の項目名として保持します。対象駆動系・FWと入力値の適用を確認するまで、値の設定と計算結果による動作判断は保留します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-169.webp" width={416} height={628} alt="RC8X 2.6.4" caption="RC8X 2.6.4" figureId="RC8X-P067-I03" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-169.webp" width={416} height={628} alt="原典のGear ratio chart画面例。Pinionは0、Spurは0.0、2nd gear ratioは0。下部には0.000や数値以外の記号を含む表示があり、その意味は原典では説明されていません。本文の選択範囲と画面例を区別し、計算結果としての適用は確認待ちです。" caption="原典のGear ratio chart画面例。Pinionは0、Spurは0.0、2nd gear ratioは0。下部には0.000や数値以外の記号を含む表示があり、その意味は原典では説明されていません。本文の選択範囲と画面例を区別し、計算結果としての適用は確認待ちです。" figureId="RC8X-P067-I03" />
 
 - Pinion: Pinion下の青い選択ボックスをタップしてピニオンギアの値を選択します。「-」で値を下げ、「+」で値を上げます。設定範囲は6-60です。
 
 - Spur: Spur下の青い選択ボックスをタップしてスパーギア歯数を選択します。「-」で値を下げ、「+」で値を上げます。設定範囲は6-130です。
 
-- 2nd gear ratio: 2nd gear ratio下の青い選択ボックスをタップして2速ギア比の値を選択します。「-」で値を下げ、「+」で値を上げます。設定範囲は0.0-100.0です。
+- **2nd gear ratio**　原典はこの項目の青い選択ボックスで値を選び、−で減らし、＋で増やすと説明しています。記載範囲は0.0〜100.0です。原図の表示値を初期値や入力推奨値とは扱いません。
 
 <span id="section-2.7"></span>
 
 ## 2.7 モデル選択（Model select）
 
-送信機RC8Xには200モデルのデータを保存できます。このメニューでは各モデル名の変更、各モデルの工場出荷時設定へのリセット、任意の2モデル間でのデータコピー/ペーストができます。設定が必要なモデルをクリックすると、次の設定が画面に表示されます。
+原典によると、RC8Xは200モデルのデータを保存でき、このメニューで名前の変更、工場出荷時設定へのリセット、2モデル間のコピーと貼り付けを扱います。モデル項目を選ぶと操作一覧が表示されるという説明です。対象モデル・受信機・サーボ・FWとデータの適用を確認するまで、モデルの選択・変更・コピー・リセット・削除と他送信機への移行操作は保留します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-170.webp" width={382} height={710} alt="RC8X 2.7" caption="RC8X 2.7" figureId="RC8X-P067-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-170.webp" width={382} height={710} alt="原典のModel select画面例。model_1〜model_7、Previous／Next、1/29が表示されています。200モデルの保存仕様と区別し、現在の選択状態とは扱いません。" caption="原典のModel select画面例。model_1〜model_7、Previous／Next、1/29が表示されています。200モデルの保存仕様と区別し、現在の選択状態とは扱いません。" figureId="RC8X-P067-I01" />
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-171.webp" width={222} height={385} alt="原典のモデル項目を選んだ後の操作一覧。Model select、Copy model、Paste model、Rename、Reset、Delete model、Cancelが並びます。設定・削除等の操作は適用確認待ちです。" caption="原典のモデル項目を選んだ後の操作一覧。Model select、Copy model、Paste model、Rename、Reset、Delete model、Cancelが並びます。設定・削除等の操作は適用確認待ちです。" figureId="RC8X-P067-I02" />
+
+
+
 
 <span id="section-2.7.1"></span>
 
 ### 2.7.1 Model select
 
-モデルメモリーを選択します。model 1からmodel 200までを選択できます。画面下部の「Previous」または「Next」マークをタップしてページを切り替えます。「Model select」ボタンをクリックすると、「Are you sure to select the model: model_1?」という確認が表示されます。「Confirm」をクリックするとmodel_1が現在モデルとして選択されます。モデル名は変更できます。model_1を選択しない場合は「Cancel」をクリックし、選択したいモデル名を選びます。選択したモデル名は画面上部に表示されます。
+原典の選択範囲はmodel 1〜model 200です。画面下部のPrevious／Nextでページを切り替え、Model selectを選ぶと「Are you sure to select the model: model_1?」という確認が表示される例です。原典ではConfirmでmodel_1を現在モデルにし、名前は変更でき、選ばない場合はCancelの後に目的のモデル名を選びます。選択した名前は画面上部に表示されると説明しています。現在の機器でのモデル選択は上記の適用保留下にあります。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-171.webp" width={222} height={385} alt="RC8X 2.7.1" caption="RC8X 2.7.1" figureId="RC8X-P067-I02" />
+
 
 <span id="section-2.7.2"></span>
 
 ### 2.7.2 Copy model/Paste model
 
-モデルメモリーの内容を別のモデルメモリーへコピーできます。モデルメモリーコピーを完了するには、Copy model機能とPaste model機能を同時に使用する必要があります。
+原典は、モデルメモリーを別のモデルメモリーへコピーするにはCopy modelとPaste modelの両方を使うと説明しています。続く原典例の順序は、Copy modelを行ってからPaste modelです。
 
-例：model_1のデータをmodel_3へコピーする場合は、「model_1」ボタンをクリックし、「Copy model」をクリックします。「Are you sure to copy the model? model_1」が表示されたら「Confirm」をクリックします。次に「model_3」ボタンをクリックし、「Paste model」をクリックします。「Copy model_1 to model_3?」が表示されたら「Confirm」をクリックします。
+原典のmodel_1からmodel_3へのコピー例は、model_1→Copy model→「Are you sure to copy the model? model_1」のConfirm、次にmodel_3→Paste model→「Copy model_1 to model_3?」のConfirmという順序です。現在のモデルメモリーに対する実行操作は保留します。
 
-::: caution
-注意：「Paste model」をクリックしたときに「Copy data error. Please copy again!」と表示される場合は、データコピーが必要であることを示します。別モデルからデータをコピーしてから、必要なモデルへペーストしてください。同一モデルに対するCopy modelとPaste modelは成功しません。
+:::caution
+注意：原典はPaste model時の「Copy data error. Please copy again!」について「means you have copy data」と記したうえで、別モデルからコピーして目的モデルへ貼り付けるよう説明し、同一モデルに対するCopy model／Paste modelは成功しないと記載しています。表示と説明の関係は原文から確定できないため、エラーの原因や現在のFWでの対処を推測せず、コピー・貼り付けの操作案内は保留します。
 :::
 
 <span id="section-2.7.3"></span>
 
 ### 2.7.3 Rename model
 
-すべてのモデル名を変更できます。例：model_1の名前を変更する場合は、「model_1」ボタンをクリックし、「Rename」をクリックします。キーボードが表示されるので、「Delete」をクリックして元の名前を削除し、「←」または「→」をタップしてカーソルを移動し、設定または変更したいモデル名の文字を選択します。画面下部の「Confirm」をクリックして設定を保存します。
+原典のmodel_1の改名例は、model_1→Renameでキーボードを表示し、Deleteで元の名前を削除、←／→でカーソルを移動して設定・変更する文字を選び、画面下部のConfirmで保存するというものです。すべてのモデル名が変更対象と説明されています。対象モデルの変更操作は適用確認待ちです。
 
 <span id="section-2.7.4"></span>
 
 ### 2.7.4 Reset model
 
-すべてのモデルデータを工場出荷時設定へリセットできます。例：model_1のメモリーをリセットする場合は、「model_1」ボタンをクリックし、「Reset」をクリックします。「Are you sure to reset the model? model_1」が表示されたら「Confirm」をクリックします。
+原典は、各モデルのデータを工場出荷時設定へ戻せると説明しています。model_1の例はmodel_1→Reset→「Are you sure to reset the model? model_1」のConfirmです。対象データ・機器への適用確認まで、リセット操作は保留します。
 
 <span id="section-2.7.5"></span>
 
 ### 2.7.5 Delete model
 
-削除するモデルを選択します。「Delete Model」をクリックし、確認してモデルを削除します。
+原典の削除手順は、対象モデルを選び、Delete Modelを選択して確認するという説明です。対象データ・機器への適用確認まで、削除操作は保留します。
 
 <span id="section-2.7.6"></span>
 
 ### 2.7.6 Model data copy
 
-RC8Xのモデルデータとシステム設定を保存し、別のRC8Xへペーストできます。詳細手順は次のリンクを参照してください。
+原典は、RC8Xのモデルデータとシステム設定を保存し、別のRC8Xへ貼り付けられると説明し、詳細を次の原典参考リンクへ案内しています。リンク先の内容・対象版は本稿では未確認です。両送信機のFW・データの適用を確認するまで、保存・移行・設定の操作案内は保留します。
 
 https://www.radiolink.com/newsinfo/804240.html
 
@@ -1496,27 +1704,36 @@ https://www.radiolink.com/newsinfo/804240.html
 
 ## 2.8 SD Card Folder
 
-ユーザーはファイル内容をカスタマイズおよび変更できます。たとえば、ファームウェアの追加/削除、送信機アイコンの変更、通知音の変更ができます。
+原典は、SDカード内のファイル内容を変更できるとし、ファームウェアの追加・削除、送信機アイコン、通知音の変更を例示しています。対象機器・FW・ファイルの適用が未確認のため、SDカードの取扱い、コピー・変更・削除、USBモードの切替、更新と再起動の操作案内は保留します。1.2.8.1のUSB・電池に関する保留と2.11.2のFW更新保留も、この節で解除するものではありません。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-172.webp" width={239} height={266} alt="RC8X 2.8" caption="RC8X 2.8" figureId="RC8X-P068-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-172.webp" width={239} height={266} alt="原典のSD Card Folder表示例。Debug Info、Firmware、FONT、icon、screenshot、soundsが並びます。フォルダー名紹介表との大文字小文字の違いを含め、掲載時点の表示として保持します。" caption="原典のSD Card Folder表示例。Debug Info、Firmware、FONT、icon、screenshot、soundsが並びます。フォルダー名紹介表との大文字小文字の違いを含め、掲載時点の表示として保持します。" figureId="RC8X-P068-I01" />
 
-「…」をクリックすると前のディレクトリへ戻ります。このメニュー内の各フォルダーをクリックすると、ディレクトリへ入ります。画面下部の「Previous」または「Next」マークをタップしてページを切り替えます。
+原典では「…」が前のディレクトリへ戻る項目で、各フォルダーを選ぶとそのディレクトリを開きます。画面下部のPrevious／Nextはページ切替です。原図のフォルダー表示は掲載時点の例として扱います。
 
 <span id="section-2.8.1"></span>
 
 ### 2.8.1 SD Card Folder Name Introduction
 
-| Folder Name | Function | Folder Name | Function |
-| --- | --- | --- | --- |
-| Debug Info | デバッグ情報 | ESC | ESCのアイコン |
-| Firmware | RC8Xのファームウェア | Desktop | デスクトップのアイコン |
-| FONT | RC8Xのフォント | Cache file | キャッシュファイル |
-| SIF | フォントライブラリー。SIFフォルダーを削除するとRC8Xの電源が入らなくなります。 | Battery | バッテリー |
-| Icon | RC8X内のすべてのアイコン | 4WS | 4輪ステアリング |
-| Signal | 信号のアイコン | Screenshot | スクリーンショット |
-| setting | 設定のアイコン | Sounds | RC8Xのサウンド |
-| receiver | 受信機のアイコン | SYSTEM | RC8Xのシステムサウンド |
-| file | ファイルのアイコン | USER | ユーザーがカスタマイズしたサウンド |
+| フォルダー名（原典表記） | 原典の説明 |
+| --- | --- |
+| Debug Info | デバッグ情報 |
+| Firmware | RC8Xのファームウェア |
+| FONT | RC8Xのフォント |
+| SIF | フォントライブラリー。**SIFフォルダーを削除するとRC8Xの電源が入らなくなると原典に記載されています。** |
+| Icon | RC8X内のすべてのアイコン |
+| Signal | 信号のアイコン |
+| setting | 設定のアイコン |
+| receiver | 受信機のアイコン |
+| file | ファイルのアイコン |
+| ESC | ESCのアイコン |
+| Desktop | デスクトップのアイコン |
+| Cache file | キャッシュファイル |
+| Battery | バッテリー |
+| 4WS | 4輪ステアリング |
+| Screenshot | スクリーンショット |
+| Sounds | RC8Xのサウンド |
+| SYSTEM | RC8Xのシステムサウンド |
+| USER | ユーザーがカスタマイズしたサウンド |
 
 <span id="section-2.8.2"></span>
 
@@ -1524,175 +1741,244 @@ https://www.radiolink.com/newsinfo/804240.html
 
 #### 1. カードリーダーでファイルをコピーする
 
-1. RC8Xの電源をOFFにし、RC8XからSDカードを取り外します。SDカードをカードリーダーへ挿入し、カードリーダーをコンピューターのUSBポートへ接続します。
+**適用保留**　以下は原典の説明です。対象機器・SDカード・FWの確認が済むまで、カードの抜き差し、コピー・削除・内容変更と再挿入の操作案内は保留します。SIFを削除すると電源が入らなくなるという原典の注意を保持してください。
 
-2. SDカードをコンピューターへ接続するとフラッシュドライブが表示されます。その後、必要に応じてすべてのファイルをカスタマイズできます。
+1. 原典は、RC8Xの電源をOFFにし、SDカードを取り外してカードリーダーへ挿入し、カードリーダーをコンピューターのUSBポートへ接続すると説明しています。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-173.webp" width={537} height={167} alt="RC8X 2.8.2" caption="RC8X 2.8.2" figureId="RC8X-P069-I01" />
+2. 原典は、コンピューターへ接続するとドライブが表示され、必要に応じてすべてのファイルの内容を変更できると説明しています。ただし同じ原典はSIFフォルダーを削除すると電源が入らなくなると注意しており、この包括的な説明を削除の安全保証とは扱いません。掲載図はファイル一覧の例です。対象機器への適用を確認するまで、内容の変更・削除は保留します。
 
-3. 必要なファイルをコピー、削除、またはカスタマイズし、SDカードをRC8X送信機へ戻します。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-173.webp" width={537} height={167} alt="原典のコンピューター上のファイル一覧例。Debug Info、Firmware、FONT、icon、screenshot、soundsを表示。カード内容の変更・削除は適用確認待ちです。" caption="原典のコンピューター上のファイル一覧例。Debug Info、Firmware、FONT、icon、screenshot、soundsを表示。カード内容の変更・削除は適用確認待ちです。" figureId="RC8X-P069-I01" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-174.webp" width={451} height={385} alt="RC8X 2.8.2" caption="RC8X 2.8.2" figureId="RC8X-P069-I02" />
+3. 原典は、必要なファイルのコピー・削除・内容変更を行い、その後SDカードをRC8Xへ戻すと説明しています。変更とカード取扱いは上記の適用保留下にあります。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-174.webp" width={451} height={385} alt="原典のSDカード挿入部を示す写真。カードの抜き差し・再挿入操作は対象機器・電源条件の確認待ちです。" caption="原典のSDカード挿入部を示す写真。カードの抜き差し・再挿入操作は対象機器・電源条件の確認待ちです。" figureId="RC8X-P069-I02" />
 
 #### 2. USBケーブルでファイルをコピーする（ファームウェアコピーを例にする）
 
+**USB・更新操作は保留です。** 以下の更新メニューとコピー手順は原典の説明です。機器版・FW、USBと電池の条件、対象ファイルの適用を確認するまで、接続・モード切替・コピーと上書き・更新・終了操作は案内しません。1.2.8.1と2.11.2の既存保留を維持します。
+
 Update settingメニュー上の名称説明：
 
-- SD Size: RC8Xには32Gメモリーカードが標準付属します。より大容量のメモリーカードへ交換した場合、RC8Xをコンピューターへ接続したときの読み取り速度は遅くなり、約2分かかります。
+- **SD Size**　原典本文は標準カードを32Gと記載し、より大容量のカードへ交換すると、コンピューター接続時の読み取りが遅くなり約2分かかると説明しています。原図の表示はSD Size:3829 MBです。本文の標準仕様とこの図のカード状態を同一視せず、現在の機器・カードへの適用は確認待ちです。
 
-- SD Residue Size: SDカードの残り容量です。
+- **SD Residue Size**　原典の説明はSDカードの残り容量です。原図の例は3767 MBです。
 
-- DL1_A: UP / DL1-B: DOWN: DL1ボタンを押して黄色の選択ボックスを上下させ、必要な機能を選択します。
+- **DL1_A: UP／DL1-B: DOWN**　原典本文はDL1ボタンを押して黄色の選択枠を上下させ、機能を選ぶと説明しています。原図はDL1_A: UP／DL1_B: DOWNという表記で、後の手順5はDL1を回すと記載しています。押す操作・回す操作と対象機器の対応は確認待ちです。
 
-- PS3: PS3ボタンを押して前の設定メニューへ戻ります。
+- **PS3**　原典ではPS3ボタンで前の設定メニューへ戻ります。原図はPS3: BACKと表示されています。
 
-- HOME: update modeでは、電源ボタンを押して設定/選択を確定します。
+- **HOME**　原典はupdate modeで電源ボタンを押すと設定・選択が確定すると説明しています。原図はHOME: OKです。更新モードのこの説明を通常時の電源操作へ適用しないでください。
 
-- USB MODE: 電源ボタンを押して「USB MODE」を選択し、RC8XのSDカードをコンピューターへ接続します。
+- **USB MODE**　原典は電源ボタンでUSB MODEを選び、RC8XのSDカードをコンピューターへ接続する機能と説明しています。接続・モード切替は適用確認待ちです。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-175.webp" width={579} height={308} alt="RC8X 2.8.2" caption="RC8X 2.8.2" figureId="RC8X-P070-I01" />
 
-- Update the latest: RC8XのSDカードに保存された最新ファームウェアを更新します。
 
-- Upgrade the specified: RC8XのSDカードに保存された指定ファームウェアを更新します。
+- **Update the latest**　原典はSDカード内に保存された最新FWを更新する項目と説明しています。対象FWの確認と更新操作は2.11.2の保留を維持します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-176.webp" width={1131} height={1280} alt="RC8X 2.8.2" caption="RC8X 2.8.2" figureId="RC8X-P070-I02" />
+- **Upgrade the specified**　原典はSDカード内の指定FWを更新する項目と説明しています。対象FWの確認と更新操作は2.11.2の保留を維持します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-177.webp" width={367} height={391} alt="RC8X 2.8.2" caption="RC8X 2.8.2" figureId="RC8X-P070-I03" />
 
-- Power off: update settingメニューを終了し、同時にRC8Xの電源をOFFにします。
+
+
+
+- **Power off**　原典は更新設定メニューの終了と同時にRC8Xの電源が切れる項目と説明しています。更新モードでの終了操作も適用確認待ちです。
 
 設定手順：
 
-1. RC8Xの電源をOFFのままにします。
+1. 原典のUSBコピー例は、RC8Xの電源をOFFに保つことから始まります。
 
-2. USBケーブル（Type-C）でRC8Xをコンピューターへ接続します。
+2. 続いて原典はType-C USBケーブルでRC8Xとコンピューターを接続すると説明しています。USBと電池の条件は既存の確認待ちです。
 
-3. DT1とDT2 TRIMボタンを中央位置へ押し、同時に電源ボタンを長押しして、データコピー/アップグレードモードへ入ります。画面には4つのオプションが表示され、「USB MODE」が初期選択されています。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-175.webp" width={579} height={308} alt="原典のType-C USBケーブル接続例。USB・電池・機器への適用は既存の保留を維持し、接続操作には使用しないでください。" caption="原典のType-C USBケーブル接続例。USB・電池・機器への適用は既存の保留を維持し、接続操作には使用しないでください。" figureId="RC8X-P070-I01" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-178.webp" width={261} height={79} alt="RC8X 2.8.2" caption="RC8X 2.8.2" figureId="RC8X-P071-I03" />
 
-4. 「power button」を短押ししてUSBモードへ入ります。通常、コンピューターには2つのリムーバブルディスクが表示されます。RC8X-EXTはSDカード、RC8X-INHは送信機を指します。ファームウェアをRC8X-EXTディスクへコピーします。
+3. 原典はDT1とDT2のTRIMボタンを中央位置へ押し、同時に電源ボタンを長押ししてデータコピー・アップグレードモードへ入ると説明しています。4項目が表示され、USB MODEが初期選択という記載です。この経路を、2.6.1のPS1を使う別の原典経路と統合せず、対象機器での操作は保留します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-179.webp" width={121} height={151} alt="RC8X 2.8.2" caption="RC8X 2.8.2" figureId="RC8X-P071-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-176.webp" width={1131} height={1280} alt="原典のデータコピー・更新モード操作写真。本文のDT1・DT2と電源長押しの記載に対応します。機器版・FWへの適用は未確認です。" caption="原典のデータコピー・更新モード操作写真。本文のDT1・DT2と電源長押しの記載に対応します。機器版・FWへの適用は未確認です。" figureId="RC8X-P070-I02" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-180.webp" width={677} height={169} alt="RC8X 2.8.2" caption="RC8X 2.8.2" figureId="RC8X-P071-I02" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-177.webp" width={367} height={391} alt="原典の更新設定画面例。SD Size:3829 MB、SD Residue size:3767 MB、DL1_A: UP／DL1_B: DOWN、PS3: BACK、HOME: OKを表示。USB MODEが選択され、Update the latest、Upgrade the specified、power offが並びます。本文の標準32Gと同一状態とは扱いません。" caption="原典の更新設定画面例。SD Size:3829 MB、SD Residue size:3767 MB、DL1_A: UP／DL1_B: DOWN、PS3: BACK、HOME: OKを表示。USB MODEが選択され、Update the latest、Upgrade the specified、power offが並びます。本文の標準32Gと同一状態とは扱いません。" figureId="RC8X-P070-I03" />
 
-::: note
-注：公式Webサイトからダウンロードしたファームウェアは通常、圧縮ファイルです。コンピューターへダウンロードした後、先に解凍する必要があります。解凍後、フォルダー内の3つのファイル（Firmware、FONT、iconを含む）をRC8X-EXTディスクへコピーします。
+
+
+
+4. 原典は電源ボタンの短押しでUSBモードに入り、通常2つのリムーバブルディスクが表示されると説明しています。本文のRC8X-EXTはSDカード、RC8X-INHは送信機で、FWのコピー先はRC8X-EXTです。原図のドライブ名はRC8X_EXTです。表記差と現在の機器・ディスクの対応を確認するまで、選択やコピーの操作は保留します。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-178.webp" width={261} height={79} alt="原典のコンピューター側ドライブ表示例。RC8X_EXT（H:）、空き3.67 GB／全体3.73 GBと表示。本文のRC8X-EXTとの表記差を保持し、現在のコピー先は未確認です。" caption="原典のコンピューター側ドライブ表示例。RC8X_EXT（H:）、空き3.67 GB／全体3.73 GBと表示。本文のRC8X-EXTとの表記差を保持し、現在のコピー先は未確認です。" figureId="RC8X-P071-I03" />
+
+
+
+
+
+
+:::note
+注：原典は公式WebサイトのFWが通常は圧縮ファイルで、コンピューターへダウンロード後に解凍し、Firmware、FONT、iconを含む3項目をRC8X-EXTへコピーすると説明しています。本文はこれらを「three files」と呼び、原図は3つのフォルダーとして表示しています。ファイルの種類・内容・対象版を確認するまで、解凍後のコピーと更新操作は保留します。
 :::
 
-::: note
-注：コピー中に通知が表示された場合は、「copy and replace」を選択し、「YES」をクリックしてください。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-179.webp" width={121} height={151} alt="原典の圧縮ファイルのアイコン例。ファイル名にV1.0.4を含みますが、現在の機器へ適用するFWとしては確認されていません。" caption="原典の圧縮ファイルのアイコン例。ファイル名にV1.0.4を含みますが、現在の機器へ適用するFWとしては確認されていません。" figureId="RC8X-P071-I01" />
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-180.webp" width={677} height={169} alt="原典の解凍後の表示例。Firmware、FONT、iconがフォルダーとして並びます。本文のthree filesという呼称との関係、内容と対象版は確認待ちです。" caption="原典の解凍後の表示例。Firmware、FONT、iconがフォルダーとして並びます。本文のthree filesという呼称との関係、内容と対象版は確認待ちです。" figureId="RC8X-P071-I02" />
+
+
+:::note
+注：原典はコピー中の通知に対してcopy and replaceを選び、その後YESを選ぶと記載しています。対象ファイルの版・内容・機器への適用を確認するまで、コピー・置換・上書きの操作案内は保留します。
 :::
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-181.webp" width={480} height={500} alt="RC8X 2.8.2" caption="RC8X 2.8.2" figureId="RC8X-P071-I04" />
 
-5. ファームウェアコピー完了後、PS3ボタンを押して前のメニューへ戻ります。次にDL1ノブを回して黄色背景カーソルを「power off」へ移動し、「power button」を短押ししてアップグレードモードを終了します。
+
+5. 原典はFWコピー完了後、PS3で前のメニューへ戻り、DL1を回して黄色背景のカーソルをpower offへ移し、電源ボタンを短押しして更新モードを終了すると説明しています。コピー完了・終了・電源と機器への適用確認まで、これらの操作案内は保留します。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-181.webp" width={480} height={500} alt="原典の更新設定画面でpower offが黄色く選択された例。終了・電源操作は機器版・FWへの適用確認待ちです。" caption="原典の更新設定画面でpower offが黄色く選択された例。終了・電源操作は機器版・FWへの適用確認待ちです。" figureId="RC8X-P071-I04" />
+
 
 <span id="section-2.8.3"></span>
 
 ### 2.8.3 Note for SD card content modification
 
-1. RC8X内で直接ファイルを変更、削除、プレビューしないでください。コンピューター上でファイルを表示・変更するには、Type-C USBケーブルでRC8Xとコンピューターを接続する必要があります。
+1. **原典の注意：RC8X本体で直接ファイルを変更・削除・プレビューしないでください。** 原典は、表示・変更にはType-C USBケーブルでコンピューターへ接続し、コンピューター上で扱うと説明しています。2.6.1のプレビュー記載との関係と、USB・電池・対象FWの適用が未確認のため、接続や変更の操作は保留します。
 
-2. SDカード内のすべてのファイル名は英語のみ対応します。ファイル名を他言語へ変更すると、ファイル名が文字化けして表示されます。
+2. 原典はSDカード内のファイル名が英語のみ対応し、ほかの言語へ変更すると文字化けすると注意しています。ファイル名の変更操作は対象ファイルへの適用確認待ちです。
 
-3. SDカードを取り出してからRC8Xへ再挿入した場合、RC8Xで変更後のSDカード内容を読み込むには、RC8Xを再起動する必要があります。
+3. 原典はSDカードを取り出してRC8Xへ再挿入した場合、変更後の内容を読むにはRC8Xの再起動が必要と説明しています。カード取扱い・変更・再起動は対象機器・FWへの適用確認まで保留します。
 
 <span id="section-2.9"></span>
 
 ## 2.9 Modifying for Left-hand Use
 
-ホイール部の左右取り付け方向は反転できます。RC8Xのホイールは初期状態で右側にありますが、ユーザーはプラスドライバーで取り付け直すことができます。
+原典では、RC8Xのホイール部は左右を入れ替えて取り付けられます。初期の取り付け位置は右側で、原典が示す工具はプラスドライバーです。
 
-<ManualVideo youtubeId="ULw-8ui4Bco" title="チュートリアル" />
+[原典参考動画：左手用への付け替え](https://www.youtube.com/watch?v=ULw-8ui4Bco)（内容未確認。分解、配線、動作確認への適用は保留します。）
 
-以下の操作は、右手用から左手用へ変更する例です。
+以下は右手用から左手用へ変更する原典の例です。
+
+**対象機器と取り付け側は確認待ちです。** 対象のハードウェア版における取付口と端子、配線と組み付け後の確認条件が確定するまで、分解・配線・取り付け・通電の操作は保留します。
 
 <span id="section-2.9.1"></span>
 
 ### 2.9.1 Remove the Wheel
 
-1. プラスドライバーを使用して、ステアリングホイールアダプター上の2本の取付ネジ（HA3.0\*12mmネジ）を取り外します。
+1. 原典では、プラスドライバーでステアリングホイールアダプターの取付ねじ2本（`HA3.0*12mm`）を外します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-182.webp" width={446} height={508} alt="RC8X 2.9.1" caption="RC8X 2.9.1" figureId="RC8X-P072-I02" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-183.webp" width={450} height={513} alt="原典のホイール取り外し例。ステアリングホイールアダプターの取付ねじ2か所が赤枠で示されています。" caption="原典のホイール取り外し例。ステアリングホイールアダプターの取付ねじ2か所が赤枠で示されています。" figureId="RC8X-P072-I01" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-183.webp" width={450} height={513} alt="RC8X 2.9.1" caption="RC8X 2.9.1" figureId="RC8X-P072-I01" />
 
-2. ステアリングホイールをゆっくり引き外し、ケーブルを過度に引っ張らないでください。ステアリングホイールはプラスチックシートでロックされているため、直接引き抜かないでください。
 
-3. RC8XのPCBボードから3本のケーブルを取り外し、RC8X上のソケットを押します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-184.webp" width={462} height={526} alt="RC8X 2.9.1" caption="RC8X 2.9.1" figureId="RC8X-P072-I04" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-185.webp" width={427} height={551} alt="RC8X 2.9.1" caption="RC8X 2.9.1" figureId="RC8X-P072-I03" />
 
-4. ホイール下のプラスチックプレートを引き抜きます。
+2. 原典は、ステアリングホイールをそっと引き離し、ケーブルを引っ張りすぎないよう注意しています。ホイールはプラスチック板で固定されているため、そのまま引き抜かないでください。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-182.webp" width={446} height={508} alt="原典のホイール取り外し例。ステアリングホイールを本体から少し離し、間にケーブルが見える状態です。ケーブルを強く引っ張らないという原典の注意に対応します。" caption="原典のホイール取り外し例。ステアリングホイールを本体から少し離し、間にケーブルが見える状態です。ケーブルを強く引っ張らないという原典の注意に対応します。" figureId="RC8X-P072-I02" />
+
+
+3. 原典はRC8Xのプリント基板からケーブル3本を外すことと、RC8X側のソケットを押すことを挙げています。押す箇所とコネクターの解除方法は確認待ちです。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-185.webp" width={427} height={551} alt="原典のホイール取り外し例。ホイール部と本体の基板まわりのケーブルが写っています。ケーブル3本の解除箇所と方法は確認待ちです。" caption="原典のホイール取り外し例。ホイール部と本体の基板まわりのケーブルが写っています。ケーブル3本の解除箇所と方法は確認待ちです。" figureId="RC8X-P072-I03" />
+
+
+
+
+
+
+4. 原典ではホイールの下にあるプラスチックプレートを抜き取ります。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-184.webp" width={462} height={526} alt="原典のホイール取り外し例。ホイールの下にある黒いプラスチックプレートを本体から離して示しています。" caption="原典のホイール取り外し例。ホイールの下にある黒いプラスチックプレートを本体から離して示しています。" figureId="RC8X-P072-I04" />
+
 
 <span id="section-2.9.2"></span>
 
 ### 2.9.2 Remove the Wheel Installation Port Cover
 
-1. プラスドライバーを使用して、左側ホイール取付ポートカバー上の2本の取付ネジ（HA3.0\*12mmネジ）を取り外します。
+1. 原典では、プラスドライバーで左側のホイール取付口カバーの取付ねじ2本（`HA3.0*12mm`）を外します。
 
-2. 左側ホイール取付ポートカバーをゆっくり引き外します。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-186.webp" width={462} height={526} alt="原典の左側ホイール取付口の写真。カバーの取付ねじ2か所が赤枠で示されています。" caption="原典の左側ホイール取付口の写真。カバーの取付ねじ2か所が赤枠で示されています。" figureId="RC8X-P073-I03" />
 
-3. USBポートのマザーボードをゆっくり引き出します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-186.webp" width={462} height={526} alt="RC8X 2.9.2" caption="RC8X 2.9.2" figureId="RC8X-P073-I03" />
+2. 原典では、左側のホイール取付口カバーをそっと外します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-187.webp" width={454} height={518} alt="RC8X 2.9.2" caption="RC8X 2.9.2" figureId="RC8X-P073-I04" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-187.webp" width={454} height={518} alt="原典の左側ホイール取付口の写真。カバーを本体から離した状態です。" caption="原典の左側ホイール取付口の写真。カバーを本体から離した状態です。" figureId="RC8X-P073-I04" />
 
-4. RC8XのPCBボードからケーブルを取り外します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-188.webp" width={475} height={541} alt="RC8X 2.9.2" caption="RC8X 2.9.2" figureId="RC8X-P073-I05" />
+3. 原典では、USBポートの付いた基板をそっと引き出します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-189.webp" width={471} height={537} alt="RC8X 2.9.2" caption="RC8X 2.9.2" figureId="RC8X-P073-I06" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-188.webp" width={475} height={541} alt="原典のUSBポート基板の写真。基板を取付口の外側へ引き出した状態が写っています。" caption="原典のUSBポート基板の写真。基板を取付口の外側へ引き出した状態が写っています。" figureId="RC8X-P073-I05" />
+
+
+
+
+
+
+4. 原典では、ケーブルをRC8X本体側のプリント基板から外します。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-189.webp" width={471} height={537} alt="原典のUSBポート基板の写真。本体から取り外した基板とケーブルが写っています。" caption="原典のUSBポート基板の写真。本体から取り外した基板とケーブルが写っています。" figureId="RC8X-P073-I06" />
+
+
+
+
+
 
 <span id="section-2.9.3"></span>
 
 ### 2.9.3 Install Wheel
 
-1. ステアリングホイールの14pinプラグ、3pinプラグ、4pinプラグを、RC8X左側のPCBマザーボード中央にある対応ソケットへ挿入します。
+1. 原典では、ステアリングホイールの14ピン、3ピン、4ピンのプラグを、RC8X左側のプリント基板中央にある対応ソケットへ差し込みます。
 
-2. プラスチック製ステアリング取付プレートを挿入します。一部を挿入したら、3本のコネクター線の余った部分をRC8X PCBボードの隙間へゆっくり入れます。
+2. 原典では、プラスチック製のステアリング取付プレートを途中まで差し込んだところで、コネクター線3本の余長をRC8Xの基板まわりの隙間へそっと収めます。配線の収め場所を原典は「interlayer」と表記しています。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-190.webp" width={454} height={518} alt="RC8X 2.9.3" caption="RC8X 2.9.3" figureId="RC8X-P073-I01" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-191.webp" width={458} height={522} alt="RC8X 2.9.3" caption="RC8X 2.9.3" figureId="RC8X-P073-I02" />
 
-::: note
-注：ケーブルを押し込むとき、2本のネジの取り付け位置をふさがないでください。ふさいだ状態でホイールを取り付けると、ケーブルをつぶします。
+
+
+:::note
+**原典の注意**。ケーブルを収める際は、2本のねじの取付位置をふさがないでください。ふさいだままホイールを取り付けると、ケーブルがつぶれます。
 :::
 
-3. ステアリングホイール取付ネジ位置とRC8Xのネジ取付位置を合わせます。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-191.webp" width={458} height={522} alt="原典のステアリングホイール取り付け例。ホイール側のコネクターと左側の取付口が写っています。原典は、取付ねじの位置をケーブルでふさぐと、ホイールを取り付けるときにケーブルがつぶれると注意しています。" caption="原典のステアリングホイール取り付け例。ホイール側のコネクターと左側の取付口が写っています。原典は、取付ねじの位置をケーブルでふさぐと、ホイールを取り付けるときにケーブルがつぶれると注意しています。" figureId="RC8X-P073-I02" />
 
-4. 2本のネジを締めます。
 
+3. 原典では、ステアリングホイール側とRC8X本体側のねじ取付位置を合わせます。
+
+4. 原典では、ステアリングホイールを固定するねじ2本を締めます。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-190.webp" width={454} height={518} alt="原典のステアリングホイール取り付け例。ホイールを固定するねじ位置2か所が赤枠で示されています。" caption="原典のステアリングホイール取り付け例。ホイールを固定するねじ位置2か所が赤枠で示されています。" figureId="RC8X-P073-I01" />
+
+
+<span id="294-ホイール取付口のカバー"></span>
 <span id="section-2.9.4"></span>
 
 ### 2.9.4 Install the Wheel Installation Port Cover
 
-1. プレート上の11pinプラグを、RC8X右側のPCBマザーボードの対応ポートへ挿入します。
-
-2. ワイヤーの余った部分をRC8X PCBボードの隙間へゆっくり入れます。
-
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-192.webp" width={448} height={511} alt="RC8X 2.9.4" caption="RC8X 2.9.4" figureId="RC8X-P074-I02" />
-
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-193.webp" width={445} height={507} alt="RC8X 2.9.4" caption="RC8X 2.9.4" figureId="RC8X-P074-I03" />
-
-3. 黒いプラスチック製ステアリング取付プレートを、対応するホイール取付ポートへ挿入します。
-
-4. 黒いプラスチック製USBポートプレートをかぶせ、2本のネジを締めます。
-
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-194.webp" width={541} height={541} alt="RC8X 2.9.4" caption="RC8X 2.9.4" figureId="RC8X-P074-I01" />
-
-ホイールを右側から右側へ変更した後の写真は次のとおりです。
-
-::: note
-注：直前の文は原文の「right to right」を保持しています。2.9の冒頭は右手用から左手用への変更を例としているため、方向の記載に不一致があります。原図とメーカーの確認が必要です。
+:::caution[対象の側とハードウェア版の確認待ち]
+原典は、本文の右側の基板端子と、末尾の写真説明の「right to right」を記載しています。対象側とハードウェア版に対応する端子を確認するまで、11ピンプラグの接続を含むカバーの取り付けは保留します。
 :::
+
+1. 原典では、プレート上の11ピンプラグをRC8X右側のプリント基板の対応する端子へ差し込みます。
+
+2. 原典では、配線の余長をRC8Xの基板まわりの隙間へそっと収めます。原文の収め場所は「interlayer」です。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-192.webp" width={448} height={511} alt="原典のカバー取り付け例。USBポート側の基板と、取付口に通るケーブルが写っています。原典本文の11ピン接続と配線の余長に対応する写真です。" caption="原典のカバー取り付け例。USBポート側の基板と、取付口に通るケーブルが写っています。原典本文の11ピン接続と配線の余長に対応する写真です。" figureId="RC8X-P074-I02" />
+
+
+
+
+
+
+3. 原典では、黒いプラスチック製のステアリング取付プレートを、対応するホイール取付口へ差し込みます。
+
+4. 原典では、黒いプラスチック製のUSBポートプレートをかぶせ、ねじ2本を締めます。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-193.webp" width={445} height={507} alt="原典のカバー取り付け例。USBポート側プレートの固定ねじ位置2か所が赤枠で示されています。" caption="原典のカバー取り付け例。USBポート側プレートの固定ねじ位置2か所が赤枠で示されています。" figureId="RC8X-P074-I03" />
+
+
+
+
+原典の完成写真には、ホイールを「right to right」（右から右）へ変更した後と記載されています。
+
+:::note
+**方向の記載は確認待ちです。** 2.9の冒頭は右手用から左手用への変更を例とし、完成写真の説明は「right to right」です。対象側と端子の対応は原図・メーカー資料で確認できるまで保留します。
+:::
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-194.webp" width={541} height={541} alt="原典の付け替え後の全体写真。ホイールは写真の左側に写っています。原文の写真説明は「right to right」で、実機の対象側・端子は確認待ちです。" caption="原典の付け替え後の全体写真。ホイールは写真の左側に写っています。原文の写真説明は「right to right」で、実機の対象側・端子は確認待ちです。" figureId="RC8X-P074-I01" />
+
 
 <span id="section-2.10"></span>
 
@@ -1700,188 +1986,271 @@ Update settingメニュー上の名称説明：
 
 RC8Xのホイールまたはトリガーは、必要に応じて機械的に調整できます。
 
+<span id="2101-トリガーのブレーキ側ストローク"></span>
 <span id="section-2.10.1"></span>
 
 ### 2.10.1 Trigger brake lever adjustment
 
-スロットルトリガーのブレーキ側ストロークを短くし、操作感を調整したい場合に行います。
+操作感に合わせて、スロットルトリガーのブレーキ側ストロークを短くするための調整です。
 
-調整手順：1.5mm六角レンチを使用し、トリガーテンションスクリュー（1.5mm）を反時計回りに少し回して緩めます。
-
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-195.webp" width={1244} height={825} alt="RC8X 2.10.1" caption="RC8X 2.10.1" figureId="RC8X-P075-I01" />
-
-::: note
-注：ネジを見ながらストロークを調整してください。スロットルの機械ストロークを変更した場合は、スロットルトリガーを再キャリブレーションしてください。キャリブレーション方法は2.1.10「Calibration」を参照してください。この変更により、多くの場合はスロットル舵角も調整する必要があります。サーボストロークは「EPA」で設定できます。
+:::caution[調整箇所の確認待ち]
+原図はトリガーテンション調整ねじと機械式ATL調整ねじを別々に示しています。ブレーキ側ストロークを扱うこの節の本文は、トリガーばねを扱う2.10.2と同じトリガーテンション調整ねじを指定しています。実機で調整箇所を確認するまで、この節の調整操作は保留します。
 :::
 
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-195.webp" width={1244} height={825} alt="原図のラベルはTrigger tension adjusting screw（トリガーテンション調整ねじ）、Trigger slide mounting screw（トリガースライド取付ねじ）、Mechanical ATL adjusting screw（機械式ATL調整ねじ）です。 ブレーキ側ストロークの調整に使う箇所は確認待ちです。" caption="原図のラベルはTrigger tension adjusting screw（トリガーテンション調整ねじ）、Trigger slide mounting screw（トリガースライド取付ねじ）、Mechanical ATL adjusting screw（機械式ATL調整ねじ）です。 ブレーキ側ストロークの調整に使う箇所は確認待ちです。" figureId="RC8X-P075-I01" />
+
+
+原典の手順には、1.5 mmの六角レンチを使い、トリガーテンション調整ねじ（1.5 mm）を反時計回りに少し回して緩めると記載されています。この節で調整するねじの確認が済むまで、操作の案内は保留します。
+
+
+
+:::note
+原典の注意では、ねじを見ながらストロークを調整し、スロットルの機械的なストロークを変えた場合はスロットルトリガーを再キャリブレーションするよう記載しています。方法の参照先は2.1.10「Calibration」です。変更に伴い、多くの場合はスロットル側の動作量（原文では「throttle rudder」）の調整も必要とし、機器のストロークは「EPA」で設定できると説明しています。「throttle rudder」が指す具体的な対象は確認待ちです。
+:::
+
+<span id="2102-トリガーのばねの強さ"></span>
 <span id="section-2.10.2"></span>
 
 ### 2.10.2 Trigger tension screw adjustment
 
-トリガースプリングのテンションを変更したい場合、トリガーテンションスクリューを調整します。
+原典は、トリガーのばねの強さを変えるときにトリガーテンション調整ねじを使うと説明しています。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-195.webp" width={1244} height={825} alt="RC8X 2.10.2" caption="RC8X 2.10.2" figureId="RC8X-P075-I02" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-195.webp" width={1244} height={825} alt="原図のラベルはTrigger tension adjusting screw（トリガーテンション調整ねじ）、Trigger slide mounting screw（トリガースライド取付ねじ）、Mechanical ATL adjusting screw（機械式ATL調整ねじ）です。 この節は上のラベルにあるトリガーテンション調整ねじを扱います。" caption="原図のラベルはTrigger tension adjusting screw（トリガーテンション調整ねじ）、Trigger slide mounting screw（トリガースライド取付ねじ）、Mechanical ATL adjusting screw（機械式ATL調整ねじ）です。 この節は上のラベルにあるトリガーテンション調整ねじを扱います。" figureId="RC8X-P075-I02" />
 
-調整手順：1.5mm六角レンチを使用し、トリガーテンションスクリュー（1.5mm）を反時計回りに少し回して緩めます。トリガーテンションスクリューを回しすぎると、ネジが外れる場合があります。調整ネジを時計回りに回すと、スプリングテンションが強くなります。
+原典は、1.5 mmの六角レンチを使い、トリガーテンション調整ねじ（1.5 mm）を反時計回りに少し回して緩めると説明しています。回し過ぎるとねじが外れるおそれがあります。時計回りに回すと、ばねの力が強くなります。
 
+<span id="2103-トリガーの前後位置"></span>
 <span id="section-2.10.3"></span>
 
 ### 2.10.3 Trigger slide adjustment
 
-原図のラベル：Trigger tension adjusting screw＝トリガーテンション調整ネジ、Trigger slide mounting screw＝トリガースライド取付ネジ、Mechanical ATL adjusting screw＝機械的ATL調整ネジです。
+原図では、トリガーテンション調整ねじ、トリガースライド取付ねじ、機械式ATL調整ねじをそれぞれ区別しています。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-195.webp" width={1244} height={825} alt="RC8X 2.10.3" caption="RC8X 2.10.3" figureId="RC8X-P076-I02" />
 
-ネジを緩める、または締めることで、スロットルトリガー位置を前後に移動できます。
 
-調整手順：2.0mm六角レンチを使用し、トリガースライド取付ネジ（2.0mm）を反時計回りに少し回して緩めます。トリガースライドネジを回しすぎると、ネジが外れる場合があります。
+原典は、ねじを緩めたり締めたりしてスロットルトリガーの位置を前後に動かせると説明しています。
 
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-195.webp" width={1244} height={825} alt="原図のラベルはTrigger tension adjusting screw（トリガーテンション調整ねじ）、Trigger slide mounting screw（トリガースライド取付ねじ）、Mechanical ATL adjusting screw（機械式ATL調整ねじ）です。 この節は中央のラベルにあるトリガースライド取付ねじを扱います。" caption="原図のラベルはTrigger tension adjusting screw（トリガーテンション調整ねじ）、Trigger slide mounting screw（トリガースライド取付ねじ）、Mechanical ATL adjusting screw（機械式ATL調整ねじ）です。 この節は中央のラベルにあるトリガースライド取付ねじを扱います。" figureId="RC8X-P076-I02" />
+
+
+原典は、2.0 mmの六角レンチを使い、トリガースライド取付ねじ（2.0 mm）を反時計回りに少し回して緩めると説明しています。回し過ぎるとねじが外れるおそれがあります。
+
+<span id="2104-ホイールのばねの強さ"></span>
 <span id="section-2.10.4"></span>
 
 ### 2.10.4 Wheel tension screw adjustment
 
-原図の「Wheel tension adjusting screw」はホイールテンション調整ネジを指しています。一方、次の原文手順は「trigger tension screw」と記載しており、図・見出しと一致していません（確認項目: CH02-OI-009）。
+:::caution[調整箇所の確認待ち]
+見出しと原図はホイールテンション調整ねじ（Wheel tension adjusting screw）を示しています。本文の手順はトリガーテンション調整ねじ（trigger tension screw）を指定しており、両者は一致しません。実機で調整箇所を確認するまで、この節の調整操作は保留します（確認項目 CH02-OI-009）。
+:::
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-196.webp" width={491} height={491} alt="RC8X 2.10.4" caption="RC8X 2.10.4" figureId="RC8X-P076-I01" />
 
-ホイールスプリングのテンションを変更したい場合、ホイールテンションスクリューを調整します。
 
-調整手順：1.5mm六角レンチを使用し、トリガーテンションスクリュー（1.5mm）を反時計回りに少し回して緩めます。トリガーテンションスクリューを回しすぎると、ネジが外れる場合があります。
+原典は、ホイールのばねの強さを変えるときにホイールテンション調整ねじを使うと説明しています。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-196.webp" width={491} height={491} alt="ホイール側面のWheel tension adjusting screw（ホイールテンション調整ねじ）を示す原図です。本文の手順はtrigger tension screwを指定しており、実機で使う箇所は確認待ちです。" caption="ホイール側面のWheel tension adjusting screw（ホイールテンション調整ねじ）を示す原図です。本文の手順はtrigger tension screwを指定しており、実機で使う箇所は確認待ちです。" figureId="RC8X-P076-I01" />
+
+
+原典の手順には、1.5 mmの六角レンチを使い、トリガーテンション調整ねじ（1.5 mm）を反時計回りに少し回して緩めると記載されています。回し過ぎるとねじが外れるおそれがあります。原図との不一致が解消するまで、ホイールの調整操作は保留します。
 
 <span id="section-2.11"></span>
 
 ## 2.11 ファームウェア更新（Firmware Update）
 
-RC8Xは新機能追加のため、ファームウェア更新を継続します。最新ファームウェアを入手するには、Webサイト www.radiolink.com を確認してください。
+原典は、新機能を追加するためにRC8Xのファームウェアを継続して更新すると説明しています。最新ファームウェアの入手先として原典が案内するのは、RadioLink公式Webサイト www.radiolink.com です。
 
-更新前に、最新ファームウェアをRC8Xのmicro-SDカードへコピーする必要があります。
+**対象機器と更新条件は確認待ちです。** RC8Xのハードウェア版と現在のファームウェア、配布ファイルの適用、USB接続と電池・給電の条件を確認するまで、ファイルのコピー・置換、更新モードへの移行、更新・終了・電源操作は保留します。
 
-<ManualVideo youtubeId="cUAxwb3nxuw" title="RC8Xファームウェア更新チュートリアル" />
+原典は、更新前に最新ファームウェアをRC8XのmicroSDカードへコピーする必要があると説明しています。
+
+[原典参考動画：RC8Xファームウェア更新](https://www.youtube.com/watch?v=cUAxwb3nxuw)（内容未確認。接続・ファイルの選択・更新と終了の操作は保留中です。）
 
 <span id="section-2.11.1"></span>
 
 ### 2.11.1 Methods for Firmware Copy
 
-2.8.2「SD Card Files Copy Methods」を参照してください。
+ファームウェアのコピーについて、原典は2.8.2「SD Card Files Copy Methods」を参照しています。コピー先やUSB接続には、2.8.2および1.2.8.1の確認待ち事項が適用されます。
 
+<span id="2112-ファームウェアの更新方法"></span>
 <span id="section-2.11.2"></span>
 
 ### 2.11.2 Methods for Firmware Upgrade
 
-RC8Xでソフトウェアを更新する方法は、合計2つあります。
+原典が説明するファームウェアの更新方法は、「Update the latest」と「Upgrade the specified」の2種類です。
 
 :::caution[ファームウェア更新時の注意]
-ファームウェア更新前に、バッテリー残量が十分であることを確認してください。機器の損傷を防ぐため、更新中は電源を抜かないでください。
+**原典の安全注意。** 更新前にバッテリー残量が十分であることを確認してください。機器の損傷を防ぐため、更新中は電源を抜かないでください。
+
+**以下の更新操作は保留です。** 原典の「power on the RC8X, but do not turn it on」という記載は、給電状態と起動状態の意味が明確ではありません。給電・起動状態と接続順は確認待ちです。対象機器・現在のファームウェア、対象ファイルと保存先、USB・電池・電源の条件、モード移行から終了までの操作と正常終了後の電源・抜線条件が確認できるまで、以下を実機操作には使用しないでください。画面例のファイル名、カード容量、進行・完了表示は原典掲載時の表示です。原図の更新中・完了画面には「PS1: BACK」、更新設定画面には「PS3: BACK」とあり、終了手順の本文はPS3を挙げています。画面ごとのボタン対応も確認待ちです。
 :::
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-176.webp" width={1131} height={1280} alt="RC8X 2.11.2" caption="RC8X 2.11.2" figureId="RC8X-P077-I01" />
+
 
 #### 1. 「Update the latest」Mode
 
-microSDカードに複数のファームウェアが保存されている場合、この更新モードではRC8Xが最新ファームウェアを自動認識して更新します。
+microSDカードに複数のファームウェアが保存されている場合、原典ではこのモードでRC8Xが最新のファームウェアを自動認識して更新します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-197.webp" width={480} height={500} alt="RC8X 2.11.2" caption="RC8X 2.11.2" figureId="RC8X-P077-I02" />
+**このモードの更新操作は保留です。** 以下は原典の説明です。対象機器・FW・配布ファイル・USBと給電条件、更新と正常終了後の電源・抜線条件を確認するまで、更新操作は行わないでください。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-198.webp" width={425} height={443} alt="RC8X 2.11.2" caption="RC8X 2.11.2" figureId="RC8X-P077-I03" />
 
-1. update mode settingメニューへ入ります。RC8Xへ給電しますが、通常起動はしません。DT1とDT2 TRIMボタンを中央位置へ押しながら、同時に電源ボタンを長押しして、データコピー/アップグレードモードへ入ります。コンピューター側にはUSBドライブが挿入されたことが表示されます。
 
-2. 更新モードを選択します。画面には4つのオプションが表示され、「USB MODE」が初期選択されています。DL1ノブを回して黄色背景カーソルを「Update the latest」へ移動します。
 
-3. 最新ファームウェアをアップグレードします。電源ボタンを短押しして「Update the latest」モードへ入り、もう一度電源ボタンを短押ししてアップグレードします。画面下部に「being updated」が表示されると、ファームウェア更新中です。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-199.webp" width={623} height={1027} alt="RC8X 2.11.2" caption="RC8X 2.11.2" figureId="RC8X-P078-I05" />
+1. **給電・起動状態と接続順は確認待ちです。** 原典の条件を確定せず、次に続く記載を示します。DT1とDT2のTRIMボタンを中央へ押すのと同時に電源ボタンを長押しすると説明されています。原典では、データコピー・アップグレードモードに入り、コンピューターにUSBドライブが挿入されたことが表示されます。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-200.webp" width={480} height={800} alt="RC8X 2.11.2" caption="RC8X 2.11.2" figureId="RC8X-P078-I04" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-176.webp" width={1131} height={1280} alt="原典の更新モードに入る場面。白いケーブルが送信機に接続され、ボタンまわりに赤い矢印があります。対象機器の給電・接続先・ボタン操作は確認待ちです。" caption="原典の更新モードに入る場面。白いケーブルが送信機に接続され、ボタンまわりに赤い矢印があります。対象機器の給電・接続先・ボタン操作は確認待ちです。" figureId="RC8X-P077-I01" />
 
-4. 画面下部に「update successfully」が表示されると、ファームウェアアップグレード成功です。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-201.webp" width={480} height={800} alt="RC8X 2.11.2" caption="RC8X 2.11.2" figureId="RC8X-P078-I03" />
+2. 原典では、画面に4項目が表示され、最初は「USB MODE」が選択されています。DL1ノブを回し、黄色い背景のカーソルを「Update the latest」に移します。
 
-5. update modeを終了します。PS3ボタンを押して前のメニューへ戻ります。DL1ノブを回して黄色背景カーソルを「power off」へ移動します。電源ボタンを短押ししてアップグレードモードを終了します。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-197.webp" width={480} height={500} alt="原典の更新設定画面。USB MODEが選択され、Update the latest、Upgrade the specified、power offが並びます。SD Size:3829 MB、SD Residue size:3767 MB、DL1_A: UP、DL1_B: DOWN、PS3: BACK、HOME: OKと表示されています。" caption="原典の更新設定画面。USB MODEが選択され、Update the latest、Upgrade the specified、power offが並びます。SD Size:3829 MB、SD Residue size:3767 MB、DL1_A: UP、DL1_B: DOWN、PS3: BACK、HOME: OKと表示されています。" figureId="RC8X-P077-I02" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-197.webp" width={480} height={500} alt="RC8X 2.11.2" caption="RC8X 2.11.2" figureId="RC8X-P078-I01" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-198.webp" width={425} height={443} alt="原典の最新版更新の選択例。黄色いカーソルがUpdate the latestにあります。SD Size:3829 MB、SD Residue size:3767 MB、DL1_A: UP、DL1_B: DOWN、PS3: BACK、HOME: OKと表示されています。" caption="原典の最新版更新の選択例。黄色いカーソルがUpdate the latestにあります。SD Size:3829 MB、SD Residue size:3767 MB、DL1_A: UP、DL1_B: DOWN、PS3: BACK、HOME: OKと表示されています。" figureId="RC8X-P077-I03" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-181.webp" width={480} height={500} alt="RC8X 2.11.2" caption="RC8X 2.11.2" figureId="RC8X-P078-I02" />
 
-::: caution
-注意：画面下部に「firmware reads fail!」が表示された場合、RC8X送信機がmicro SDカードからファームウェアを見つけられていないことを示します。先に最新ファームウェアをmicro SDカードへコピーし、上記手順に従って再更新してください。
+3. 原典では電源ボタンを短押しして「Update the latest」モードに入り、もう一度短押しして更新を開始します。画面下部の「being updated」は更新中を示す表示です。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-199.webp" width={623} height={1027} alt="原典の最新版更新の確認画面。version欄はRC8X_V1.2.5.binで、更新の確認とOK、電池残量と更新中の電源を抜かない警告が表示されています。ファイル名と版は原典の表示例です。" caption="原典の最新版更新の確認画面。version欄はRC8X_V1.2.5.binで、更新の確認とOK、電池残量と更新中の電源を抜かない警告が表示されています。ファイル名と版は原典の表示例です。" figureId="RC8X-P078-I05" />
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-200.webp" width={480} height={800} alt="原典の更新中の表示例。SD Size:3809 MB、SD Residue Size:3748 MB、DT1_A: UP、DT1_A: DOWN、PS1: BACK、HOMW: OKとあり、下部の表示はbeing updated...です。電池残量と更新中の電源を抜かない警告が表示されています。" caption="原典の更新中の表示例。SD Size:3809 MB、SD Residue Size:3748 MB、DT1_A: UP、DT1_A: DOWN、PS1: BACK、HOMW: OKとあり、下部の表示はbeing updated...です。電池残量と更新中の電源を抜かない警告が表示されています。" figureId="RC8X-P078-I04" />
+
+4. 原典では、画面下部の「update successfully」が最新ファームウェアの更新成功を示します。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-201.webp" width={480} height={800} alt="原典の更新完了の表示例。更新中の例と同じ容量および操作ラベルがあり、下部の表示はupdate successfully.です。電池残量と更新中の電源を抜かない警告も表示されています。" caption="原典の更新完了の表示例。更新中の例と同じ容量および操作ラベルがあり、下部の表示はupdate successfully.です。電池残量と更新中の電源を抜かない警告も表示されています。" figureId="RC8X-P078-I03" />
+
+5. 最新版への更新モードを終了する原典の操作順です。PS3ボタンを押して前のメニューへ戻り、DL1ノブを回して黄色い背景のカーソルを「power off」に移し、電源ボタンを短押しします。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-197.webp" width={480} height={500} alt="原典の更新モード終了の説明に添えられた画面。USB MODEが選択され、PS3: BACKと表示されています。" caption="原典の更新モード終了の説明に添えられた画面。USB MODEが選択され、PS3: BACKと表示されています。" figureId="RC8X-P078-I01" />
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-181.webp" width={480} height={500} alt="原典の終了画面の例。黄色いカーソルが最下段のpower offにあります。終了・抜線・電源の操作条件は確認待ちです。" caption="原典の終了画面の例。黄色いカーソルが最下段のpower offにあります。終了・抜線・電源の操作条件は確認待ちです。" figureId="RC8X-P078-I02" />
+
+:::caution
+**原典の読み出しエラーの説明。** 画面下部の「firmware reads fail!」は、RC8X送信機がmicroSDカードからファームウェアを見つけられなかったことを示します。この場合、原典は最新ファームウェアをmicroSDカードにコピーしてから、上記手順で再更新すると説明しています。対象機器向けの配布ファイルとカードへの保存状態を確認するまで、コピーや再更新の操作は保留です。
+
+ファームウェアと対象機器の更新資料の確認先は[RadioLinkのRC8Xファームウェア情報](https://www.radiolink.com/rc8x_firmware)です。
 :::
 
 #### 2. 「Upgrade the specified」Mode
 
-アップグレード用ファームウェアをmicro SDカードへコピー済みで、ファームウェア名を変更している場合は、「Upgrade the specified」更新モードを推奨します。
+更新用ファームウェアをmicroSDカードにコピー済みで、そのファイル名を変更した場合、原典は「Upgrade the specified」モードを推奨しています。原典本文の手順2・3は「Update the specified」、見出しと画面の選択肢は「Upgrade the specified」です。ファイル名の条件と画面操作の適用は確認待ちです。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-176.webp" width={1131} height={1280} alt="RC8X 2.11.2" caption="RC8X 2.11.2" figureId="RC8X-P079-I02" />
+**このモードの更新操作は保留です。** 以下は原典の説明です。対象機器・FW・配布ファイル・USBと給電条件、更新と正常終了後の電源・抜線条件を確認するまで、更新操作は行わないでください。
 
-1. update mode settingメニューへ入ります。RC8Xへ給電しますが、通常起動はしません。DT1とDT2 TRIMボタンを中央位置へ押しながら、同時に電源ボタンを長押ししてアップグレードモードへ入ります。コンピューター側にはUSBドライブが挿入されたことが表示されます。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-197.webp" width={480} height={500} alt="RC8X 2.11.2" caption="RC8X 2.11.2" figureId="RC8X-P079-I03" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-202.webp" width={323} height={336} alt="RC8X 2.11.2" caption="RC8X 2.11.2" figureId="RC8X-P079-I04" />
+1. **給電・起動状態と接続順は確認待ちです。** 原典の条件を確定せず、次に続く記載を示します。DT1とDT2のTRIMボタンを中央へ押すのと同時に電源ボタンを長押しすると説明されています。原典では、アップグレードモードに入り、コンピューターにUSBドライブが挿入されたことが表示されます。
 
-2. 更新モードを選択します。画面には4つのオプションが表示され、「USB MODE」が初期選択されています。DL1ノブを回して黄色背景カーソルを「Update the specified」へ移動します。
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-176.webp" width={1131} height={1280} alt="原典の更新モードに入る場面。白いケーブルが送信機に接続され、ボタンまわりに赤い矢印があります。対象機器の給電・接続先・ボタン操作は確認待ちです。" caption="原典の更新モードに入る場面。白いケーブルが送信機に接続され、ボタンまわりに赤い矢印があります。対象機器の給電・接続先・ボタン操作は確認待ちです。" figureId="RC8X-P079-I02" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-200.webp" width={480} height={800} alt="RC8X 2.11.2" caption="RC8X 2.11.2" figureId="RC8X-P079-I05" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-203.webp" width={276} height={306} alt="RC8X 2.11.2" caption="RC8X 2.11.2" figureId="RC8X-P079-I01" />
 
-3. 指定ファームウェアをアップグレードします。電源ボタンを短押しして「Update the specified」モードへ入り、もう一度電源ボタンを短押ししてアップグレードします。画面下部に「being updated」が表示されると、ファームウェア更新中です。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-201.webp" width={480} height={800} alt="RC8X 2.11.2" caption="RC8X 2.11.2" figureId="RC8X-P079-I06" />
 
-4. 画面下部に「update successfully」が表示されると、ファームウェアアップグレード成功です。
 
-5. update modeを終了します。PS3ボタンを押して前のメニューへ戻ります。DL1ノブを回して黄色背景カーソルを「power off」へ移動します。電源ボタンを短押ししてアップグレードモードを終了します。
+2. 原典では、画面に4項目が表示され、最初は「USB MODE」が選択されています。DL1ノブを回し、黄色い背景のカーソルを、本文で「Update the specified」、画面で「Upgrade the specified」と表記される項目に移します。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-181.webp" width={480} height={500} alt="RC8X 2.11.2" caption="RC8X 2.11.2" figureId="RC8X-P080-I03" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-197.webp" width={480} height={500} alt="原典の更新設定画面。USB MODEが選択され、Update the latest、Upgrade the specified、power offが並びます。SD Size:3829 MB、SD Residue size:3767 MB、DL1_A: UP、DL1_B: DOWN、PS3: BACK、HOME: OKと表示されています。" caption="原典の更新設定画面。USB MODEが選択され、Update the latest、Upgrade the specified、power offが並びます。SD Size:3829 MB、SD Residue size:3767 MB、DL1_A: UP、DL1_B: DOWN、PS3: BACK、HOME: OKと表示されています。" figureId="RC8X-P079-I03" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-197.webp" width={480} height={500} alt="RC8X 2.11.2" caption="RC8X 2.11.2" figureId="RC8X-P080-I02" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-202.webp" width={323} height={336} alt="原典の指定更新の選択例。黄色いカーソルがUpgrade the specifiedにあります。SD Size:3829 MB、SD Residue size:3767 MB、DL1_A: UP、DL1_B: DOWN、PS3: BACK、HOME: OKと表示されています。" caption="原典の指定更新の選択例。黄色いカーソルがUpgrade the specifiedにあります。SD Size:3829 MB、SD Residue size:3767 MB、DL1_A: UP、DL1_B: DOWN、PS3: BACK、HOME: OKと表示されています。" figureId="RC8X-P079-I04" />
+
+
+
+
+
+
+3. 原典では電源ボタンを短押しして指定更新モード（本文表記は「Update the specified」）に入り、もう一度短押しして更新を開始します。画面下部の「being updated」は更新中を示す表示です。原図のファイル一覧は選択状態の例です。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-203.webp" width={276} height={306} alt="原典の指定更新ファイル一覧の表示例。RC8X V1.0.bin、RC8X V1.1.bin、RC8X V1.2.bin、RC8X V2.0.binが並び、RC8X V1.2.binが黄色で選択されています。ファイル名と版は原典の表示例です。" caption="原典の指定更新ファイル一覧の表示例。RC8X V1.0.bin、RC8X V1.1.bin、RC8X V1.2.bin、RC8X V2.0.binが並び、RC8X V1.2.binが黄色で選択されています。ファイル名と版は原典の表示例です。" figureId="RC8X-P079-I01" />
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-200.webp" width={480} height={800} alt="原典の更新中の表示例。SD Size:3809 MB、SD Residue Size:3748 MB、DT1_A: UP、DT1_A: DOWN、PS1: BACK、HOMW: OKとあり、下部の表示はbeing updated...です。電池残量と更新中の電源を抜かない警告が表示されています。" caption="原典の更新中の表示例。SD Size:3809 MB、SD Residue Size:3748 MB、DT1_A: UP、DT1_A: DOWN、PS1: BACK、HOMW: OKとあり、下部の表示はbeing updated...です。電池残量と更新中の電源を抜かない警告が表示されています。" figureId="RC8X-P079-I05" />
+
+
+
+
+
+4. 原典では、画面下部の「update successfully」が指定ファームウェアの更新成功を示します。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-201.webp" width={480} height={800} alt="原典の更新完了の表示例。更新中の例と同じ容量および操作ラベルがあり、下部の表示はupdate successfully.です。電池残量と更新中の電源を抜かない警告も表示されています。" caption="原典の更新完了の表示例。更新中の例と同じ容量および操作ラベルがあり、下部の表示はupdate successfully.です。電池残量と更新中の電源を抜かない警告も表示されています。" figureId="RC8X-P079-I06" />
+
+
+5. 指定更新モードを終了する原典の操作順です。PS3ボタンを押して前のメニューへ戻り、DL1ノブを回して黄色い背景のカーソルを「power off」に移し、電源ボタンを短押しします。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-197.webp" width={480} height={500} alt="原典の更新モード終了の説明に添えられた画面。USB MODEが選択され、PS3: BACKと表示されています。" caption="原典の更新モード終了の説明に添えられた画面。USB MODEが選択され、PS3: BACKと表示されています。" figureId="RC8X-P080-I02" />
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-181.webp" width={480} height={500} alt="原典の終了画面の例。黄色いカーソルが最下段のpower offにあります。終了・抜線・電源の操作条件は確認待ちです。" caption="原典の終了画面の例。黄色いカーソルが最下段のpower offにあります。終了・抜線・電源の操作条件は確認待ちです。" figureId="RC8X-P080-I03" />
+
+
+
+
+
 
 <span id="section-2.12"></span>
 
 ## 2.12 カスタム音声の作成（Customized Voice Production）
 
-RC8Xに付属する音声パッケージだけでなく、ユーザーはカスタム音声をAudio sourceとして設定できます。ユーザーはテキスト読み上げソフトウェアでカスタム通知音声を作成し、音声ファイルを送信機へコピーして、自分の音声を選択できます。英語圏以外のユーザー向けに設計されています。
+原典では、RC8Xの「Audio source（音源）」に付属の音声パッケージとカスタム音声を使用できます。テキスト読み上げソフトで通知用の音声を作り、送信機へファイルをコピーして選ぶ機能で、英語以外の言語を使う利用者を想定しています。
 
-1. 音声ファイルを録音した後、音声ファイル形式を変更し、次の4条件を満たすようにします。
+:::caution[送信機への適用は確認待ち]
+以下の4条件は音声ファイルの形式要件です。SDカードの取扱い、USB接続と給電、ファイル転送、送信機での選択・再生、警告音への適用は、対象機器とファームウェアで確認できるまで保留します。1.2.8.1、2.8.2、2.11.2の既存保留を維持します。
+:::
+
+**1. 音声ファイルの形式を変換する**
+
+原典は、音声を録音した後、ファイルの形式を次の4条件に合わせると説明しています。
 
 - WAV形式
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-204.webp" width={461} height={370} alt="RC8X 2.12" caption="RC8X 2.12" figureId="RC8X-P080-I01" />
 
-- サンプリングレート16KHZまたは32KHZ
+
+- サンプリングレートは16 kHzまたは32 kHz
 
 - モノラル
 
-- ビット深度16 bits
+- ビット深度は16ビット
 
-次の手順は、音声ファイル形式を変換し、上記4条件を満たすようにする方法を示します。Adobe Audition音声ソフトウェアを例にします。
+原典は、上の4条件に合わせて音声ファイルを変換する方法を、Adobe Auditionの画面を例に説明しています。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-205.webp" width={289} height={307} alt="RC8X 2.12" caption="RC8X 2.12" figureId="RC8X-P081-I01" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-206.webp" width={397} height={285} alt="RC8X 2.12" caption="RC8X 2.12" figureId="RC8X-P081-I02" />
 
-1. 形式変更が必要な音声ファイルをAdobe Auditionソフトウェアへインポートし、File - Save Asをクリックします。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-207.webp" width={375} height={131} alt="RC8X 2.12" caption="RC8X 2.12" figureId="RC8X-P081-I04" />
 
-2. 音声ファイル形式を変更し、WAV形式、Sample rate 16KHZまたは32KHZ、モノラル、16 bits depthに適合するようにします。保存場所を選択した後、OKをクリックすると、条件を満たす音声ファイルが生成されます。
+（1）変換する音声ファイルをAdobe Auditionに読み込み、「File」→「Save As」を選びます。
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-208.webp" width={380} height={62} alt="RC8X 2.12" caption="RC8X 2.12" figureId="RC8X-P081-I05" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-204.webp" width={461} height={370} alt="原典のAdobe Audition画面。FileメニューのSave Asが強調された例です。" caption="原典のAdobe Audition画面。FileメニューのSave Asが強調された例です。" figureId="RC8X-P080-I01" />
 
-::: note
-注：「Include markers and other metadata」にはチェックを入れないでください。
+
+
+
+（2）WAV形式、サンプリングレート16 kHzまたは32 kHz、モノラル、ビット深度16ビットに設定します。保存先を選んでから「OK」をクリックすると、これらの形式条件を満たす音声ファイルが生成されると原典は説明しています。
+
+
+
+:::note
+原典の注意では、保存時に「Include markers and other metadata」のチェックを外した状態にします。
 :::
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-209.webp" width={361} height={62} alt="RC8X 2.12" caption="RC8X 2.12" figureId="RC8X-P081-I06" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-205.webp" width={289} height={307} alt="原典のConvert Sample Type画面。Sample Rateは32000 Hz、ChannelsはMono、Bit Depthは16ビットを表示する例です。" caption="原典のConvert Sample Type画面。Sample Rateは32000 Hz、ChannelsはMono、Bit Depthは16ビットを表示する例です。" figureId="RC8X-P081-I01" />
 
-<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-210.webp" width={371} height={394} alt="RC8X 2.12" caption="RC8X 2.12" figureId="RC8X-P081-I03" />
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-206.webp" width={397} height={285} alt="原典のSave As画面。Test.wav、Wave PCM、32000 Hz・Mono・16ビットを表示し、Include markers and other metadataは未チェックの例です。" caption="原典のSave As画面。Test.wav、Wave PCM、32000 Hz・Mono・16ビットを表示し、Include markers and other metadataは未チェックの例です。" figureId="RC8X-P081-I02" />
 
-2. 音声ファイルをRC8Xへコピーします。
 
-変更後の音声をRC8X_EXT(H)-sounds-USERへコピーする方法は、2.8.2「SD Card Files Copy Methods」を参照してください（ファイル名は「Test」）。
 
-3. RC8Xで自分の音声通知を選択します。
 
-Trim/Dial toneおよびSwitch soundを設定するときに、「Customized voice」を選択し、対応する音声ファイルを選択します（ファイル名は「Test」）。
+
+
+**2. 音声ファイルをRC8Xへコピーする（原典の例）**
+
+原典は2.8.2「SD Card Files Copy Methods」を参照し、変換したファイルを「RC8X_EXT(H)」の「sounds」内の「USER」へコピーする例を示しています。ファイル名は本文では「Test」、原図では「Test.wav」です。SDカード・USB接続・コピー先は、対象機器とファームウェアで確認できるまで適用を保留します。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-207.webp" width={375} height={131} alt="原典のファイル一覧でsoundsフォルダーを示す例です。対象となるSDカードとフォルダーは確認待ちです。" caption="原典のファイル一覧でsoundsフォルダーを示す例です。対象となるSDカードとフォルダーは確認待ちです。" figureId="RC8X-P081-I04" />
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-208.webp" width={380} height={62} alt="原典のsoundsフォルダーの例。SYSTEMとUSERが並び、USERが赤枠で示されています。" caption="原典のsoundsフォルダーの例。SYSTEMとUSERが並び、USERが赤枠で示されています。" figureId="RC8X-P081-I05" />
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-209.webp" width={361} height={62} alt="原典のUSERフォルダーの例。Test.wavが強調されています。本文のファイル名はTestです。" caption="原典のUSERフォルダーの例。Test.wavが強調されています。本文のファイル名はTestです。" figureId="RC8X-P081-I06" />
+
+
+**3. RC8Xで音声通知を選ぶ（原典の例）**
+
+原典は「Trim/Dial tone」および「Switch sound」の設定で、「Customized voice」を選び、その後に対応する音声ファイルを選ぶと説明しています。例のファイル名は「Test」です。機器とファームウェアごとの音源の選択・通知の再生・警告音への適用は確認待ちです。
+
+<ManualFigure src="/assets/radiolink/rc8x/full-manual/image-210.webp" width={371} height={394} alt="原典の音源とファイル選択の例。番号1はAudio sourceのCustomized voice、番号2はファイル一覧のTestです。AuditionのONは図の表示例です。" caption="原典の音源とファイル選択の例。番号1はAudio sourceのCustomized voice、番号2はファイル一覧のTestです。AuditionのONは図の表示例です。" figureId="RC8X-P081-I03" />

@@ -36,7 +36,9 @@ export async function prepareRc8xGuardedPublication(upstream) {
   assert.equal(accepted.W5, 'PASS_GUARDED_REVIEW_FULL_BOOK');
   assert.equal(accepted.publication_readiness, 'WEB_HOLD');
 
-  const review = await buildRc8xFullReview(upstream, true);
+  const review = await buildRc8xFullReview(upstream, true, {
+    siteRevision: 'f794f7924debdfc23ea8e68b89b22e166c8732be',
+  });
   const receiptText = review.files.get(
     '.superpowers/rc8x-full-withheld-receipt.json',
   );
@@ -46,6 +48,20 @@ export async function prepareRc8xGuardedPublication(upstream) {
     'Reviewed generation changed',
   );
   const receipt = JSON.parse(receiptText);
+  const source = (
+    await readFile(join(upstream, 'sources/source-inventory.jsonl'), 'utf8')
+  )
+    .trim()
+    .split('\n')
+    .map((line) => JSON.parse(line))
+    .find(
+      (entry) =>
+        entry.sha256 === receipt.source.sha256 && entry.language === 'en',
+    );
+  assert.ok(
+    source?.document_id,
+    'Missing exact official source inventory entry',
+  );
   const pages = receipt.pages.map((page) => {
     const file = page.route.endsWith('/rc8x-full/')
       ? 'index.mdx'
@@ -96,9 +112,21 @@ export async function prepareRc8xGuardedPublication(upstream) {
     slug: 'rc8x',
     model: 'RC8X',
     pages,
-    originalMdx: execFileSync('git', ['show', 'f794f7924debdfc23ea8e68b89b22e166c8732be:src/content/docs/manuals/rc8x/index.mdx'], {encoding: 'utf8'}),
+    originalMdx: execFileSync(
+      'git',
+      [
+        'show',
+        'f794f7924debdfc23ea8e68b89b22e166c8732be:src/content/docs/manuals/rc8x/index.mdx',
+      ],
+      { encoding: 'utf8' },
+    ),
     assets: new Map(),
     release: {
+      source,
+      publication_status: 'UNPUBLISHED',
+      withheld_unit_ids: [],
+      operational_scope_hold: true,
+      edition_label: '原典2024.5.17版に対応する日本語Web版',
       canonical_sha256: sha(canonicalSnapshot),
       canonical_identity:
         'generated composite canonical snapshot; four source documents',
@@ -109,7 +137,8 @@ export async function prepareRc8xGuardedPublication(upstream) {
       production_candidate_qa: 'NOT_EXECUTED',
       publication_authorization: 'NOT_GRANTED',
     },
-    transformPage: (mdx) => mdx.replace(reviewedBanner, readerBanner),
+    transformPage: (mdx) =>
+      mdx.replace(reviewedBanner, readerBanner).trimEnd() + '\n',
     provenance: {
       source_acceptance: `docs/manual-quality-reaudit-web-qa.json#continuation_dec27_pending_scope.${acceptanceKey}`,
       source_acceptance_sha256: acceptanceSha,
