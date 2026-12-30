@@ -3,12 +3,12 @@ on:
   pull_request:
     paths:
       [
-        "src/**",
-        "public/assets/radiolink/**",
-        "scripts/**",
-        "tests/**",
-        "astro.config.mjs",
-        ".github/workflows/receiver-web-validation.yml",
+        'src/**',
+        'public/assets/radiolink/**',
+        'scripts/**',
+        'tests/**',
+        'astro.config.mjs',
+        '.github/workflows/receiver-web-validation.yml',
       ]
 permissions:
   contents: read
@@ -33,8 +33,8 @@ jobs:
       - name: Verify production manual ad exclusion and section navigation
         env:
           PUBLICATION_MODE: production
-          ANALYTICS_ENABLED: "true"
-          ADSENSE_ENABLED: "true"
+          ANALYTICS_ENABLED: 'true'
+          ADSENSE_ENABLED: 'true'
         run: |
           npm run build
           node --test --test-name-pattern="CMS publication state|every public page receives" tests/build-output.test.mjs
