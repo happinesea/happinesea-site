@@ -14,7 +14,14 @@ export function manualDocsLoader(): ReturnType<typeof docsLoader> {
   const fidelityPreview = process.env.MANUAL_FIDELITY_PREVIEW === '1';
   if (!production && !fidelityPreview) return loader;
   const known = new Map(
-    receiverManuals.manuals.map((entry) => [entry.route, entry]),
+    receiverManuals.manuals.flatMap((entry) => [
+      [entry.route, entry] as const,
+      ...('release_pages' in entry
+        ? (entry.release_pages as Array<{ route: string; mdx_sha256: string }>)
+            .slice(1)
+            .map((page) => [page.route, { ...entry, ...page }] as const)
+        : []),
+    ]),
   );
   return {
     ...loader,
