@@ -4,7 +4,10 @@ import {
   buildGuardedRelease,
   guardedAnchorTargets,
 } from '../../scripts/lib/manual-guarded-release.mjs';
-import { catalogueManualSidebar } from '../../scripts/lib/manual-navigation.mjs';
+import {
+  catalogueManualSidebar,
+  manualSidebar,
+} from '../../scripts/lib/manual-navigation.mjs';
 import { validateGuardedRegistry } from '../../src/lib/guarded-release-registry.mjs';
 
 const root = '/manuals/test-radio/';
@@ -27,6 +30,28 @@ const pages = [
 const originalMdx =
   '<span id="intro"></span>\n## 操作\n<span id="old-unit"></span>\n';
 const release = { canonical_sha256: 'a'.repeat(64) };
+
+test('single-page guarded editions use a direct sidebar link', () => {
+  const manual = {
+    model: 'Test',
+    route: root,
+    release_pages: [{ route: root, title: '入口' }],
+  };
+  assert.deepEqual(manualSidebar(manual), {
+    label: 'Test',
+    slug: 'manuals/test-radio',
+  });
+  assert.equal(
+    manualSidebar({
+      ...manual,
+      release_pages: [
+        ...manual.release_pages,
+        { route: `${root}part-1/`, title: '第1章' },
+      ],
+    }).items.length,
+    2,
+  );
+});
 
 test('registry rejects duplicate, external and conflicting child routes', () => {
   const entry = {
