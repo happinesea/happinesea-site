@@ -7,6 +7,7 @@ import pilot from '../../src/data/manuals/receiver-web-pilot.json' with { type: 
 import remaining from '../../src/data/manuals/remaining-web.json' with { type: 'json' };
 import restorations from '../../src/data/manuals/fidelity-restorations.json' with { type: 'json' };
 import released from '../../src/data/manuals/initial-release.json' with { type: 'json' };
+import receiverGuarded from '../../docs/r6dsm-r8fm-guarded-release-dec30.json' with { type: 'json' };
 
 const sha = (bytes) => createHash('sha256').update(bytes).digest('hex');
 const normalized = (text) => text.replace(/\s+/g, ' ').trim();
@@ -23,6 +24,28 @@ for (const receipt of batch.products) {
     );
     assert.equal(matches.length, 1);
     const manual = matches[0];
+    const guarded = receiverGuarded.find(
+      (entry) => entry.product_id === receipt.site_product_id,
+    );
+    if (guarded) {
+      // Preserve the historical receipt binding while checking the newer projection.
+      assert.equal(
+        guarded.release_before.mdx_sha256,
+        receipt.candidate_mdx_sha256,
+      );
+      assert.equal(
+        guarded.release_before.canonical_sha256,
+        receipt.canonical_sha256,
+      );
+      assert.equal(sha(bytes), guarded.release_after.mdx_sha256);
+      assert.equal(manual.source.sha256, receipt.source.sha256);
+      assert.deepEqual(
+        [...text.matchAll(/data-translation-unit="([^"]+)"/g)].map((m) => m[1]),
+        receipt.unit_ids,
+      );
+      assert(manual.withheld_unit_ids.every((id) => guarded.withheld_unit_ids.includes(id)));
+      return;
+    }
     assert.equal(sha(bytes), receipt.candidate_mdx_sha256);
     assert.equal(manual.mdx_sha256, receipt.candidate_mdx_sha256);
     assert.equal(manual.canonical_sha256, receipt.canonical_sha256);
@@ -176,6 +199,13 @@ test('critical restoration updates no unrelated metadata records or release memb
     // Later source-bound PRM03 isolation changes only this existing release binding.
     // Reconstruct that historical field for the immutable unrelated-record audit.
     if (snapshot.path === 'src/data/manuals/initial-release.json') {
+      for (const proof of receiverGuarded) {
+        const index = records.findIndex(
+          (entry) => entry.route === proof.release_after.route,
+        );
+        assert.deepEqual(records[index], proof.release_after);
+        records[index] = proof.release_before;
+      }
       const proof = JSON.parse(
         readFileSync('docs/prm03-port-dependency-isolation-dec12.json', 'utf8'),
       );
@@ -218,7 +248,8 @@ test('critical source distinctions are not changed into technical guarantees', (
     'src/content/docs/manuals/r12ds/index.mdx',
     'utf8',
   );
-  assert.match(r6dsm, /黒いバインドボタンを1秒以内に押し/);
+  assert.match(r6dsm, /原文「in one second」/);
+  assert.match(r6dsm, /バインド手順の実行は保留/);
   assert.match(cm210, /電源電圧が3.7Vへ低下/);
   assert.match(r12ds, /4\.6-10V\/DC/);
   assert.match(r12ds, /動作電圧：4\.8～10 V/);
