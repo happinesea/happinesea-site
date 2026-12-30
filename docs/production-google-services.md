@@ -42,6 +42,34 @@ AdSense: publisher `ca-pub-9916217226323909`. No manual ad slots, custom events,
 CMP, SSR or CMS runtime dependency are introduced. No CSP was found in the
 repository; this change neither adds nor relaxes one.
 
+## Manual document exception (rolling manual quality release)
+
+Starlight manual document pages retain the Analytics gate but do not start
+AdSense, even when `ADSENSE_ENABLED=true`. Auto Ads inserted and later collapsed
+blocks above section targets on the live R8FG page, moving both direct-fragment
+and table-of-contents destinations. Excluding the loader at the document Head
+prevents that source of layout movement without scroll timers or reading-position
+observers. This applies to every Starlight document, currently all under
+`/manuals/`; it is not a per-product exception.
+
+The manual catalogue, general pages and legacy compatibility pages/aliases retain their
+existing service gates. A link or redirect arriving at a document receives that document's
+exclusion. Analytics, privacy text, account configuration and Actions variables
+are unchanged. Existing third-party embeds are outside this loader boundary.
+This reduces advertising inventory on manual documents and requires approval of
+the new PR HEAD before merge/deployment; approval of the earlier R8FG content
+release does not authorize this change.
+
+The production candidate was independently checked at 1280/412/320 pixels,
+with direct section 8.3 fragments and actual table-of-contents clicks. All six
+cases kept the heading at 88/128/128 pixels before and after all 18 source images
+loaded. Public-origin emulation served the fixed artifact and intercepted every
+external request: Analytics loaded once, AdSense and its delayed-insertion stub
+never loaded on the document; home/catalogue controls retained both loaders.
+R8FG HTML SHA-256 with both build flags enabled:
+`eb83e9b428072eea3506a1c821f2cf196c3a15268dda3a4603e1f5d0bcd9e860`.
+This is candidate verification, not a successful production deployment claim.
+
 ## Privacy difference
 
 The authoritative privacy baseline and all five previous supplementary section

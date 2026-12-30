@@ -30,3 +30,12 @@ jobs:
           tests/e2e/receiver-web-pilot.spec.ts
           tests/e2e/manual-design-reaudit.spec.ts
           tests/e2e/r8fg-quality-release.spec.ts
+      - name: Verify production manual ad exclusion and section navigation
+        env:
+          PUBLICATION_MODE: production
+          ANALYTICS_ENABLED: 'true'
+          ADSENSE_ENABLED: 'true'
+        run: |
+          npm run build
+          node --test --test-name-pattern="CMS publication state|every public page receives" tests/build-output.test.mjs
+          npx playwright test tests/e2e/google-services.spec.ts tests/e2e/r8fg-quality-release.spec.ts tests/e2e/manual-ad-navigation.spec.ts
