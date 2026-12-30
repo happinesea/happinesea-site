@@ -25,7 +25,7 @@ const showEdition = manual && isInitialManualRelease(manual);
       {manual.model} 日本語Web版 初版（v1.0）。happinesea.comによる翻訳です。
     </p>
     {(manual.projection === 'WITHHELD_OPERATIONS' ||
-      (manual.withheld_unit_ids?.length ?? 0) > 0) && (
+      ('withheld_unit_ids' in manual && manual.withheld_unit_ids.length > 0)) && (
       <p>
         この日本語Web版は原典の一部を掲載しています。掲載していない箇所は、お使いの機器に対応するメーカーの説明書をご参照ください。
       </p>
