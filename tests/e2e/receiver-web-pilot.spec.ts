@@ -9,6 +9,8 @@ test.use({
 });
 
 for (const manual of data.manuals) {
+  // Guarded multi-page editions have their own projection and navigation tests.
+  if ('release_pages' in manual) continue;
   test(`${manual.model}: source units, figures, anchors and product navigation`, async ({
     page,
   }, testInfo) => {

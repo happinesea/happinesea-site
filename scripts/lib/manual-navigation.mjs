@@ -23,6 +23,15 @@ export function manualChapters(manual) {
 }
 
 export function manualSidebar(manual) {
+  if (manual.release_pages)
+    return {
+      label: manual.model,
+      items: manual.release_pages.map((page, index) => ({
+        label: index ? page.title : 'はじめに・目次',
+        slug: page.route.slice(1, -1),
+      })),
+      collapsed: true,
+    };
   return {
     label: manual.title,
     items: [
@@ -102,8 +111,11 @@ export function catalogueManualSidebar({
   for (const entry of legacy) {
     const route = entry.items[0].slug;
     const slug = route.split('/')[1];
+    const guarded = generated.find(
+      (manual) => manual.route === `/${route}/` && manual.release_pages,
+    );
     add(slug === 'rc4gs-v2' ? 'rc4gs-v3' : slug, route, {
-      ...entry,
+      ...(guarded ? manualSidebar(guarded) : entry),
       collapsed: true,
     });
   }
@@ -132,6 +144,7 @@ export function catalogueManualSidebar({
     // RTC8 has a draft detail route but is outside the official product catalogue.
     if (entry.product_id === 'rtc8' && !products.has('rtc8')) continue;
     const slug = entry.route.slice(1, -1);
+    if (entry.release_pages && routes.has(slug)) continue;
     const productSlug = entry.product_route.split('/').filter(Boolean).at(-1);
     const product = products.get(productSlug);
     if (!product)
@@ -143,7 +156,13 @@ export function catalogueManualSidebar({
       groups.get(product.category).some((item) => item.label === product.name)
     )
       continue;
-    add(productSlug, slug, { label: product.name, slug });
+    add(
+      productSlug,
+      slug,
+      entry.release_pages
+        ? { ...manualSidebar(entry), label: product.name }
+        : { label: product.name, slug },
+    );
   }
   return [...groups]
     .filter(([, items]) => items.length)
