@@ -22,22 +22,32 @@ function headings(text) {
 export function guardedAnchorTargets(originalMdx, pages) {
   const exact = new Map();
   const byLabel = new Map();
+  const rootIds = new Set();
   for (const page of pages) {
+    const localIds = new Set();
     for (const id of matches(page.mdx, /\bid="([^"]+)"/g)) {
       if (exact.has(id)) throw new Error(`Duplicate explicit manual id: ${id}`);
       exact.set(id, { route: page.route, id });
+      localIds.add(id);
     }
     for (const heading of headings(page.mdx)) {
+      if (localIds.has(heading.id))
+        throw new Error(`Ambiguous heading/manual id: ${heading.id}`);
+      localIds.add(heading.id);
       if (!byLabel.has(heading.label)) byLabel.set(heading.label, []);
       byLabel.get(heading.label).push({ route: page.route, id: heading.id });
     }
+    if (page === pages[0]) for (const id of localIds) rootIds.add(id);
   }
   const targets = Object.create(null);
   function attach(id, target) {
     if (!target)
       throw new Error(`Missing destination for old manual anchor: ${id}`);
-    if (target.route !== pages[0].route || target.id !== id)
+    if (target.route !== pages[0].route || target.id !== id) {
+      if (rootIds.has(id))
+        throw new Error(`Compatibility anchor collides with root id: ${id}`);
       targets[id] = `${target.route}#${encodeURIComponent(target.id)}`;
+    }
   }
   for (const id of new Set(matches(originalMdx, /\bid="([^"]+)"/g)))
     attach(id, exact.get(id));

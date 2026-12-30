@@ -5,6 +5,7 @@ import {
   guardedAnchorTargets,
 } from '../../scripts/lib/manual-guarded-release.mjs';
 import { catalogueManualSidebar } from '../../scripts/lib/manual-navigation.mjs';
+import { validateGuardedRegistry } from '../../src/lib/guarded-release-registry.mjs';
 
 const root = '/manuals/test-radio/';
 const header =
@@ -26,6 +27,67 @@ const pages = [
 const originalMdx =
   '<span id="intro"></span>\n## 操作\n<span id="old-unit"></span>\n';
 const release = { canonical_sha256: 'a'.repeat(64) };
+
+test('registry rejects duplicate, external and conflicting child routes', () => {
+  const entry = {
+    product_id: 'test-radio',
+    route: root,
+    release_pages: [{ route: root }, { route: root + 'part-1/' }],
+  };
+  assert.doesNotThrow(() => validateGuardedRegistry([], [entry]));
+  assert.doesNotThrow(() =>
+    validateGuardedRegistry(
+      [{ product_id: 'test-radio', route: root }],
+      [entry],
+    ),
+  );
+  for (const invalid of [
+    [...entry.release_pages, entry.release_pages[1]],
+    [{ route: root }, { route: '/manuals/r8fg/' }],
+    [{ route: root }, { route: root + '../r8fg/' }],
+  ])
+    assert.throws(
+      () => validateGuardedRegistry([], [{ ...entry, release_pages: invalid }]),
+      /guarded page/,
+    );
+  assert.throws(
+    () =>
+      validateGuardedRegistry(
+        [{ product_id: 'other', route: root + 'part-1/' }],
+        [entry],
+      ),
+    /conflicting/,
+  );
+  assert.throws(() => validateGuardedRegistry([], [entry, entry]), /override/);
+});
+
+test('root heading cannot shadow a legacy redirect to a child explicit id', () => {
+  assert.throws(
+    () =>
+      guardedAnchorTargets('## One\n', [
+        { route: root, mdx: '## One\n' },
+        { route: root + 'part-1/', mdx: '<span id="one"></span>\n' },
+      ]),
+    /collides with root/,
+  );
+  assert.throws(
+    () =>
+      guardedAnchorTargets('## One\n', [
+        { route: root, mdx: '## One\n<span id="one"></span>\n' },
+      ]),
+    /Ambiguous/,
+  );
+  // Equal heading ids on different URLs remain valid when no redirect shadows them.
+  assert.deepEqual(
+    Object.keys(
+      guardedAnchorTargets('## One\n', [
+        { route: root, mdx: '## One\n' },
+        { route: root + 'part-1/', mdx: '## One\n' },
+      ]),
+    ),
+    [],
+  );
+});
 
 test('guarded pages preserve old anchors and explicit assets', () => {
   const result = buildGuardedRelease({
