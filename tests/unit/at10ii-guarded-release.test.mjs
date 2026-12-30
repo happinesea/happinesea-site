@@ -14,6 +14,7 @@ test('AT10 II guarded edition is bound to seven pages and the original anchors',
   );
   const initial = await json('src/data/manuals/initial-release.json');
   assert.equal(entry.projection, 'WITHHELD_OPERATIONS');
+  assert.equal(entry.source.version, null);
   assert.equal(entry.web_qa_status, 'PENDING_INDEPENDENT_PRODUCTION_W5');
   assert.equal(entry.release_pages.length, 7);
   for (const page of entry.release_pages) {
@@ -30,6 +31,7 @@ test('AT10 II guarded edition is bound to seven pages and the original anchors',
     );
   }
   const root = await read('src/content/docs/manuals/at10-ii/index.mdx');
+  assert.match(root, /原典に版番号や発行日の記載はありません。/);
   const targets = JSON.parse(
     root.match(/<ManualAnchorCompatibility targets=\{(.+)\} \/>/)[1],
   );

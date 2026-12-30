@@ -34,6 +34,10 @@ test('AT10 II guarded pages retain source images and all legacy destinations', a
       200,
     );
     await expect(page.locator('main h1')).toHaveCount(1);
+    if (route === root)
+      await expect(page.locator('main')).toContainText(
+        '原典に版番号や発行日の記載はありません。',
+      );
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
       'href',
       `https://happinesea.com${route}`,

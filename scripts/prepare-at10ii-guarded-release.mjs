@@ -50,6 +50,7 @@ if (
   receipt.canonical_sha256 !== pins.canonical ||
   receipt.layout_sha256 !== pins.layout ||
   receipt.source.sha256 !== pins.source ||
+  receipt.source.version !== null ||
   receipt.pages.length !== 7 ||
   receipt.figures.length !== 3 ||
   receipt.technical_holds.length !== 21 ||
@@ -68,6 +69,15 @@ const pages = await Promise.all(
     ).toString('utf8'),
   })),
 );
+// Preserve the source's unversioned status in reader-facing copy. The shared
+// copy pass removes the exporter's internal version wording.
+const sourceEdition =
+  '適用資料：Radiolink AT10 II 公式英語取扱説明書（文書版・発行日不明、88頁）。製品・Firmwareの適用範囲は原典記載によります。';
+const readerEdition =
+  '適用資料：Radiolink AT10 II 公式英語取扱説明書（88頁）。原典に版番号や発行日の記載はありません。製品・Firmwareの適用範囲は原典記載によります。';
+if (pages[0].mdx.split(sourceEdition).length !== 2)
+  throw new Error('AT10 II source edition notice changed');
+pages[0].mdx = pages[0].mdx.replace(sourceEdition, readerEdition);
 const assets = new Map();
 for (const figure of receipt.figures) {
   const filename = figure.path.split('/').at(-1);
