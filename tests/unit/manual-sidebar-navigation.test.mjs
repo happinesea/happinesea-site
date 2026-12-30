@@ -134,7 +134,11 @@ test('catalogue categories separate preview manuals from public manual links', (
   const links = published.flatMap((group) => group.items);
   for (const entry of initialManualReleaseEntries)
     assert.ok(
-      links.some((item) => item.slug === entry.route.slice(1, -1)),
+      links.some(
+        (item) =>
+          item.slug === entry.route.slice(1, -1) ||
+          item.items?.some((page) => page.slug === entry.route.slice(1, -1)),
+      ),
       entry.route,
     );
   assert.ok(
