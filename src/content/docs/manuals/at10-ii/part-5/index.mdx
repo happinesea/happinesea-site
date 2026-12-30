@@ -1,0 +1,993 @@
+---
+title: 第5部 ヘリコプターの機能
+description: Radiolink AT10 II の公式英語取扱説明書に対応する日本語版です。
+product: at10-ii
+slug: manuals/at10-ii/part-5
+status: draft
+tableOfContents:
+  maxHeadingLevel: 4
+source:
+  kind: publication_contract
+  url: https://www.radiolink.com/download/d1091bd8c3326e95cdfabab65e73d5cf.pdf
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, nofollow
+---
+
+import ManualFigure from '../../../../../components/manuals/ManualFigure.astro';
+import { withBase } from '../../../../../lib/urls';
+
+<a href={withBase("/manuals/at10-ii/")}>AT10 IIの章一覧へ</a>
+
+<span id="at10ii-p69-body" data-translation-unit="at10ii-p69-body"></span>
+
+<span id="第5部-ヘリコプターの機能"></span>
+
+BASICメニューの大部分は飛行機（ACRO）、グライダー（GLID）、ヘリコプター（HELI）で共通です。共通機能の説明はACROの章にあります。
+
+## 5.1 ヘリコプターの基本設定
+
+原典は、送信機に慣れ、ヘリコプターの設定の考え方を把握するために、標準的なHELI H-1を例に挙げています。
+
+| 操縦項目 | 原典の機能説明 |
+| --- | --- |
+| エルロン（CH1） | 横方向のサイクリックを変え、スワッシュプレートを左右へ傾けて機体をロールさせます。 |
+| エレベーター（CH2） | 前後方向のサイクリックを変え、スワッシュプレート全体を前後へ傾けます。原典は機首上げ・下げを機体の迎角変化として説明しています。 |
+| ラダー（CH4） | テールローターの角度を変え、機体を左右にヨーさせます。 |
+| コレクティブピッチ（CH6） | メインローターのコレクティブを調整してメインブレードのピッチを変えます。括弧内の原典表記は「angle of the paddles」です。原典はスロットルとともにコレクティブピッチが増すと機体が上昇し、両方が同じスロットルスティックに連動すると説明しています。 |
+| スロットル（CH3） | キャブレターを開閉する機能で、スロットルスティック上でコレクティブピッチと連動します。 |
+| REVO | ピッチにラダーを連動させ、エンジントルクの増加による機体の回転を補正します。 |
+
+**原典の禁止事項**　ヘディングホールド／AVCSジャイロがこの補正を行うため、同ジャイロを使う場合にREVOミキシングを併用してはいけません。
+
+**機体準備に関する原典の条件**　機体の説明書に沿ったサーボ・スイッチ・受信機の取付け、トリム・ダイヤル・スライダーの中立、サーボホーンからボールリンクの角度90°または機体の指定角、リンケージに遊びがないことが前提です。送信機で設定する前の機械的条件は、適正な舵角に近く、干渉が少ないことです。機体・スワッシュプレート・機器の版への適用確認まで、取付け、チャンネルやモデルタイプの変更は保留します。
+
+<span id="at10ii-p69-f2-unit" data-translation-unit="at10ii-p69-f2-unit"></span>
+
+<span id="at10ii-p69-f3-unit" data-translation-unit="at10ii-p69-f3-unit"></span>
+
+<span id="at10ii-p69-f4-unit" data-translation-unit="at10ii-p69-f4-unit"></span>
+
+<span id="at10ii-p69-f5-unit" data-translation-unit="at10ii-p69-f5-unit"></span>
+
+<span id="at10ii-p69-f6-unit" data-translation-unit="at10ii-p69-f6-unit"></span>
+
+<span id="at10ii-p70-body" data-translation-unit="at10ii-p70-body"></span>
+
+モデルタイプについて、原典表のHELICOPTERとSWASHのH-1にはそれぞれ「Are you sure?」の確認表示があります。モデル名の例は操作欄にBASICのPARAMETER、入力欄にMODEL SELとNameがあり、先頭の文字が強調される記載です。画面や項目の対応と対象機器への適用が確認できるまで、変更・確定や名前の編集は保留します。
+
+### サーボの動作方向とエンドポイント
+
+REVERSEの原典例はCH4:RUDD、REVと「Are you sure?」の表示です。原典は左ラダー入力でテールローターブレードの前縁が左へ動く場合を、サーボ反転が必要な例として挙げています。後続のジャイロによる補正の説明は機体の動きに対する応答で、ここでのスティック入力とは条件が異なります。
+
+END POINTの原典例はELEVの上側・下側の動作量で、機体の推奨舵角（通常はハイレート）が目安です。原図の記号は上側動作量にスティックの下向き、下側動作量に上向きが対応しています。リンケージと入力方向、サーボ動作の対応が確認できるまで、サーボ方向変更、舵角調整や動作試験は保留します。
+
+### THR-CUT（エンジン停止）
+
+原典表の目標・操作欄はTHR-CUTの有効化、入力欄の表示名はTHR CUTでMIXはOFFです。スイッチの例はSwC、位置はDOWNです。設定が作用する条件を確認できるまで、割当ておよび作動操作は保留します。
+
+**エンジン停止とリンケージに関する原典の条件**　原典例はスロットルがアイドルにあり、リンケージに干渉がなく、エンジンが確実に停止するレートを条件としています。
+
+**始動前・飛行前に関する原典の警告**　受信機バッテリーは、エンジンを始動するたびにその前の電圧計での電圧確認が必要です。一晩充電しただけで飛行可能と判断できません。充電不足やサーボリンケージの干渉などは、墜落によって人にけがを負わせたり物を損傷したりするおそれがあります。また、原典は機体の説明書に沿った飛行前点検を求め、ブレードは、確認せずにバランスとトラッキングが適正だと決めつけないよう求めています。通電、始動、停止試験、飛行や調整の案内は保留します。
+
+<span id="at10ii-p70-f1-unit" data-translation-unit="at10ii-p70-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p70-f2-unit" data-translation-unit="at10ii-p70-f2-unit"></span>
+
+<span id="at10ii-p70-f3-unit" data-translation-unit="at10ii-p70-f3-unit"></span>
+
+<span id="at10ii-p70-f4-unit" data-translation-unit="at10ii-p70-f4-unit"></span>
+
+<span id="at10ii-p70-f5-unit" data-translation-unit="at10ii-p70-f5-unit"></span>
+
+<span id="at10ii-p70-f6-unit" data-translation-unit="at10ii-p70-f6-unit"></span>
+
+<span id="at10ii-p70-f7-unit" data-translation-unit="at10ii-p70-f7-unit"></span>
+
+<span id="at10ii-p70-f8-unit" data-translation-unit="at10ii-p70-f8-unit"></span>
+
+<span id="at10ii-p70-f9-unit" data-translation-unit="at10ii-p70-f9-unit"></span>
+
+<span id="at10ii-p70-f10-unit" data-translation-unit="at10ii-p70-f10-unit"></span>
+
+<span id="at10ii-p70-f11-unit" data-translation-unit="at10ii-p70-f11-unit"></span>
+
+<span id="at10ii-p70-f12-unit" data-translation-unit="at10ii-p70-f12-unit"></span>
+
+<span id="at10ii-p70-f13-unit" data-translation-unit="at10ii-p70-f13-unit"></span>
+
+<span id="at10ii-p70-f14-unit" data-translation-unit="at10ii-p70-f14-unit"></span>
+
+<span id="at10ii-p70-f15-unit" data-translation-unit="at10ii-p70-f15-unit"></span>
+
+<span id="at10ii-p70-f16-unit" data-translation-unit="at10ii-p70-f16-unit"></span>
+
+<span id="at10ii-p70-f17-unit" data-translation-unit="at10ii-p70-f17-unit"></span>
+
+<span id="at10ii-p70-f18-unit" data-translation-unit="at10ii-p70-f18-unit"></span>
+
+<span id="at10ii-p70-f19-unit" data-translation-unit="at10ii-p70-f19-unit"></span>
+
+<span id="at10ii-p70-f20-unit" data-translation-unit="at10ii-p70-f20-unit"></span>
+
+<span id="at10ii-p70-f21-unit" data-translation-unit="at10ii-p70-f21-unit"></span>
+
+<span id="at10ii-p70-f22-unit" data-translation-unit="at10ii-p70-f22-unit"></span>
+
+<span id="at10ii-p70-f23-unit" data-translation-unit="at10ii-p70-f23-unit"></span>
+
+<span id="at10ii-p70-f24-unit" data-translation-unit="at10ii-p70-f24-unit"></span>
+
+<span id="at10ii-p70-f25-unit" data-translation-unit="at10ii-p70-f25-unit"></span>
+
+<span id="at10ii-p70-f26-unit" data-translation-unit="at10ii-p70-f26-unit"></span>
+
+<span id="at10ii-p70-f27-unit" data-translation-unit="at10ii-p70-f27-unit"></span>
+
+<span id="at10ii-p70-f28-unit" data-translation-unit="at10ii-p70-f28-unit"></span>
+
+<span id="at10ii-p70-f29-unit" data-translation-unit="at10ii-p70-f29-unit"></span>
+
+<span id="at10ii-p70-f30-unit" data-translation-unit="at10ii-p70-f30-unit"></span>
+
+<span id="at10ii-p70-f31-unit" data-translation-unit="at10ii-p70-f31-unit"></span>
+
+<span id="at10ii-p70-f32-unit" data-translation-unit="at10ii-p70-f32-unit"></span>
+
+<span id="at10ii-p70-f33-unit" data-translation-unit="at10ii-p70-f33-unit"></span>
+
+<span id="at10ii-p70-f34-unit" data-translation-unit="at10ii-p70-f34-unit"></span>
+
+<span id="at10ii-p70-f35-unit" data-translation-unit="at10ii-p70-f35-unit"></span>
+
+<span id="at10ii-p70-f36-unit" data-translation-unit="at10ii-p70-f36-unit"></span>
+
+<span id="at10ii-p70-f37-unit" data-translation-unit="at10ii-p70-f37-unit"></span>
+
+<span id="at10ii-p70-f38-unit" data-translation-unit="at10ii-p70-f38-unit"></span>
+
+<span id="at10ii-p70-f39-unit" data-translation-unit="at10ii-p70-f39-unit"></span>
+
+<span id="at10ii-p70-f40-unit" data-translation-unit="at10ii-p70-f40-unit"></span>
+
+<span id="at10ii-p70-f41-unit" data-translation-unit="at10ii-p70-f41-unit"></span>
+
+<span id="at10ii-p70-f42-unit" data-translation-unit="at10ii-p70-f42-unit"></span>
+
+<span id="at10ii-p70-f43-unit" data-translation-unit="at10ii-p70-f43-unit"></span>
+
+<span id="at10ii-p70-f44-unit" data-translation-unit="at10ii-p70-f44-unit"></span>
+
+<span id="at10ii-p70-f45-unit" data-translation-unit="at10ii-p70-f45-unit"></span>
+
+<span id="at10ii-p70-f46-unit" data-translation-unit="at10ii-p70-f46-unit"></span>
+
+<span id="at10ii-p70-f47-unit" data-translation-unit="at10ii-p70-f47-unit"></span>
+
+<span id="at10ii-p70-f48-unit" data-translation-unit="at10ii-p70-f48-unit"></span>
+
+<span id="at10ii-p70-f49-unit" data-translation-unit="at10ii-p70-f49-unit"></span>
+
+<span id="at10ii-p70-f50-unit" data-translation-unit="at10ii-p70-f50-unit"></span>
+
+<span id="at10ii-p70-f51-unit" data-translation-unit="at10ii-p70-f51-unit"></span>
+
+<span id="at10ii-p70-f52-unit" data-translation-unit="at10ii-p70-f52-unit"></span>
+
+<span id="at10ii-p70-f53-unit" data-translation-unit="at10ii-p70-f53-unit"></span>
+
+<span id="at10ii-p70-f54-unit" data-translation-unit="at10ii-p70-f54-unit"></span>
+
+<span id="at10ii-p71-body" data-translation-unit="at10ii-p71-body"></span>
+
+### ノーマル時のカーブとREVO
+
+原典はノーマルのスロットルカーブについて、通常は初飛行前に変更する必要はないと説明しています。原典のノーマル設定例では、THR-CURVEの第1点が5%、PIT-CURVEの第1点が8%、REVOの第1点が10%です。曲技用のブレードピッチ例は基点−4°、中央+5°、終点+8〜+10°で、初心者は指導者に相談する条件です。**ヘディングホールド式ジャイロではREVOを無効とする原典の条件があります。** これらは機体への適用を確認した設定値ではありません。
+
+### ジャイロとホバリング
+
+原典のジャイロ方向の説明は、機体の尾部が右へ動く場合に、右ラダー入力とテールローターブレード前縁の左への動きを対応させています。原典は逆の応答だった場合の方向反転の対象をジャイロ本体としています。前節のスティック入力によるサーボ方向確認とは条件が異なります。機体を動かす試験、ジャイロ本体の反転、接続・通電は保留します。
+
+ホバリングの調整例では、スロットル中点付近でVR(B)がスロットル、VR(A)がピッチに別々に作用します。一方、頁末の注意はピッチ・スロットルカーブ設定時のダイヤルAとCの中央位置を必須としています。BとCの対応を推測で統一しません。
+
+### 飛行前の点検と警告
+
+**原典の飛行前条件**　前節末尾の電圧・ブレードの警告に加え、原典は、スワッシュプレートが動作量0で水平であること、全コレクティブの状態でも水平を保ち干渉しないことを条件としています。続いて、全サイクリックピッチとロールでも確認を繰り返すと記載しています。サイクリック時に求める水平の意味や確認条件は未確定で、全域で水平でなければならないとは断定しません。スロットルホールド、アイドルアップ、オフセットの前にノーマルが正しく機能することも前提です。原典の浮上直前の調整例は、電圧確認、指導者の補助、レンジチェックの完了を条件とし、ロール・ピッチ・ヨーの偏りに対するトリム補正を例示しています。また、テールの揺れはジャイロ感度過大としています。定期的な全スロットル範囲のサーボ確認にも言及しています。始動・サーボ試験・浮上・飛行による調整は保留します。
+
+<span id="at10ii-p71-f1-unit" data-translation-unit="at10ii-p71-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p71-f2-unit" data-translation-unit="at10ii-p71-f2-unit"></span>
+
+<span id="at10ii-p71-f3-unit" data-translation-unit="at10ii-p71-f3-unit"></span>
+
+<span id="at10ii-p71-f4-unit" data-translation-unit="at10ii-p71-f4-unit"></span>
+
+<span id="at10ii-p71-f5-unit" data-translation-unit="at10ii-p71-f5-unit"></span>
+
+<span id="at10ii-p71-f6-unit" data-translation-unit="at10ii-p71-f6-unit"></span>
+
+<span id="at10ii-p71-f7-unit" data-translation-unit="at10ii-p71-f7-unit"></span>
+
+<span id="at10ii-p71-f8-unit" data-translation-unit="at10ii-p71-f8-unit"></span>
+
+<span id="at10ii-p71-f9-unit" data-translation-unit="at10ii-p71-f9-unit"></span>
+
+<span id="at10ii-p71-f10-unit" data-translation-unit="at10ii-p71-f10-unit"></span>
+
+<span id="at10ii-p71-f11-unit" data-translation-unit="at10ii-p71-f11-unit"></span>
+
+<span id="at10ii-p71-f12-unit" data-translation-unit="at10ii-p71-f12-unit"></span>
+
+<span id="at10ii-p71-f13-unit" data-translation-unit="at10ii-p71-f13-unit"></span>
+
+<span id="at10ii-p71-f14-unit" data-translation-unit="at10ii-p71-f14-unit"></span>
+
+<span id="at10ii-p71-f15-unit" data-translation-unit="at10ii-p71-f15-unit"></span>
+
+<span id="at10ii-p71-f16-unit" data-translation-unit="at10ii-p71-f16-unit"></span>
+
+<span id="at10ii-p71-f17-unit" data-translation-unit="at10ii-p71-f17-unit"></span>
+
+<span id="at10ii-p71-f18-unit" data-translation-unit="at10ii-p71-f18-unit"></span>
+
+<span id="at10ii-p71-f19-unit" data-translation-unit="at10ii-p71-f19-unit"></span>
+
+<span id="at10ii-p71-f20-unit" data-translation-unit="at10ii-p71-f20-unit"></span>
+
+<span id="at10ii-p71-f21-unit" data-translation-unit="at10ii-p71-f21-unit"></span>
+
+<span id="at10ii-p71-f22-unit" data-translation-unit="at10ii-p71-f22-unit"></span>
+
+<span id="at10ii-p71-f23-unit" data-translation-unit="at10ii-p71-f23-unit"></span>
+
+<span id="at10ii-p71-f24-unit" data-translation-unit="at10ii-p71-f24-unit"></span>
+
+<span id="at10ii-p71-f25-unit" data-translation-unit="at10ii-p71-f25-unit"></span>
+
+<span id="at10ii-p71-f26-unit" data-translation-unit="at10ii-p71-f26-unit"></span>
+
+<span id="at10ii-p71-f27-unit" data-translation-unit="at10ii-p71-f27-unit"></span>
+
+<span id="at10ii-p71-f28-unit" data-translation-unit="at10ii-p71-f28-unit"></span>
+
+<span id="at10ii-p71-f29-unit" data-translation-unit="at10ii-p71-f29-unit"></span>
+
+<span id="at10ii-p71-f30-unit" data-translation-unit="at10ii-p71-f30-unit"></span>
+
+<span id="at10ii-p71-f31-unit" data-translation-unit="at10ii-p71-f31-unit"></span>
+
+<span id="at10ii-p71-f32-unit" data-translation-unit="at10ii-p71-f32-unit"></span>
+
+<span id="at10ii-p71-f33-unit" data-translation-unit="at10ii-p71-f33-unit"></span>
+
+<span id="at10ii-p71-f34-unit" data-translation-unit="at10ii-p71-f34-unit"></span>
+
+<span id="at10ii-p72-body" data-translation-unit="at10ii-p72-body"></span>
+
+## 5.2 HELI専用のBASICメニュー機能
+
+PARAMETER内のMODEL TYPEはモデル用の制御方式を選ぶ機能です。原典の選択対象の呼称は「MULTIROTOR」で、ヘリコプターの説明との適用関係は確認待ちです。
+
+原典はH-1と7種類のCCPMを合わせて8つの基本スワッシュ構成を挙げています。H-1はエルロン、エレベーター、コレクティブピッチをそれぞれ1個のサーボで扱い、CCPMは複数のサーボが連動して3軸の動きを作ります。機構の簡素化、複数サーボによるトルク・精度・中立精度の向上が利点とされ、HR3のエレベーター動作は3個のサーボが連動する例です。
+
+HR3やHN3には180°異なる配置例があり、原典は180°異なる場合も同じ型式を使い、SWASH AFRで各機能の動作を調整すると説明しています。任意のプログラムミキシングによる別角度のCCPMにも言及しますが、現在の機体への適用、サーボ配置・反転や設定は保留します。
+
+### 5.2.1 スワッシュプレート型式
+
+原図はH-1、HR3、H-3、HE3、HN3、H-2、H-4、H4Xを示し、FRONT、PIT、AIL、ELEの配置を表示しています。HR3とHN3には120°の表示があります。原典表の例はモデル番号3、HELICOPTER、120°CCPMのHR3で、コレクティブとエルロンには2サーボが連動すると記載しています。ホーム画面のモデル名と番号が正しいことが前提です。PARAMETERとMODEL SELの表記、型式確認表示や実機での切り替えは確認待ちです。
+
+<span id="at10ii-p72-f1-unit" data-translation-unit="at10ii-p72-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p72-f2-unit" data-translation-unit="at10ii-p72-f2-unit"></span>
+
+<span id="at10ii-p72-f3-unit" data-translation-unit="at10ii-p72-f3-unit"></span>
+
+<span id="at10ii-p72-f4-unit" data-translation-unit="at10ii-p72-f4-unit"></span>
+
+<span id="at10ii-p72-f5-unit" data-translation-unit="at10ii-p72-f5-unit"></span>
+
+<span id="at10ii-p72-f6-unit" data-translation-unit="at10ii-p72-f6-unit"></span>
+
+<span id="at10ii-p72-f7-unit" data-translation-unit="at10ii-p72-f7-unit"></span>
+
+<span id="at10ii-p72-f8-unit" data-translation-unit="at10ii-p72-f8-unit"></span>
+
+<span id="at10ii-p72-f9-unit" data-translation-unit="at10ii-p72-f9-unit"></span>
+
+<span id="at10ii-p72-f10-unit" data-translation-unit="at10ii-p72-f10-unit"></span>
+
+<span id="at10ii-p73-body" data-translation-unit="at10ii-p73-body"></span>
+
+原典のSWASHの例はHR3で、「Are you sure?」の確認表示があります。型式変更中はビープ音を繰り返し、画面に進行状況が表示されます。**完了前に電源を切ると型式は変更されません。** 型式変更と確定操作は保留します。
+
+### 5.2.2 SWASH AFR（SWH1を除く）
+
+SWASH AFRは、エルロン、エレベーター（H-2を除く）、コレクティブピッチの動作量を増減・反転し、その機能に関係する複数のサーボへ一緒に作用する機能です。個々のサーボのREVERSEやEND POINTだけでは、一つの操縦機能の動作を適切に補正できないと原典は説明しています。H-1は機能ごとに1サーボのためAFRを必要としません。原典見出しのSWH1と本文のH-1の表記は区別して保持します。SWASH PLATE以外の共通機能はGLID／ACROの説明が参照先です。
+
+原典は、サーボ単体の動作方向と機能全体の方向を区別しています。HR3の180°異なる配置例では、全3サーボの反転はエルロン・エレベーターにも影響し、コレクティブのレート+50%から−50%への変更はエルロン動作に影響させずにコレクティブを反転する説明です。原図のRATE-AILE、ELEV、PITCの値は各+50%です。
+
+原典の診断説明では、エルロンに使うサーボは最大2個です。両方の動作が適正なら変更不要、両方が逆なら機能全体の方向、片方だけ逆ならそのサーボ単体の方向に関係するとしています。エレベーターの説明は、エルロンと共用するサーボと共用しないサーボを区別し、機能全体と非共用サーボの方向を挙げています。その後には「If aileron and elevator are not working properly」と、コレクティブ全体の方向だけが問題とする記述が続きます。この条件のつながりは確認待ちで、推測で訂正しません。
+
+| 原典のHR3対象 | 正常欄と異常欄の関係 | 原典の対処欄の項目 |
+| --- | --- | --- |
+| エルロン | 原典の正常欄は空欄。異常欄は左へ傾く表示。 | SWASHのAIL、例示値−50%。 |
+| エルロン | 後部が上がる異常例の正常欄は右へ傾く表示。後部が下がる異常例の正常欄は空欄。 | 上がる例はCH6、下がる例はCH1のサーボとREVERSE欄。 |
+| エレベーター | 正常欄の前部の動きは「moves」で途切れ、抽出末尾は「d」。異常欄は反対方向。 | SWASHのELE、例示は+50から−50。 |
+| エレベーター | 正常欄は後部が上がる表示、異常欄はプレート全体が上がる表示。 | CH2のサーボとREVERSE欄。 |
+| ラダー | 正常欄はテールブレード前縁が左へ、異常欄は右へ回る表示。 | ラダーサーボとREVERSE欄。 |
+| スロットル | 正常欄はプレート全体が上がり、異常欄は下がる表示。 | SWASHのPITの方向。 |
+
+この表は原典の条件と表示の対照で、確認済みの実機試験・対処の案内ではありません。機体の入力方向・配線・サーボ構成への適用、動作試験や反転操作は保留します。
+
+<span id="at10ii-p73-f1-unit" data-translation-unit="at10ii-p73-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p73-f2-unit" data-translation-unit="at10ii-p73-f2-unit"></span>
+
+<span id="at10ii-p73-f3-unit" data-translation-unit="at10ii-p73-f3-unit"></span>
+
+<span id="at10ii-p73-f4-unit" data-translation-unit="at10ii-p73-f4-unit"></span>
+
+<span id="at10ii-p73-f5-unit" data-translation-unit="at10ii-p73-f5-unit"></span>
+
+<span id="at10ii-p73-f6-unit" data-translation-unit="at10ii-p73-f6-unit"></span>
+
+<span id="at10ii-p73-f7-unit" data-translation-unit="at10ii-p73-f7-unit"></span>
+
+<span id="at10ii-p73-f8-unit" data-translation-unit="at10ii-p73-f8-unit"></span>
+
+<span id="at10ii-p74-body" data-translation-unit="at10ii-p74-body"></span>
+
+HR3でのコレクティブピッチの原典例は、+50%から−23%への変更です。3サーボのコレクティブ動作だけを反転し、動作量も減らす目的で、入力欄の項目名はPITCです。これは確認された実機設定値ではなく、反転・動作試験は保留します。
+
+## 5.3 HELI専用の詳細メニュー機能
+
+### 5.3.1 THR-CURVEとPIT-CURVE
+
+ブレードのコレクティブピッチとエンジン回転数を対応させ、エンジン負荷をそろえる7点カーブです。ノーマル、アイドルアップ1・2・3を個別に扱い、スロットルホールドには別のピッチカーブがあります。
+
+| 原典の例 | 記載値と条件 |
+| --- | --- |
+| ノーマル | ピッチの点1・4・7は原文「.4」、+5°、+8〜+10°です。スロットル7点は0、25、36、50、62.5、75、100%。「.4」は他頁の−4／4と同一と確定しません。 |
+| アイドルアップ1・2 | 原典は通常はジャイロ設定を除いて同じと説明しています。ジャイロを一方はヘディングホールド／AVCS、他方はノーマルにする例で、ピッチはノーマルに近いと説明しています。 |
+| アイドルアップ3 | ピッチの点1は原文「.8 to .10」、点4は0°、点7は+8〜+10°です。スロットル7点は100、75、62.5、50、62.5、75、100%。符号と適用は確認待ちです。 |
+| スロットルホールド | ノーマルのピッチカーブ（背面オートローテーションではアイドルアップ3）を元に、可能なら終点を約1〜2°増す例で、着陸時のピッチを確保する目的です。 |
+
+これらは前進飛行を前提とした原典例です。初心者は指導者の指示に従う条件で、急にスティックを下げた際の降下を緩やかにするため、基点+1を用いる指導者の例もあります。ノーマルはBASICですべてのカーブはADVANCEで扱い、対応コンディションで自動選択されます。アイドルアップは背面を含めピッチを減らした場合にも回転数を保つ目的です。実機の値の適用、カーブ編集と飛行試験は保留します。
+
+<span id="at10ii-p74-f1-unit" data-translation-unit="at10ii-p74-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p74-f2-unit" data-translation-unit="at10ii-p74-f2-unit"></span>
+
+<span id="at10ii-p74-f3-unit" data-translation-unit="at10ii-p74-f3-unit"></span>
+
+<span id="at10ii-p74-f4-unit" data-translation-unit="at10ii-p74-f4-unit"></span>
+
+<span id="at10ii-p74-f5-unit" data-translation-unit="at10ii-p74-f5-unit"></span>
+
+<span id="at10ii-p74-f6-unit" data-translation-unit="at10ii-p74-f6-unit"></span>
+
+<span id="at10ii-p74-f7-unit" data-translation-unit="at10ii-p74-f7-unit"></span>
+
+<span id="at10ii-p74-f8-unit" data-translation-unit="at10ii-p74-f8-unit"></span>
+
+<span id="at10ii-p74-f9-unit" data-translation-unit="at10ii-p74-f9-unit"></span>
+
+<span id="at10ii-p74-f10-unit" data-translation-unit="at10ii-p74-f10-unit"></span>
+
+<span id="at10ii-p75-body" data-translation-unit="at10ii-p75-body"></span>
+
+編集中の条件名と、現在有効な条件（括弧内）は別の表示です。原典本文の例はノーマルが有効でアイドルアップ1を編集中としていますが、原図はCOND：NORM（NORM）です。原図のTHR-CURVEの値は0、25、37、50、62、75、100、PIT-CURVEの出力例は−100、−50、−25、0、+25、+50、+100です。前節本文の36と62.5などとは別の画面表示です。
+
+カーブ点は左右へ動かせ、範囲は隣接点の2%手前までです。削除と復帰も原典にありますが、操作は保留します。アイドルアップやホールドのピッチカーブは、その条件が有効になる前でも編集でき、原典はスロットルカーブを有効にすると対応コンディションが有効になると説明しています。
+
+### 5.3.2 REVO MIX
+
+回転数・コレクティブピッチによるトルク変化を打ち消すラダー入力を加える5点カーブです。ノーマル、アイドルアップ1／2共通、アイドルアップ3の3種類があります。ノーマルはBASIC、すべてのカーブはADVANCEで扱い、条件に応じて自動選択されます。編集対象と現在有効な条件の表示は区別が必要です。
+
+時計回りローターではピッチ増加時のラダーを時計回りへ、反時計回りでは反対へ連動させると原典は説明しています。低スロットルからの例は時計回りが−20、−10、0、+10、+20%、反時計回りが+20、+10、0、−10、−20%です。原図のREVO.MIXはMIX：INH、COND：NORML（NORML）で、点1から5は−20、−10、0、+10、+20%の表示例です。これは原典の推奨例とは別の表示内容として保持します。アイドルアップは背面での負ピッチとスロットル増加に伴うトルクにも対応するため、V字型のREVOカーブを使う例があります。符号による方向の変更と実機の調整は保留します。
+
+**原典の条件**　ノーマルのスロットル・ピッチカーブは常時有効で無効化できません。他の4条件は対応するスロットルカーブまたはスロットルホールドで有効になるとされています。**ヘディングホールド／AVCSジャイロとREVOは絶対に併用しないでください。** 接続・設定・動作試験は保留します。
+
+THR-CURV/NORは、スティックに対して通常リニアではないノーマルのスロットルカーブです。
+
+<span id="at10ii-p75-f1-unit" data-translation-unit="at10ii-p75-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p75-f2-unit" data-translation-unit="at10ii-p75-f2-unit"></span>
+
+<span id="at10ii-p75-f3-unit" data-translation-unit="at10ii-p75-f3-unit"></span>
+
+<span id="at10ii-p75-f4-unit" data-translation-unit="at10ii-p75-f4-unit"></span>
+
+<span id="at10ii-p75-f5-unit" data-translation-unit="at10ii-p75-f5-unit"></span>
+
+<span id="at10ii-p75-f6-unit" data-translation-unit="at10ii-p75-f6-unit"></span>
+
+<span id="at10ii-p76-body" data-translation-unit="at10ii-p76-body"></span>
+
+THR-CURV/NORの点4は、スロットルスティック中点でのホバリング回転数に関係します。残り6点はアイドリング・最高回転数と、その間の滑らかな移行を扱います。PIT-CURV/NORはホバリング付近のコレクティブピッチをスロットルに対応させる7点カーブで、本文の基点は原文「4」、中央+5°、最大+8〜+10°です。前の例の−4°や「.4」と符号を推測で統一しません。
+
+REVO./NORMはPITCH-RUDDERのミキシングで、メインローターのピッチ角変化によるトルクを抑え、スロットルを入れたときのヨーを防ぐ目的です。NORM・IDL1/2・IDL3の3カーブがあります。**REVOとヘディングホールド／AVCSジャイロの併用は禁止です。**
+
+### ノーマルのカーブとREVOの設定例
+
+原典のノーマル設定例は、基点のピッチ−4°、ホバリング点+5°、高点+8〜+10°です。THR-CURVE/PIT-CURVE/REVOの第1点の入力例は順に5%、8%、4%で、前のREVO 10%とは別例です。REVOのMIX表示はONです。原典は地上のアイドリング、機体がスキッド上で軽くなる状態、スティック中点のホバリング、1/4から1/2への入力、高点という複数の状態を区別しています。ホバリング点は半スロットルで滑らかにホバリングすることを目標とし、1/4から1/2への入力時に機首が上がらないようにする原典例がREVOの点2・3です。高点の例では、回転が落ち込む場合はスロットルカーブを増し、過回転の場合はピッチカーブの点6・7を増す関係が示されています。始動・浮上・飛行・エンジンを停止して行う調整・REVOの試験操作は保留します。
+
+<span id="at10ii-p76-f1-unit" data-translation-unit="at10ii-p76-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p76-f2-unit" data-translation-unit="at10ii-p76-f2-unit"></span>
+
+<span id="at10ii-p76-f3-unit" data-translation-unit="at10ii-p76-f3-unit"></span>
+
+<span id="at10ii-p76-f4-unit" data-translation-unit="at10ii-p76-f4-unit"></span>
+
+<span id="at10ii-p76-f5-unit" data-translation-unit="at10ii-p76-f5-unit"></span>
+
+<span id="at10ii-p76-f6-unit" data-translation-unit="at10ii-p76-f6-unit"></span>
+
+<span id="at10ii-p76-f7-unit" data-translation-unit="at10ii-p76-f7-unit"></span>
+
+<span id="at10ii-p76-f8-unit" data-translation-unit="at10ii-p76-f8-unit"></span>
+
+<span id="at10ii-p76-f9-unit" data-translation-unit="at10ii-p76-f9-unit"></span>
+
+<span id="at10ii-p76-f10-unit" data-translation-unit="at10ii-p76-f10-unit"></span>
+
+<span id="at10ii-p76-f11-unit" data-translation-unit="at10ii-p76-f11-unit"></span>
+
+<span id="at10ii-p76-f12-unit" data-translation-unit="at10ii-p76-f12-unit"></span>
+
+<span id="at10ii-p76-f13-unit" data-translation-unit="at10ii-p76-f13-unit"></span>
+
+<span id="at10ii-p76-f14-unit" data-translation-unit="at10ii-p76-f14-unit"></span>
+
+<span id="at10ii-p76-f15-unit" data-translation-unit="at10ii-p76-f15-unit"></span>
+
+<span id="at10ii-p76-f16-unit" data-translation-unit="at10ii-p76-f16-unit"></span>
+
+<span id="at10ii-p76-f17-unit" data-translation-unit="at10ii-p76-f17-unit"></span>
+
+<span id="at10ii-p76-f18-unit" data-translation-unit="at10ii-p76-f18-unit"></span>
+
+<span id="at10ii-p76-f19-unit" data-translation-unit="at10ii-p76-f19-unit"></span>
+
+<span id="at10ii-p76-f20-unit" data-translation-unit="at10ii-p76-f20-unit"></span>
+
+<span id="at10ii-p76-f21-unit" data-translation-unit="at10ii-p76-f21-unit"></span>
+
+<span id="at10ii-p76-f22-unit" data-translation-unit="at10ii-p76-f22-unit"></span>
+
+<span id="at10ii-p76-f23-unit" data-translation-unit="at10ii-p76-f23-unit"></span>
+
+<span id="at10ii-p76-f24-unit" data-translation-unit="at10ii-p76-f24-unit"></span>
+
+<span id="at10ii-p77-body" data-translation-unit="at10ii-p77-body"></span>
+
+前の原典例は、回転数が上がりすぎる場合のピッチカーブの点6・7を増す例と、機首の向きを変えないためのREVOを扱っています。ホバリングとフルスロットルを伴う試験操作は保留します。
+
+### 5.3.3 ジャイロ感度（GYRO SENSE）
+
+原典の参照先は3.3.12です。原図の表示はMIX：INH、MODE：STD、SwF、UPとDOWN各50%です。一方、表の例はMIX：ACT、MODE：GY、スイッチCond、ノーマルとアイドルアップ3がNOR50%、アイドルアップ1・2がAVC50%です。後者は1・2をヘディングホールド／AVCS、3とノーマルを通常モードにする目標です。NOR／AVCとGY／STDの実機対応を名称だけで確定せず、配線・割当て・モード変更・感度設定は保留します。
+
+### 5.3.4 スロットルホールド（THROTTLE HOLD）
+
+原典はスイッチに連動してエンジンをアイドリング位置に固定し、スロットルスティックから切り離す機能と説明しています。主な用途はオートローテーションの練習です。原典の準備条件は、高スロットル側でキャブレターが全開になるリンケージと、デジタルトリムによるアイドリング位置です。ホールドでアイドルを保つ例では、切り替え前後にサーボ位置が変わらないことを基準としています。これらの準備・試験操作は保留します。アイドリング位置を中心とした範囲は−50%〜+50%です。負側の値を大きくして回転を下げる、またはエンジンを止める例もあります。本文のスイッチ名は「SWITCH AT10II」で、後続のAT10のE／Gの記載との関係は確認待ちです。リンケージ、トリム、ホールドの値・割当てやエンジン停止試験は保留します。
+
+**続く原典の安全条件**　スイッチの割当ては、原典表記でE（AT10）またはG（AT10）の下位置で、2位置スイッチのみです。割当て項目はCONDITIONのTHR-HOLDです。スロットルホールドはアイドルアップより優先されます。原典は、始動前に両スイッチの位置が意図どおりであることを必須とし、安全のためホールド状態で始動することを推奨していますが、現在の機器での始動操作は保留します。ホールド専用のジャイロ設定は、不適切なラダーオフセットや機体のピルエットを避けるための機能です。REVOはエンジントルクの補正で、THR-HOLDでは使用できません。これらは次頁に続く原典の説明です。
+
+<span id="at10ii-p77-f1-unit" data-translation-unit="at10ii-p77-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p77-f2-unit" data-translation-unit="at10ii-p77-f2-unit"></span>
+
+<span id="at10ii-p77-f3-unit" data-translation-unit="at10ii-p77-f3-unit"></span>
+
+<span id="at10ii-p77-f4-unit" data-translation-unit="at10ii-p77-f4-unit"></span>
+
+<span id="at10ii-p77-f5-unit" data-translation-unit="at10ii-p77-f5-unit"></span>
+
+<span id="at10ii-p77-f6-unit" data-translation-unit="at10ii-p77-f6-unit"></span>
+
+<span id="at10ii-p77-f7-unit" data-translation-unit="at10ii-p77-f7-unit"></span>
+
+<span id="at10ii-p77-f8-unit" data-translation-unit="at10ii-p77-f8-unit"></span>
+
+<span id="at10ii-p77-f9-unit" data-translation-unit="at10ii-p77-f9-unit"></span>
+
+<span id="at10ii-p77-f10-unit" data-translation-unit="at10ii-p77-f10-unit"></span>
+
+<span id="at10ii-p77-f11-unit" data-translation-unit="at10ii-p77-f11-unit"></span>
+
+<span id="at10ii-p77-f12-unit" data-translation-unit="at10ii-p77-f12-unit"></span>
+
+<span id="at10ii-p77-f13-unit" data-translation-unit="at10ii-p77-f13-unit"></span>
+
+<span id="at10ii-p77-f14-unit" data-translation-unit="at10ii-p77-f14-unit"></span>
+
+<span id="at10ii-p77-f15-unit" data-translation-unit="at10ii-p77-f15-unit"></span>
+
+<span id="at10ii-p77-f16-unit" data-translation-unit="at10ii-p77-f16-unit"></span>
+
+<span id="at10ii-p77-f17-unit" data-translation-unit="at10ii-p77-f17-unit"></span>
+
+<span id="at10ii-p77-f18-unit" data-translation-unit="at10ii-p77-f18-unit"></span>
+
+<span id="at10ii-p77-f19-unit" data-translation-unit="at10ii-p77-f19-unit"></span>
+
+<span id="at10ii-p77-f20-unit" data-translation-unit="at10ii-p77-f20-unit"></span>
+
+<span id="at10ii-p77-f21-unit" data-translation-unit="at10ii-p77-f21-unit"></span>
+
+<span id="at10ii-p77-f22-unit" data-translation-unit="at10ii-p77-f22-unit"></span>
+
+<span id="at10ii-p77-f23-unit" data-translation-unit="at10ii-p77-f23-unit"></span>
+
+<span id="at10ii-p77-f24-unit" data-translation-unit="at10ii-p77-f24-unit"></span>
+
+<span id="at10ii-p77-f25-unit" data-translation-unit="at10ii-p77-f25-unit"></span>
+
+<span id="at10ii-p78-body" data-translation-unit="at10ii-p78-body"></span>
+
+| THR-HOLDの項目 | 原典の機能と条件 |
+| --- | --- |
+| スロットルカーブ | スロットルは単一の所定位置に固定されるため、THR-HOLD専用のスロットルカーブはありません。 |
+| コレクティブピッチ | 独立したカーブがTHR-HOLD時に自動で有効になります。原典のブレードピッチ範囲の表記は「-4% to +10% to +12%」で、角度への読み替えは確認待ちです。 |
+
+原典表は、エンジンがアイドルのときの希望のスロットル位置をPOSIの割合で表す例です。操作欄の「有効化」に対し、入力欄のMIXはOFFです。スイッチの適用条件、THR-HOLDの優先関係と始動前の警告は同節の冒頭にあります。対象機器・スイッチ・エンジンの条件を確認できるまで、設定、始動、停止試験や飛行操作は保留します。
+
+### 5.3.5 ホバリング調整（HOV-THR／HOV-PIT）
+
+スロットルとコレクティブピッチのカーブを、ホバリングするスティック中央付近で個別に微調整する機能です。原典はスティック半分でのホバリングを前提とし、気温・湿度・高度などでローター回転数が変わる場合の用途を挙げています。本文は中央付近かつノーマルコンディションでのみ作用すると説明する一方、適用条件欄にはNORMまたはNORM/IDL1のみと記載されています。実機での適用は確認待ちです。
+
+両調整機能とも無効化できます。NULLでは記憶値を維持したままノブが一時的に無効になり、ノブが中央にあるときは記憶した値を使えると原典は説明しています。複数のモデルでトリムノブを共用する説明もあります。**中立から外れた状態で記憶を繰り返すと、トリム値が累積します。** 原典の初期値への復帰に関する記載には、トリム表示0%と記憶後のノブ中立が含まれます。
+
+原図はどちらもMIX：INH、MODE：NORMです。HOV-THRのRATEは0%（+11%）、操作部の表示は+VrB、HOV-PITのRATEは0%（−63%）、操作部の表示は+VrAです。設定、記憶、リセットと飛行中の調整は保留します。
+
+<span id="at10ii-p78-f1-unit" data-translation-unit="at10ii-p78-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p78-f2-unit" data-translation-unit="at10ii-p78-f2-unit"></span>
+
+<span id="at10ii-p78-f3-unit" data-translation-unit="at10ii-p78-f3-unit"></span>
+
+<span id="at10ii-p78-f4-unit" data-translation-unit="at10ii-p78-f4-unit"></span>
+
+<span id="at10ii-p78-f5-unit" data-translation-unit="at10ii-p78-f5-unit"></span>
+
+<span id="at10ii-p78-f6-unit" data-translation-unit="at10ii-p78-f6-unit"></span>
+
+<span id="at10ii-p78-f7-unit" data-translation-unit="at10ii-p78-f7-unit"></span>
+
+<span id="at10ii-p78-f8-unit" data-translation-unit="at10ii-p78-f8-unit"></span>
+
+<span id="at10ii-p78-f9-unit" data-translation-unit="at10ii-p78-f9-unit"></span>
+
+<span id="at10ii-p78-f10-unit" data-translation-unit="at10ii-p78-f10-unit"></span>
+
+<span id="at10ii-p78-f11-unit" data-translation-unit="at10ii-p78-f11-unit"></span>
+
+<span id="at10ii-p78-f12-unit" data-translation-unit="at10ii-p78-f12-unit"></span>
+
+<span id="at10ii-p78-f13-unit" data-translation-unit="at10ii-p78-f13-unit"></span>
+
+<span id="at10ii-p78-f14-unit" data-translation-unit="at10ii-p78-f14-unit"></span>
+
+<span id="at10ii-p78-f15-unit" data-translation-unit="at10ii-p78-f15-unit"></span>
+
+<span id="at10ii-p78-f16-unit" data-translation-unit="at10ii-p78-f16-unit"></span>
+
+<span id="at10ii-p79-body" data-translation-unit="at10ii-p79-body"></span>
+
+原典表のホバリング調整例はノーマルのみに作用するとし、飛行中、機体のホバリング点付近でスロットルとコレクティブピッチの両カーブを個別に微調整し、飛行後に新しい設定を記憶する例です。例にはノブと方向の割当て、NULLの場合に最後に記憶した位置に固定されること、HOV-PITも扱うことが記載されています。新しい値の記憶について原典表が挙げる時点は飛行後です。設定、記憶、飛行中の調整は保留します。
+
+### 5.3.6 高／低ピッチ（HI/LO-PIT）
+
+ノーマル、アイドルアップ1／2／3、スロットルホールドの各フライトコンディションで、ピッチカーブの高側と低側を個別に扱う機能です。原典は各側のレートトリムノブに別の割当てが可能とし、高側の初期操作部は右側レバーと記載しています。対象のコンディションはCONDITION SELECTで有効になっていることが条件です。
+
+MANUALではどちらのノブも一時的に無効になります。原典は、調整値を記憶しノブが中央にあるときにその値を使うことで、複数モデルでトリムノブを共用できると説明しています。原図はCOND：NORM（NORM）、HI-PIT／LO-PIT各100%（100%）、両方のADJがMANUAL、高側VR：+VrD、低側VR：−VrCです。原典表の高側レート80%（IDL1）は別の例です。対象のピッチ、動作方向、ノブを確認できるまで割当てや設定は保留します。
+
+<span id="at10ii-p79-f1-unit" data-translation-unit="at10ii-p79-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p79-f2-unit" data-translation-unit="at10ii-p79-f2-unit"></span>
+
+<span id="at10ii-p79-f3-unit" data-translation-unit="at10ii-p79-f3-unit"></span>
+
+<span id="at10ii-p79-f4-unit" data-translation-unit="at10ii-p79-f4-unit"></span>
+
+<span id="at10ii-p79-f5-unit" data-translation-unit="at10ii-p79-f5-unit"></span>
+
+<span id="at10ii-p79-f6-unit" data-translation-unit="at10ii-p79-f6-unit"></span>
+
+<span id="at10ii-p79-f7-unit" data-translation-unit="at10ii-p79-f7-unit"></span>
+
+<span id="at10ii-p79-f8-unit" data-translation-unit="at10ii-p79-f8-unit"></span>
+
+<span id="at10ii-p79-f9-unit" data-translation-unit="at10ii-p79-f9-unit"></span>
+
+<span id="at10ii-p79-f10-unit" data-translation-unit="at10ii-p79-f10-unit"></span>
+
+<span id="at10ii-p79-f11-unit" data-translation-unit="at10ii-p79-f11-unit"></span>
+
+<span id="at10ii-p79-f12-unit" data-translation-unit="at10ii-p79-f12-unit"></span>
+
+<span id="at10ii-p79-f13-unit" data-translation-unit="at10ii-p79-f13-unit"></span>
+
+<span id="at10ii-p79-f14-unit" data-translation-unit="at10ii-p79-f14-unit"></span>
+
+<span id="at10ii-p79-f15-unit" data-translation-unit="at10ii-p79-f15-unit"></span>
+
+<span id="at10ii-p79-f16-unit" data-translation-unit="at10ii-p79-f16-unit"></span>
+
+<span id="at10ii-p79-f17-unit" data-translation-unit="at10ii-p79-f17-unit"></span>
+
+<span id="at10ii-p79-f18-unit" data-translation-unit="at10ii-p79-f18-unit"></span>
+
+<span id="at10ii-p79-f19-unit" data-translation-unit="at10ii-p79-f19-unit"></span>
+
+<span id="at10ii-p79-f20-unit" data-translation-unit="at10ii-p79-f20-unit"></span>
+
+<span id="at10ii-p79-f21-unit" data-translation-unit="at10ii-p79-f21-unit"></span>
+
+<span id="at10ii-p79-f22-unit" data-translation-unit="at10ii-p79-f22-unit"></span>
+
+<span id="at10ii-p79-f23-unit" data-translation-unit="at10ii-p79-f23-unit"></span>
+
+<span id="at10ii-p79-f24-unit" data-translation-unit="at10ii-p79-f24-unit"></span>
+
+<span id="at10ii-p79-f25-unit" data-translation-unit="at10ii-p79-f25-unit"></span>
+
+<span id="at10ii-p79-f26-unit" data-translation-unit="at10ii-p79-f26-unit"></span>
+
+<span id="at10ii-p79-f27-unit" data-translation-unit="at10ii-p79-f27-unit"></span>
+
+<span id="at10ii-p79-f28-unit" data-translation-unit="at10ii-p79-f28-unit"></span>
+
+<span id="at10ii-p79-f29-unit" data-translation-unit="at10ii-p79-f29-unit"></span>
+
+<span id="at10ii-p79-f30-unit" data-translation-unit="at10ii-p79-f30-unit"></span>
+
+<span id="at10ii-p79-f31-unit" data-translation-unit="at10ii-p79-f31-unit"></span>
+
+<span id="at10ii-p80-body" data-translation-unit="at10ii-p80-body"></span>
+
+### 5.3.7 オフセット（OFFSET）
+
+ノーマルのトリムに加えて別のトリムを用意し、ホバリングから高速飛行へ移るときなどに自動で切り替える機能です。原典は時計回りのローターを持つ機体では、高速時に右に流れる傾向があり、エルロンオフセットで左に補正する例を挙げています。必要なエレベーターオフセットは機体の構造で異なり、原典は高速時のコレクティブピッチの変化を見て決めると説明しています。ラダーのオフセットにはREVOミキシングとOFFSET作動中のトリムレバーの動きが関係します。実機への適用は確認待ちです。
+
+| 状態・項目 | 原典の機能説明 |
+| --- | --- |
+| スイッチと条件 | スイッチの割当ては任意です。CONDITIONは各アイドルアップの個別トリムを扱います。 |
+| スイッチON | トリムレバーの動きは記憶したオフセットに反映し、ノーマルのトリムには反映しません。 |
+| スイッチOFF | オフセットとその調整は作用せず、現在のフライトコンディションのトリムが適用されます。 |
+| 機能無効（inhibited） | どのコンディションでのトリム調整も全コンディションに反映します。 |
+| 表示・緩和 | 作動中は起動画面のトリム欄にエルロン、エレベーター、ラダーの動作量が表示されます。大きなオフセットによる急変はDELAYで緩やかにできます。 |
+
+**原典の注意**　ヘディングホールド／AVCSが自動で行うトリム補正とトルク補正に競合するため、原典はこの節でOFFSETとREVOを推奨していません。REVOとヘディングホールド／AVCSジャイロの併用禁止は5.3.2の原典警告にあります。
+
+原典表は3つのアイドルアップに個別のトリムを用意し、高速時のトルク補正としてIDL2のラダーを扱う例です。例の表示値はMIX：ON、SW：Cond、NO.：IDL2、RUDD：+8%で、E（AT10II）のNORMALとIDL2の間で緩やかなラダートリムの変化を想定しています。表の入力欄にDELAY設定の記載はありません。原図はMIX：INH、NO：IDL1（NORM）、RATE-AILE・ELEV・RUDD：各0%、SW：Condです。割当て、設定、通電試験、飛行中の操作は保留します。
+
+<span id="at10ii-p80-f1-unit" data-translation-unit="at10ii-p80-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p80-f2-unit" data-translation-unit="at10ii-p80-f2-unit"></span>
+
+<span id="at10ii-p80-f3-unit" data-translation-unit="at10ii-p80-f3-unit"></span>
+
+<span id="at10ii-p80-f4-unit" data-translation-unit="at10ii-p80-f4-unit"></span>
+
+<span id="at10ii-p80-f5-unit" data-translation-unit="at10ii-p80-f5-unit"></span>
+
+<span id="at10ii-p80-f6-unit" data-translation-unit="at10ii-p80-f6-unit"></span>
+
+<span id="at10ii-p80-f7-unit" data-translation-unit="at10ii-p80-f7-unit"></span>
+
+<span id="at10ii-p80-f8-unit" data-translation-unit="at10ii-p80-f8-unit"></span>
+
+<span id="at10ii-p80-f9-unit" data-translation-unit="at10ii-p80-f9-unit"></span>
+
+<span id="at10ii-p80-f10-unit" data-translation-unit="at10ii-p80-f10-unit"></span>
+
+<span id="at10ii-p80-f11-unit" data-translation-unit="at10ii-p80-f11-unit"></span>
+
+<span id="at10ii-p80-f12-unit" data-translation-unit="at10ii-p80-f12-unit"></span>
+
+<span id="at10ii-p80-f13-unit" data-translation-unit="at10ii-p80-f13-unit"></span>
+
+<span id="at10ii-p80-f14-unit" data-translation-unit="at10ii-p80-f14-unit"></span>
+
+<span id="at10ii-p80-f15-unit" data-translation-unit="at10ii-p80-f15-unit"></span>
+
+<span id="at10ii-p80-f16-unit" data-translation-unit="at10ii-p80-f16-unit"></span>
+
+<span id="at10ii-p80-f17-unit" data-translation-unit="at10ii-p80-f17-unit"></span>
+
+<span id="at10ii-p80-f18-unit" data-translation-unit="at10ii-p80-f18-unit"></span>
+
+<span id="at10ii-p80-f19-unit" data-translation-unit="at10ii-p80-f19-unit"></span>
+
+<span id="at10ii-p80-f20-unit" data-translation-unit="at10ii-p80-f20-unit"></span>
+
+<span id="at10ii-p80-f21-unit" data-translation-unit="at10ii-p80-f21-unit"></span>
+
+<span id="at10ii-p80-f22-unit" data-translation-unit="at10ii-p80-f22-unit"></span>
+
+<span id="at10ii-p80-f23-unit" data-translation-unit="at10ii-p80-f23-unit"></span>
+
+<span id="at10ii-p80-f24-unit" data-translation-unit="at10ii-p80-f24-unit"></span>
+
+<span id="at10ii-p81-body" data-translation-unit="at10ii-p81-body"></span>
+
+### 5.3.8 ディレイ（DELAY）
+
+OFFSET、REVO、MIXING、THROTTLE HOLDのオン／オフでトリム位置が切り替わるときの動きを滑らかにする機能です。ディレイはエルロン、エレベーター、ラダー、スロットル、ピッチで個別に扱います。原典では、50%でサーボが新しい位置に達するまで約0.5秒で、これはかなり長い時間に当たります。一般的な目安は約10〜15%です。
+
+原典表は全チャンネルについてフライトコンディション間の急な動きを抑える例です。エルロンの値は操作欄で+8%、入力欄のRATE-AILEで8%と記載されています。E（AT10II）のNORMALとIDL2の切替例では、サーボが徐々に新しい位置へ移ることが原典の確認条件です。原図のRATE-AILE、ELEV、RUDD、THRO、PITCは、いずれも0%（OFF）です。条件の切替、設定、通電を伴う動作確認は保留します。
+
+### 5.3.9 ガバナー（GOVERNORS）
+
+ガバナーの速度設定rS1、rS2、rS3を送信機から扱うミキシングです。原典は、ヘリコプターのローターヘッドの回転数を読み取るセンサーと、ブレードピッチや気象条件が変わってもヘッドの回転数を一定に保つようスロットルを調整する制御装置で構成されると説明しています。競技用機体では回転数の安定性から広く使われ、目標とするヘッド回転数に合わせてエンジン回転数が自動調整されるため、スロットルカーブの調整時間を減らせるとしています。
+
+<span id="at10ii-p81-f1-unit" data-translation-unit="at10ii-p81-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p81-f2-unit" data-translation-unit="at10ii-p81-f2-unit"></span>
+
+<span id="at10ii-p81-f3-unit" data-translation-unit="at10ii-p81-f3-unit"></span>
+
+<span id="at10ii-p81-f4-unit" data-translation-unit="at10ii-p81-f4-unit"></span>
+
+<span id="at10ii-p81-f5-unit" data-translation-unit="at10ii-p81-f5-unit"></span>
+
+<span id="at10ii-p81-f6-unit" data-translation-unit="at10ii-p81-f6-unit"></span>
+
+<span id="at10ii-p81-f7-unit" data-translation-unit="at10ii-p81-f7-unit"></span>
+
+<span id="at10ii-p81-f8-unit" data-translation-unit="at10ii-p81-f8-unit"></span>
+
+<span id="at10ii-p81-f9-unit" data-translation-unit="at10ii-p81-f9-unit"></span>
+
+<span id="at10ii-p81-f10-unit" data-translation-unit="at10ii-p81-f10-unit"></span>
+
+<span id="at10ii-p81-f11-unit" data-translation-unit="at10ii-p81-f11-unit"></span>
+
+<span id="at10ii-p81-f12-unit" data-translation-unit="at10ii-p81-f12-unit"></span>
+
+<span id="at10ii-p81-f13-unit" data-translation-unit="at10ii-p81-f13-unit"></span>
+
+<span id="at10ii-p82-body" data-translation-unit="at10ii-p82-body"></span>
+
+**GV-1のフェイルセーフに関する原典の警告**　GV-1が作動中はガバナーがスロットルを制御するため、送信機に設定済みのスロットル用フェイルセーフにスロットルは従いません。**原典が必須とする条件は、GV-1のオン／オフ用チャンネルのフェイルセーフがOFFであることです。** この条件ではガバナーが停止し、スロットルがフェイルセーフ指令に従うと記載されています。対象機器や信号途絶時の作動を確認できるまで、配線、設定、通電、始動と飛行試験は保留します。
+
+原典では速度切替とON／OFFを同じスイッチにまとめる構成と、独立したスイッチ／チャンネルに分ける構成があります。独立構成の例はガバナーのオン／オフにCH8とCUT-CHを使います。独立したスイッチの割当ては任意ですが、原典はガバナーを作動させたいコンディションにガバナーOFFを割り当てないよう注意しています。速度をCH7で制御し、ON／OFFを分けるスイッチを使用しない場合には、CH8をほかの用途に使えるとされています。飛行中のローターヘッド回転数の調整例は追加チャンネルとプログラムミキシングを使うもので、実行は保留します。
+
+GOVERNOR画面例はMIX：INH、SwC、-cut- CH：+CH7、UP：0%、CNTR：50%、DOWN：100%で選択印はCNTRです。GV-1の原図には磁気センサー、制御アンプ、スロットルサーボ、混合気サーボと受信機が描かれ、受信機側にスロットル、送信機から速度を扱うチャンネル、ガバナーON／OFFと混合気トリム用のチャンネルが示されています。配線の経路と手順は保留します。
+
+<span id="at10ii-p82-f1-unit" data-translation-unit="at10ii-p82-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p82-f2-unit" data-translation-unit="at10ii-p82-f2-unit"></span>
+
+<span id="at10ii-p82-f3-unit" data-translation-unit="at10ii-p82-f3-unit"></span>
+
+<span id="at10ii-p82-f4-unit" data-translation-unit="at10ii-p82-f4-unit"></span>
+
+<span id="at10ii-p82-f5-unit" data-translation-unit="at10ii-p82-f5-unit"></span>
+
+<span id="at10ii-p82-f6-unit" data-translation-unit="at10ii-p82-f6-unit"></span>
+
+<span id="at10ii-p83-body" data-translation-unit="at10ii-p83-body"></span>
+
+原典表の目標例は、受信機側のガバナー用2チャンネルを使い、フライトコンディションに合わせガバナー設定を自動で切り替える構成です。ガバナー本体のバッテリーフェイルセーフなども検討するよう原典は記載しています。
+
+| ガバナーの項目 | 原典表の例と条件 |
+| --- | --- |
+| 機能の状態 | MIX：ACT。 |
+| 独立したオン／オフ | -cut- CHは+CH8、-cut-SWは希望のスイッチです。方向の割当ては操作欄だけに記載されています。 |
+| 速度切替 | スイッチの例はCondで、コンディションに合わせて速度設定を切り替えます。 |
+| ローターヘッド回転数 | スイッチ位置やコンディションごとに設定できます。この例では既定値でもよいとされています。 |
+
+ACT、+CH8、Condは原図のINH、+CH7、SwCとは別の例です。GV-1のフェイルセーフ警告、機器、チャンネル、スイッチへの適用を確認できるまで、配線、設定と飛行中の回転数調整は保留します。
+
+### 5.3.10 スロットルミキシング（THROTTLE MIX）
+
+原典では、エルロン、エレベーター、ラダーの操作でローターが傾き、機体の高度が変わる傾向を補う機能です。フライトコンディションごとの範囲は0〜100%です。THRO-MIXの原図はMIX：INH、NORM・IDL1・IDL2・IDL3のAIL→TH、ELE→TH、RUD→THが各0%で、選択印はNORMです。原典表のMIX：ONとIDL1のAIL→TH：10%は別の例です。設定、通電と飛行試験は保留します。
+
+### 5.3.11 スワッシュリング（SWASH-RING）
+
+エルロンとエレベーターの同時動作でリンケージが損傷しないよう、スワッシュプレートの動作を円内に制限する機能です。原典では3D飛行に関係するとし、本文は部位を「SWASH ROB」、原典表は「swash linkage」と記載しています。
+
+<span id="at10ii-p83-f1-unit" data-translation-unit="at10ii-p83-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p83-f2-unit" data-translation-unit="at10ii-p83-f2-unit"></span>
+
+<span id="at10ii-p83-f3-unit" data-translation-unit="at10ii-p83-f3-unit"></span>
+
+<span id="at10ii-p83-f4-unit" data-translation-unit="at10ii-p83-f4-unit"></span>
+
+<span id="at10ii-p83-f5-unit" data-translation-unit="at10ii-p83-f5-unit"></span>
+
+<span id="at10ii-p83-f6-unit" data-translation-unit="at10ii-p83-f6-unit"></span>
+
+<span id="at10ii-p83-f7-unit" data-translation-unit="at10ii-p83-f7-unit"></span>
+
+<span id="at10ii-p83-f8-unit" data-translation-unit="at10ii-p83-f8-unit"></span>
+
+<span id="at10ii-p83-f9-unit" data-translation-unit="at10ii-p83-f9-unit"></span>
+
+<span id="at10ii-p83-f10-unit" data-translation-unit="at10ii-p83-f10-unit"></span>
+
+<span id="at10ii-p83-f11-unit" data-translation-unit="at10ii-p83-f11-unit"></span>
+
+<span id="at10ii-p83-f12-unit" data-translation-unit="at10ii-p83-f12-unit"></span>
+
+<span id="at10ii-p83-f13-unit" data-translation-unit="at10ii-p83-f13-unit"></span>
+
+<span id="at10ii-p83-f14-unit" data-translation-unit="at10ii-p83-f14-unit"></span>
+
+<span id="at10ii-p83-f15-unit" data-translation-unit="at10ii-p83-f15-unit"></span>
+
+<span id="at10ii-p83-f16-unit" data-translation-unit="at10ii-p83-f16-unit"></span>
+
+<span id="at10ii-p83-f17-unit" data-translation-unit="at10ii-p83-f17-unit"></span>
+
+<span id="at10ii-p83-f18-unit" data-translation-unit="at10ii-p83-f18-unit"></span>
+
+<span id="at10ii-p83-f19-unit" data-translation-unit="at10ii-p83-f19-unit"></span>
+
+<span id="at10ii-p83-f20-unit" data-translation-unit="at10ii-p83-f20-unit"></span>
+
+<span id="at10ii-p83-f21-unit" data-translation-unit="at10ii-p83-f21-unit"></span>
+
+<span id="at10ii-p83-f22-unit" data-translation-unit="at10ii-p83-f22-unit"></span>
+
+<span id="at10ii-p83-f23-unit" data-translation-unit="at10ii-p83-f23-unit"></span>
+
+<span id="at10ii-p83-f24-unit" data-translation-unit="at10ii-p83-f24-unit"></span>
+
+<span id="at10ii-p83-f25-unit" data-translation-unit="at10ii-p83-f25-unit"></span>
+
+<span id="at10ii-p83-f26-unit" data-translation-unit="at10ii-p83-f26-unit"></span>
+
+<span id="at10ii-p83-f27-unit" data-translation-unit="at10ii-p83-f27-unit"></span>
+
+<span id="at10ii-p83-f28-unit" data-translation-unit="at10ii-p83-f28-unit"></span>
+
+<span id="at10ii-p83-f29-unit" data-translation-unit="at10ii-p83-f29-unit"></span>
+
+<span id="at10ii-p83-f30-unit" data-translation-unit="at10ii-p83-f30-unit"></span>
+
+<span id="at10ii-p83-f31-unit" data-translation-unit="at10ii-p83-f31-unit"></span>
+
+<span id="at10ii-p83-f32-unit" data-translation-unit="at10ii-p83-f32-unit"></span>
+
+<span id="at10ii-p83-f33-unit" data-translation-unit="at10ii-p83-f33-unit"></span>
+
+<span id="at10ii-p83-f34-unit" data-translation-unit="at10ii-p83-f34-unit"></span>
+
+<span id="at10ii-p83-f35-unit" data-translation-unit="at10ii-p83-f35-unit"></span>
+
+<span id="at10ii-p83-f36-unit" data-translation-unit="at10ii-p83-f36-unit"></span>
+
+<span id="at10ii-p83-f37-unit" data-translation-unit="at10ii-p83-f37-unit"></span>
+
+<span id="at10ii-p84-body" data-translation-unit="at10ii-p84-body"></span>
+
+SWASH-RINGの原典の初期値は100%、範囲は0〜200%です。画面例はMIX：INH、RATE：100%、AILEとELEVが各0%です。原図の横軸はエルロン、縦軸はエレベーターで、両方の動作を組み合わせたときの円形の制限を示しています。
+
+**原典の注意**　エルロンとエレベーターを同時に動かす場合のリンケージ損傷を防ぐため、最大傾きでスワッシュプレートの動作が止まる制限点を扱うと説明されています。原典表の例はMIX：ACT、RATE：90%です。機体の可動範囲、干渉と作用条件を確認できるまで、設定、通電を伴う動作確認と飛行試験は保留します。
+
+### 5.3.12 スロットルニードル（THROTTLE NEEDLE）
+
+原典の参照先はACROメニュー3.3.15です。
+
+### 5.3.13 プログラムミックス（PROG MIX）
+
+原典の参照先はACROメニュー3.3.1です。
+
+### 5.3.14 コンディション（CONDITION）
+
+原典によると、アイドルアップのREVOカーブはV字型が多く、背面飛行でピッチが負になりスロットルが増したときの反作用を打ち消すラダー入力を得る用途です。原典は、背面でスロットルスティックが半分より下にあるときにスロットルが増してピッチが負となり、増えたトルクを補正しないと機体が回転すると説明しています。**REVOとヘディングホールド／AVCSジャイロは併用できません。**
+
+ヘリコプターの追加コンディションは、機動に応じてスロットルカーブ、コレクティブピッチカーブ、REVOミキシング、トリムを扱います。トリムの原文の例外は「IDLE-3」です。ジャイロとデュアルレートは、各アイドルアップを含む各コンディションで個別に扱えます。
+
+原典が挙げる用途は高速前進・後進、ループ・ロール・ストールターン、同じ機動でヘディングホールド／AVCSからノーマルジャイロモードに変える場合です。AT10 IIではノーマルのほかに3つのアイドルアップがあり、原典ではIDL3にガバナー設定がありません。この制限はトリムの例外とは別に記載されています。機体、ジャイロ、コンディションへの適用、割当て、設定と飛行操作は保留します。
+
+<span id="at10ii-p84-f1-unit" data-translation-unit="at10ii-p84-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p84-f2-unit" data-translation-unit="at10ii-p84-f2-unit"></span>
+
+<span id="at10ii-p84-f3-unit" data-translation-unit="at10ii-p84-f3-unit"></span>
+
+<span id="at10ii-p84-f4-unit" data-translation-unit="at10ii-p84-f4-unit"></span>
+
+<span id="at10ii-p84-f5-unit" data-translation-unit="at10ii-p84-f5-unit"></span>
+
+<span id="at10ii-p84-f6-unit" data-translation-unit="at10ii-p84-f6-unit"></span>
+
+<span id="at10ii-p84-f7-unit" data-translation-unit="at10ii-p84-f7-unit"></span>
+
+<span id="at10ii-p84-f8-unit" data-translation-unit="at10ii-p84-f8-unit"></span>
+
+<span id="at10ii-p84-f9-unit" data-translation-unit="at10ii-p84-f9-unit"></span>
+
+<span id="at10ii-p84-f10-unit" data-translation-unit="at10ii-p84-f10-unit"></span>
+
+<span id="at10ii-p84-f11-unit" data-translation-unit="at10ii-p84-f11-unit"></span>
+
+<span id="at10ii-p84-f12-unit" data-translation-unit="at10ii-p84-f12-unit"></span>
+
+<span id="at10ii-p84-f13-unit" data-translation-unit="at10ii-p84-f13-unit"></span>
+
+<span id="at10ii-p84-f14-unit" data-translation-unit="at10ii-p84-f14-unit"></span>
+
+<span id="at10ii-p84-f15-unit" data-translation-unit="at10ii-p84-f15-unit"></span>
+
+<span id="at10ii-p84-f16-unit" data-translation-unit="at10ii-p84-f16-unit"></span>
+
+<span id="at10ii-p85-body" data-translation-unit="at10ii-p85-body"></span>
+
+CONDITIONの原典では、G（AT10II）またはE（AT10II）がNORM・IDLE-UP1・IDLE-UP2のカーブに対応すると記されています。IDLE-UP1/2は3位置スイッチのみ、IDL3は2位置スイッチのみです。割当ての調整項目はCONDITION SELECTのIDLE-UP1/2とIDLE-UP3です。THR-CURVEの対応カーブが有効化の条件です。カーブは、負のコレクティブピッチでも回転数を保つよう調整する説明です。これとは別に、REVOには1・2共通と3専用の2カーブがあると記載されています。ジャイロは各アイドルアップで個別、ガバナーはNormal/Idle1/Idle2に追従する例で、ジャイロのような5条件それぞれの設定はありません。OFFSETが有効な場合、トリムレバーがアイドルアップごとのトリムに作用します。
+
+第5部に属する原図CONDITIONの表示例は、IDLE-UP1がINH/SwE/CENT、2がINH/SwE/DOWN、3がINH/SwF/DOWN、THR-HOLDがINH/SwG/DOWNです。本文のG/Eと図の割当てを同一と確定しません。機器・ファームウェアへの適用、コンディションやスイッチの設定、飛行試験は保留します。
+
+<span id="at10ii-p85-f1-unit" data-translation-unit="at10ii-p85-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::

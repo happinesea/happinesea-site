@@ -1,0 +1,330 @@
+---
+title: 第6部 マルチローター機能
+description: Radiolink AT10 II の公式英語取扱説明書に対応する日本語版です。
+product: at10-ii
+slug: manuals/at10-ii/part-6
+status: draft
+tableOfContents:
+  maxHeadingLevel: 4
+source:
+  kind: publication_contract
+  url: https://www.radiolink.com/download/d1091bd8c3326e95cdfabab65e73d5cf.pdf
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, nofollow
+---
+
+import ManualFigure from '../../../../../components/manuals/ManualFigure.astro';
+import { withBase } from '../../../../../lib/urls';
+
+<a href={withBase("/manuals/at10-ii/")}>AT10 IIの章一覧へ</a>
+
+<span id="第6部-マルチローター機能"></span>
+
+原典はMULTIROTORメニューをAT10 IIとAT10の主な違いとし、基本機能はACRO・GLID・HELIと共通として前の章を参照しています。以下の原典例はクアッドコプターが対象です。
+
+原典の準備条件は、機体の説明書に基づくサーボ・受信機などの取り付け、送信機から受信機の順の通電、舵面がほぼ中立になるリンケージと適切な機械的動作量、サーボ方向の確認です。原典の機器名の並びにある「servos switched, receivers」のswitchedの意味は未確定で、スイッチとは断定しません。設定で変更が必要な項目を記録することも原典にあります。クアッドコプターに対する舵面・リンケージの適用は確認待ちで、取り付け・接続・通電・サーボ試験は保留します。
+
+モデルタイプの例はMULTIROTOR、項目はBASICのMODEL TYPE/TYPEで、変更確認の表示は「Are you sure?」です。モデル名はMODEL SEL/NAMEの例で先頭文字が強調されます。これらの操作・確定は保留します。
+
+<span id="at10ii-p85-f2-unit" data-translation-unit="at10ii-p85-f2-unit"></span>
+
+<span id="at10ii-p85-f3-unit" data-translation-unit="at10ii-p85-f3-unit"></span>
+
+<span id="at10ii-p85-f4-unit" data-translation-unit="at10ii-p85-f4-unit"></span>
+
+<span id="at10ii-p85-f5-unit" data-translation-unit="at10ii-p85-f5-unit"></span>
+
+<span id="at10ii-p85-f6-unit" data-translation-unit="at10ii-p85-f6-unit"></span>
+
+<span id="at10ii-p85-f7-unit" data-translation-unit="at10ii-p85-f7-unit"></span>
+
+<span id="at10ii-p85-f8-unit" data-translation-unit="at10ii-p85-f8-unit"></span>
+
+<span id="at10ii-p85-f9-unit" data-translation-unit="at10ii-p85-f9-unit"></span>
+
+<span id="at10ii-p85-f10-unit" data-translation-unit="at10ii-p85-f10-unit"></span>
+
+<span id="at10ii-p85-f11-unit" data-translation-unit="at10ii-p85-f11-unit"></span>
+
+<span id="at10ii-p85-f12-unit" data-translation-unit="at10ii-p85-f12-unit"></span>
+
+<span id="at10ii-p86-body" data-translation-unit="at10ii-p86-body"></span>
+
+原典のモデル名の例では、個別の保存操作は不要です。文字の入力・移動、サーボ方向や動作量の設定は保留します。
+
+| 原典の項目 | 記載内容と適用の注意 |
+| --- | --- |
+| REVERSE | ラダーサーボの例はCH4:RUDD、REVと「Are you sure?」の表示です。 |
+| END POINT | 機体の推奨舵角（通常はハイレート）が目安です。操作欄はスロットルサーボの例、入力欄はCH1:AILEとVR(A)の反復で、対象が一致していません。 |
+| D/R・EXP | 目標欄の表記はD/P、メニューはD/R,EXPです。画面左中央の対象チャンネルとスイッチ位置に対し、2位置/3位置ごとに2/3段階のレートを扱う説明です。 |
+| ELEVの例 | CH2（ELEV）、SwAの上位置でELEV（UP）です。上下のD/RとEXPは別項目で、D/Rは通常上下同じ値と原典は説明しています。低側はSwA下、3段階の例はSwG中央です。 |
+| AUX-CH/ATTITUDE | CH5がATTITUDE用です。原典例はSW3がSwC、SW2がSwB、ATTI 50%です。 |
+| その他のチャンネル | CH6にVR(D)を使う例と、他チャンネルも必要に応じて扱う説明があります。 |
+
+原典の機体・サーボ・チャンネルと操作部の対応が確認できるまで、反転、動作量、モード割当て、通電と試験は保留します。
+
+<span id="at10ii-p86-f1-unit" data-translation-unit="at10ii-p86-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p86-f2-unit" data-translation-unit="at10ii-p86-f2-unit"></span>
+
+<span id="at10ii-p86-f3-unit" data-translation-unit="at10ii-p86-f3-unit"></span>
+
+<span id="at10ii-p86-f4-unit" data-translation-unit="at10ii-p86-f4-unit"></span>
+
+<span id="at10ii-p86-f5-unit" data-translation-unit="at10ii-p86-f5-unit"></span>
+
+<span id="at10ii-p86-f6-unit" data-translation-unit="at10ii-p86-f6-unit"></span>
+
+<span id="at10ii-p86-f7-unit" data-translation-unit="at10ii-p86-f7-unit"></span>
+
+<span id="at10ii-p86-f8-unit" data-translation-unit="at10ii-p86-f8-unit"></span>
+
+<span id="at10ii-p86-f9-unit" data-translation-unit="at10ii-p86-f9-unit"></span>
+
+<span id="at10ii-p86-f10-unit" data-translation-unit="at10ii-p86-f10-unit"></span>
+
+<span id="at10ii-p86-f11-unit" data-translation-unit="at10ii-p86-f11-unit"></span>
+
+<span id="at10ii-p86-f12-unit" data-translation-unit="at10ii-p86-f12-unit"></span>
+
+<span id="at10ii-p86-f13-unit" data-translation-unit="at10ii-p86-f13-unit"></span>
+
+<span id="at10ii-p86-f14-unit" data-translation-unit="at10ii-p86-f14-unit"></span>
+
+<span id="at10ii-p86-f15-unit" data-translation-unit="at10ii-p86-f15-unit"></span>
+
+<span id="at10ii-p86-f16-unit" data-translation-unit="at10ii-p86-f16-unit"></span>
+
+<span id="at10ii-p86-f17-unit" data-translation-unit="at10ii-p86-f17-unit"></span>
+
+<span id="at10ii-p86-f18-unit" data-translation-unit="at10ii-p86-f18-unit"></span>
+
+<span id="at10ii-p86-f19-unit" data-translation-unit="at10ii-p86-f19-unit"></span>
+
+<span id="at10ii-p86-f20-unit" data-translation-unit="at10ii-p86-f20-unit"></span>
+
+<span id="at10ii-p86-f21-unit" data-translation-unit="at10ii-p86-f21-unit"></span>
+
+<span id="at10ii-p86-f22-unit" data-translation-unit="at10ii-p86-f22-unit"></span>
+
+<span id="at10ii-p86-f23-unit" data-translation-unit="at10ii-p86-f23-unit"></span>
+
+<span id="at10ii-p86-f24-unit" data-translation-unit="at10ii-p86-f24-unit"></span>
+
+<span id="at10ii-p86-f25-unit" data-translation-unit="at10ii-p86-f25-unit"></span>
+
+<span id="at10ii-p86-f26-unit" data-translation-unit="at10ii-p86-f26-unit"></span>
+
+<span id="at10ii-p86-f27-unit" data-translation-unit="at10ii-p86-f27-unit"></span>
+
+<span id="at10ii-p86-f28-unit" data-translation-unit="at10ii-p86-f28-unit"></span>
+
+<span id="at10ii-p86-f29-unit" data-translation-unit="at10ii-p86-f29-unit"></span>
+
+<span id="at10ii-p86-f30-unit" data-translation-unit="at10ii-p86-f30-unit"></span>
+
+<span id="at10ii-p86-f31-unit" data-translation-unit="at10ii-p86-f31-unit"></span>
+
+<span id="at10ii-p86-f32-unit" data-translation-unit="at10ii-p86-f32-unit"></span>
+
+<span id="at10ii-p86-f33-unit" data-translation-unit="at10ii-p86-f33-unit"></span>
+
+<span id="at10ii-p86-f34-unit" data-translation-unit="at10ii-p86-f34-unit"></span>
+
+<span id="at10ii-p86-f35-unit" data-translation-unit="at10ii-p86-f35-unit"></span>
+
+<span id="at10ii-p86-f36-unit" data-translation-unit="at10ii-p86-f36-unit"></span>
+
+<span id="at10ii-p86-f37-unit" data-translation-unit="at10ii-p86-f37-unit"></span>
+
+<span id="at10ii-p86-f38-unit" data-translation-unit="at10ii-p86-f38-unit"></span>
+
+<span id="at10ii-p86-f39-unit" data-translation-unit="at10ii-p86-f39-unit"></span>
+
+<span id="at10ii-p86-f40-unit" data-translation-unit="at10ii-p86-f40-unit"></span>
+
+<span id="at10ii-p86-f41-unit" data-translation-unit="at10ii-p86-f41-unit"></span>
+
+<span id="at10ii-p86-f42-unit" data-translation-unit="at10ii-p86-f42-unit"></span>
+
+<span id="at10ii-p86-f43-unit" data-translation-unit="at10ii-p86-f43-unit"></span>
+
+<span id="at10ii-p86-f44-unit" data-translation-unit="at10ii-p86-f44-unit"></span>
+
+<span id="at10ii-p86-f45-unit" data-translation-unit="at10ii-p86-f45-unit"></span>
+
+<span id="at10ii-p86-f46-unit" data-translation-unit="at10ii-p86-f46-unit"></span>
+
+<span id="at10ii-p86-f47-unit" data-translation-unit="at10ii-p86-f47-unit"></span>
+
+<span id="at10ii-p86-f48-unit" data-translation-unit="at10ii-p86-f48-unit"></span>
+
+<span id="at10ii-p86-f49-unit" data-translation-unit="at10ii-p86-f49-unit"></span>
+
+<span id="at10ii-p86-f50-unit" data-translation-unit="at10ii-p86-f50-unit"></span>
+
+<span id="at10ii-p86-f51-unit" data-translation-unit="at10ii-p86-f51-unit"></span>
+
+<span id="at10ii-p86-f52-unit" data-translation-unit="at10ii-p86-f52-unit"></span>
+
+<span id="at10ii-p86-f53-unit" data-translation-unit="at10ii-p86-f53-unit"></span>
+
+<span id="at10ii-p86-f54-unit" data-translation-unit="at10ii-p86-f54-unit"></span>
+
+<span id="at10ii-p86-f55-unit" data-translation-unit="at10ii-p86-f55-unit"></span>
+
+<span id="at10ii-p86-f56-unit" data-translation-unit="at10ii-p86-f56-unit"></span>
+
+<span id="at10ii-p86-f57-unit" data-translation-unit="at10ii-p86-f57-unit"></span>
+
+<span id="at10ii-p86-f58-unit" data-translation-unit="at10ii-p86-f58-unit"></span>
+
+<span id="at10ii-p86-f59-unit" data-translation-unit="at10ii-p86-f59-unit"></span>
+
+<span id="at10ii-p86-f60-unit" data-translation-unit="at10ii-p86-f60-unit"></span>
+
+<span id="at10ii-p86-f61-unit" data-translation-unit="at10ii-p86-f61-unit"></span>
+
+<span id="at10ii-p86-f62-unit" data-translation-unit="at10ii-p86-f62-unit"></span>
+
+<span id="at10ii-p86-f63-unit" data-translation-unit="at10ii-p86-f63-unit"></span>
+
+<span id="at10ii-p86-f64-unit" data-translation-unit="at10ii-p86-f64-unit"></span>
+
+<span id="at10ii-p86-f65-unit" data-translation-unit="at10ii-p86-f65-unit"></span>
+
+<span id="at10ii-p86-f66-unit" data-translation-unit="at10ii-p86-f66-unit"></span>
+
+<span id="at10ii-p87-body" data-translation-unit="at10ii-p87-body"></span>
+
+## 6.1 マルチローターのBASICメニュー
+
+基本機能はACRO・GLID・HELIと共通です。ここではMULTIROTOR固有の項目を説明しています。
+
+### 6.1.1 MODEL TYPE
+
+原典ではMULTIROTORにVRスイッチで制御するTRIM機能が追加されています。**誤操作で機体を損傷しないようTRIMをOFFにすることが原典の注意です。** 一方、原典の表はAILE-TRをONとし他のトリムもONにする例です。原図はAILE-TR/ATL/ELEV-TRがON、TYPEがAIRCRAFT、RESET欄がExecuteで、4ローターの図があります。表のモデルタイプはMULTIROTORであり、注意と例の対応は確認待ちです。MODEL TYPEの変更確認は「Are you sure?」です。TRIMの切り替え、型式の選択と確定、通電・動作試験は保留します。
+
+### 6.1.2 AUXチャンネル設定
+
+MULTIROTORの補助チャンネルはCH6〜10です。CH5はATTITUDE専用で、原典は3位置と2位置のスイッチの組み合わせと6つのレートを扱う説明です。実機の飛行制御装置・入力信号・スイッチへの適用は確認待ちです。
+
+## 6.2 マルチローターのADVANCEメニュー
+
+### 6.2.1 ATTITUDE
+
+| 原典のモード表示 | 既定のレート |
+| --- | --- |
+| NORMAL | 0% |
+| ATTI | 50% |
+| GPS | 100% |
+| HOVER | 25% |
+| F/S | 75% |
+| AUX | 50% |
+
+原典は各モードが固有の信号を持つと説明しますが、ATTIとAUXの既定値はともに50%です。原典の出力信号の説明は0%が1 ms、100%が2 msです。同じ既定値の意味と、6モードを分けるレートの実機適用は推測で確定しません。モード名だけで接続先の機能を保証するものではなく、割当てとレート設定は保留します。
+
+<span id="at10ii-p87-f1-unit" data-translation-unit="at10ii-p87-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p87-f2-unit" data-translation-unit="at10ii-p87-f2-unit"></span>
+
+<span id="at10ii-p87-f3-unit" data-translation-unit="at10ii-p87-f3-unit"></span>
+
+<span id="at10ii-p87-f4-unit" data-translation-unit="at10ii-p87-f4-unit"></span>
+
+<span id="at10ii-p87-f5-unit" data-translation-unit="at10ii-p87-f5-unit"></span>
+
+<span id="at10ii-p87-f6-unit" data-translation-unit="at10ii-p87-f6-unit"></span>
+
+<span id="at10ii-p87-f7-unit" data-translation-unit="at10ii-p87-f7-unit"></span>
+
+<span id="at10ii-p87-f8-unit" data-translation-unit="at10ii-p87-f8-unit"></span>
+
+<span id="at10ii-p87-f9-unit" data-translation-unit="at10ii-p87-f9-unit"></span>
+
+<span id="at10ii-p87-f10-unit" data-translation-unit="at10ii-p87-f10-unit"></span>
+
+<span id="at10ii-p87-f11-unit" data-translation-unit="at10ii-p87-f11-unit"></span>
+
+<span id="at10ii-p87-f12-unit" data-translation-unit="at10ii-p87-f12-unit"></span>
+
+<span id="at10ii-p87-f13-unit" data-translation-unit="at10ii-p87-f13-unit"></span>
+
+<span id="at10ii-p87-f14-unit" data-translation-unit="at10ii-p87-f14-unit"></span>
+
+<span id="at10ii-p88-body" data-translation-unit="at10ii-p88-body"></span>
+
+ATTITUDEの原典表はSW3にSwC、SW2にSwB、ATTIのレート60%を例示しています。前節本文や原図のATTI 50%とは別の例です。操作欄はADVANCE、入力欄はBASICで、MODEからATTITUDEへ進む記載があります。操作経路の対応と設定は保留します。
+
+原図のSW3はSwC、SW2はNULです。NORMAL/ATTI/GPS/HOVER/F/S/AUXの順にレート0/50/100/25/75/50%、位置はUP-UP/CT-UP/DN-UP/UP-DN/CT-DN/DN-DNで、-swt-欄はATTIだけON、他はOFFです。これは原図の表示内容で、機器に設定すべき値や位置を指示するものではありません。
+
+### 6.2.2 スロットルカーブ
+
+原典の参照先はACROの3.3.14です。
+
+### 6.2.3 プログラムミックス
+
+原典の参照先はACROの3.3.1です。
+
+## AT10 IIのチュートリアル（原典掲載の動画）
+
+原典にある次の7つのリンクを保持しています。動画の製品名にはAT10やR10D、旧機器の表記があります。現在のAT10 II・受信機・ファームウェアへの適用は確認できていないため、動画を接続・更新・設定や飛行の根拠にしないでください。動画を視聴しての技術確認や実機試験は行っていません。
+
+- [RadioLink AT10 + R10D Binding](https://www.youtube.com/watch?v=rhdB6KgVsMw)
+- [RadioLink AT10 + PRM-01 Telemetry Module](https://www.youtube.com/watch?v=uWSxWrYUwAg)
+- [AT10 Firmware Upgrade](https://www.youtube.com/watch?v=SU-AclRNwWY&amp;t=47s)
+- [RadioLink AT10 and NAZA in SBus](https://www.youtube.com/watch?v=nxU8RnwjTs4&amp;t=372s)
+- [Mission Planner Calibration and Radiolink AT10 setup Flight Modes](https://www.youtube.com/watch?v=3jtOA4m1csA&amp;t=26s)
+- [3 Axis CNC Gimbal with Storm32 Controlled by AT10](https://www.youtube.com/watch?v=iPna6LhoBZ8&amp;t=19s)
+- [RADIOLINK AT10. SETUP FOR APM 2.6. APM 2.8](https://www.youtube.com/watch?v=S7DdYLgSZ7E&amp;t=12s)
+
+<span id="at10ii-p88-f1-unit" data-translation-unit="at10ii-p88-f1-unit"></span>
+
+:::caution[原典確認待ち]
+この箇所は原典の記載または適用条件に確認が必要なため、操作・接続の案内を保留しています。確認が取れるまで、この箇所を根拠に機器を操作・接続しないでください。
+:::
+
+<span id="at10ii-p88-f2-unit" data-translation-unit="at10ii-p88-f2-unit"></span>
+
+<span id="at10ii-p88-f3-unit" data-translation-unit="at10ii-p88-f3-unit"></span>
+
+<span id="at10ii-p88-f4-unit" data-translation-unit="at10ii-p88-f4-unit"></span>
+
+<span id="at10ii-p88-f5-unit" data-translation-unit="at10ii-p88-f5-unit"></span>
+
+<span id="at10ii-p88-f6-unit" data-translation-unit="at10ii-p88-f6-unit"></span>
+
+<span id="at10ii-p88-f7-unit" data-translation-unit="at10ii-p88-f7-unit"></span>
+
+<span id="at10ii-p88-f8-unit" data-translation-unit="at10ii-p88-f8-unit"></span>
+
+<span id="at10ii-p88-f9-unit" data-translation-unit="at10ii-p88-f9-unit"></span>
+
+<span id="at10ii-p88-f10-unit" data-translation-unit="at10ii-p88-f10-unit"></span>
+
+<span id="at10ii-p88-f11-unit" data-translation-unit="at10ii-p88-f11-unit"></span>
+
+<span id="at10ii-p88-f12-unit" data-translation-unit="at10ii-p88-f12-unit"></span>
+
+<span id="at10ii-p88-f13-unit" data-translation-unit="at10ii-p88-f13-unit"></span>
+
+<span id="at10ii-p88-f14-unit" data-translation-unit="at10ii-p88-f14-unit"></span>
+
+<span id="at10ii-p88-f15-unit" data-translation-unit="at10ii-p88-f15-unit"></span>
+
+<span id="at10ii-p88-f16-unit" data-translation-unit="at10ii-p88-f16-unit"></span>
+
+<span id="at10ii-p88-f17-unit" data-translation-unit="at10ii-p88-f17-unit"></span>
+
+<span id="at10ii-p88-f18-unit" data-translation-unit="at10ii-p88-f18-unit"></span>

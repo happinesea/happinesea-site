@@ -1574,7 +1574,10 @@ test(
           page,
         );
         assert.match(html, /日本語Web版 初版/);
-        if (entry.withheld_unit_ids.length > 0) {
+        if (
+          entry.projection === 'WITHHELD_OPERATIONS' ||
+          entry.withheld_unit_ids?.length > 0
+        ) {
           assert.match(html, /この日本語Web版は原典の一部を掲載しています/);
         }
         const canonical = `https://happinesea.com${entry.route}`;
@@ -1591,7 +1594,9 @@ test(
         );
         assert.match(html, /<title>[^<]+<\/title>/, page);
         assert.match(html, /<meta name="description" content="[^"]+"/, page);
-        for (const figure of entry.figures)
+        if (!entry.release_pages)
+          assert.ok(Array.isArray(entry.figures), entry.route);
+        for (const figure of entry.figures ?? [])
           await access(
             new URL(
               `../dist/assets/radiolink/${entry.product_id}/web-ja-v1/${figure.path.split('/').at(-1)}`,

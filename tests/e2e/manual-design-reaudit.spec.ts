@@ -1,4 +1,12 @@
 import { expect, test } from '@playwright/test';
+import { readFileSync } from 'node:fs';
+
+const atHasChapters = JSON.parse(
+  readFileSync('src/data/manuals/guarded-manual-releases.json', 'utf8'),
+).manuals.some(
+  (manual: { product_id: string; release_pages: unknown[] }) =>
+    manual.product_id === 'at10-ii' && manual.release_pages.length > 1,
+);
 
 test('Byme-DB keeps original marks compact and technical figures readable', async ({
   page,
@@ -38,9 +46,26 @@ test('single-page products and chapter groups share a sidebar level', async ({
     await page.locator('.sl-menu-button').click();
   }
   const sidebar = page.locator('#starlight__sidebar');
-  const active = sidebar.getByRole('link', { name: 'AT10 II', exact: true });
+  const active = atHasChapters
+    ? sidebar
+        .locator('summary')
+        .filter({ hasText: /^AT10 II$/ })
+        .locator('.large')
+    : sidebar.getByRole('link', { name: 'AT10 II', exact: true });
   const group = sidebar.locator('summary').filter({ hasText: /^RC4GS V2$/ });
-  await expect(active).toHaveAttribute('aria-current', 'page');
+  if (atHasChapters) {
+    await expect(
+      sidebar.locator('a[href$="/manuals/at10-ii/"][aria-current="page"]'),
+    ).toHaveCount(1);
+    await expect(
+      sidebar
+        .locator('summary')
+        .filter({ hasText: /^AT10 II$/ })
+        .locator('..'),
+    ).toHaveAttribute('open', '');
+  } else {
+    await expect(active).toHaveAttribute('aria-current', 'page');
+  }
   const typography = (element: Element) => {
     const style = getComputedStyle(element);
     return [style.fontSize, style.fontWeight, style.lineHeight];

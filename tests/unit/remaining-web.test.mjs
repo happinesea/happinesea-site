@@ -15,6 +15,17 @@ test('Remaining manual candidates isolate held units and images and preserve sou
     41,
   );
   for (const manual of remaining.manuals) {
+    if (manual.product_id === 'at10-ii') {
+      const proof = JSON.parse(
+        readFileSync('docs/at10ii-guarded-release-dec30.json', 'utf8'),
+      );
+      assert.equal(manual.source.sha256, proof.source_sha256);
+      assert.equal(
+        sha(readFileSync('src/content/docs/manuals/at10-ii/index.mdx')),
+        proof.release_after[0].mdx_sha256,
+      );
+      continue;
+    }
     const dir = `public/assets/radiolink/${manual.product_id}/web-ja-v1`;
     const mdx = readFileSync(
       `src/content/docs/manuals/${manual.product_id}/index.mdx`,
