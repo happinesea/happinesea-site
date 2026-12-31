@@ -13,3 +13,5 @@ R6DS binding, R9DS disputed mode/binding operations, and the R8SM continuous-pre
 Only these three records are appended to the guarded registry and only their existing initial-release bindings change. The AT10 II, R6DSM and R8FM guarded entries are preserved. This candidate records preparation and verification; merge and deployment are separate actions.
 
 Author verification: 272 unit tests passed; Astro check reported 0 errors, warnings and hints; ESLint and formatting passed; production build passed; 43 production dist tests passed; 10 desktop/mobile receiver browser tests passed. These are implementation checks, with independent production W5 still pending. The adapter was rerun after verification and retained the same public MDX hashes.
+
+独立本番候補W5は `receiver-batch2-production-qa-dec31.json` で受け入れ済み。保留制御付き部分公開の合格で、全文WEB_READYではない。作成時点のproof／registry内PENDINGはこのSHA付き独立証跡で更新判定する。9表示幅、114翻訳単位、12図配置、仕様表と旧アンカーを確認した。CI・本番公開・公開後QAは別途記録する。
