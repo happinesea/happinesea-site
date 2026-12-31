@@ -1,0 +1,92 @@
+{
+  "source_revision": "ebe86d0bf67efd358fce58271a768983facc9b33",
+  "site_base": "283bd858445d043a0253a84d5b842c6bca632ae4",
+  "tools": {
+    "tools/web_edition.py": "1ca647b648e88bdac0061a756c50e6b31090d57be53a2a7dce42dcea413564c7",
+    "tools/receiver_web_pilot.py": "74049e4ea814b9087f97a4fe0657a57405787a9753e90f0e6aa9d6f8024a8e9f",
+    "sources/source-inventory.jsonl": "018073ddb47b36d539188e80d509277c2bf91c1c0ee9cf0a57446f4cdb283e14"
+  },
+  "products": {
+    "r6ds": {
+      "model": "R6DS",
+      "source": "eafa4fa929ea4ff8c1df03b0714f892659274e4f7d228f7a54f024fc3c52875b",
+      "source_file": "sources/en/r6ds_manual.pdf",
+      "canonical": "f2db72880b2984820f069f2df631c0bbd70fae4d02ee8549e6323de34b011afd",
+      "layout": "3b025cba7135f192c114a520e0dec90e58a003f3453e120f8b73612e5365ea5e",
+      "qa": "644a37136419f44cd3841397478a9bc9a3936b317b0cabe5d133f86694ec3ebb",
+      "webQa": "7d15db04fb94416378fd8dd0e4b2105e416496cacf127099007a09ff9572bb62",
+      "packet": "ac15876d9bbde9897085894382d3dadc8c31840cd047cee7a9d9c053f8909ccc",
+      "mdx": "1ab27a9d86e6e6b8b8942e586ccd13eb8bca12e1344a4de9570f5c801cd34b86",
+      "previous": "90e2d5c8b07353e1564dde0e3940560007c5d86147364f2fc0e9397ceb149990",
+      "held": ["r6ds-w024", "r6ds-w025", "r6ds-w026", "r6ds-w027"],
+      "held_figures": [],
+      "unit_count": 43,
+      "figure_count": 4,
+      "decorative_legacy": [],
+      "heading_aliases": {
+        "fhssおよびdsssスペクトラム拡散方式": "fhssおよびdsssスペクトラム拡散"
+      }
+    },
+    "r9ds": {
+      "model": "R9DS",
+      "source": "6fcbc75a19e0e4d7782522d3b5ae6f0e70775d881869023a68a8ce7dd8767b4e",
+      "source_file": "sources/en/r9ds_manual.pdf",
+      "canonical": "b3051d3e86b0e1517ac64fea955d277f413510c54bf00dcf2c2d5add51aa5e27",
+      "layout": "de1282c9fea5f4bcb1720af83bd14951c71853c82b69c9228812a38230595514",
+      "qa": "a5adbe2d71999bfa43c88304370942e2c61f56c101f66f84fd1fb916506885e8",
+      "webQa": "972aa466f968a961998b7119f2ca4094bd4ca00c4bd931fc74a91176555a9d90",
+      "packet": "fa08c93549bd2c9dc81c61558173d47dbfda122f7c262dc3559b0587022b2cbe",
+      "mdx": "75ab540b624a0cff0a4a0fafe2f80a30af6fd5cb2af6c658d26b4e95a3d202ff",
+      "previous": "97269c166abd29fbe608c04ceb912ccfd8b224dccd5f4fac98e51c17c96441ec",
+      "held": [
+        "r9ds-w012",
+        "r9ds-w013",
+        "r9ds-w015",
+        "r9ds-w017",
+        "r9ds-w018",
+        "r9ds-w019",
+        "r9ds-w020"
+      ],
+      "held_figures": ["r9ds-p3-f1"],
+      "unit_count": 36,
+      "figure_count": 4,
+      "decorative_legacy": [],
+      "blocked_asset": {
+        "bytes": 73118,
+        "sha256": "0eec3376585fe2b5b49ccbc1ae461119e1a4f339db032a26a7d5de70ae0d95e7"
+      },
+      "heading_aliases": {
+        "fhssおよびdsssスペクトラム拡散方式": "fhssおよびdsssスペクトラム拡散"
+      }
+    },
+    "r8sm": {
+      "model": "R8SM",
+      "source": "de510db909eedba5bea2f67b203a78e97e9e82c746b2a0875493ec5d526f29fc",
+      "source_file": "sources/en/r8sm_manual.pdf",
+      "canonical": "f5ab99416477350136eb7ba909bfce82fe2bc739888cb0097b8b05d9bcd81f2b",
+      "layout": "3b0635135cc0c79e030c5660071316c6a846cf05a9b64dd7e1f9ce8e3d9b4193",
+      "qa": "d3d6be76eab036ce3eb3270dcae4db3de375a3fc8c55c6f1dd6358a3e40be91d",
+      "webQa": "72588e35b406240176aa5d0071745af16613648fff96d1832ab9325f378e7295",
+      "packet": "9508ce8ac4bf53803b528871cf61673acc2ffc6db17e8cf3bf05d293ae7c2b7c",
+      "mdx": "3e056cdf81b4354886ec327d750d27e5d800092d1a06d3d2e86d4fe1d91d0758",
+      "previous": "0e22c99f1dc0f0b2928308fe6f30fbf05ff0e3b87ed1eaefda1b5e2d1731492b",
+      "held": ["r8sm-w021", "r8sm-w033"],
+      "held_figures": ["r8sm-p2-f1", "r8sm-p3-f1", "r8sm-p4-f1"],
+      "unit_count": 35,
+      "figure_count": 4,
+      "decorative_legacy": [
+        "r8sm-p2-f1.png",
+        "r8sm-p3-f1.png",
+        "r8sm-p4-f1.png"
+      ],
+      "public_notices": {
+        "原典の文書版・発行日は不明です。": "原典に版番号や発行日の記載はありません。"
+      }
+    }
+  },
+  "tool_git_blobs": {
+    "tools/web_edition.py": "e58d9694285a83c762c140e9475f8acb594246918628f0675d58bf24765684ea",
+    "tools/receiver_web_pilot.py": "e229933635f9496a6359afbc525fe9204db042876cad01690199ba71e506ca18",
+    "sources/source-inventory.jsonl": "018073ddb47b36d539188e80d509277c2bf91c1c0ee9cf0a57446f4cdb283e14"
+  }
+}

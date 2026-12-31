@@ -5,7 +5,9 @@ import crypto from 'node:crypto';
 import batch from '../../src/data/manuals/receiver-web-batch2.json' with { type: 'json' };
 import all from '../../src/lib/receiver-manuals.mjs';
 import { manualCards } from '../../src/lib/manual-directory.mjs';
-import guarded from '../../docs/r6dsm-r8fm-guarded-release-dec30.json' with { type: 'json' };
+import earlierGuarded from '../../docs/r6dsm-r8fm-guarded-release-dec30.json' with { type: 'json' };
+import batch2Guarded from '../../docs/receiver-batch2-guarded-release-dec31.json' with { type: 'json' };
+const guarded = [...earlierGuarded, ...batch2Guarded];
 
 const sha = (bytes) => crypto.createHash('sha256').update(bytes).digest('hex');
 test('batch2 copies retain independent provenance, untranslated original figures and safe holds', () => {
@@ -46,7 +48,9 @@ test('batch2 copies retain independent provenance, untranslated original figures
         .links.some((l) => l.href === m.route),
     );
     const dir = `public/assets/radiolink/${m.product_id}/web-ja-v1`;
-    for (const f of m.figures)
+    for (const f of m.figures.filter(
+      (f) => !projection?.withheld_figure_ids?.includes(f.figure_id),
+    ))
       assert.equal(
         sha(fs.readFileSync(`${dir}/${f.path.split('/').at(-1)}`)),
         f.sha256,
