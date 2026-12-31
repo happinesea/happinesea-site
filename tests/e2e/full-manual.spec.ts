@@ -26,10 +26,16 @@ for (const product of inventory.products) {
       const response = await page.goto(`.${route.route}`);
       expect(response?.status()).toBe(200);
       await expect(page.locator('h1')).toBeVisible();
-      await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
-        'content',
-        'noindex, nofollow',
-      );
+      if (
+        product.product === 'rc8x' &&
+        process.env.PUBLICATION_MODE === 'production'
+      )
+        await expect(page.locator('meta[name="robots"]')).toHaveCount(0);
+      else
+        await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
+          'content',
+          'noindex, nofollow',
+        );
       if (testInfo.project.name === 'mobile') {
         await page.locator('.sl-menu-button').click();
         await expect(page.locator('#starlight__sidebar')).toBeVisible();
@@ -65,7 +71,10 @@ for (const product of inventory.products) {
         ),
       ).toBe(true);
       const expectedVideos = (
-        product.review_projection?.videos ?? product.videos
+        product.dependency_projection?.videos ??
+        product.public_projection?.videos ??
+        product.review_projection?.videos ??
+        product.videos
       ).filter((video) => video.route === route.route);
       await expect(page.locator('[data-manual-video] iframe')).toHaveCount(
         expectedVideos.length,

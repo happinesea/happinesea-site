@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "report_kind": "BOUNDED_QUALIFIED_RELEASE_CODE_QA",
+  "review_result": "ACCEPTED_CODE_SCOPE_ONLY",
+  "reviewed_file_sha256": {
+    "scripts/lib/rc8x-qualified-release.mjs": "7c53f0f378da29b14961e35b9f32953abd69891f8cd28457e7ef5903f575cbb6",
+    "scripts/prepare-rc8x-qualified-release.mjs": "908d69aeaf53a325c795dd1ae1062e84c75b0c4d1c1fff5e3004db44a871f6c7",
+    "scripts/profiles/rc8x-qualified-release-dec31.json": "617ac63192b3b4c0f6e8530b580ef751f6b2d77646c8a9eb589856b506e2044b",
+    "scripts/lib/rc8x-held-projection.mjs": "53523b3e72c8da2683779b72b598a05e95ff6d884fd6d0b6b66b40ac2aaa511c",
+    "src/components/manuals/PageTitle.astro": "b2831941fc381c37de89e1ad592bc997123cee3bff8c8e8f77558b30c2a60773"
+  },
+  "accepted_source_revision": "e21dabeac973c00b84dbb62817a6dd3397c74ded",
+  "accepted_source_file_sha256": {
+    "manuals/rc8x/ja/full-publication-hold-map-final.json": "b776d4fda6c7072efa92457fb5d47455b49483255c7d0d3740daf914e0ea4ebd",
+    "manuals/rc8x/ja/full-publication-hold-map-final-qa.json": "28cedd4098d55e3ab0567a9e4db0b40d09519703722a1d46f63d02fa0b8472c0",
+    "manuals/rc8x/ja/full-publication-hold-map-r5-author-inventory.json": "c5b8388edb9ab9c90794d77021b45df14cb864bcca50af8731826338eb6705f3"
+  },
+  "original_reviewed_receipt_sha256": "9d3918d055927dc3b3b7b885ec33d00bc7bc8ab4993f5fd2acbad568e1ff343e",
+  "scope": {
+    "source_content_qa": false,
+    "production_browser_w5": false,
+    "publication_authorization": false,
+    "author_files_modified": false,
+    "review_report_only": true
+  },
+  "verification": {
+    "adapter_dry_run": {
+      "command": "node scripts/prepare-rc8x-qualified-release.mjs <accepted-source-worktree>",
+      "exit_code": 0,
+      "public_routes": 4,
+      "retained_assets": 39,
+      "denied_assets": 171,
+      "same_byte_aliases_present": 0,
+      "production_w5": "PENDING_INDEPENDENT",
+      "generated_mdx_sha256": {
+        "index.mdx": "eea520e5bac8b35b54d56f3bc9b5a73517b1aae6afc815066bf41d6e12fcadeb",
+        "chapter-01.mdx": "fce6e64c6919397cd666426b5baa4a5413f432220cbbfa62466779316258eb7e",
+        "chapter-02.mdx": "5a9d69463872995568a4e6a1e3a56895e44ffbd812c2f8d018f1062b8a377504",
+        "back-matter.mdx": "c983e3868d5da6175ace5d09512bfd00281072f65af616eab54b47aa1853aa80"
+      }
+    },
+    "revised_adapter_delta": {
+      "prior_accepted_sha256": "b659d370857d9026d1fbbd3e9b3d40606a0203a1ab06be57bd2c117726154829",
+      "exact_reverse_delta_hash_check": "PASS",
+      "changes": [
+        "const mdx を let mdx に変更。",
+        "index.mdx のみ公開MDXの整形を実施し、整形後のバイトでrelease SHAを算出。",
+        "registry JSONの直列化をPrettier整形へ変更。"
+      ]
+    },
+    "page_title_notice_behavior": {
+      "checks_passed": 6,
+      "undefined_withheld_ids": "NO_THROW_NO_PARTIAL_NOTICE",
+      "null_withheld_ids": "NO_THROW_NO_PARTIAL_NOTICE",
+      "empty_withheld_ids": "NO_PARTIAL_NOTICE",
+      "nonempty_withheld_ids": "PARTIAL_NOTICE",
+      "withheld_projection_without_ids": "PARTIAL_NOTICE",
+      "operational_scope_hold": "OPERATIONAL_NOTICE_TAKES_PRECEDENCE"
+    },
+    "eslint": {
+      "exit_code": 0,
+      "files": [
+        "scripts/lib/rc8x-qualified-release.mjs",
+        "scripts/prepare-rc8x-qualified-release.mjs",
+        "src/components/manuals/PageTitle.astro"
+      ]
+    },
+    "prettier": {
+      "exit_code": 0,
+      "files": [
+        "scripts/lib/rc8x-qualified-release.mjs",
+        "scripts/prepare-rc8x-qualified-release.mjs",
+        "scripts/profiles/rc8x-qualified-release-dec31.json",
+        "src/components/manuals/PageTitle.astro"
+      ]
+    },
+    "unchanged_gate_prior_verification": {
+      "gate_sha256": "7c53f0f378da29b14961e35b9f32953abd69891f8cd28457e7ef5903f575cbb6",
+      "source_commit_artifact_pins_checked": 3,
+      "negative_checks_passed": 6,
+      "negative_cases": [
+        "altered map bytes",
+        "altered QA bytes",
+        "altered inventory bytes",
+        "wrong receipt hash",
+        "altered fixed MDX bytes",
+        "missing fixed page"
+      ],
+      "numbered_scope": "114=95+19",
+      "retained_assets_exact_sha256": 39,
+      "denied_asset_files_absent": 171,
+      "denied_byte_aliases_found": 0,
+      "public_symlinks_found": 0,
+      "remaining_denied_asset_references_in_src_content": 0,
+      "publication_readiness": "WEB_HOLD",
+      "production_eligible": false,
+      "result_reuse_note": "同じgate/profile/compiler SHAに対する直前の独立検証結果。今回の整形差分確認で旧compilerの9テストや原典内容照合を再実施したとは主張しない。"
+    }
+  },
+  "remaining_material_findings": [],
+  "limits": [
+    "本報告は記載SHAのgate／adapter／profileとPageTitleの限定コードQA。原典内容のW3やブラウザーW5ではない。",
+    "dry-runのMDX SHAは生成結果であり、本番公開物や稼働URLの確認を示さない。",
+    "レビュー対象外の後続テスト変更・画面role追加・最終production artifact・CIは別途検証が必要。",
+    "全文のWEB_HOLDと操作保留を維持する。merge・公開・deployを許可する報告ではない。"
+  ]
+}

@@ -3,6 +3,8 @@ import {
   canShowGeneratedManual,
 } from '../src/lib/product-materials.mjs';
 import receiverManuals from '../src/lib/receiver-manuals.mjs';
+import rc8xQualified from '../docs/rc8x-qualified-release-dec31.json' with { type: 'json' };
+import { createHash } from 'node:crypto';
 import {
   initialManualReleaseEntries,
   isInitialManualRelease,
@@ -211,6 +213,10 @@ test('latest full manuals have complete local figures, tables, videos and resolv
     ),
   );
   for (const product of inventory.products) {
+    const projection =
+      product.dependency_projection ??
+      product.public_projection ??
+      product.review_projection;
     let figures = 0,
       tables = 0,
       videos = 0;
@@ -224,7 +230,7 @@ test('latest full manuals have complete local figures, tables, videos and resolv
           '92*52*14.5mm',
           '35*24*13.5mm',
           '250mA±10mA@8.4V',
-          '3.7V*2=7.4V',
+          ...(product.public_projection ? [] : ['3.7V*2=7.4V']),
         ])
           assert(
             text.includes(value),
@@ -232,7 +238,10 @@ test('latest full manuals have complete local figures, tables, videos and resolv
           );
         assert.doesNotMatch(html, /href="mailto:10mA@8\.4V"/);
       }
-      if (page.route === '/manuals/rc8x/chapter-02/')
+      if (
+        page.route === '/manuals/rc8x/chapter-02/' &&
+        !product.public_projection
+      )
         for (const value of ['L*1', 'L*4', '3.7V*2S=7.4V', 'HA3.0*12mm'])
           assert(
             headingText(html).includes(value),
@@ -285,13 +294,10 @@ test('latest full manuals have complete local figures, tables, videos and resolv
     }
     assert.equal(
       figures,
-      product.review_projection?.figure_ids.length ?? product.figure_placements,
+      projection?.figure_ids.length ?? product.figure_placements,
     );
-    assert.equal(tables, product.review_projection?.tables ?? product.tables);
-    assert.equal(
-      videos,
-      (product.review_projection?.videos ?? product.videos).length,
-    );
+    assert.equal(tables, projection?.tables ?? product.tables);
+    assert.equal(videos, (projection?.videos ?? product.videos).length);
   }
 });
 
@@ -1195,7 +1201,7 @@ test('Starlight manual retains navigation features under the project base', asyn
   );
 });
 
-test('RC8X manual chapters place official figures and videos in relevant sections', async () => {
+test('RC8X public chapters retain safe original figures and withhold operation videos', async () => {
   for (const path of [
     'manuals/rc8x/chapter-01/index.html',
     'manuals/rc8x/chapter-02/index.html',
@@ -1206,8 +1212,8 @@ test('RC8X manual chapters place official figures and videos in relevant section
     assert.ok(
       html.includes(`${publicationBase}/assets/radiolink/rc8x/full-manual/`),
     );
-    assert.match(html, /data-manual-video(?:=|\s|>)/);
-    assert.match(html, /youtube-nocookie\.com\/embed\//);
+    assert.doesNotMatch(html, /data-manual-video(?:=|\s|>)/);
+    assert.doesNotMatch(html, /youtube-nocookie\.com\/embed\//);
   }
 });
 
@@ -1342,7 +1348,11 @@ test(
     );
     for (const product of fullManuals.products)
       for (const page of product.pages)
-        await check(page.route, fullManuals.publication_status === 'published');
+        await check(
+          page.route,
+          initialManualReleaseEntries.some((r) => r.route === page.route) ||
+            fullManuals.publication_status === 'published',
+        );
     for (const page of (await load('legacy-compatibility')).pages.filter((p) =>
       ['glossary', 'faq', 'download_endpoint', 'firmware_download'].includes(
         p.type,
@@ -1573,8 +1583,16 @@ test(
           /<meta[^>]*name="robots"[^>]*content="[^"]*noindex/i,
           page,
         );
-        assert.match(html, /日本語Web版 初版/);
-        if (
+        assert.ok(
+          headingText(html).includes(entry.edition_label ?? '日本語Web版 初版'),
+          page,
+        );
+        if (entry.operational_scope_hold) {
+          assert.match(
+            html,
+            /本書を根拠とした機器の設定・操作は保留しています/,
+          );
+        } else if (
           entry.projection === 'WITHHELD_OPERATIONS' ||
           entry.withheld_unit_ids?.length > 0
         ) {
@@ -1611,3 +1629,51 @@ test(
     }
   },
 );
+
+test('RC8X accepted projection keeps exactly safe assets and blocks denied direct URLs and aliases', async () => {
+  const sha = (bytes) => createHash('sha256').update(bytes).digest('hex');
+  for (const asset of rc8xQualified.retained_assets)
+    assert.equal(
+      sha(await readFile(new URL('../dist' + asset.path, import.meta.url))),
+      asset.sha256,
+    );
+  for (const asset of rc8xQualified.denied_assets)
+    await assert.rejects(
+      access(new URL('../dist' + asset.path, import.meta.url)),
+      { code: 'ENOENT' },
+    );
+  const sizes = new Set(rc8xQualified.denied_assets.map((a) => a.bytes));
+  const denied = new Set(rc8xQualified.denied_assets.map((a) => a.sha256));
+  async function walk(directory) {
+    for (const item of await readdir(directory, { withFileTypes: true })) {
+      const path = join(directory, item.name);
+      if (item.isDirectory()) await walk(path);
+      else if (item.isFile() && sizes.has((await stat(path)).size))
+        assert(!denied.has(sha(await readFile(path))), path);
+    }
+  }
+  await walk(fileURLToPath(new URL('../dist/', import.meta.url)));
+  for (const page of rc8xQualified.pages) {
+    const html = await route(page.route.slice(1) + 'index.html');
+    for (const asset of rc8xQualified.denied_assets)
+      assert(!html.includes(asset.path), page.route + ':' + asset.path);
+    for (const id of page.legacy_ids)
+      assert(html.includes(`id="${id}"`), page.route + '#' + id);
+    assert.doesNotMatch(html, /data-manual-video|youtube-nocookie\.com/);
+  }
+  for (const repair of rc8xQualified.dependent_rc8p_repairs) {
+    const routePath = repair.file
+      .replace('src/content/docs/', '')
+      .replace('.mdx', '/index.html');
+    const html = await route(routePath);
+    for (const figure of repair.figures) {
+      assert(html.includes(`id="${figure.figure_id}"`));
+      assert(!html.includes(figure.path));
+    }
+    assert(
+      headingText(html).includes(
+        '省略された図を根拠に取り付け・配線・通電・ファイル操作を実行しないでください。',
+      ),
+    );
+  }
+});

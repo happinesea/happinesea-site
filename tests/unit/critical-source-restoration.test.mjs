@@ -241,6 +241,25 @@ test('critical restoration updates no unrelated metadata records or release memb
       assert.deepEqual(records[index], proof.release_after);
       records[index] = proof.release_before;
     }
+    if (snapshot.path === 'src/data/manuals/initial-release.json') {
+      const proof = JSON.parse(
+        readFileSync('docs/rc8x-qualified-release-dec31.json', 'utf8'),
+      );
+      assert.deepEqual(
+        proof.initial_release_before.map((r) => r.route),
+        proof.initial_release_after.map((r) => r.route),
+      );
+      for (const before of proof.initial_release_before)
+        assert.equal(
+          before.mdx_sha256,
+          proof.pages.find((p) => p.route === before.route).previous_mdx_sha256,
+        );
+      for (const release of proof.initial_release_after) {
+        const index = records.findIndex((r) => r.route === release.route);
+        assert.deepEqual(records[index], release);
+        records.splice(index, 1);
+      }
+    }
     const unaffected = records.filter(
       (entry) => !snapshot.excluded_routes.includes(entry.route),
     );
