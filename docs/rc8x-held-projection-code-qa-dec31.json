@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "report_kind": "BOUNDED_PROJECTION_CODE_QA",
+  "review_result": "ACCEPTED_FOR_REVIEW_ONLY_PROJECTION",
+  "scope": {
+    "implementation": "scripts/lib/rc8x-held-projection.mjs",
+    "tests": "tests/unit/rc8x-held-projection.test.mjs",
+    "diff_baseline": "6511514",
+    "source_qa": false,
+    "w5_source_qa": false,
+    "publication_authorization": false
+  },
+  "sha256": {
+    "implementation": "53523b3e72c8da2683779b72b598a05e95ff6d884fd6d0b6b66b40ac2aaa511c",
+    "tests": "f60e53a5e411242ab419743a02995816a6058c1aaf98a8edc521e364468a76ff",
+    "hold_map_r5": "d7e2ec1ca7b7355b77859bfbb6e0298a0b3d60b732a67727933215cf2760598e"
+  },
+  "input_fixture_sha256": {
+    "index.mdx": "64b56fb3de582d0c1295f7cb6e6a7d65160bcb8cb0aaa3c573efb6a3be54cacb",
+    "chapter-01.mdx": "75c306f5854f36afa1c88e338c8a7e3251bfd0b2e7d614516eeefe8fd201ea88",
+    "chapter-02.mdx": "608147288e87a84c48d67ea96d3b60f779af4dbf2e791c051ee4e13064356971",
+    "back-matter.mdx": "c59fae29b77c042a8354113d29f025fb07071c12d2a7b383e7486cec8ccb944c"
+  },
+  "verification": {
+    "unit_test_command": "node --test tests/unit/rc8x-held-projection.test.mjs",
+    "unit_tests_passed": 9,
+    "unit_tests_failed": 0,
+    "eslint_command": "npx eslint scripts/lib/rc8x-held-projection.mjs tests/unit/rc8x-held-projection.test.mjs",
+    "eslint_exit_code": 0,
+    "diff_check_command": "git diff --check",
+    "diff_check_exit_code": 0,
+    "real_data_projection": "PASS",
+    "pages": 4,
+    "applied_sections": 95,
+    "held_figure_path_bindings": 183,
+    "retained_figure_path_bindings": 15,
+    "unchanged_primary_heading_lines": 95,
+    "retained_native_heading_checks": 2,
+    "original_natural_heading_destinations_preserved": 138,
+    "page_replacements": 1
+  },
+  "resolved_review_findings": [
+    "Reject paragraph patches spanning multiple paragraphs.",
+    "Detect duplicate explicit IDs using either quote form.",
+    "Reject multiline paragraph patches, including setext headings."
+  ],
+  "remaining_material_findings": [],
+  "output_gate": {
+    "publication_readiness": "WEB_HOLD",
+    "scope_complete": false,
+    "production_eligible": false
+  },
+  "limits": [
+    "Bounded code QA for the identified implementation, tests, and hash-bound r5 fixtures only.",
+    "Does not establish source translation correctness, technical applicability, source QA, W5 acceptance, or publication authorization.",
+    "Natural heading checks use the existing collectHeadings helper; this is not a full MDX parser audit.",
+    "No merge or deployment is authorized by this report."
+  ]
+}

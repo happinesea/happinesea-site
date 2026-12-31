@@ -20,6 +20,152 @@ const rule = {
 };
 const map = { scope_complete: false, sections: [rule] };
 
+test('unsupported component syntax and unbound asset inventories fail closed', () => {
+  const run = (source, localRule) =>
+    projectRc8xHolds(
+      [{ ...page, mdx: source }],
+      {
+        ...map,
+        sections: [
+          {
+            ...localRule,
+            original_block_sha256: createHash('sha256')
+              .update(source)
+              .digest('hex'),
+          },
+        ],
+      },
+      { reviewOnly: true },
+    );
+  for (const tag of [
+    '<ManualIcon src="/unsafe.png">x</ManualIcon>',
+    '<ManualFigure src="/unsafe.png"',
+  ])
+    assert.throws(() => run(block + tag, rule), /Unsupported figure component/);
+  assert.throws(
+    () =>
+      run(block, {
+        ...rule,
+        document: 'wrong.mdx',
+        held_asset_paths: ['/assets/test.png'],
+      }),
+    /document changed/,
+  );
+  assert.throws(
+    () => run(block, { ...rule, document: page.file }),
+    /Held asset paths required/,
+  );
+  const retained = {
+    ...rule,
+    retained_figure_ids: ['TEST-001'],
+    held_figure_ids: [],
+    replacement_ja:
+      '<ManualFigure figureId="TEST-001" src="/assets/test.png" />',
+  };
+  assert.throws(() => run(block, retained), /Retained asset paths required/);
+});
+
+test('page patches cannot change headings, span paragraphs, or bypass raw byte identity', () => {
+  const footer = {
+    file: 'back-matter.mdx',
+    mdx: '## Support\r\n\r\nRead the manual.\r\n\r\nContact support.\r\n',
+  };
+  const patch = {
+    document: footer.file,
+    original_page_sha256: createHash('sha256').update(footer.mdx).digest('hex'),
+    before: 'Read the manual.',
+    replacement_ja: 'Operations remain withheld.',
+  };
+  const run = (p) =>
+    projectRc8xHolds(
+      [footer],
+      { scope_complete: false, sections: [], page_replacements: [p] },
+      { reviewOnly: true },
+    );
+  assert.match(run(patch).pages[0].mdx, /Operations remain withheld/);
+  assert.throws(
+    () =>
+      run({
+        ...patch,
+        original_page_sha256: createHash('sha256')
+          .update(footer.mdx.replaceAll('\r\n', '\n'))
+          .digest('hex'),
+      }),
+    /page replacement changed/,
+  );
+  assert.throws(
+    () => run({ ...patch, before: '## Support' }),
+    /plain paragraph/,
+  );
+  assert.throws(
+    () => run({ ...patch, before: 'the manual.' }),
+    /start at a paragraph/,
+  );
+  assert.throws(
+    () => run({ ...patch, replacement_ja: '## New heading' }),
+    /plain paragraph/,
+  );
+  assert.throws(
+    () => run({ ...patch, before: 'Invented by projection' }),
+    /original paragraph boundary/,
+  );
+  assert.throws(
+    () => run({ ...patch, before: 'Read the manual.\n\nContact support.\n' }),
+    /span paragraphs/,
+  );
+  assert.throws(
+    () =>
+      run({
+        ...patch,
+        replacement_ja: 'First paragraph.\n\nSecond paragraph.',
+      }),
+    /span paragraphs/,
+  );
+  assert.throws(
+    () => run({ ...patch, replacement_ja: 'New heading\n---' }),
+    /single line/,
+  );
+});
+
+test('an untouched later block cannot duplicate a preserved alias', () => {
+  const source =
+    block +
+    '<span id="section-1.2"></span>\n### 1.2 Other\n<span id="old-name"></span>\n';
+  assert.throws(
+    () =>
+      projectRc8xHolds([{ ...page, mdx: source }], map, { reviewOnly: true }),
+    /Duplicate projected page marker/,
+  );
+  assert.throws(
+    () =>
+      projectRc8xHolds(
+        [
+          {
+            ...page,
+            mdx: source.replace(
+              '<span id="old-name"></span>\n',
+              "<span id='old-name'></span>\n",
+            ),
+          },
+        ],
+        map,
+        { reviewOnly: true },
+      ),
+    /block changed/,
+  );
+  const singleQuoted = source.replace(
+    /<span id="old-name"><\/span>\n$/,
+    "<span id='old-name'></span>\n",
+  );
+  assert.throws(
+    () =>
+      projectRc8xHolds([{ ...page, mdx: singleQuoted }], map, {
+        reviewOnly: true,
+      }),
+    /Duplicate projected page marker/,
+  );
+});
+
 test('retained glossary icons are source-exact and fully partitioned from held figures', () => {
   const icon = '<ManualIcon src="/assets/icon.png" figureId="ICON-1" />';
   const source = block + icon + '\n';

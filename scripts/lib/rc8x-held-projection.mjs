@@ -3,12 +3,24 @@ import { createHash } from 'node:crypto';
 import { collectHeadings } from './rc8x-full-review.mjs';
 
 const sha = (text) => createHash('sha256').update(text).digest('hex');
-const figures = (text) =>
-  [...text.matchAll(/<Manual(?:Figure|Icon)\b[^>]*\/>/g)].map(([tag]) => ({
+const figures = (text) => {
+  const tags = [...text.matchAll(/<Manual(?:Figure|Icon)\b[^>]*\/>/g)];
+  assert.equal(
+    [...text.matchAll(/<Manual(?:Figure|Icon)\b/g)].length,
+    tags.length,
+    'Unsupported figure component form',
+  );
+  assert.doesNotMatch(
+    text,
+    /<\/Manual(?:Figure|Icon)\b/,
+    'Unsupported closing figure component',
+  );
+  return tags.map(([tag]) => ({
     tag,
     id: tag.match(/\bfigureId="([^"]+)"/)?.[1],
     path: tag.match(/\bsrc="([^"]+)"/)?.[1],
   }));
+};
 
 // This partial projection is for local review only. Completing a few sections
 // cannot qualify the entire manual or remove any publication hold.
@@ -41,6 +53,8 @@ export function projectRc8xHolds(pages, holdMap, { reviewOnly = false } = {}) {
     for (const [index, boundary] of boundaries.entries()) {
       const rule = rules.get(boundary[1]);
       if (!rule) continue;
+      if (rule.document)
+        assert.equal(rule.document, page.file, 'Hold rule document changed');
       assert.ok(!applied.has(boundary[1]), 'Repeated hold section');
       const start = boundary.index;
       const end = boundaries[index + 1]?.index ?? source.length;
@@ -58,6 +72,16 @@ export function projectRc8xHolds(pages, holdMap, { reviewOnly = false } = {}) {
       const figureIds = originalFigures.map((f) => f.id);
       const retainedIds = rule.retained_figure_ids ?? [];
       const retained = new Set(retainedIds);
+      if (retainedIds.length)
+        assert.ok(
+          Array.isArray(rule.retained_asset_paths),
+          'Retained asset paths required',
+        );
+      if (rule.document)
+        assert.ok(
+          Array.isArray(rule.held_asset_paths),
+          'Held asset paths required',
+        );
       assert.equal(
         retained.size,
         retainedIds.length,
@@ -181,6 +205,80 @@ export function projectRc8xHolds(pages, holdMap, { reviewOnly = false } = {}) {
     let mdx = source;
     for (const edit of edits.reverse())
       mdx = mdx.slice(0, edit.start) + edit.replacement + mdx.slice(edit.end);
+    for (const patch of (holdMap.page_replacements ?? []).filter(
+      (p) => p.document === page.file,
+    )) {
+      assert.equal(
+        sha(page.mdx),
+        patch.original_page_sha256,
+        'Original page replacement changed',
+      );
+      assert.equal(
+        page.file,
+        'back-matter.mdx',
+        'Page replacements are restricted to back matter',
+      );
+      assert.equal(
+        boundaries.length,
+        0,
+        'Page replacements cannot alter numbered sections',
+      );
+      assert.equal(
+        source.split(patch.before).length,
+        2,
+        'Missing original paragraph boundary',
+      );
+      const paragraphAt = source.indexOf(patch.before);
+      assert.ok(
+        paragraphAt === 0 || source.slice(0, paragraphAt).endsWith('\n\n'),
+        'Page replacement must start at a paragraph',
+      );
+      const afterParagraph = source.slice(paragraphAt + patch.before.length);
+      assert.ok(
+        !afterParagraph || afterParagraph.startsWith('\n\n'),
+        'Page replacement must end at a paragraph',
+      );
+      assert.doesNotMatch(
+        patch.before + '\n' + patch.replacement_ja,
+        /[<>]|^#{1,6}\s|^:::/m,
+        'Page replacement must be plain paragraph text',
+      );
+      for (const paragraph of [patch.before, patch.replacement_ja]) {
+        assert.doesNotMatch(
+          paragraph,
+          /\n[\t ]*\n/,
+          'Page replacement cannot span paragraphs',
+        );
+        assert.doesNotMatch(
+          paragraph,
+          /[\r\n]/,
+          'Page replacement must be a single line',
+        );
+      }
+      assert.equal(
+        mdx.split(patch.before).length,
+        2,
+        'Missing or repeated page replacement boundary',
+      );
+      assert.ok(patch.before && patch.replacement_ja, 'Empty page replacement');
+      assert.notEqual(
+        patch.before,
+        patch.replacement_ja,
+        'Unchanged page replacement',
+      );
+      assert.equal(
+        figures(patch.replacement_ja).length,
+        0,
+        'Unbound page replacement figure',
+      );
+      assert.doesNotMatch(
+        patch.replacement_ja,
+        /<(?:img|iframe|video|audio|ManualVideo)\b|!\[/,
+        'Unbound page replacement media',
+      );
+      mdx = mdx.replace(patch.before, patch.replacement_ja);
+      pagePatchesApplied.add(patch);
+    }
     const newHeadingIds = new Set(
       collectHeadings(mdx).map((heading) => heading.id),
     );
@@ -208,38 +306,19 @@ export function projectRc8xHolds(pages, holdMap, { reviewOnly = false } = {}) {
         'Retained heading moved to another section',
       );
     }
-    for (const patch of (holdMap.page_replacements ?? []).filter(
-      (p) => p.document === page.file,
-    )) {
-      assert.equal(
-        sha(source),
-        patch.original_page_sha256,
-        'Original page replacement changed',
+    const explicitIds = [...mdx.matchAll(/\bid=(["'])([^"']+)\1/g)].map(
+      (m) => m[2],
+    );
+    assert.equal(
+      new Set(explicitIds).size,
+      explicitIds.length,
+      'Duplicate projected page marker',
+    );
+    for (const id of explicitIds)
+      assert.ok(
+        !newHeadingIds.has(id),
+        'Projected marker shadows a natural heading: ' + id,
       );
-      assert.equal(
-        mdx.split(patch.before).length,
-        2,
-        'Missing or repeated page replacement boundary',
-      );
-      assert.ok(patch.before && patch.replacement_ja, 'Empty page replacement');
-      assert.notEqual(
-        patch.before,
-        patch.replacement_ja,
-        'Unchanged page replacement',
-      );
-      assert.equal(
-        figures(patch.replacement_ja).length,
-        0,
-        'Unbound page replacement figure',
-      );
-      assert.doesNotMatch(
-        patch.replacement_ja,
-        /<(?:img|iframe|video|audio|ManualVideo)\b|!\[/,
-        'Unbound page replacement media',
-      );
-      mdx = mdx.replace(patch.before, patch.replacement_ja);
-      pagePatchesApplied.add(patch);
-    }
     return { ...page, mdx };
   });
   assert.equal(applied.size, rules.size, 'Some hold sections were not found');
