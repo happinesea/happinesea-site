@@ -1,8 +1,9 @@
-const fs = require('fs'),
-  path = require('path'),
-  assert = require('assert/strict'),
-  crypto = require('crypto');
-const { chromium } = require('playwright');
+/* global document, innerWidth, scrollTo */
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
+import { chromium } from 'playwright';
 const base = process.env.QA_BASE || 'http://127.0.0.1:8981';
 const live = !!process.env.QA_BASE;
 const out = path.resolve(
