@@ -1,3 +1,4 @@
+import receiverBatch2 from '../../docs/receiver-batch2-guarded-release-dec31.json' with { type: 'json' };
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -222,6 +223,22 @@ test('full-source batch preserves complete unit bodies and all figures with only
       assert.equal(receipt.source_sha256, proof.source_sha256);
       assert.equal(manual.source.sha256, proof.source_sha256);
       assert.equal(manual.canonical_sha256, proof.canonical_sha256);
+      assert.equal(manual.projection, 'WITHHELD_OPERATIONS');
+      continue;
+    }
+    const projection = receiverBatch2.find(
+      (p) => p.release_after.route === receipt.route,
+    );
+    if (projection) {
+      assert.equal(receipt.source_sha256, projection.source_sha256);
+      assert.equal(receipt.mdx_sha256, projection.release_before.mdx_sha256);
+      assert.equal(
+        receipt.canonical_sha256,
+        projection.release_before.canonical_sha256,
+      );
+      assert.equal(manual.source.sha256, projection.source_sha256);
+      assert.equal(manual.canonical_sha256, projection.canonical_sha256);
+      assert.equal(manual.mdx_sha256, projection.release_after.mdx_sha256);
       assert.equal(manual.projection, 'WITHHELD_OPERATIONS');
       continue;
     }

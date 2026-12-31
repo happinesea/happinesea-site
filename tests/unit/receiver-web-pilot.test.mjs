@@ -5,7 +5,9 @@ import crypto from 'node:crypto';
 import data from '../../src/data/manuals/receiver-web-pilot.json' with { type: 'json' };
 import catalogue from '../../src/data/product-catalogue.json' with { type: 'json' };
 import { manualCards } from '../../src/lib/manual-directory.mjs';
-import guarded from '../../docs/r6dsm-r8fm-guarded-release-dec30.json' with { type: 'json' };
+import earlierGuarded from '../../docs/r6dsm-r8fm-guarded-release-dec30.json' with { type: 'json' };
+import batch2Guarded from '../../docs/receiver-batch2-guarded-release-dec31.json' with { type: 'json' };
+const guarded = [...earlierGuarded, ...batch2Guarded];
 
 const sha = (bytes) => crypto.createHash('sha256').update(bytes).digest('hex');
 test('five receiver publication copies retain source/canonical identities and safe holds', () => {

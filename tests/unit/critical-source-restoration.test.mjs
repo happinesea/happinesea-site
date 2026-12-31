@@ -7,7 +7,9 @@ import pilot from '../../src/data/manuals/receiver-web-pilot.json' with { type: 
 import remaining from '../../src/data/manuals/remaining-web.json' with { type: 'json' };
 import restorations from '../../src/data/manuals/fidelity-restorations.json' with { type: 'json' };
 import released from '../../src/data/manuals/initial-release.json' with { type: 'json' };
-import receiverGuarded from '../../docs/r6dsm-r8fm-guarded-release-dec30.json' with { type: 'json' };
+import earlierGuarded from '../../docs/r6dsm-r8fm-guarded-release-dec30.json' with { type: 'json' };
+import batch2Guarded from '../../docs/receiver-batch2-guarded-release-dec31.json' with { type: 'json' };
+const receiverGuarded = [...earlierGuarded, ...batch2Guarded];
 
 const sha = (bytes) => createHash('sha256').update(bytes).digest('hex');
 const normalized = (text) => text.replace(/\s+/g, ' ').trim();
