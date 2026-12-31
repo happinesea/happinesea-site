@@ -20,6 +20,134 @@ const rule = {
 };
 const map = { scope_complete: false, sections: [rule] };
 
+test('retained glossary icons are source-exact and fully partitioned from held figures', () => {
+  const icon = '<ManualIcon src="/assets/icon.png" figureId="ICON-1" />';
+  const source = block + icon + '\n';
+  const retainedRule = {
+    ...rule,
+    original_block_sha256: createHash('sha256').update(source).digest('hex'),
+    held_asset_paths: ['/assets/test.png'],
+    retained_figure_ids: ['ICON-1'],
+    retained_asset_paths: ['/assets/icon.png'],
+    replacement_ja: 'Source glossary\n' + icon,
+  };
+  const run = (localRule) =>
+    projectRc8xHolds(
+      [{ ...page, mdx: source }],
+      { ...map, sections: [localRule] },
+      { reviewOnly: true },
+    );
+  const result = run(retainedRule);
+  assert.deepEqual(result.removed_figure_ids, ['TEST-001']);
+  assert.ok(result.pages[0].mdx.includes(icon));
+  assert.equal(result.pages[0].mdx.match(/id="ICON-1"/g).length, 1);
+  assert.throws(
+    () =>
+      run({
+        ...retainedRule,
+        replacement_ja: retainedRule.replacement_ja.replace(
+          '/assets/icon.png',
+          '/assets/other.png',
+        ),
+      }),
+    /Retained figure changed/,
+  );
+  assert.throws(
+    () => run({ ...retainedRule, held_asset_paths: ['/assets/wrong.png'] }),
+    /asset inventory/,
+  );
+  assert.throws(
+    () => run({ ...retainedRule, retained_figure_ids: [] }),
+    /inventory/,
+  );
+  assert.throws(
+    () =>
+      run({
+        ...retainedRule,
+        replacement_ja: retainedRule.replacement_ja + '\n![extra](/unsafe.png)',
+      }),
+    /Unbound replacement media/,
+  );
+});
+
+test('retained source subheadings keep their natural targets without synthetic duplicates', () => {
+  const retainedRule = {
+    ...rule,
+    retained_heading_ids: ['hidden-detail'],
+    replacement_ja: '#### Hidden detail\nReviewed specification',
+  };
+  const output = projectRc8xHolds(
+    [page],
+    { ...map, sections: [retainedRule] },
+    { reviewOnly: true },
+  ).pages[0].mdx;
+  assert.doesNotMatch(output, /<span id="hidden-detail"/);
+  assert.match(output, /#### Hidden detail/);
+  assert.throws(
+    () =>
+      projectRc8xHolds(
+        [page],
+        {
+          ...map,
+          sections: [{ ...retainedRule, replacement_ja: 'Removed title' }],
+        },
+        { reviewOnly: true },
+      ),
+    /Retained heading disappeared/,
+  );
+});
+
+test('page-level procedural copy changes require exact page identity and boundary', () => {
+  const patch = {
+    document: page.file,
+    original_page_sha256: createHash('sha256').update(block).digest('hex'),
+    before: 'Reviewed footer',
+    replacement_ja: 'Non-operation footer',
+  };
+  // A separate page avoids overlapping a numbered section replacement.
+  const footer = {
+    file: 'back-matter.mdx',
+    route: '/manuals/rc8x/back-matter/',
+    mdx: 'Reviewed footer',
+  };
+  const footerPatch = {
+    ...patch,
+    document: footer.file,
+    original_page_sha256: createHash('sha256').update(footer.mdx).digest('hex'),
+  };
+  assert.match(
+    projectRc8xHolds(
+      [page, footer],
+      { ...map, page_replacements: [footerPatch] },
+      { reviewOnly: true },
+    ).pages[1].mdx,
+    /Non-operation footer/,
+  );
+  assert.throws(
+    () =>
+      projectRc8xHolds(
+        [page],
+        { ...map, page_replacements: [footerPatch] },
+        { reviewOnly: true },
+      ),
+    /Some page replacements/,
+  );
+  assert.throws(
+    () =>
+      projectRc8xHolds(
+        [page, footer],
+        {
+          ...map,
+          page_replacements: [
+            { ...footerPatch, original_page_sha256: '0'.repeat(64) },
+          ],
+        },
+        { reviewOnly: true },
+      ),
+    /page replacement changed/,
+  );
+});
+
 test('scoped projection hides instructions and figures while retaining destinations', () => {
   const result = projectRc8xHolds([page], map, { reviewOnly: true });
   const output = result.pages[0].mdx;
