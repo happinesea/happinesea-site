@@ -23,6 +23,8 @@ export function manualChapters(manual) {
 }
 
 export function manualSidebar(manual) {
+  if (manual.release_pages?.length === 1)
+    return { label: manual.model, slug: manual.route.slice(1, -1) };
   if (manual.release_pages)
     return {
       label: manual.model,

@@ -5,6 +5,7 @@ import crypto from 'node:crypto';
 import batch from '../../src/data/manuals/receiver-web-batch2.json' with { type: 'json' };
 import all from '../../src/lib/receiver-manuals.mjs';
 import { manualCards } from '../../src/lib/manual-directory.mjs';
+import guarded from '../../docs/r6dsm-r8fm-guarded-release-dec30.json' with { type: 'json' };
 
 const sha = (bytes) => crypto.createHash('sha256').update(bytes).digest('hex');
 test('batch2 copies retain independent provenance, untranslated original figures and safe holds', () => {
@@ -18,7 +19,18 @@ test('batch2 copies retain independent provenance, untranslated original figures
     const mdx = fs.readFileSync(
       `src/content/docs/manuals/${m.product_id}/index.mdx`,
     );
-    assert.equal(sha(mdx), m.mdx_sha256);
+    const projection = guarded.find((p) => p.product_id === m.product_id);
+    if (projection) {
+      assert.equal(projection.release_before.mdx_sha256, m.mdx_sha256);
+      assert.equal(
+        projection.release_before.canonical_sha256,
+        m.canonical_sha256,
+      );
+    }
+    assert.equal(
+      sha(mdx),
+      projection?.release_after.mdx_sha256 ?? m.mdx_sha256,
+    );
     assert.equal(
       (mdx.toString().match(/data-translation-unit=/g) ?? []).length,
       m.unit_ids.length,

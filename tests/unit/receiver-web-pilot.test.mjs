@@ -5,6 +5,7 @@ import crypto from 'node:crypto';
 import data from '../../src/data/manuals/receiver-web-pilot.json' with { type: 'json' };
 import catalogue from '../../src/data/product-catalogue.json' with { type: 'json' };
 import { manualCards } from '../../src/lib/manual-directory.mjs';
+import guarded from '../../docs/r6dsm-r8fm-guarded-release-dec30.json' with { type: 'json' };
 
 const sha = (bytes) => crypto.createHash('sha256').update(bytes).digest('hex');
 test('five receiver publication copies retain source/canonical identities and safe holds', () => {
@@ -13,7 +14,18 @@ test('five receiver publication copies retain source/canonical identities and sa
     const mdx = fs.readFileSync(
       `src/content/docs/manuals/${manual.product_id}/index.mdx`,
     );
-    assert.equal(sha(mdx), manual.mdx_sha256);
+    const projection = guarded.find((p) => p.product_id === manual.product_id);
+    if (projection) {
+      assert.equal(projection.release_before.mdx_sha256, manual.mdx_sha256);
+      assert.equal(
+        projection.release_before.canonical_sha256,
+        manual.canonical_sha256,
+      );
+    }
+    assert.equal(
+      sha(mdx),
+      projection?.release_after.mdx_sha256 ?? manual.mdx_sha256,
+    );
     assert.equal(manual.pdf, 'DEFERRED');
     assert.equal(manual.knowledge, 'DEFERRED');
     assert.equal(manual.publication_status, 'UNPUBLISHED');
