@@ -11,3 +11,7 @@
 RC8Pにも同じ除去対象bytesへの参照が3箇所ありました。`chapter-01.mdx` の `RC8P-P011-I04` と `RC8P-P013-I01`、`chapter-04.mdx` の `RC8P-P029-I01` のManualFigureタグだけを、figure IDのspanと明示的な図の保留注意へ変更しています。省略図を根拠とする取り付け・配線・通電・ファイル操作を認めません。その他のRC8P本文・原典・図・履歴を変更せず、2文書の前後hashと3図をJSON proofに記録しています。これは直接依存箇所の公開コピー修正であり、RC8P全体のQAやREADYの判定ではありません。
 
 既存inventoryは履歴として保存し、RC8Xのpublic_projectionとRC8Pの限定dependency_projectionを別に追記しています。既存の他製品registryとrelease bindingsは保ちます。ローカルnative検証と独立W5、公開後live確認を区別します。
+
+公開serializerは2.1.4の受入れ済みDuration文だけに適用し、UI表記 `L*1` と `L*4` のアスタリスクをMarkdownエスケープで保護します。節の境界と文が一意に一致しない場合は停止します。正本map・独立QA・固定入力MDXのraw bytesは変更せず、実際のproduction DOMとdist textでも両表記を検証します。
+
+main `42974b91100081a5ab20fad89d1d2aaffd752ce1` の受信機公開を統合後、作者による実装検証は287 unit、Astro check（error/warning/hint各0）、lint、format、production build、44 dist、46 desktop/mobile E2EがPASSです。受信機3機種のqualified entries・proof・画像とRC8Xの変更不要な文書を保持しています。独立production W5の判定や、今回のserializer変更に対する独立コード再レビューとは別の記録です。

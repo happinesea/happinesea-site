@@ -8,6 +8,7 @@ import { buildGuardedRelease } from './lib/manual-guarded-release.mjs';
 import { collectHeadings } from './lib/rc8x-full-review.mjs';
 import { prepareRc8xGuardedPublication } from './lib/rc8x-guarded-publication.mjs';
 import { projectAcceptedRc8xRelease } from './lib/rc8x-qualified-release.mjs';
+import { serializeRc8xPublicPage } from './lib/rc8x-public-serialization.mjs';
 import profile from './profiles/rc8x-qualified-release-dec31.json' with { type: 'json' };
 
 const sha = (bytes) => createHash('sha256').update(bytes).digest('hex');
@@ -57,7 +58,7 @@ const candidate = buildGuardedRelease({
   ...prepared,
   pages: projected.pages.map((page) => ({
     ...page,
-    mdx: prepared.transformPage(page.mdx),
+    mdx: prepared.transformPage(serializeRc8xPublicPage(page)),
   })),
 });
 const oldPages = [];

@@ -4,10 +4,12 @@
   "review_result": "ACCEPTED_CODE_SCOPE_ONLY",
   "reviewed_file_sha256": {
     "scripts/lib/rc8x-qualified-release.mjs": "7c53f0f378da29b14961e35b9f32953abd69891f8cd28457e7ef5903f575cbb6",
-    "scripts/prepare-rc8x-qualified-release.mjs": "908d69aeaf53a325c795dd1ae1062e84c75b0c4d1c1fff5e3004db44a871f6c7",
+    "scripts/prepare-rc8x-qualified-release.mjs": "9890be59e6373d679ed7896455405e35fdbee815bd05000c7895d205ee038f7b",
     "scripts/profiles/rc8x-qualified-release-dec31.json": "617ac63192b3b4c0f6e8530b580ef751f6b2d77646c8a9eb589856b506e2044b",
     "scripts/lib/rc8x-held-projection.mjs": "53523b3e72c8da2683779b72b598a05e95ff6d884fd6d0b6b66b40ac2aaa511c",
-    "src/components/manuals/PageTitle.astro": "b2831941fc381c37de89e1ad592bc997123cee3bff8c8e8f77558b30c2a60773"
+    "src/components/manuals/PageTitle.astro": "b2831941fc381c37de89e1ad592bc997123cee3bff8c8e8f77558b30c2a60773",
+    "scripts/lib/rc8x-public-serialization.mjs": "01314bb17ded3dbdc014e1f26bd59708d3b0000b9ff1a3383cabdd42141f5d10",
+    "tests/unit/rc8x-public-serialization.test.mjs": "d373a7d57e7f5a6a6bb79e650a6835646244ec759c5c6a0ec27d45b1ff570b08"
   },
   "accepted_source_revision": "e21dabeac973c00b84dbb62817a6dd3397c74ded",
   "accepted_source_file_sha256": {
@@ -21,7 +23,8 @@
     "production_browser_w5": false,
     "publication_authorization": false,
     "author_files_modified": false,
-    "review_report_only": true
+    "review_report_only": true,
+    "scoped_rendering_regression": true
   },
   "verification": {
     "adapter_dry_run": {
@@ -35,7 +38,7 @@
       "generated_mdx_sha256": {
         "index.mdx": "eea520e5bac8b35b54d56f3bc9b5a73517b1aae6afc815066bf41d6e12fcadeb",
         "chapter-01.mdx": "fce6e64c6919397cd666426b5baa4a5413f432220cbbfa62466779316258eb7e",
-        "chapter-02.mdx": "5a9d69463872995568a4e6a1e3a56895e44ffbd812c2f8d018f1062b8a377504",
+        "chapter-02.mdx": "11ed22f300313a546cfa1be24eedd22c83b5c08a0d34aa82f9090633b8f55223",
         "back-matter.mdx": "c983e3868d5da6175ace5d09512bfd00281072f65af616eab54b47aa1853aa80"
       }
     },
@@ -62,7 +65,8 @@
       "files": [
         "scripts/lib/rc8x-qualified-release.mjs",
         "scripts/prepare-rc8x-qualified-release.mjs",
-        "src/components/manuals/PageTitle.astro"
+        "src/components/manuals/PageTitle.astro",
+        "scripts/lib/rc8x-public-serialization.mjs"
       ]
     },
     "prettier": {
@@ -71,7 +75,8 @@
         "scripts/lib/rc8x-qualified-release.mjs",
         "scripts/prepare-rc8x-qualified-release.mjs",
         "scripts/profiles/rc8x-qualified-release-dec31.json",
-        "src/components/manuals/PageTitle.astro"
+        "src/components/manuals/PageTitle.astro",
+        "scripts/lib/rc8x-public-serialization.mjs"
       ]
     },
     "unchanged_gate_prior_verification": {
@@ -95,13 +100,48 @@
       "publication_readiness": "WEB_HOLD",
       "production_eligible": false,
       "result_reuse_note": "同じgate/profile/compiler SHAに対する直前の独立検証結果。今回の整形差分確認で旧compilerの9テストや原典内容照合を再実施したとは主張しない。"
+    },
+    "public_serialization_delta": {
+      "prior_accepted_adapter_sha256": "908d69aeaf53a325c795dd1ae1062e84c75b0c4d1c1fff5e3004db44a871f6c7",
+      "exact_reverse_delta_hash_check": "PASS",
+      "scope": "chapter-02.mdx / section-2.1.4 / unique accepted Duration sentence",
+      "literal_UI_labels": ["L*1", "L*4"],
+      "change": "独立受入れ済み文中の二つのアスタリスクだけをMarkdownリテラル用にエスケープ。原典・source map・QA・gate・profile・旧compilerは変更しない。",
+      "positive_checks": [
+        "対象節内の二文字のエスケープ以外は入力と完全一致。",
+        "別documentはそのまま返す。"
+      ],
+      "negative_boundaries_passed": 8,
+      "negative_cases": [
+        "missing section marker",
+        "duplicate section marker",
+        "missing following section marker",
+        "missing accepted sentence",
+        "duplicate accepted sentence in section",
+        "changed accepted sentence",
+        "matching sentence only outside target section",
+        "already escaped sentence"
+      ],
+      "unit_test_command": "node --test tests/unit/rc8x-public-serialization.test.mjs",
+      "unit_tests_passed": 2,
+      "unit_tests_failed": 0,
+      "scoped_actual_DOM_check": {
+        "origin": "http://127.0.0.1:8982",
+        "route": "/manuals/rc8x/chapter-02/",
+        "section": "2.1.4",
+        "result": "PASS_LITERAL_L_ASTERISK_1_AND_4",
+        "served_bytes_equal_current_dist": true,
+        "observed_chapter_02_HTML_sha256": "f346850e5f9bbc4939bcad56ab37f50399be1f17bb9ac2474b7505da3990f512",
+        "full_production_W5": false
+      }
     }
   },
   "remaining_material_findings": [],
   "limits": [
-    "本報告は記載SHAのgate／adapter／profileとPageTitleの限定コードQA。原典内容のW3やブラウザーW5ではない。",
+    "本報告は記載SHAのgate／adapter／profile／public serializerとPageTitleの限定コードQA。原典内容のW3や全文のブラウザーW5ではない。",
     "dry-runのMDX SHAは生成結果であり、本番公開物や稼働URLの確認を示さない。",
     "レビュー対象外の後続テスト変更・画面role追加・最終production artifact・CIは別途検証が必要。",
-    "全文のWEB_HOLDと操作保留を維持する。merge・公開・deployを許可する報告ではない。"
+    "全文のWEB_HOLDと操作保留を維持する。merge・公開・deployを許可する報告ではない。",
+    "実DOM確認は2.1.4のL*1／L*4の表示だけ。全文114節や全画像・全幅の本番W5を本報告で実施したとは主張しない。"
   ]
 }

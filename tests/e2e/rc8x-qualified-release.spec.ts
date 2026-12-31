@@ -68,6 +68,7 @@ for (const entry of proof.pages) {
       ).toBe(200);
     }
     if (entry.file === 'chapter-02.mdx') {
+      await expect(page.locator('main')).toContainText('L*1が最短、L*4が最長');
       for (const id of [
         'RC8X-P023-I02',
         'RC8X-P023-I01',

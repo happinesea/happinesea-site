@@ -1660,6 +1660,8 @@ test('RC8X accepted projection keeps exactly safe assets and blocks denied direc
     for (const id of page.legacy_ids)
       assert(html.includes(`id="${id}"`), page.route + '#' + id);
     assert.doesNotMatch(html, /data-manual-video|youtube-nocookie\.com/);
+    if (page.file === 'chapter-02.mdx')
+      assert(headingText(html).includes('L*1が最短、L*4が最長'));
   }
   for (const repair of rc8xQualified.dependent_rc8p_repairs) {
     const routePath = repair.file
