@@ -4,12 +4,11 @@
   "review_result": "ACCEPTED_CODE_SCOPE_ONLY",
   "reviewed_file_sha256": {
     "scripts/lib/rc8x-qualified-release.mjs": "7c53f0f378da29b14961e35b9f32953abd69891f8cd28457e7ef5903f575cbb6",
-    "scripts/prepare-rc8x-qualified-release.mjs": "9890be59e6373d679ed7896455405e35fdbee815bd05000c7895d205ee038f7b",
+    "scripts/prepare-rc8x-qualified-release.mjs": "e9b16c893d5db69eaac679cba583757e4367484c3772b4eb1b930d0ec2ca6618",
     "scripts/profiles/rc8x-qualified-release-dec31.json": "617ac63192b3b4c0f6e8530b580ef751f6b2d77646c8a9eb589856b506e2044b",
     "scripts/lib/rc8x-held-projection.mjs": "53523b3e72c8da2683779b72b598a05e95ff6d884fd6d0b6b66b40ac2aaa511c",
     "src/components/manuals/PageTitle.astro": "b2831941fc381c37de89e1ad592bc997123cee3bff8c8e8f77558b30c2a60773",
-    "scripts/lib/rc8x-public-serialization.mjs": "01314bb17ded3dbdc014e1f26bd59708d3b0000b9ff1a3383cabdd42141f5d10",
-    "tests/unit/rc8x-public-serialization.test.mjs": "d373a7d57e7f5a6a6bb79e650a6835646244ec759c5c6a0ec27d45b1ff570b08"
+    "scripts/lib/rc8x-public-serialization.mjs": "6c093367494f2ca71991ebec3c13701836f9cab0f704827ae4821e6d1c30b5f2"
   },
   "accepted_source_revision": "e21dabeac973c00b84dbb62817a6dd3397c74ded",
   "accepted_source_file_sha256": {
@@ -36,7 +35,7 @@
       "same_byte_aliases_present": 0,
       "production_w5": "PENDING_INDEPENDENT",
       "generated_mdx_sha256": {
-        "index.mdx": "eea520e5bac8b35b54d56f3bc9b5a73517b1aae6afc815066bf41d6e12fcadeb",
+        "index.mdx": "beaba5451b3a7c8d614b5f58cffbf863d921a1ba6f78a2d8e35cc57104b00952",
         "chapter-01.mdx": "fce6e64c6919397cd666426b5baa4a5413f432220cbbfa62466779316258eb7e",
         "chapter-02.mdx": "11ed22f300313a546cfa1be24eedd22c83b5c08a0d34aa82f9090633b8f55223",
         "back-matter.mdx": "c983e3868d5da6175ace5d09512bfd00281072f65af616eab54b47aa1853aa80"
@@ -123,7 +122,7 @@
         "already escaped sentence"
       ],
       "unit_test_command": "node --test tests/unit/rc8x-public-serialization.test.mjs",
-      "unit_tests_passed": 2,
+      "unit_tests_passed": 3,
       "unit_tests_failed": 0,
       "scoped_actual_DOM_check": {
         "origin": "http://127.0.0.1:8982",
@@ -133,7 +132,47 @@
         "served_bytes_equal_current_dist": true,
         "observed_chapter_02_HTML_sha256": "f346850e5f9bbc4939bcad56ab37f50399be1f17bb9ac2474b7505da3990f512",
         "full_production_W5": false
-      }
+      },
+      "unit_test_sha256_lf": "ecb7410ed10877d85ec018cc588a2ac7ba3d5bad1bddc8cae692410756e05853",
+      "unit_test_hash_basis": "UTF-8 LF Git artifact bytes; working-tree CRLF normalized only for this test-file pin"
+    },
+    "public_root_backlink_delta": {
+      "prior_accepted_helper_sha256": "01314bb17ded3dbdc014e1f26bd59708d3b0000b9ff1a3383cabdd42141f5d10",
+      "prior_accepted_adapter_sha256": "9890be59e6373d679ed7896455405e35fdbee815bd05000c7895d205ee038f7b",
+      "helper_prior_duration_branch_byte_identical": true,
+      "adapter_reverse_delta_hash_check": "PASS",
+      "change": "index.mdx内の一意な商品リンクと一意な既存ManualFigure importを確認し、既存withBase helperのimportとbase-awareな同文リンクへ置換。全4MDXで残存するplain内部rootリンクを拒否。",
+      "root_negative_cases_passed": 7,
+      "negative_cases": [
+        "missing product backlink",
+        "duplicate product backlink",
+        "missing exact ManualFigure import",
+        "duplicate exact ManualFigure import",
+        "changed product-link wording",
+        "unexpected existing withBase binding",
+        "changed exact source import depth"
+      ],
+      "base_cases_verified": {
+        "/": "/radiolink/rc8x/",
+        "/happinesea-site/": "/happinesea-site/radiolink/rc8x/"
+      },
+      "import_depth_resolves_existing_urls_ts": true,
+      "public_page_reverse_diff": {
+        "pages": 4,
+        "only_delta": "root withBase import and product backlink markup",
+        "numbered_sections_unchanged": 114,
+        "source_warnings_unchanged": true
+      },
+      "remaining_unbased_internal_links_in_four_pages": 0,
+      "test_changes": {
+        "prior_two_unit_test_bodies_unchanged": true,
+        "new_unit_test_added": 1,
+        "new_base_aware_E2E_test_added": 1,
+        "tests_weakened": false
+      },
+      "targeted_eslint_exit_code": 0,
+      "targeted_prettier_exit_code": 0,
+      "latest_both_site_CI": "NOT_QUALIFIED_BY_THIS_REPORT"
     }
   },
   "remaining_material_findings": [],
@@ -142,6 +181,7 @@
     "dry-runのMDX SHAは生成結果であり、本番公開物や稼働URLの確認を示さない。",
     "レビュー対象外の後続テスト変更・画面role追加・最終production artifact・CIは別途検証が必要。",
     "全文のWEB_HOLDと操作保留を維持する。merge・公開・deployを許可する報告ではない。",
-    "実DOM確認は2.1.4のL*1／L*4の表示だけ。全文114節や全画像・全幅の本番W5を本報告で実施したとは主張しない。"
+    "実DOM確認は2.1.4のL*1／L*4の表示だけ。全文114節や全画像・全幅の本番W5を本報告で実施したとは主張しない。",
+    "商品backlinkのbase-aware変換に対する限定コードQAを追加。最新HEADのstaging／production両CIと公開後QAの合格を本報告では主張しない。"
   ]
 }

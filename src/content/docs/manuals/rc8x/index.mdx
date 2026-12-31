@@ -16,6 +16,7 @@ head:
       content: noindex, nofollow
 ---
 
+import { withBase } from '../../../../lib/urls';
 import ManualFigure from '../../../../components/manuals/ManualFigure.astro';
 import ManualVideo from '../../../../components/manuals/ManualVideo.astro';
 
@@ -33,7 +34,7 @@ RC8X 日本語取扱説明書。
 
 FHSS方式、8チャンネル・デジタルプロポーショナルRC送受信システム。RCカー、ボート、ロボットに対応します。
 
-[RC8X商品ページへ戻る](/radiolink/rc8x/)
+<a href={withBase('/radiolink/rc8x/')}>RC8X商品ページへ戻る</a>
 
 <ManualFigure
   src="/assets/radiolink/rc8x/full-manual/image-001.webp"

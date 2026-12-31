@@ -15,3 +15,5 @@ RC8Pにも同じ除去対象bytesへの参照が3箇所ありました。`chapte
 公開serializerは2.1.4の受入れ済みDuration文だけに適用し、UI表記 `L*1` と `L*4` のアスタリスクをMarkdownエスケープで保護します。節の境界と文が一意に一致しない場合は停止します。正本map・独立QA・固定入力MDXのraw bytesは変更せず、実際のproduction DOMとdist textでも両表記を検証します。
 
 main `42974b91100081a5ab20fad89d1d2aaffd752ce1` の受信機公開を統合後、作者による実装検証は287 unit、Astro check（error/warning/hint各0）、lint、format、production build、44 dist、46 desktop/mobile E2EがPASSです。受信機3機種のqualified entries・proof・画像とRC8Xの変更不要な文書を保持しています。独立production W5の判定や、今回のserializer変更に対する独立コード再レビューとは別の記録です。
+
+project base付きのstagingでも製品への戻り先を維持するため、rootの一意な旧リンクだけを既存 `withBase` helperへ変換します。4文書すべてに未変換の内部rootリンクがないことも通常生成時に検証します。この修正後は288 unit、Astro check各0、lint、format、default build＋dist（40 PASS / 4 SKIP）、stagingのdesktop/mobile戻り先2テスト、GA/Ads有効production build＋dist（44 PASS）が完了しています。production distを最終独立W5用に固定し、独立判定を作者検証と分けています。

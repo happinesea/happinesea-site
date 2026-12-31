@@ -162,3 +162,18 @@ test('both full manuals are reachable from the directory and product pages', asy
     ),
   ).toBe(0);
 });
+
+test('RC8X product backlink resolves under the active publication base', async ({
+  page,
+  baseURL,
+}) => {
+  await page.goto('./manuals/rc8x/');
+  const link = page.getByRole('link', {
+    name: 'RC8X商品ページへ戻る',
+    exact: true,
+  });
+  const expected = new URL('radiolink/rc8x/', baseURL).pathname;
+  await expect(link).toHaveAttribute('href', expected);
+  const response = await page.request.get(new URL(expected, baseURL).href);
+  expect(response.status()).toBe(200);
+});

@@ -26,3 +26,26 @@ test('missing repeated or changed Duration scope fails closed', () => {
   ])
     assert.throws(() => serializeRc8xPublicPage({ ...page, mdx }));
 });
+
+test('the exact source root product backlink uses the existing base-aware URL helper', () => {
+  const original =
+    "import ManualFigure from '../../../../../components/manuals/ManualFigure.astro';\n\n[RC8X商品ページへ戻る](/radiolink/rc8x/)\n";
+  const result = serializeRc8xPublicPage({ file: 'index.mdx', mdx: original });
+  assert.match(
+    result,
+    /import \{ withBase \} from '\.\.\/\.\.\/\.\.\/\.\.\/\.\.\/lib\/urls';/,
+  );
+  assert(
+    result.includes(
+      "<a href={withBase('/radiolink/rc8x/')}>RC8X商品ページへ戻る</a>",
+    ),
+  );
+  assert(!result.includes('](/radiolink/rc8x/)'));
+  for (const mdx of [
+    original + original,
+    original.replace('商品', '製品'),
+    original.replace('import ManualFigure', 'import Other'),
+    original + 'withBase',
+  ])
+    assert.throws(() => serializeRc8xPublicPage({ file: 'index.mdx', mdx }));
+});

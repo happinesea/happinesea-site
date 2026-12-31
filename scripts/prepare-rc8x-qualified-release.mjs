@@ -80,6 +80,11 @@ for (const page of projected.pages) {
   candidate.files.set(flat, mdx);
   candidate.releases.find((r) => r.route === page.route).mdx_sha256 = sha(mdx);
   assert.doesNotMatch(mdx, /fidelity-preview|manual-fidelity-preview/);
+  assert.doesNotMatch(
+    mdx,
+    /\]\(\/(?!\/)|\bhref=["']\/(?!\/)/,
+    'Unbased internal RC8X link',
+  );
   const original = git(process.cwd(), profile.site_base, flat)
     .toString('utf8')
     .replaceAll('\r\n', '\n');
