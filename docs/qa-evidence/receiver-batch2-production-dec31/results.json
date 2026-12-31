@@ -1,0 +1,1522 @@
+{
+  "result": "PASS",
+  "independent_of_public_author": true,
+  "browser": "153.0.8010.12",
+  "base": "http://127.0.0.1:8981",
+  "external_ads_limitation": "External resources stubbed; live postpublication requires separate verification.",
+  "results": [
+    {
+      "product": "r6ds",
+      "width": 1280,
+      "html_sha256": "0955c8652cfed12fbef7650f86cb2776d13524a56e18fd131bf98816c55f8da1",
+      "text_units": 43,
+      "figures": [
+        {
+          "id": "r6ds-p1-f1",
+          "role": "cover-photo",
+          "alt": "R6DS受信機の外観。写真中の表示はV1.2です。写真の製品表示であり、原典の文書版を示すことは確認できていません。",
+          "caption": "R6DS受信機の外観。写真中の表示はV1.2です。写真の製品表示であり、原典の文書版を示すことは確認できていません。"
+        },
+        {
+          "id": "r6ds-p1-f2",
+          "role": "technical-diagram",
+          "alt": "アンテナ、バインドボタンおよび寸法（25 mm × 15 mm）。",
+          "caption": "アンテナ、バインドボタンおよび寸法（25 mm × 15 mm）。"
+        },
+        {
+          "id": "r6ds-p2-f1",
+          "role": "wiring-diagram",
+          "alt": "PWM信号動作モード（6チャンネル）の接続先：CH1（エルロン）、CH2（エレベーター）、CH3（スロットル）、CH4（ラダー）、CH5・CH6（補助）。",
+          "caption": "PWM信号動作モード（6チャンネル）の接続先：CH1（エルロン）、CH2（エレベーター）、CH3（スロットル）、CH4（ラダー）、CH5・CH6（補助）。"
+        },
+        {
+          "id": "r6ds-p2-f2",
+          "role": "wiring-diagram",
+          "alt": "SBUS／PPM出力動作モード。CH1からPPM、CH2からSBUS、CH3からCH3（スロットル）のPWMを出力し、CH4～CH6からCH8～CH10（補助）の独立したPWM信号を同時に出力します。合計10チャンネルです。",
+          "caption": "SBUS／PPM出力動作モード。CH1からPPM、CH2からSBUS、CH3からCH3（スロットル）のPWMを出力し、CH4～CH6からCH8～CH10（補助）の独立したPWM信号を同時に出力します。合計10チャンネルです。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "チャンネル数 PWMモード6チャンネル、SBUS／PPMモード10チャンネル",
+        "動作電圧 4.8～6 V",
+        "動作電流 38～45 mA（入力電圧5 V）",
+        "寸法 25×15 mm",
+        "重量 3.5 g",
+        "アンテナ 着脱式",
+        "分解能 4096段階、1段階あたり0.25 μs。サーボの舵の振動を抑えます。",
+        "制御距離 約600 m。実際の距離は環境に依存します。"
+      ],
+      "dom": {
+        "ids": [
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "r6ds-w001",
+          "r6ds",
+          "r6ds-w002",
+          "fhssおよびdsssスペクトラム拡散方式",
+          "fhssおよびdsssスペクトラム拡散",
+          "r6ds-w003",
+          "r6ds-w004",
+          "r6ds-w005",
+          "製品の特長",
+          "r6ds-w006",
+          "r6ds-w007",
+          "r6ds-w008",
+          "r6ds-w009",
+          "r6ds-w010",
+          "r6ds-w011",
+          "r6ds-w012",
+          "r6ds-w013",
+          "r6ds-w014",
+          "2つの出力動作モード",
+          "r6ds-w015",
+          "1-pwm信号動作モード",
+          "r6ds-w016",
+          "r6ds-w017",
+          "r6ds-w018",
+          "2-sbus信号動作モード",
+          "r6ds-w019",
+          "r6ds-w020",
+          "r6ds-w021",
+          "sbusppm信号とpwm信号の切り替え",
+          "r6ds-w022",
+          "r6ds-w023",
+          "送信機とのバインドリンク方法",
+          "r6ds-w024",
+          "r6ds-w025",
+          "r6ds-w026",
+          "r6ds-w027",
+          "r6ds-w028",
+          "受信機アンテナの取り付け",
+          "r6ds-w029",
+          "r6ds-w030",
+          "r6ds-w031",
+          "r6ds-w032",
+          "r6ds-w033",
+          "r6ds-w034",
+          "r6ds-w035",
+          "仕様",
+          "r6ds-w036",
+          "r6ds-w037",
+          "r6ds-w038",
+          "r6ds-w039",
+          "r6ds-w040",
+          "r6ds-w041",
+          "r6ds-w042",
+          "r6ds-w043"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "製品の特長",
+            "exists": true
+          },
+          {
+            "id": "2つの出力動作モード",
+            "exists": true
+          },
+          {
+            "id": "1-pwm信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "2-sbus信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "sbusppm信号とpwm信号の切り替え",
+            "exists": true
+          },
+          {
+            "id": "送信機とのバインドリンク方法",
+            "exists": true
+          },
+          {
+            "id": "受信機アンテナの取り付け",
+            "exists": true
+          },
+          {
+            "id": "仕様",
+            "exists": true
+          }
+        ]
+      },
+      "external": [],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "r6ds-1280-top.png",
+          "sha256": "bedc8e5f62bb143c9488612911022448c4a027d470b12a8079d24e64fdbee9f6"
+        },
+        {
+          "file": "r6ds-1280-figure.png",
+          "sha256": "2ca16319245efaf4186568d0988a054a80bc03a581a17a668492b4c93201f778"
+        },
+        {
+          "file": "r6ds-1280-table.png",
+          "sha256": "b6297cb7303213ca86e047948065e9798d5faaf9f7059559b968ee9ff195220a"
+        }
+      ],
+      "direct_anchor": {
+        "id": "r6ds",
+        "top": 88.390625
+      }
+    },
+    {
+      "product": "r6ds",
+      "width": 390,
+      "html_sha256": "0955c8652cfed12fbef7650f86cb2776d13524a56e18fd131bf98816c55f8da1",
+      "text_units": 43,
+      "figures": [
+        {
+          "id": "r6ds-p1-f1",
+          "role": "cover-photo",
+          "alt": "R6DS受信機の外観。写真中の表示はV1.2です。写真の製品表示であり、原典の文書版を示すことは確認できていません。",
+          "caption": "R6DS受信機の外観。写真中の表示はV1.2です。写真の製品表示であり、原典の文書版を示すことは確認できていません。"
+        },
+        {
+          "id": "r6ds-p1-f2",
+          "role": "technical-diagram",
+          "alt": "アンテナ、バインドボタンおよび寸法（25 mm × 15 mm）。",
+          "caption": "アンテナ、バインドボタンおよび寸法（25 mm × 15 mm）。"
+        },
+        {
+          "id": "r6ds-p2-f1",
+          "role": "wiring-diagram",
+          "alt": "PWM信号動作モード（6チャンネル）の接続先：CH1（エルロン）、CH2（エレベーター）、CH3（スロットル）、CH4（ラダー）、CH5・CH6（補助）。",
+          "caption": "PWM信号動作モード（6チャンネル）の接続先：CH1（エルロン）、CH2（エレベーター）、CH3（スロットル）、CH4（ラダー）、CH5・CH6（補助）。"
+        },
+        {
+          "id": "r6ds-p2-f2",
+          "role": "wiring-diagram",
+          "alt": "SBUS／PPM出力動作モード。CH1からPPM、CH2からSBUS、CH3からCH3（スロットル）のPWMを出力し、CH4～CH6からCH8～CH10（補助）の独立したPWM信号を同時に出力します。合計10チャンネルです。",
+          "caption": "SBUS／PPM出力動作モード。CH1からPPM、CH2からSBUS、CH3からCH3（スロットル）のPWMを出力し、CH4～CH6からCH8～CH10（補助）の独立したPWM信号を同時に出力します。合計10チャンネルです。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "チャンネル数 PWMモード6チャンネル、SBUS／PPMモード10チャンネル",
+        "動作電圧 4.8～6 V",
+        "動作電流 38～45 mA（入力電圧5 V）",
+        "寸法 25×15 mm",
+        "重量 3.5 g",
+        "アンテナ 着脱式",
+        "分解能 4096段階、1段階あたり0.25 μs。サーボの舵の振動を抑えます。",
+        "制御距離 約600 m。実際の距離は環境に依存します。"
+      ],
+      "dom": {
+        "ids": [
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "r6ds-w001",
+          "r6ds",
+          "r6ds-w002",
+          "fhssおよびdsssスペクトラム拡散方式",
+          "fhssおよびdsssスペクトラム拡散",
+          "r6ds-w003",
+          "r6ds-w004",
+          "r6ds-w005",
+          "製品の特長",
+          "r6ds-w006",
+          "r6ds-w007",
+          "r6ds-w008",
+          "r6ds-w009",
+          "r6ds-w010",
+          "r6ds-w011",
+          "r6ds-w012",
+          "r6ds-w013",
+          "r6ds-w014",
+          "2つの出力動作モード",
+          "r6ds-w015",
+          "1-pwm信号動作モード",
+          "r6ds-w016",
+          "r6ds-w017",
+          "r6ds-w018",
+          "2-sbus信号動作モード",
+          "r6ds-w019",
+          "r6ds-w020",
+          "r6ds-w021",
+          "sbusppm信号とpwm信号の切り替え",
+          "r6ds-w022",
+          "r6ds-w023",
+          "送信機とのバインドリンク方法",
+          "r6ds-w024",
+          "r6ds-w025",
+          "r6ds-w026",
+          "r6ds-w027",
+          "r6ds-w028",
+          "受信機アンテナの取り付け",
+          "r6ds-w029",
+          "r6ds-w030",
+          "r6ds-w031",
+          "r6ds-w032",
+          "r6ds-w033",
+          "r6ds-w034",
+          "r6ds-w035",
+          "仕様",
+          "r6ds-w036",
+          "r6ds-w037",
+          "r6ds-w038",
+          "r6ds-w039",
+          "r6ds-w040",
+          "r6ds-w041",
+          "r6ds-w042",
+          "r6ds-w043"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "製品の特長",
+            "exists": true
+          },
+          {
+            "id": "2つの出力動作モード",
+            "exists": true
+          },
+          {
+            "id": "1-pwm信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "2-sbus信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "sbusppm信号とpwm信号の切り替え",
+            "exists": true
+          },
+          {
+            "id": "送信機とのバインドリンク方法",
+            "exists": true
+          },
+          {
+            "id": "受信機アンテナの取り付け",
+            "exists": true
+          },
+          {
+            "id": "仕様",
+            "exists": true
+          }
+        ]
+      },
+      "external": [],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "r6ds-390-top.png",
+          "sha256": "ce80f64ce2bc6053abbf89ea102bf402f02838a2fcf6386accf1e0e1d628bbf6"
+        },
+        {
+          "file": "r6ds-390-figure.png",
+          "sha256": "74a3914f2731d914641c4191622e14bd658c04b8d84f54e25637136c5347758f"
+        },
+        {
+          "file": "r6ds-390-table.png",
+          "sha256": "f145c89073b764b8b46e1f111b4a40301b66b9fb6f1ddc6d7b5a9809fae418d2"
+        }
+      ],
+      "direct_anchor": {
+        "id": "r6ds",
+        "top": 128
+      }
+    },
+    {
+      "product": "r6ds",
+      "width": 320,
+      "html_sha256": "0955c8652cfed12fbef7650f86cb2776d13524a56e18fd131bf98816c55f8da1",
+      "text_units": 43,
+      "figures": [
+        {
+          "id": "r6ds-p1-f1",
+          "role": "cover-photo",
+          "alt": "R6DS受信機の外観。写真中の表示はV1.2です。写真の製品表示であり、原典の文書版を示すことは確認できていません。",
+          "caption": "R6DS受信機の外観。写真中の表示はV1.2です。写真の製品表示であり、原典の文書版を示すことは確認できていません。"
+        },
+        {
+          "id": "r6ds-p1-f2",
+          "role": "technical-diagram",
+          "alt": "アンテナ、バインドボタンおよび寸法（25 mm × 15 mm）。",
+          "caption": "アンテナ、バインドボタンおよび寸法（25 mm × 15 mm）。"
+        },
+        {
+          "id": "r6ds-p2-f1",
+          "role": "wiring-diagram",
+          "alt": "PWM信号動作モード（6チャンネル）の接続先：CH1（エルロン）、CH2（エレベーター）、CH3（スロットル）、CH4（ラダー）、CH5・CH6（補助）。",
+          "caption": "PWM信号動作モード（6チャンネル）の接続先：CH1（エルロン）、CH2（エレベーター）、CH3（スロットル）、CH4（ラダー）、CH5・CH6（補助）。"
+        },
+        {
+          "id": "r6ds-p2-f2",
+          "role": "wiring-diagram",
+          "alt": "SBUS／PPM出力動作モード。CH1からPPM、CH2からSBUS、CH3からCH3（スロットル）のPWMを出力し、CH4～CH6からCH8～CH10（補助）の独立したPWM信号を同時に出力します。合計10チャンネルです。",
+          "caption": "SBUS／PPM出力動作モード。CH1からPPM、CH2からSBUS、CH3からCH3（スロットル）のPWMを出力し、CH4～CH6からCH8～CH10（補助）の独立したPWM信号を同時に出力します。合計10チャンネルです。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "チャンネル数 PWMモード6チャンネル、SBUS／PPMモード10チャンネル",
+        "動作電圧 4.8～6 V",
+        "動作電流 38～45 mA（入力電圧5 V）",
+        "寸法 25×15 mm",
+        "重量 3.5 g",
+        "アンテナ 着脱式",
+        "分解能 4096段階、1段階あたり0.25 μs。サーボの舵の振動を抑えます。",
+        "制御距離 約600 m。実際の距離は環境に依存します。"
+      ],
+      "dom": {
+        "ids": [
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "r6ds-w001",
+          "r6ds",
+          "r6ds-w002",
+          "fhssおよびdsssスペクトラム拡散方式",
+          "fhssおよびdsssスペクトラム拡散",
+          "r6ds-w003",
+          "r6ds-w004",
+          "r6ds-w005",
+          "製品の特長",
+          "r6ds-w006",
+          "r6ds-w007",
+          "r6ds-w008",
+          "r6ds-w009",
+          "r6ds-w010",
+          "r6ds-w011",
+          "r6ds-w012",
+          "r6ds-w013",
+          "r6ds-w014",
+          "2つの出力動作モード",
+          "r6ds-w015",
+          "1-pwm信号動作モード",
+          "r6ds-w016",
+          "r6ds-w017",
+          "r6ds-w018",
+          "2-sbus信号動作モード",
+          "r6ds-w019",
+          "r6ds-w020",
+          "r6ds-w021",
+          "sbusppm信号とpwm信号の切り替え",
+          "r6ds-w022",
+          "r6ds-w023",
+          "送信機とのバインドリンク方法",
+          "r6ds-w024",
+          "r6ds-w025",
+          "r6ds-w026",
+          "r6ds-w027",
+          "r6ds-w028",
+          "受信機アンテナの取り付け",
+          "r6ds-w029",
+          "r6ds-w030",
+          "r6ds-w031",
+          "r6ds-w032",
+          "r6ds-w033",
+          "r6ds-w034",
+          "r6ds-w035",
+          "仕様",
+          "r6ds-w036",
+          "r6ds-w037",
+          "r6ds-w038",
+          "r6ds-w039",
+          "r6ds-w040",
+          "r6ds-w041",
+          "r6ds-w042",
+          "r6ds-w043"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "製品の特長",
+            "exists": true
+          },
+          {
+            "id": "2つの出力動作モード",
+            "exists": true
+          },
+          {
+            "id": "1-pwm信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "2-sbus信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "sbusppm信号とpwm信号の切り替え",
+            "exists": true
+          },
+          {
+            "id": "送信機とのバインドリンク方法",
+            "exists": true
+          },
+          {
+            "id": "受信機アンテナの取り付け",
+            "exists": true
+          },
+          {
+            "id": "仕様",
+            "exists": true
+          }
+        ]
+      },
+      "external": [],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "r6ds-320-top.png",
+          "sha256": "5fb3b9d697be1402b1a15c0dbd35074b698e2a5564d978c868c1361362238532"
+        },
+        {
+          "file": "r6ds-320-figure.png",
+          "sha256": "b57b9bc4a1b8494456987dce62092dd047052a83d62ab0865e3cdd48c1091dbd"
+        },
+        {
+          "file": "r6ds-320-table.png",
+          "sha256": "add34d870eca51022a52beb91e8326c20e35abeea1815744d8e1367048c67569"
+        }
+      ],
+      "direct_anchor": {
+        "id": "r6ds",
+        "top": 128
+      }
+    },
+    {
+      "product": "r9ds",
+      "width": 1280,
+      "html_sha256": "ad7a3b0b4b48aa24a10f31415d1ee8253a7df4dfbf73f3c95b6bb7ccea438105",
+      "text_units": 36,
+      "figures": [
+        {
+          "id": "r9ds-p1-f1",
+          "role": "cover-photo",
+          "alt": "R9DS受信機の外観。写真中の表示はV1.3です。機器の表示であり、原典の文書版を示すことは確認できていません。",
+          "caption": "R9DS受信機の外観。写真中の表示はV1.3です。機器の表示であり、原典の文書版を示すことは確認できていません。"
+        },
+        {
+          "id": "r9ds-p1-f2",
+          "role": "wiring-diagram",
+          "alt": "PWM信号動作モード（合計9チャンネル）。バインドLED、テレメトリー接続ポート、アンテナおよびCH1～CH8を示します。CH1：エルロン、CH2：エレベーター、CH3：スロットル、CH4：ラダー、CH5～CH8：補助。",
+          "caption": "PWM信号動作モード（合計9チャンネル）。バインドLED、テレメトリー接続ポート、アンテナおよびCH1～CH8を示します。CH1：エルロン、CH2：エレベーター、CH3：スロットル、CH4：ラダー、CH5～CH8：補助。"
+        },
+        {
+          "id": "r9ds-p2-f1",
+          "role": "wiring-diagram",
+          "alt": "CH9（補助）の接続位置。",
+          "caption": "CH9（補助）の接続位置。"
+        },
+        {
+          "id": "r9ds-p2-f2",
+          "role": "wiring-diagram",
+          "alt": "端子の信号（signal）、電源（VCC）、接地（GND）の位置。",
+          "caption": "端子の信号（signal）、電源（VCC）、接地（GND）の位置。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "チャンネル数 PWM：9チャンネル（赤LED）。SBUSとPWM同時出力：10チャンネル（青LED）。",
+        "動作電圧 4.8～10 V",
+        "動作電流 38～45 mA（入力電圧5 V）",
+        "寸法 43×24×15 mm",
+        "重量 9 g",
+        "テレメトリー 信号強度・電圧センサーを内蔵。外付けの「エンジン電圧テレメトリーモジュール」と記載されたPRM-01に対応します。PRM-02はAPMまたはPIXと使用すると、GPS情報・速度・電圧などをAT9／AT9S／AT10／AT10IIへ送信できます。",
+        "分解能 4096段階、1段階あたり0.25 μs。サーボの舵の振動を抑えます。",
+        "接続 小型受信機。SBUS信号を使用する場合はケーブル1本で接続できます。"
+      ],
+      "dom": {
+        "ids": [
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "r9ds-w001",
+          "r9ds",
+          "r9ds-w002",
+          "fhssおよびdsssスペクトラム拡散方式",
+          "fhssおよびdsssスペクトラム拡散",
+          "r9ds-w003",
+          "r9ds-w004",
+          "r9ds-w005",
+          "2つの信号動作モード",
+          "r9ds-w006",
+          "1-pwm信号動作モード",
+          "r9ds-w007",
+          "r9ds-w008",
+          "r9ds-w009",
+          "r9ds-w010",
+          "r9ds-w011",
+          "2-sbus信号動作モード",
+          "r9ds-w012",
+          "r9ds-w013",
+          "r9ds-w014",
+          "sbus信号とpwm信号の切り替え",
+          "r9ds-w015",
+          "r9ds-w016",
+          "送信機とのバインドリンク方法",
+          "r9ds-w017",
+          "r9ds-w018",
+          "r9ds-w019",
+          "r9ds-w020",
+          "r9ds-w021",
+          "受信機アンテナの取り付け",
+          "r9ds-w022",
+          "r9ds-w023",
+          "r9ds-w024",
+          "r9ds-w025",
+          "r9ds-w026",
+          "r9ds-w027",
+          "r9ds-w028",
+          "仕様",
+          "r9ds-w029",
+          "r9ds-w030",
+          "r9ds-w031",
+          "r9ds-w032",
+          "r9ds-w033",
+          "r9ds-w034",
+          "r9ds-w035",
+          "r9ds-w036"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "2つの信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "1-pwm信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "2-sbus信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "sbus信号とpwm信号の切り替え",
+            "exists": true
+          },
+          {
+            "id": "送信機とのバインドリンク方法",
+            "exists": true
+          },
+          {
+            "id": "受信機アンテナの取り付け",
+            "exists": true
+          },
+          {
+            "id": "仕様",
+            "exists": true
+          }
+        ]
+      },
+      "external": [],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "r9ds-1280-top.png",
+          "sha256": "2677229b2599338b4ff731edf429d3b9c857f571eb4430c955474f225086eff3"
+        },
+        {
+          "file": "r9ds-1280-figure.png",
+          "sha256": "4c2029db43b9550b1db9bbab11612848bebc67c82472173d1251eb7f9b7b606c"
+        },
+        {
+          "file": "r9ds-1280-table.png",
+          "sha256": "756a40af59d2e36859fb35d05b0c58b39b548304dd07918e659f66d5d766e9d9"
+        }
+      ],
+      "direct_anchor": {
+        "id": "r9ds",
+        "top": 88.390625
+      }
+    },
+    {
+      "product": "r9ds",
+      "width": 390,
+      "html_sha256": "ad7a3b0b4b48aa24a10f31415d1ee8253a7df4dfbf73f3c95b6bb7ccea438105",
+      "text_units": 36,
+      "figures": [
+        {
+          "id": "r9ds-p1-f1",
+          "role": "cover-photo",
+          "alt": "R9DS受信機の外観。写真中の表示はV1.3です。機器の表示であり、原典の文書版を示すことは確認できていません。",
+          "caption": "R9DS受信機の外観。写真中の表示はV1.3です。機器の表示であり、原典の文書版を示すことは確認できていません。"
+        },
+        {
+          "id": "r9ds-p1-f2",
+          "role": "wiring-diagram",
+          "alt": "PWM信号動作モード（合計9チャンネル）。バインドLED、テレメトリー接続ポート、アンテナおよびCH1～CH8を示します。CH1：エルロン、CH2：エレベーター、CH3：スロットル、CH4：ラダー、CH5～CH8：補助。",
+          "caption": "PWM信号動作モード（合計9チャンネル）。バインドLED、テレメトリー接続ポート、アンテナおよびCH1～CH8を示します。CH1：エルロン、CH2：エレベーター、CH3：スロットル、CH4：ラダー、CH5～CH8：補助。"
+        },
+        {
+          "id": "r9ds-p2-f1",
+          "role": "wiring-diagram",
+          "alt": "CH9（補助）の接続位置。",
+          "caption": "CH9（補助）の接続位置。"
+        },
+        {
+          "id": "r9ds-p2-f2",
+          "role": "wiring-diagram",
+          "alt": "端子の信号（signal）、電源（VCC）、接地（GND）の位置。",
+          "caption": "端子の信号（signal）、電源（VCC）、接地（GND）の位置。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "チャンネル数 PWM：9チャンネル（赤LED）。SBUSとPWM同時出力：10チャンネル（青LED）。",
+        "動作電圧 4.8～10 V",
+        "動作電流 38～45 mA（入力電圧5 V）",
+        "寸法 43×24×15 mm",
+        "重量 9 g",
+        "テレメトリー 信号強度・電圧センサーを内蔵。外付けの「エンジン電圧テレメトリーモジュール」と記載されたPRM-01に対応します。PRM-02はAPMまたはPIXと使用すると、GPS情報・速度・電圧などをAT9／AT9S／AT10／AT10IIへ送信できます。",
+        "分解能 4096段階、1段階あたり0.25 μs。サーボの舵の振動を抑えます。",
+        "接続 小型受信機。SBUS信号を使用する場合はケーブル1本で接続できます。"
+      ],
+      "dom": {
+        "ids": [
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "r9ds-w001",
+          "r9ds",
+          "r9ds-w002",
+          "fhssおよびdsssスペクトラム拡散方式",
+          "fhssおよびdsssスペクトラム拡散",
+          "r9ds-w003",
+          "r9ds-w004",
+          "r9ds-w005",
+          "2つの信号動作モード",
+          "r9ds-w006",
+          "1-pwm信号動作モード",
+          "r9ds-w007",
+          "r9ds-w008",
+          "r9ds-w009",
+          "r9ds-w010",
+          "r9ds-w011",
+          "2-sbus信号動作モード",
+          "r9ds-w012",
+          "r9ds-w013",
+          "r9ds-w014",
+          "sbus信号とpwm信号の切り替え",
+          "r9ds-w015",
+          "r9ds-w016",
+          "送信機とのバインドリンク方法",
+          "r9ds-w017",
+          "r9ds-w018",
+          "r9ds-w019",
+          "r9ds-w020",
+          "r9ds-w021",
+          "受信機アンテナの取り付け",
+          "r9ds-w022",
+          "r9ds-w023",
+          "r9ds-w024",
+          "r9ds-w025",
+          "r9ds-w026",
+          "r9ds-w027",
+          "r9ds-w028",
+          "仕様",
+          "r9ds-w029",
+          "r9ds-w030",
+          "r9ds-w031",
+          "r9ds-w032",
+          "r9ds-w033",
+          "r9ds-w034",
+          "r9ds-w035",
+          "r9ds-w036"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "2つの信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "1-pwm信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "2-sbus信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "sbus信号とpwm信号の切り替え",
+            "exists": true
+          },
+          {
+            "id": "送信機とのバインドリンク方法",
+            "exists": true
+          },
+          {
+            "id": "受信機アンテナの取り付け",
+            "exists": true
+          },
+          {
+            "id": "仕様",
+            "exists": true
+          }
+        ]
+      },
+      "external": [],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "r9ds-390-top.png",
+          "sha256": "40249f880f4645c0b0f535fa3aab34212fb0a7f6020a43e9aefaf87c2f202bcf"
+        },
+        {
+          "file": "r9ds-390-figure.png",
+          "sha256": "c10901613af91403274d24206f714680d5651af9d8e6b40efd86eefa489fccb9"
+        },
+        {
+          "file": "r9ds-390-table.png",
+          "sha256": "ebe6fbe692d405525b8692fc79a0aee961fee32fb3ac7f3c7d41fad7a6140b3c"
+        }
+      ],
+      "direct_anchor": {
+        "id": "r9ds",
+        "top": 128
+      }
+    },
+    {
+      "product": "r9ds",
+      "width": 320,
+      "html_sha256": "ad7a3b0b4b48aa24a10f31415d1ee8253a7df4dfbf73f3c95b6bb7ccea438105",
+      "text_units": 36,
+      "figures": [
+        {
+          "id": "r9ds-p1-f1",
+          "role": "cover-photo",
+          "alt": "R9DS受信機の外観。写真中の表示はV1.3です。機器の表示であり、原典の文書版を示すことは確認できていません。",
+          "caption": "R9DS受信機の外観。写真中の表示はV1.3です。機器の表示であり、原典の文書版を示すことは確認できていません。"
+        },
+        {
+          "id": "r9ds-p1-f2",
+          "role": "wiring-diagram",
+          "alt": "PWM信号動作モード（合計9チャンネル）。バインドLED、テレメトリー接続ポート、アンテナおよびCH1～CH8を示します。CH1：エルロン、CH2：エレベーター、CH3：スロットル、CH4：ラダー、CH5～CH8：補助。",
+          "caption": "PWM信号動作モード（合計9チャンネル）。バインドLED、テレメトリー接続ポート、アンテナおよびCH1～CH8を示します。CH1：エルロン、CH2：エレベーター、CH3：スロットル、CH4：ラダー、CH5～CH8：補助。"
+        },
+        {
+          "id": "r9ds-p2-f1",
+          "role": "wiring-diagram",
+          "alt": "CH9（補助）の接続位置。",
+          "caption": "CH9（補助）の接続位置。"
+        },
+        {
+          "id": "r9ds-p2-f2",
+          "role": "wiring-diagram",
+          "alt": "端子の信号（signal）、電源（VCC）、接地（GND）の位置。",
+          "caption": "端子の信号（signal）、電源（VCC）、接地（GND）の位置。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "チャンネル数 PWM：9チャンネル（赤LED）。SBUSとPWM同時出力：10チャンネル（青LED）。",
+        "動作電圧 4.8～10 V",
+        "動作電流 38～45 mA（入力電圧5 V）",
+        "寸法 43×24×15 mm",
+        "重量 9 g",
+        "テレメトリー 信号強度・電圧センサーを内蔵。外付けの「エンジン電圧テレメトリーモジュール」と記載されたPRM-01に対応します。PRM-02はAPMまたはPIXと使用すると、GPS情報・速度・電圧などをAT9／AT9S／AT10／AT10IIへ送信できます。",
+        "分解能 4096段階、1段階あたり0.25 μs。サーボの舵の振動を抑えます。",
+        "接続 小型受信機。SBUS信号を使用する場合はケーブル1本で接続できます。"
+      ],
+      "dom": {
+        "ids": [
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "r9ds-w001",
+          "r9ds",
+          "r9ds-w002",
+          "fhssおよびdsssスペクトラム拡散方式",
+          "fhssおよびdsssスペクトラム拡散",
+          "r9ds-w003",
+          "r9ds-w004",
+          "r9ds-w005",
+          "2つの信号動作モード",
+          "r9ds-w006",
+          "1-pwm信号動作モード",
+          "r9ds-w007",
+          "r9ds-w008",
+          "r9ds-w009",
+          "r9ds-w010",
+          "r9ds-w011",
+          "2-sbus信号動作モード",
+          "r9ds-w012",
+          "r9ds-w013",
+          "r9ds-w014",
+          "sbus信号とpwm信号の切り替え",
+          "r9ds-w015",
+          "r9ds-w016",
+          "送信機とのバインドリンク方法",
+          "r9ds-w017",
+          "r9ds-w018",
+          "r9ds-w019",
+          "r9ds-w020",
+          "r9ds-w021",
+          "受信機アンテナの取り付け",
+          "r9ds-w022",
+          "r9ds-w023",
+          "r9ds-w024",
+          "r9ds-w025",
+          "r9ds-w026",
+          "r9ds-w027",
+          "r9ds-w028",
+          "仕様",
+          "r9ds-w029",
+          "r9ds-w030",
+          "r9ds-w031",
+          "r9ds-w032",
+          "r9ds-w033",
+          "r9ds-w034",
+          "r9ds-w035",
+          "r9ds-w036"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "2つの信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "1-pwm信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "2-sbus信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "sbus信号とpwm信号の切り替え",
+            "exists": true
+          },
+          {
+            "id": "送信機とのバインドリンク方法",
+            "exists": true
+          },
+          {
+            "id": "受信機アンテナの取り付け",
+            "exists": true
+          },
+          {
+            "id": "仕様",
+            "exists": true
+          }
+        ]
+      },
+      "external": [],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "r9ds-320-top.png",
+          "sha256": "ce2133dab8c66985d07f328c49d0b72520338a90120b6ac2df050dcd5ded4fea"
+        },
+        {
+          "file": "r9ds-320-figure.png",
+          "sha256": "095ee6722eafcc22f59c296939c0c86538fffec7248174c431f9aab796c03f98"
+        },
+        {
+          "file": "r9ds-320-table.png",
+          "sha256": "4e9f48fcd9140afbaf391f3876ebbf2ffa5d62e5f93f064c4f20260a5a4d719b"
+        }
+      ],
+      "direct_anchor": {
+        "id": "r9ds",
+        "top": 128
+      }
+    },
+    {
+      "product": "r8sm",
+      "width": 1280,
+      "html_sha256": "9f0c5bfb754fdbf2ef45d74cfed9d48523320757292f9bd8b0b672bdbe9abf1a",
+      "text_units": 35,
+      "figures": [
+        {
+          "id": "r8sm-p1-f1",
+          "role": "logo",
+          "alt": "RadioLinkロゴ。",
+          "caption": "RadioLinkロゴ。"
+        },
+        {
+          "id": "r8sm-p1-f2",
+          "role": "cover-photo",
+          "alt": "R8SM製品写真。表示：RadioLink、ID SET（バインドボタン）、R8SM V1.0、4.8-6V/DC、Blue LED--S.BUS（青いLED＝S.BUS）、GND（グランド）、+5V、S.B/PPM。",
+          "caption": "R8SM製品写真。表示：RadioLink、ID SET（バインドボタン）、R8SM V1.0、4.8-6V/DC、Blue LED--S.BUS（青いLED＝S.BUS）、GND（グランド）、+5V、S.B/PPM。"
+        },
+        {
+          "id": "r8sm-p2-f2",
+          "role": "qr-code",
+          "alt": "YouTubeおよびFacebookのQRコード。原図のコードを保持します。",
+          "caption": "YouTubeおよびFacebookのQRコード。原図のコードを保持します。"
+        },
+        {
+          "id": "r8sm-p3-f2",
+          "role": "photo",
+          "alt": "R8SM製品写真。表示：RadioLink、ID SET（バインドボタン）、R8SM V1.0、4.8-6V/DC、Blue LED--S.BUS（青いLED＝S.BUS）、GND（グランド）、+5V、S.B/PPM。",
+          "caption": "R8SM製品写真。表示：RadioLink、ID SET（バインドボタン）、R8SM V1.0、4.8-6V/DC、Blue LED--S.BUS（青いLED＝S.BUS）、GND（グランド）、+5V、S.B/PPM。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "周波数 2.4 GHz ISM帯（2400～2483.5 MHz）",
+        "寸法 18×13 mm（0.71×0.51インチ）",
+        "重量 1.5 g（0.05 oz）",
+        "チャンネル数 8チャンネル",
+        "信号出力 PPM／SBUS",
+        "対象模型 車／船／固定翼機／グライダー／マルチローター",
+        "符号化方式 FHSS・67チャンネル疑似ランダム周波数ホッピング",
+        "アンテナ長 200 mm",
+        "電圧範囲 4.8～6 V",
+        "チャンネル分解能 4096",
+        "動作電流 30 mA（電源によって異なります）",
+        "操作距離 上空で2000 m（6562 ft）"
+      ],
+      "dom": {
+        "ids": [
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "r8sm-w001",
+          "r8sm-w005",
+          "r8sm-w002",
+          "r8sm",
+          "r8sm-w003",
+          "fhss",
+          "r8sm-w006",
+          "r8sm-w004",
+          "取扱説明書",
+          "r8sm-w013",
+          "r8sm-w007",
+          "r8sm-w008",
+          "r8sm-w014",
+          "r8sm-w009",
+          "安全上の注意",
+          "r8sm-w010",
+          "r8sm-w011",
+          "警告",
+          "r8sm-w012",
+          "r8sm-w027",
+          "r8sm-w015",
+          "r8sm-w016",
+          "1-r8smの概要",
+          "r8sm-w017",
+          "r8sm-w028",
+          "r8sm-w018",
+          "2-バインドリンク",
+          "r8sm-w019",
+          "r8sm-w020",
+          "バインド手順",
+          "r8sm-w021",
+          "r8sm-w022",
+          "3-動作モード",
+          "r8sm-w023",
+          "2種類の信号動作モード",
+          "r8sm-w024",
+          "r8sm-w025",
+          "sbusppm信号の切り替え",
+          "r8sm-w026",
+          "r8sm-w035",
+          "r8sm-w029",
+          "r8sm-w030",
+          "4-r8smの仕様",
+          "r8sm-w031",
+          "r8sm-w032",
+          "5-アンテナ取り付け時の注意",
+          "r8sm-w033",
+          "r8sm-w034"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "安全上の注意",
+            "exists": true
+          },
+          {
+            "id": "警告",
+            "exists": true
+          },
+          {
+            "id": "1-r8smの概要",
+            "exists": true
+          },
+          {
+            "id": "2-バインドリンク",
+            "exists": true
+          },
+          {
+            "id": "バインド手順",
+            "exists": true
+          },
+          {
+            "id": "3-動作モード",
+            "exists": true
+          },
+          {
+            "id": "2種類の信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "sbusppm信号の切り替え",
+            "exists": true
+          },
+          {
+            "id": "4-r8smの仕様",
+            "exists": true
+          },
+          {
+            "id": "5-アンテナ取り付け時の注意",
+            "exists": true
+          }
+        ]
+      },
+      "external": [],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "r8sm-1280-top.png",
+          "sha256": "94e6192851b1f99574ccd65f945d6491408ddc1c7c37008a46eeef7b267dc596"
+        },
+        {
+          "file": "r8sm-1280-figure.png",
+          "sha256": "095b865f83f4f5f78c35563ca9c3e239f4eb5e7e566c6639bf4a758cbe3f17d5"
+        },
+        {
+          "file": "r8sm-1280-table.png",
+          "sha256": "d47ebdb6c8dc6588a737f97d09dab1f972b68ebb798ae6921d3e9c61e36de171"
+        }
+      ],
+      "direct_anchor": {
+        "id": "r8sm",
+        "top": 87.78125
+      }
+    },
+    {
+      "product": "r8sm",
+      "width": 390,
+      "html_sha256": "9f0c5bfb754fdbf2ef45d74cfed9d48523320757292f9bd8b0b672bdbe9abf1a",
+      "text_units": 35,
+      "figures": [
+        {
+          "id": "r8sm-p1-f1",
+          "role": "logo",
+          "alt": "RadioLinkロゴ。",
+          "caption": "RadioLinkロゴ。"
+        },
+        {
+          "id": "r8sm-p1-f2",
+          "role": "cover-photo",
+          "alt": "R8SM製品写真。表示：RadioLink、ID SET（バインドボタン）、R8SM V1.0、4.8-6V/DC、Blue LED--S.BUS（青いLED＝S.BUS）、GND（グランド）、+5V、S.B/PPM。",
+          "caption": "R8SM製品写真。表示：RadioLink、ID SET（バインドボタン）、R8SM V1.0、4.8-6V/DC、Blue LED--S.BUS（青いLED＝S.BUS）、GND（グランド）、+5V、S.B/PPM。"
+        },
+        {
+          "id": "r8sm-p2-f2",
+          "role": "qr-code",
+          "alt": "YouTubeおよびFacebookのQRコード。原図のコードを保持します。",
+          "caption": "YouTubeおよびFacebookのQRコード。原図のコードを保持します。"
+        },
+        {
+          "id": "r8sm-p3-f2",
+          "role": "photo",
+          "alt": "R8SM製品写真。表示：RadioLink、ID SET（バインドボタン）、R8SM V1.0、4.8-6V/DC、Blue LED--S.BUS（青いLED＝S.BUS）、GND（グランド）、+5V、S.B/PPM。",
+          "caption": "R8SM製品写真。表示：RadioLink、ID SET（バインドボタン）、R8SM V1.0、4.8-6V/DC、Blue LED--S.BUS（青いLED＝S.BUS）、GND（グランド）、+5V、S.B/PPM。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "周波数 2.4 GHz ISM帯（2400～2483.5 MHz）",
+        "寸法 18×13 mm（0.71×0.51インチ）",
+        "重量 1.5 g（0.05 oz）",
+        "チャンネル数 8チャンネル",
+        "信号出力 PPM／SBUS",
+        "対象模型 車／船／固定翼機／グライダー／マルチローター",
+        "符号化方式 FHSS・67チャンネル疑似ランダム周波数ホッピング",
+        "アンテナ長 200 mm",
+        "電圧範囲 4.8～6 V",
+        "チャンネル分解能 4096",
+        "動作電流 30 mA（電源によって異なります）",
+        "操作距離 上空で2000 m（6562 ft）"
+      ],
+      "dom": {
+        "ids": [
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "r8sm-w001",
+          "r8sm-w005",
+          "r8sm-w002",
+          "r8sm",
+          "r8sm-w003",
+          "fhss",
+          "r8sm-w006",
+          "r8sm-w004",
+          "取扱説明書",
+          "r8sm-w013",
+          "r8sm-w007",
+          "r8sm-w008",
+          "r8sm-w014",
+          "r8sm-w009",
+          "安全上の注意",
+          "r8sm-w010",
+          "r8sm-w011",
+          "警告",
+          "r8sm-w012",
+          "r8sm-w027",
+          "r8sm-w015",
+          "r8sm-w016",
+          "1-r8smの概要",
+          "r8sm-w017",
+          "r8sm-w028",
+          "r8sm-w018",
+          "2-バインドリンク",
+          "r8sm-w019",
+          "r8sm-w020",
+          "バインド手順",
+          "r8sm-w021",
+          "r8sm-w022",
+          "3-動作モード",
+          "r8sm-w023",
+          "2種類の信号動作モード",
+          "r8sm-w024",
+          "r8sm-w025",
+          "sbusppm信号の切り替え",
+          "r8sm-w026",
+          "r8sm-w035",
+          "r8sm-w029",
+          "r8sm-w030",
+          "4-r8smの仕様",
+          "r8sm-w031",
+          "r8sm-w032",
+          "5-アンテナ取り付け時の注意",
+          "r8sm-w033",
+          "r8sm-w034"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "安全上の注意",
+            "exists": true
+          },
+          {
+            "id": "警告",
+            "exists": true
+          },
+          {
+            "id": "1-r8smの概要",
+            "exists": true
+          },
+          {
+            "id": "2-バインドリンク",
+            "exists": true
+          },
+          {
+            "id": "バインド手順",
+            "exists": true
+          },
+          {
+            "id": "3-動作モード",
+            "exists": true
+          },
+          {
+            "id": "2種類の信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "sbusppm信号の切り替え",
+            "exists": true
+          },
+          {
+            "id": "4-r8smの仕様",
+            "exists": true
+          },
+          {
+            "id": "5-アンテナ取り付け時の注意",
+            "exists": true
+          }
+        ]
+      },
+      "external": [],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "r8sm-390-top.png",
+          "sha256": "49842b4f9e26c50f9a1ee0164159fec76634d277ba2dd46926ccd6a3020096b1"
+        },
+        {
+          "file": "r8sm-390-figure.png",
+          "sha256": "d0a477f015e821b9a5c623e29602ca2709b005e38b8c337c0c27a3ebc1e67622"
+        },
+        {
+          "file": "r8sm-390-table.png",
+          "sha256": "a14a5a9dc66d4564a82e1ac05edd326ae03f9d884dd54c83d99cd0bbe55d2f6f"
+        }
+      ],
+      "direct_anchor": {
+        "id": "r8sm",
+        "top": 128.390625
+      }
+    },
+    {
+      "product": "r8sm",
+      "width": 320,
+      "html_sha256": "9f0c5bfb754fdbf2ef45d74cfed9d48523320757292f9bd8b0b672bdbe9abf1a",
+      "text_units": 35,
+      "figures": [
+        {
+          "id": "r8sm-p1-f1",
+          "role": "logo",
+          "alt": "RadioLinkロゴ。",
+          "caption": "RadioLinkロゴ。"
+        },
+        {
+          "id": "r8sm-p1-f2",
+          "role": "cover-photo",
+          "alt": "R8SM製品写真。表示：RadioLink、ID SET（バインドボタン）、R8SM V1.0、4.8-6V/DC、Blue LED--S.BUS（青いLED＝S.BUS）、GND（グランド）、+5V、S.B/PPM。",
+          "caption": "R8SM製品写真。表示：RadioLink、ID SET（バインドボタン）、R8SM V1.0、4.8-6V/DC、Blue LED--S.BUS（青いLED＝S.BUS）、GND（グランド）、+5V、S.B/PPM。"
+        },
+        {
+          "id": "r8sm-p2-f2",
+          "role": "qr-code",
+          "alt": "YouTubeおよびFacebookのQRコード。原図のコードを保持します。",
+          "caption": "YouTubeおよびFacebookのQRコード。原図のコードを保持します。"
+        },
+        {
+          "id": "r8sm-p3-f2",
+          "role": "photo",
+          "alt": "R8SM製品写真。表示：RadioLink、ID SET（バインドボタン）、R8SM V1.0、4.8-6V/DC、Blue LED--S.BUS（青いLED＝S.BUS）、GND（グランド）、+5V、S.B/PPM。",
+          "caption": "R8SM製品写真。表示：RadioLink、ID SET（バインドボタン）、R8SM V1.0、4.8-6V/DC、Blue LED--S.BUS（青いLED＝S.BUS）、GND（グランド）、+5V、S.B/PPM。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "周波数 2.4 GHz ISM帯（2400～2483.5 MHz）",
+        "寸法 18×13 mm（0.71×0.51インチ）",
+        "重量 1.5 g（0.05 oz）",
+        "チャンネル数 8チャンネル",
+        "信号出力 PPM／SBUS",
+        "対象模型 車／船／固定翼機／グライダー／マルチローター",
+        "符号化方式 FHSS・67チャンネル疑似ランダム周波数ホッピング",
+        "アンテナ長 200 mm",
+        "電圧範囲 4.8～6 V",
+        "チャンネル分解能 4096",
+        "動作電流 30 mA（電源によって異なります）",
+        "操作距離 上空で2000 m（6562 ft）"
+      ],
+      "dom": {
+        "ids": [
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "r8sm-w001",
+          "r8sm-w005",
+          "r8sm-w002",
+          "r8sm",
+          "r8sm-w003",
+          "fhss",
+          "r8sm-w006",
+          "r8sm-w004",
+          "取扱説明書",
+          "r8sm-w013",
+          "r8sm-w007",
+          "r8sm-w008",
+          "r8sm-w014",
+          "r8sm-w009",
+          "安全上の注意",
+          "r8sm-w010",
+          "r8sm-w011",
+          "警告",
+          "r8sm-w012",
+          "r8sm-w027",
+          "r8sm-w015",
+          "r8sm-w016",
+          "1-r8smの概要",
+          "r8sm-w017",
+          "r8sm-w028",
+          "r8sm-w018",
+          "2-バインドリンク",
+          "r8sm-w019",
+          "r8sm-w020",
+          "バインド手順",
+          "r8sm-w021",
+          "r8sm-w022",
+          "3-動作モード",
+          "r8sm-w023",
+          "2種類の信号動作モード",
+          "r8sm-w024",
+          "r8sm-w025",
+          "sbusppm信号の切り替え",
+          "r8sm-w026",
+          "r8sm-w035",
+          "r8sm-w029",
+          "r8sm-w030",
+          "4-r8smの仕様",
+          "r8sm-w031",
+          "r8sm-w032",
+          "5-アンテナ取り付け時の注意",
+          "r8sm-w033",
+          "r8sm-w034"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "安全上の注意",
+            "exists": true
+          },
+          {
+            "id": "警告",
+            "exists": true
+          },
+          {
+            "id": "1-r8smの概要",
+            "exists": true
+          },
+          {
+            "id": "2-バインドリンク",
+            "exists": true
+          },
+          {
+            "id": "バインド手順",
+            "exists": true
+          },
+          {
+            "id": "3-動作モード",
+            "exists": true
+          },
+          {
+            "id": "2種類の信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "sbusppm信号の切り替え",
+            "exists": true
+          },
+          {
+            "id": "4-r8smの仕様",
+            "exists": true
+          },
+          {
+            "id": "5-アンテナ取り付け時の注意",
+            "exists": true
+          }
+        ]
+      },
+      "external": [],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "r8sm-320-top.png",
+          "sha256": "7f9829139b2245d19b5b414f559ba6c7f9c3df0d85171e21ea56b84f5e6bd2c8"
+        },
+        {
+          "file": "r8sm-320-figure.png",
+          "sha256": "28e745e4456383defa31d6df69f1fcdd3d38df5e24245b745d65043fb2cf1361"
+        },
+        {
+          "file": "r8sm-320-table.png",
+          "sha256": "599ae5771792b21d0543b9e120b1c7041f5b2f605bd9a6ed8292397bfe57f067"
+        }
+      ],
+      "direct_anchor": {
+        "id": "r8sm",
+        "top": 128.390625
+      }
+    }
+  ],
+  "blocked_asset_status": 404
+}

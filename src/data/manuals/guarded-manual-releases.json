@@ -120,6 +120,93 @@
       ]
     },
     {
+      "product_id": "r6ds",
+      "model": "R6DS",
+      "route": "/manuals/r6ds/",
+      "product_route": "/radiolink/r6ds/",
+      "source": {
+        "document_id": "r6ds_manual",
+        "repository_path": "sources/en/r6ds_manual.pdf",
+        "sha256": "eafa4fa929ea4ff8c1df03b0714f892659274e4f7d228f7a54f024fc3c52875b",
+        "source_url": "https://www.radiolink.com/download/58033a6dad0f2c8403ef84c27ee387e4.pdf",
+        "version": null,
+        "page_count": 3
+      },
+      "canonical_revision": "web-ja-reaudit-r1",
+      "canonical_sha256": "f2db72880b2984820f069f2df631c0bbd70fae4d02ee8549e6323de34b011afd",
+      "mdx_sha256": "51af2692cf62334b729d86e015e7ee59411c85203cd558f8c24cfccd27d0d6ca",
+      "translation_qa_sha256": "7d15db04fb94416378fd8dd0e4b2105e416496cacf127099007a09ff9572bb62",
+      "publication_status": "UNPUBLISHED",
+      "publication_readiness": "WEB_QA_REQUIRED",
+      "web_qa_status": "PENDING_INDEPENDENT_PRODUCTION_W5",
+      "projection": "WITHHELD_OPERATIONS",
+      "release_pages": [
+        {
+          "route": "/manuals/r6ds/",
+          "title": "R6DS 日本語取扱説明書",
+          "mdx_sha256": "51af2692cf62334b729d86e015e7ee59411c85203cd558f8c24cfccd27d0d6ca"
+        }
+      ]
+    },
+    {
+      "product_id": "r9ds",
+      "model": "R9DS",
+      "route": "/manuals/r9ds/",
+      "product_route": "/radiolink/r9ds/",
+      "source": {
+        "document_id": "r9ds_manual",
+        "repository_path": "sources/en/r9ds_manual.pdf",
+        "sha256": "6fcbc75a19e0e4d7782522d3b5ae6f0e70775d881869023a68a8ce7dd8767b4e",
+        "source_url": "https://www.radiolink.com/download/1ce0897de8389b27de0664cd474c222d.pdf",
+        "version": null,
+        "page_count": 4
+      },
+      "canonical_revision": "web-ja-reaudit-r1",
+      "canonical_sha256": "b3051d3e86b0e1517ac64fea955d277f413510c54bf00dcf2c2d5add51aa5e27",
+      "mdx_sha256": "bca38cff0b3db208e1225d1e9ac05d9f186a7001b60fd2264512ba2778c6ff5a",
+      "translation_qa_sha256": "972aa466f968a961998b7119f2ca4094bd4ca00c4bd931fc74a91176555a9d90",
+      "publication_status": "UNPUBLISHED",
+      "publication_readiness": "WEB_QA_REQUIRED",
+      "web_qa_status": "PENDING_INDEPENDENT_PRODUCTION_W5",
+      "projection": "WITHHELD_OPERATIONS",
+      "release_pages": [
+        {
+          "route": "/manuals/r9ds/",
+          "title": "R9DS 日本語取扱説明書",
+          "mdx_sha256": "bca38cff0b3db208e1225d1e9ac05d9f186a7001b60fd2264512ba2778c6ff5a"
+        }
+      ]
+    },
+    {
+      "product_id": "r8sm",
+      "model": "R8SM",
+      "route": "/manuals/r8sm/",
+      "product_route": "/radiolink/r8sm/",
+      "source": {
+        "document_id": "r8sm_manual",
+        "repository_path": "sources/en/r8sm_manual.pdf",
+        "sha256": "de510db909eedba5bea2f67b203a78e97e9e82c746b2a0875493ec5d526f29fc",
+        "source_url": "https://www.radiolink.com/download/6e596270439a179da236fa709580eb9c.pdf",
+        "version": null,
+        "page_count": 4
+      },
+      "canonical_revision": "web-ja-reaudit-r1",
+      "canonical_sha256": "f5ab99416477350136eb7ba909bfce82fe2bc739888cb0097b8b05d9bcd81f2b",
+      "mdx_sha256": "654441a9c71a2585d55c6c93616483f3cdd5b875b17ac2c19e932c9a0e4eedc2",
+      "translation_qa_sha256": "72588e35b406240176aa5d0071745af16613648fff96d1832ab9325f378e7295",
+      "publication_status": "UNPUBLISHED",
+      "publication_readiness": "WEB_QA_REQUIRED",
+      "web_qa_status": "PENDING_INDEPENDENT_PRODUCTION_W5",
+      "projection": "WITHHELD_OPERATIONS",
+      "release_pages": [
+        {
+          "route": "/manuals/r8sm/",
+          "title": "R8SM 日本語取扱説明書",
+          "mdx_sha256": "654441a9c71a2585d55c6c93616483f3cdd5b875b17ac2c19e932c9a0e4eedc2"
+        }
+      ]
+    },
+    {
       "source": {
         "byte_size": 5435127,
         "document_id": "repo-rc8x-2024.5.17",

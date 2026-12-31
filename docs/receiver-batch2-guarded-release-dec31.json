@@ -1,0 +1,303 @@
+[
+  {
+    "product_id": "r6ds",
+    "source_sha256": "eafa4fa929ea4ff8c1df03b0714f892659274e4f7d228f7a54f024fc3c52875b",
+    "canonical_sha256": "f2db72880b2984820f069f2df631c0bbd70fae4d02ee8549e6323de34b011afd",
+    "layout_sha256": "3b025cba7135f192c114a520e0dec90e58a003f3453e120f8b73612e5365ea5e",
+    "translation_qa_sha256": "644a37136419f44cd3841397478a9bc9a3936b317b0cabe5d133f86694ec3ebb",
+    "prior_web_qa_sha256": "7d15db04fb94416378fd8dd0e4b2105e416496cacf127099007a09ff9572bb62",
+    "packet_sha256": "ac15876d9bbde9897085894382d3dadc8c31840cd047cee7a9d9c053f8909ccc",
+    "source_mdx_sha256": "1ab27a9d86e6e6b8b8942e586ccd13eb8bca12e1344a4de9570f5c801cd34b86",
+    "previous_mdx_sha256": "90e2d5c8b07353e1564dde0e3940560007c5d86147364f2fc0e9397ceb149990",
+    "release_before": {
+      "route": "/manuals/r6ds/",
+      "canonical_sha256": "bb4e20ede310e31de3a0e60786465475eb85761bcd23706f22d6814bc80ebc7b",
+      "mdx_sha256": "90e2d5c8b07353e1564dde0e3940560007c5d86147364f2fc0e9397ceb149990"
+    },
+    "release_after": {
+      "route": "/manuals/r6ds/",
+      "canonical_sha256": "f2db72880b2984820f069f2df631c0bbd70fae4d02ee8549e6323de34b011afd",
+      "mdx_sha256": "51af2692cf62334b729d86e015e7ee59411c85203cd558f8c24cfccd27d0d6ca"
+    },
+    "legacy_ids": [
+      "r6ds-w001",
+      "r6ds-w002",
+      "r6ds-w003",
+      "r6ds-w004",
+      "r6ds-w005",
+      "r6ds-w006",
+      "r6ds-w007",
+      "r6ds-w008",
+      "r6ds-w009",
+      "r6ds-w010",
+      "r6ds-w011",
+      "r6ds-w012",
+      "r6ds-w013",
+      "r6ds-w014",
+      "r6ds-w015",
+      "r6ds-w016",
+      "r6ds-w017",
+      "r6ds-w018",
+      "r6ds-w019",
+      "r6ds-w020",
+      "r6ds-w021",
+      "r6ds-w022",
+      "r6ds-w023",
+      "r6ds-w024",
+      "r6ds-w025",
+      "r6ds-w026",
+      "r6ds-w027",
+      "r6ds-w028",
+      "r6ds-w029",
+      "r6ds-w030",
+      "r6ds-w031",
+      "r6ds-w032",
+      "r6ds-w033",
+      "r6ds-w034",
+      "r6ds-w035",
+      "r6ds-w036",
+      "r6ds-w037",
+      "r6ds-w038",
+      "r6ds-w039",
+      "r6ds-w040",
+      "r6ds-w041",
+      "r6ds-w042",
+      "r6ds-w043",
+      "r6ds",
+      "fhssおよびdsssスペクトラム拡散方式",
+      "製品の特長",
+      "2つの出力動作モード",
+      "1-pwm信号動作モード",
+      "2-sbus信号動作モード",
+      "sbusppm信号とpwm信号の切り替え",
+      "送信機とのバインドリンク方法",
+      "受信機アンテナの取り付け",
+      "仕様"
+    ],
+    "withheld_unit_ids": ["r6ds-w024", "r6ds-w025", "r6ds-w026", "r6ds-w027"],
+    "withheld_figure_ids": [],
+    "visible_figures": [
+      {
+        "figure_id": "r6ds-p1-f1",
+        "path": "assets/r6ds-p1-f1.jpeg",
+        "sha256": "56116e4f211eb58304945d5e9db0968c4eb707379160b281469a4d0556b68d4e"
+      },
+      {
+        "figure_id": "r6ds-p1-f2",
+        "path": "assets/r6ds-p1-f2.jpeg",
+        "sha256": "d638d82847e91f451c4abde9356cf3ba417e0590e16d533c43341973176f445f"
+      },
+      {
+        "figure_id": "r6ds-p2-f1",
+        "path": "assets/r6ds-p2-f1.jpeg",
+        "sha256": "9f3c735ed74a1eddc99652c6049e9422c964a01f25873fb4850d1310f45ab059"
+      },
+      {
+        "figure_id": "r6ds-p2-f2",
+        "path": "assets/r6ds-p2-f2.jpeg",
+        "sha256": "857bf8c6d344f5facb3a682268ebf735ed3b6b0efb8274517a0e56cc8427aedb"
+      }
+    ],
+    "production_w5": "PENDING_INDEPENDENT",
+    "publication_qualification": "PENDING_INDEPENDENT_PRODUCTION_W5"
+  },
+  {
+    "product_id": "r9ds",
+    "source_sha256": "6fcbc75a19e0e4d7782522d3b5ae6f0e70775d881869023a68a8ce7dd8767b4e",
+    "canonical_sha256": "b3051d3e86b0e1517ac64fea955d277f413510c54bf00dcf2c2d5add51aa5e27",
+    "layout_sha256": "de1282c9fea5f4bcb1720af83bd14951c71853c82b69c9228812a38230595514",
+    "translation_qa_sha256": "a5adbe2d71999bfa43c88304370942e2c61f56c101f66f84fd1fb916506885e8",
+    "prior_web_qa_sha256": "972aa466f968a961998b7119f2ca4094bd4ca00c4bd931fc74a91176555a9d90",
+    "packet_sha256": "fa08c93549bd2c9dc81c61558173d47dbfda122f7c262dc3559b0587022b2cbe",
+    "source_mdx_sha256": "75ab540b624a0cff0a4a0fafe2f80a30af6fd5cb2af6c658d26b4e95a3d202ff",
+    "previous_mdx_sha256": "97269c166abd29fbe608c04ceb912ccfd8b224dccd5f4fac98e51c17c96441ec",
+    "release_before": {
+      "route": "/manuals/r9ds/",
+      "canonical_sha256": "0ace9eeafc601108593d6fa9e1f6c847c001aa1959c174a89f45c427a13a2de3",
+      "mdx_sha256": "97269c166abd29fbe608c04ceb912ccfd8b224dccd5f4fac98e51c17c96441ec"
+    },
+    "release_after": {
+      "route": "/manuals/r9ds/",
+      "canonical_sha256": "b3051d3e86b0e1517ac64fea955d277f413510c54bf00dcf2c2d5add51aa5e27",
+      "mdx_sha256": "bca38cff0b3db208e1225d1e9ac05d9f186a7001b60fd2264512ba2778c6ff5a"
+    },
+    "legacy_ids": [
+      "r9ds-w001",
+      "r9ds-w002",
+      "r9ds-w003",
+      "r9ds-w004",
+      "r9ds-w005",
+      "r9ds-w006",
+      "r9ds-w007",
+      "r9ds-w008",
+      "r9ds-w009",
+      "r9ds-w010",
+      "r9ds-w011",
+      "r9ds-w012",
+      "r9ds-w013",
+      "r9ds-w014",
+      "r9ds-w015",
+      "r9ds-w016",
+      "r9ds-w017",
+      "r9ds-w018",
+      "r9ds-w019",
+      "r9ds-w020",
+      "r9ds-w021",
+      "r9ds-w022",
+      "r9ds-w023",
+      "r9ds-w024",
+      "r9ds-w025",
+      "r9ds-w026",
+      "r9ds-w027",
+      "r9ds-w028",
+      "r9ds-w029",
+      "r9ds-w030",
+      "r9ds-w031",
+      "r9ds-w032",
+      "r9ds-w033",
+      "r9ds-w034",
+      "r9ds-w035",
+      "r9ds-w036",
+      "r9ds",
+      "fhssおよびdsssスペクトラム拡散方式",
+      "2つの信号動作モード",
+      "1-pwm信号動作モード",
+      "2-sbus信号動作モード",
+      "sbus信号とpwm信号の切り替え",
+      "送信機とのバインドリンク方法",
+      "受信機アンテナの取り付け",
+      "仕様"
+    ],
+    "withheld_unit_ids": [
+      "r9ds-w012",
+      "r9ds-w013",
+      "r9ds-w015",
+      "r9ds-w017",
+      "r9ds-w018",
+      "r9ds-w019",
+      "r9ds-w020"
+    ],
+    "withheld_figure_ids": ["r9ds-p3-f1"],
+    "visible_figures": [
+      {
+        "figure_id": "r9ds-p1-f1",
+        "path": "assets/r9ds-p1-f1.jpeg",
+        "sha256": "f9de866bc753a5a3b007740a6f74e4c51dc004132ab31d77a375a413977ed331"
+      },
+      {
+        "figure_id": "r9ds-p1-f2",
+        "path": "assets/r9ds-p1-f2.jpeg",
+        "sha256": "a14e8e785d0e67f08e0ab891d4547309878ce81aecde3eb73d4acf97922ab4d7"
+      },
+      {
+        "figure_id": "r9ds-p2-f1",
+        "path": "assets/r9ds-p2-f1.jpeg",
+        "sha256": "b8807a4e5b39fa85431ab9da2ba6299022f73a1c0f71f47432959f84574cd08b"
+      },
+      {
+        "figure_id": "r9ds-p2-f2",
+        "path": "assets/r9ds-p2-f2.jpeg",
+        "sha256": "51d9eb2109eb0df5312f491762bc263d92ea7ce9289995239f653498bb7b4bc2"
+      }
+    ],
+    "production_w5": "PENDING_INDEPENDENT",
+    "publication_qualification": "PENDING_INDEPENDENT_PRODUCTION_W5"
+  },
+  {
+    "product_id": "r8sm",
+    "source_sha256": "de510db909eedba5bea2f67b203a78e97e9e82c746b2a0875493ec5d526f29fc",
+    "canonical_sha256": "f5ab99416477350136eb7ba909bfce82fe2bc739888cb0097b8b05d9bcd81f2b",
+    "layout_sha256": "3b0635135cc0c79e030c5660071316c6a846cf05a9b64dd7e1f9ce8e3d9b4193",
+    "translation_qa_sha256": "d3d6be76eab036ce3eb3270dcae4db3de375a3fc8c55c6f1dd6358a3e40be91d",
+    "prior_web_qa_sha256": "72588e35b406240176aa5d0071745af16613648fff96d1832ab9325f378e7295",
+    "packet_sha256": "9508ce8ac4bf53803b528871cf61673acc2ffc6db17e8cf3bf05d293ae7c2b7c",
+    "source_mdx_sha256": "3e056cdf81b4354886ec327d750d27e5d800092d1a06d3d2e86d4fe1d91d0758",
+    "previous_mdx_sha256": "0e22c99f1dc0f0b2928308fe6f30fbf05ff0e3b87ed1eaefda1b5e2d1731492b",
+    "release_before": {
+      "route": "/manuals/r8sm/",
+      "canonical_sha256": "c1e5da678dbee00f493143c0227e9d072d9e1f1463d3658fa5f8d7487686db6a",
+      "mdx_sha256": "0e22c99f1dc0f0b2928308fe6f30fbf05ff0e3b87ed1eaefda1b5e2d1731492b"
+    },
+    "release_after": {
+      "route": "/manuals/r8sm/",
+      "canonical_sha256": "f5ab99416477350136eb7ba909bfce82fe2bc739888cb0097b8b05d9bcd81f2b",
+      "mdx_sha256": "654441a9c71a2585d55c6c93616483f3cdd5b875b17ac2c19e932c9a0e4eedc2"
+    },
+    "legacy_ids": [
+      "r8sm-w001",
+      "r8sm-w005",
+      "r8sm-w002",
+      "r8sm-w003",
+      "r8sm-w006",
+      "r8sm-w004",
+      "r8sm-w013",
+      "r8sm-w007",
+      "r8sm-w008",
+      "r8sm-w014",
+      "r8sm-w009",
+      "r8sm-w010",
+      "r8sm-w011",
+      "r8sm-w012",
+      "r8sm-w027",
+      "r8sm-w015",
+      "r8sm-w016",
+      "r8sm-w017",
+      "r8sm-w028",
+      "r8sm-w018",
+      "r8sm-w019",
+      "r8sm-w020",
+      "r8sm-w021",
+      "r8sm-w022",
+      "r8sm-w023",
+      "r8sm-w024",
+      "r8sm-w025",
+      "r8sm-w026",
+      "r8sm-w035",
+      "r8sm-w029",
+      "r8sm-w030",
+      "r8sm-w031",
+      "r8sm-w032",
+      "r8sm-w033",
+      "r8sm-w034",
+      "r8sm",
+      "fhss",
+      "取扱説明書",
+      "安全上の注意",
+      "警告",
+      "1-r8smの概要",
+      "2-バインドリンク",
+      "バインド手順",
+      "3-動作モード",
+      "2種類の信号動作モード",
+      "sbusppm信号の切り替え",
+      "4-r8smの仕様",
+      "5-アンテナ取り付け時の注意"
+    ],
+    "withheld_unit_ids": ["r8sm-w021", "r8sm-w033"],
+    "withheld_figure_ids": ["r8sm-p2-f1", "r8sm-p3-f1", "r8sm-p4-f1"],
+    "visible_figures": [
+      {
+        "figure_id": "r8sm-p1-f1",
+        "path": "assets/r8sm-p1-f1.png",
+        "sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618"
+      },
+      {
+        "figure_id": "r8sm-p1-f2",
+        "path": "assets/r8sm-p1-f2.jpeg",
+        "sha256": "aa10dabc1d8f68b970faa6bb0f51877053845adcff280891dc661cc8b4f78e37"
+      },
+      {
+        "figure_id": "r8sm-p2-f2",
+        "path": "assets/r8sm-p2-f2.png",
+        "sha256": "3276d6e6d419f9b243f55f61e4480c38d95cc93187342cfe9f17c18052e514c4"
+      },
+      {
+        "figure_id": "r8sm-p3-f2",
+        "path": "assets/r8sm-p3-f2.jpeg",
+        "sha256": "aa10dabc1d8f68b970faa6bb0f51877053845adcff280891dc661cc8b4f78e37"
+      }
+    ],
+    "production_w5": "PENDING_INDEPENDENT",
+    "publication_qualification": "PENDING_INDEPENDENT_PRODUCTION_W5"
+  }
+]

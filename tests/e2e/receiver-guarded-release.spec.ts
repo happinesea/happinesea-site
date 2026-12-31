@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 
-const proofs: Array<{
+const earlierProofs: Array<{
   product_id: string;
   legacy_ids: string[];
   withheld_unit_ids: string[];
@@ -10,6 +10,10 @@ const proofs: Array<{
   readFileSync('docs/r6dsm-r8fm-guarded-release-dec30.json', 'utf8'),
 );
 
+const batch2Proofs = JSON.parse(
+  readFileSync('docs/receiver-batch2-guarded-release-dec31.json', 'utf8'),
+) as typeof earlierProofs;
+const proofs = [...earlierProofs, ...batch2Proofs];
 for (const proof of proofs) {
   test(`${proof.product_id} guarded publication preserves source scope and direct links`, async ({
     page,
@@ -41,7 +45,12 @@ for (const proof of proofs) {
     const table = page.locator('main table');
     await expect(table).toHaveCount(1);
     await expect(table.locator('tbody tr')).toHaveCount(
-      proof.product_id === 'r6dsm' ? 8 : 7,
+      (
+        { r6dsm: 8, r8fm: 7, r6ds: 8, r9ds: 8, r8sm: 12 } as Record<
+          string,
+          number
+        >
+      )[proof.product_id],
     );
     const ids = new Set(
       await page
@@ -70,10 +79,7 @@ for (const proof of proofs) {
           document.documentElement.clientWidth,
       ),
     ).toBeLessThanOrEqual(1);
-    const anchor =
-      proof.product_id === 'r8fm'
-        ? '2つの信号動作モード'
-        : 'fhssおよびdsssスペクトラム拡散';
+    const anchor = proof.legacy_ids.find((id) => !id.includes('-w'))!;
     await page.goto(
       new URL(`${path}#${encodeURIComponent(anchor)}`, baseURL!).href,
     );
