@@ -177,3 +177,73 @@ test('RC8X product backlink resolves under the active publication base', async (
   const response = await page.request.get(new URL(expected, baseURL).href);
   expect(response.status()).toBe(200);
 });
+
+for (const product of ['rc8x', 'rc8p']) {
+  for (const width of [1280, 390, 320]) {
+    test(`${product} R8FG specification labels remain readable at ${width}px with contained table scrolling`, async ({
+      page,
+      baseURL,
+    }, testInfo) => {
+      await page.setViewportSize({ width, height: 900 });
+      const origin = new URL(baseURL!).origin;
+      await page.route('**/*', (route) =>
+        new URL(route.request().url()).origin === origin
+          ? route.continue()
+          : route.fulfill({ status: 204 }),
+      );
+      await page.goto(`./manuals/${product}/chapter-01/`);
+      const table = page
+        .locator('.sl-markdown-content table')
+        .filter({ hasText: /35\s*mA/ });
+      await expect(table).toHaveCount(1);
+      await table.scrollIntoViewIfNeeded();
+      for (const label of ['操作距離', '動作電流']) {
+        const cell = table.getByRole('cell', { name: label, exact: true });
+        const metrics = await cell.evaluate((element) => {
+          const style = getComputedStyle(element);
+          const range = document.createRange();
+          range.selectNodeContents(element);
+          return {
+            width: element.getBoundingClientRect().width,
+            font: parseFloat(style.fontSize),
+            minimum: parseFloat(style.minWidth),
+            lines: range.getClientRects().length,
+          };
+        });
+        expect(metrics.minimum, label).toBeGreaterThanOrEqual(
+          8 * metrics.font - 1,
+        );
+        expect(metrics.width, label).toBeGreaterThanOrEqual(
+          8 * metrics.font - 1,
+        );
+        expect(metrics.lines, label).toBe(1);
+      }
+      const scroll = await table.evaluate((element) => {
+        const overflow = getComputedStyle(element).overflowX;
+        element.scrollLeft = element.scrollWidth;
+        const result = {
+          overflow,
+          client: element.clientWidth,
+          content: element.scrollWidth,
+          moved: element.scrollLeft,
+          width: element.getBoundingClientRect().width,
+        };
+        element.scrollLeft = 0;
+        return result;
+      });
+      expect(scroll.overflow).toBe('auto');
+      expect(scroll.width).toBeLessThanOrEqual(width);
+      if (scroll.content > scroll.client + 1)
+        expect(scroll.moved).toBeGreaterThan(0);
+      else expect(scroll.content).toBeLessThanOrEqual(scroll.client + 1);
+      expect(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth - innerWidth,
+        ),
+      ).toBeLessThanOrEqual(1);
+      await table.screenshot({
+        path: testInfo.outputPath(`table-${product}-${width}.png`),
+      });
+    });
+  }
+}

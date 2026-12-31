@@ -157,7 +157,7 @@
 }
 
 /* Full-source generated manuals keep table labels legible inside scroll containers. */
-.sl-markdown-content:has([data-translation-unit])
+.sl-markdown-content:has([data-translation-unit], [id^='section-'])
   table
   :is(th, td):first-child {
   min-width: 8em;
