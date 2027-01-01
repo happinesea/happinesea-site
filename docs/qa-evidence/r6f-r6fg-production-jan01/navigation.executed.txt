@@ -1,0 +1,21 @@
+import {chromium} from 'playwright';
+import {readFile,writeFile} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const base=process.env.QA_BASE||'http://127.0.0.1:8985';
+const proofs=JSON.parse(await readFile('docs/r6f-r6fg-guarded-release-jan01.json'));
+const browser=await chromium.launch(),results=[];
+async function settled(page){await page.evaluate(()=>new Promise((resolve,reject)=>{let old=scrollY,stable=0,ticks=0;const timer=setInterval(()=>{stable=Math.abs(scrollY-old)<.1?stable+1:0;old=scrollY;if(stable>=4){clearInterval(timer);resolve();}else if(++ticks>=70){clearInterval(timer);reject(Error('Scroll did not settle'));}},100);}));}
+for(const proof of proofs)for(const width of[1280,390,320]){
+ const slug=proof.product_id,page=await browser.newPage({viewport:{width,height:900}});
+ await page.route('**/*',r=>new URL(r.request().url()).origin===new URL(base).origin?r.continue():r.fulfill({status:204}));
+ const id=proof.legacy_ids.at(-1);await page.goto(base+'/manuals/'+slug+'/#'+encodeURIComponent(id));await page.waitForTimeout(1200);await settled(page);
+ const position=()=>page.evaluate(id=>({top:document.getElementById(id).getBoundingClientRect().top,header:Math.max(document.querySelector('header').getBoundingClientRect().bottom,document.querySelector('mobile-starlight-toc')?.getBoundingClientRect().bottom||0)}),id);
+ const before=await position();await page.locator('main figure img').evaluateAll(async images=>{for(const image of images){image.loading='eager';await image.decode();}});await settled(page);const after=await position();
+ assert(before.top>=before.header-1&&after.top>=after.header-1&&after.top<900);assert(Math.abs(after.top-before.top)<=2);
+ if(width<768)await page.locator('mobile-starlight-toc summary').click();
+ const toc=page.locator(width<768?'mobile-starlight-toc a':'starlight-toc a').last();const target=decodeURIComponent(new URL(await toc.getAttribute('href'),base).hash.slice(1));await toc.focus();await page.keyboard.press('Enter');await page.waitForTimeout(1200);await settled(page);assert.equal(decodeURIComponent(new URL(page.url()).hash.slice(1)),target);
+ const current=page.locator('#starlight__sidebar a[aria-current="page"]');assert.equal(await current.count(),1);assert.equal(await current.getAttribute('href'),'/manuals/'+slug+'/');
+ if(width<768)await page.locator('button[popovertarget="starlight__sidebar"]').click();const other=slug==='r6f'?'r6fg':'r6f';await page.locator('#starlight__sidebar a[href="/manuals/'+other+'/"]').click();await page.waitForURL('**/manuals/'+other+'/');assert((await page.locator('h1').textContent()).includes(other.toUpperCase()));
+ results.push({product:slug,width,direct_id:id,before,after,image_load_shift:after.top-before.top,keyboard_toc_target:target,left_navigation:other});await page.close();
+}
+await browser.close();await writeFile('.superpowers/root-r6f-qa/navigation-results'+(process.env.QA_BASE?'-live':'')+'.json',JSON.stringify({result:'PASS',results},null,2)+'\n');console.log('PASS6 direct anchors/stableimages/keyboardTOC/current/sidebar navigation');

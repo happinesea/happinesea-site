@@ -186,3 +186,11 @@ docs/rc8x-legacy-safety-code-qa-dec31.json -text
 docs/qa-evidence/rc8x-post-live-jan01/** -text
 docs/qa-evidence/rc8x-post-live-jan01/*.executed.txt -text whitespace=cr-at-eol
 docs/rc8x-post-live-qa-jan01.json -text
+# Immutable independent R6F/R6FG production QA artifacts.
+docs/qa-evidence/r6f-r6fg-production-jan01/** -text
+docs/qa-evidence/r6f-r6fg-production-jan01/*.executed.txt -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+docs/r6f-r6fg-production-qa-jan01.json -text
+# Immutable independent R6F/R6FG post-live QA.
+docs/qa-evidence/r6f-r6fg-post-live-jan01/** -text
+docs/qa-evidence/r6f-r6fg-post-live-jan01/*.executed.txt -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+docs/r6f-r6fg-post-live-qa-jan01.json -text whitespace=cr-at-eol
