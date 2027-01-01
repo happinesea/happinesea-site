@@ -4,6 +4,11 @@
 @import 'tailwindcss/theme.css' layer(theme);
 @import 'tailwindcss/utilities.css' layer(utilities);
 
+/* QA snapshots are evidence, not application utility-class sources. */
+@source not '../../docs/qa-evidence';
+/* Starlight's dependency-owned header uses this class. */
+@source inline('print:hidden');
+
 @theme {
   --font-sans:
     Inter, 'Hiragino Sans', 'Yu Gothic UI', 'Yu Gothic', Meiryo, sans-serif;

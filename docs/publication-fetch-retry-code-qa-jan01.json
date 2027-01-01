@@ -1,0 +1,47 @@
+{
+  "schema": "independent-code-review-v1",
+  "reviewer": "r12ds_acceptance_final_review; independent of helper and integration author",
+  "base_revision": "9cfdfd3ed52817dfe7dca7b20f290ba085cd6bff",
+  "result": "PASS_BOUNDED_HTTP503_RETRY_WITH_UNCHANGED_VERIFICATION",
+  "p0_count": 0,
+  "p1_count": 0,
+  "p2_count": 0,
+  "scope": [
+    {
+      "file": "scripts/lib/publication-fetch.mjs",
+      "sha256": "e892da31dbc3aed80bf2e138139d0473cd4e9c97efd71a2f8085a6c9ef5bfeb4"
+    },
+    {
+      "file": "scripts/verify-publication-origin.mjs",
+      "sha256": "cd6b54ded4eef658f81c111234fdaba8cb321aeb3807e5b47fc66b6686826ae8"
+    },
+    {
+      "file": "tests/unit/publication-fetch.test.mjs",
+      "sha256": "501a72658814c680157bc72763edbbf41c74709b0c9d9124f36e6bcf06f5b3ce"
+    }
+  ],
+  "review_findings_ja": [
+    "retry対象はHTTP503だけ。attemptは各呼出し内のローカル変数で、初回と最大2回の再試行、合計最大3requests。delay配列は500/1500msで固定。3回目が503でも応答をそのまま返し、呼出元の既存status検証で失敗する。無制限retryや成功へのstatus書換えはない。",
+    "再試行する中間503のbodyはarrayBufferで消費してからonRetryとwaitへ進む。最終応答は消費せず同一Responseオブジェクトを返すため、200の実bytesは既存の呼出元で一度だけ取得できる。403/404/500/200は1requestで返す。fetch/body読取/wait例外を成功へ変換するcatchはなく、失敗は伝播する。",
+    "verify-publication-originの差分はqueue内fetch呼出とretry観測だけ。実bytes取得、expectedHtmlのHTTP200 assert、artifact HTML SHA完全一致、失敗配列のassert、download status及びSHA検証を削除・変更していない。retry後200でも本文が異なれば従来どおり失敗する。download個別fetch等へ今回のretryを拡張していない。",
+    "4workerのnext++はawait以前に同期実行され、対象urlは各反復のconst。attemptとresponseは呼出しごとに独立する。onRetryの共有配列pushは同期処理で、イベントに当該urlを保持する。構造化JSONのファイル書込はPromise.all完了後に1回だけで、並行書込や別URLの試行回数混入はない。異なるURL間の観測順序は実行時の順序であり決定順ではない。",
+    "console.warnは各retryのurl/status/attempt/delayを記録する。queueが通常完了した場合はJSON一覧を保存してから累積失敗をassertするため、永続503資産も失敗を維持して観測を保存できる。expectedHtml assert又はnetwork例外でPromise.all自体が早期rejectする場合、後段JSON保存へは到達しないという限定事項がある。この場合も既に出力したconsole観測は残り、検証成功にはならない。",
+    "テスト4件は成功bytesとResponse同一性、中間body消費、2delay、永続503の3回上限、他statusのretry禁止、network例外の同一性と1回限りを実際に検証する。実運用HTTPを成功させた証明ではなく、helper契約の単体検証である。"
+  ],
+  "verification": {
+    "independent_command": "node --test tests/unit/publication-fetch.test.mjs",
+    "independent_result": "PASS_4_TESTS_0_FAILURES_0_SKIPPED",
+    "independent_observed_duration_ms": 142.5365,
+    "author_full_suite_log": ".superpowers/qa-foundation-unit302.log",
+    "author_full_suite_log_sha256": "95e4680193712df7fb9361373861a285570a1560b4c23a3e655a6e1206a37f4b",
+    "author_full_suite_observed_result": "302 tests; pass302; fail0; skipped0",
+    "independent_full_suite_rerun": false,
+    "new_helper_CI_status": "NOT_RUN_AT_THIS_REVIEW",
+    "production_origin_reverification": "NOT_PERFORMED_BY_THIS_REVIEW"
+  },
+  "boundaries_ja": [
+    "今回の独立作業は指定3ファイルの内容/差分とtargeted4テスト実行、作者302件ログの読取確認だけ。CSS/source isolationは別担当の記録を再審査していない。",
+    "過去deploy53177633994 attempt1及びattempt2のorigincheck失敗を成功へ読み替えない。本記録はそれらの実行を新たに照会した証跡でもない。新helperのCI及び本番workflow検証は後続工程として未実施。",
+    "レビュー担当の書込はこのQA JSONだけで、作者code/tests、他docs、build、本番環境は変更していない。"
+  ]
+}

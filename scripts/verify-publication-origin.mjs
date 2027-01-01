@@ -6,6 +6,7 @@ import { references } from './audit-domain-cutover.mjs';
 import { assertSafeRuntime } from './lib/publication-origin.mjs';
 import { verifySitemap } from './lib/sitemap.mjs';
 import { manualCanonical } from './lib/rc4gs-v2-manual.mjs';
+import { fetchPublication } from './lib/publication-fetch.mjs';
 const rc4gsManual = JSON.parse(
   await readFile('src/data/manuals/rc4gs-v2.json', 'utf8'),
 );
@@ -123,12 +124,20 @@ for (const entry of await readdir(dist, { recursive: true })) {
 await verifySitemap(dist, publicBase);
 const failures = [];
 const queue = [...checks];
+const retryObservations = [];
 let next = 0;
 await Promise.all(
   Array.from({ length: 4 }, async () => {
     while (next < queue.length) {
       const url = queue[next++];
-      const response = await fetch(url);
+      const response = await fetchPublication(url, {
+        onRetry: (event) => {
+          retryObservations.push({ url, ...event });
+          console.warn(
+            `Temporary HTTP503: ${url}; retry ${event.attempt}/2 after ${event.delay_ms}ms`,
+          );
+        },
+      });
       const bytes = Buffer.from(await response.arrayBuffer());
       if (expectedHtml.has(url)) {
         assert.equal(response.status, 200, `deployed HTML HTTP status: ${url}`);
@@ -177,6 +186,13 @@ await Promise.all(
     }
   }),
 );
+if (retryObservations.length) {
+  await mkdir('test-results', { recursive: true });
+  await writeFile(
+    'test-results/publication-fetch-retries.json',
+    JSON.stringify(retryObservations, null, 2) + '\n',
+  );
+}
 assert.deepEqual(failures, [], 'broken first-party links/assets');
 const downloads = await load('src/data/static-downloads.json');
 let downloadCount = 0;
