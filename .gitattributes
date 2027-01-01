@@ -165,3 +165,5 @@ docs/receiver-batch2-guarded-release-dec31.json -text
 docs/qa-evidence/receiver-batch2-post-live-dec31/** -text
 docs/receiver-batch2-post-live-qa-dec31.json -text
 docs/rc8x-table-display-code-qa-dec31.json -text
+# Recorded execution snapshots retain their original terminal CRLF bytes.
+docs/qa-evidence/receiver-batch2-post-live-dec31/*.executed.txt -text whitespace=cr-at-eol
