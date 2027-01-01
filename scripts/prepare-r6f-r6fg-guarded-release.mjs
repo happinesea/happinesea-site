@@ -1,0 +1,350 @@
+import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
+import {
+  mkdir,
+  readFile,
+  writeFile,
+  readdir,
+  stat,
+  unlink,
+} from 'node:fs/promises';
+import { dirname, join, resolve } from 'node:path';
+import GithubSlugger from 'github-slugger';
+import { format } from 'prettier';
+import { buildGuardedRelease } from './lib/manual-guarded-release.mjs';
+import profile from './profiles/r6f-r6fg-jan01.json' with { type: 'json' };
+
+const sha = (bytes) => createHash('sha256').update(bytes).digest('hex');
+const json = (bytes) => JSON.parse(bytes.toString('utf8'));
+const check = (bytes, pin, label) => {
+  if (sha(bytes) !== pin)
+    throw new Error('Receiver batch pin mismatch: ' + label);
+  return bytes;
+};
+const [sourceArg, ...options] = process.argv.slice(2);
+if (!sourceArg || options.some((arg) => arg !== '--write'))
+  throw new Error(
+    'Usage: node scripts/prepare-r6f-r6fg-guarded-release.mjs <source-repo> [--write]',
+  );
+if (process.env.CI || process.env.PUBLICATION_MODE === 'production')
+  throw new Error('Source preparation requires a local checkout');
+const source = resolve(sourceArg);
+const git = (cwd, object) =>
+  execFileSync('git', ['show', object], {
+    cwd,
+    maxBuffer: 100 * 1024 * 1024,
+  });
+async function sourceFile(path, pin, blobPin = pin) {
+  const bytes = check(await readFile(join(source, path)), pin, path);
+  check(
+    git(source, profile.source_revision + ':' + path),
+    blobPin,
+    'pinned revision ' + path,
+  );
+  return bytes;
+}
+for (const [path, pin] of Object.entries(profile.tools))
+  await sourceFile(path, pin, profile.tool_git_blobs[path]);
+const packetRoot = resolve('.superpowers/r6f-r6fg-packets');
+await mkdir(packetRoot, { recursive: true });
+execFileSync(
+  process.env.PYTHON || 'python',
+  [
+    '-B',
+    '-c',
+    'from pathlib import Path; from tools.web_edition import build; import sys; ' +
+      '[build(p, Path(sys.argv[1]) / p, withhold_operations=True) for p in sys.argv[2:]]',
+    packetRoot,
+    ...Object.keys(profile.products),
+  ],
+  { cwd: source, env: { ...process.env, PYTHONUTF8: '1' }, stdio: 'inherit' },
+);
+
+const registryPath = 'src/data/manuals/guarded-manual-releases.json';
+const initialPath = 'src/data/manuals/initial-release.json';
+const registry = json(await readFile(registryPath));
+const initial = json(await readFile(initialPath));
+const historical = json(
+  git(process.cwd(), profile.site_base + ':' + initialPath),
+);
+const files = new Map();
+const proofs = [];
+const retired = new Set();
+function legacyIds(mdx) {
+  const ids = new Set(Array.from(mdx.matchAll(/\bid="([^"]+)"/g), (m) => m[1]));
+  const slugger = new GithubSlugger();
+  for (const m of mdx
+    .replaceAll('\r\n', '\n')
+    .matchAll(/^#{1,6}[ \t]+([^\n]+)$/gm))
+    ids.add(slugger.slug(m[1].trim()));
+  return [...ids];
+}
+async function walk(directory) {
+  const result = [];
+  for (const entry of await readdir(directory, { withFileTypes: true })) {
+    const path = join(directory, entry.name);
+    if (entry.isDirectory()) result.push(...(await walk(path)));
+    else if (entry.isFile()) result.push(path);
+  }
+  return result;
+}
+for (const [slug, pin] of Object.entries(profile.products)) {
+  const dir = 'manuals/' + slug + '/web-ja-v1/';
+  await sourceFile(pin.source_file, pin.source);
+  await sourceFile(dir + 'canonical-reaudit-r2.json', pin.canonical);
+  await sourceFile(dir + 'web-layout.json', pin.layout);
+  const manifest = json(await sourceFile(dir + 'manifest.json', pin.manifest));
+  const primaryQa = json(
+    await sourceFile(dir + 'canonical-reaudit-r2-qa.json', pin.qa),
+  );
+  const webQa = json(
+    await sourceFile(dir + 'web-qa-return-jan01.json', pin.webQa),
+  );
+  const summaryQa = json(
+    await sourceFile(
+      dir + 'guarded-summary-delta-qa-jan01.json',
+      pin.summaryQa,
+    ),
+  );
+  const fullReceipt = json(
+    await sourceFile(dir + 'full-review-receipt-jan01.json', pin.fullPacket),
+  );
+  await sourceFile(dir + 'withheld-review-receipt-jan01.json', pin.packet);
+  const receipt = json(
+    check(
+      await readFile(join(packetRoot, slug, 'receipt.json')),
+      pin.packet,
+      slug + ' receipt',
+    ),
+  );
+  if (
+    receipt.editorial_variant !== 'WITHHELD_OPERATIONS' ||
+    receipt.source.sha256 !== pin.source ||
+    receipt.source.version !== null ||
+    receipt.canonical_sha256 !== pin.canonical ||
+    receipt.layout_sha256 !== pin.layout ||
+    receipt.translation_qa_sha256 !== pin.qa ||
+    receipt.mdx_sha256 !== pin.mdx ||
+    receipt.pages.length !== 1 ||
+    receipt.unit_ids.length !== pin.unit_count ||
+    receipt.figures.length !== pin.figure_count ||
+    JSON.stringify(receipt.withheld_unit_ids) !== JSON.stringify(pin.held) ||
+    JSON.stringify(receipt.withheld_figure_ids) !==
+      JSON.stringify(pin.held_figures) ||
+    receipt.canonical_file !== 'canonical-reaudit-r2.json' ||
+    primaryQa.result !== 'WEB_TRANSLATION_QA_PASSED_WITH_SOURCE_HOLDS' ||
+    primaryQa.independent_of_author !== true ||
+    primaryQa.source_sha256 !== pin.source ||
+    primaryQa.canonical_sha256 !== pin.canonical ||
+    primaryQa.p0_count !== 0 ||
+    primaryQa.p1_count !== 0 ||
+    primaryQa.publication_status !== 'UNPUBLISHED' ||
+    webQa.product_id !== slug ||
+    webQa.qa_status !== 'PASS_W5_PRIVATE_EDITORIAL_REVIEW' ||
+    webQa.web_gate !== 'WEB_HOLD' ||
+    webQa.public_release_approved !== false ||
+    webQa.unresolved_p0 !== 0 ||
+    webQa.unresolved_p1 !== 0 ||
+    summaryQa.status !== 'ACCEPTED' ||
+    summaryQa.p0_count !== 0 ||
+    summaryQa.p1_count !== 0 ||
+    summaryQa.source.sha256 !== pin.source ||
+    summaryQa.canonical.sha256 !== pin.canonical ||
+    summaryQa.layout_current.sha256 !== pin.layout ||
+    summaryQa.historical_primary_translation_qa.sha256 !== pin.qa ||
+    fullReceipt.mdx_sha256 !== pin.fullMdx ||
+    fullReceipt.canonical_sha256 !== pin.canonical ||
+    fullReceipt.layout_sha256 !== pin.layout ||
+    fullReceipt.translation_qa_sha256 !== pin.qa ||
+    !['full', 'guarded'].every((variant) => {
+      const review = webQa.variants?.[variant];
+      const expectedPacket = variant === 'full' ? pin.fullPacket : pin.packet;
+      const expectedMdx = variant === 'full' ? pin.fullMdx : pin.mdx;
+      return (
+        review?.status === 'PASS_W5_PRIVATE_EDITORIAL_REVIEW' &&
+        review.receipt_sha256 === expectedPacket &&
+        review.original_mdx_sha256 === expectedMdx &&
+        review.source_sha256 === pin.source &&
+        review.canonical_sha256 === pin.canonical &&
+        review.layout_sha256 === pin.layout &&
+        review.translation_qa_sha256 === pin.qa &&
+        review.summary_delta_qa_sha256 === pin.summaryQa
+      );
+    })
+  )
+    throw new Error('Unexpected reviewed scope: ' + slug);
+  let mdx = check(
+    await readFile(join(packetRoot, slug, receipt.pages[0].file)),
+    pin.mdx,
+    slug + ' MDX',
+  ).toString('utf8');
+  const notice =
+    '適用資料：Radiolink ' +
+    pin.model +
+    ' 公式英語取扱説明書（文書版・発行日不明、' +
+    receipt.source.page_count +
+    '頁）。製品・Firmwareの適用範囲は原典記載によります。';
+  if (mdx.split(notice).length !== 2)
+    throw new Error('Missing edition notice: ' + slug);
+  mdx = mdx.replace(
+    notice,
+    '適用資料：Radiolink ' +
+      pin.model +
+      ' 公式英語取扱説明書（' +
+      receipt.source.page_count +
+      '頁）。原典に版番号や発行日の記載はありません。製品・Firmwareの適用範囲は原典記載によります。',
+  );
+  const path = 'src/content/docs/manuals/' + slug + '/index.mdx';
+  for (const [before, after] of Object.entries(pin.public_notices ?? {})) {
+    if (mdx.split(before).length !== 2)
+      throw new Error('Missing pinned public notice: ' + slug);
+    mdx = mdx.replace(before, after);
+  }
+  const original = check(
+    git(process.cwd(), profile.site_base + ':' + path),
+    pin.previous,
+    path,
+  );
+  for (const [oldId, targetId] of Object.entries(pin.heading_aliases ?? {})) {
+    const target = `<span id="${targetId}"></span>`;
+    if (mdx.split(target).length !== 2 || mdx.includes(`id="${oldId}"`))
+      throw new Error('Invalid historical heading alias: ' + oldId);
+    mdx = mdx.replace(target, `<span id="${oldId}"></span>\n${target}`);
+  }
+  const assets = new Map();
+  for (const figure of receipt.figures) {
+    const name = figure.path.split('/').at(-1);
+    assets.set(name, await sourceFile(dir + figure.path, figure.sha256));
+  }
+  const publicDir = 'public/assets/radiolink/' + slug + '/web-ja-v1';
+  const existing = await readdir(publicDir);
+  for (const figure of receipt.figures)
+    check(
+      await readFile(join(publicDir, figure.path.split('/').at(-1))),
+      figure.sha256,
+      'existing figure ' + figure.figure_id,
+    );
+  const retiring = new Set();
+  for (const figure of manifest.figures) {
+    if (!pin.held_figures.includes(figure.figure_id)) continue;
+    const name = figure.path.split('/').at(-1);
+    if (!name || !/^[a-z0-9-]+\.(?:png|jpeg|jpg)$/.test(name))
+      throw new Error('Invalid retired figure name: ' + slug);
+    if (!existing.includes(name)) continue;
+    const path = resolve(publicDir, name);
+    check(await readFile(path), figure.sha256, 'retired figure ' + name);
+    retiring.add(path);
+    retired.add(path);
+  }
+  for (const name of existing)
+    if (
+      !assets.has(name) &&
+      !pin.decorative_legacy.includes(name) &&
+      !retiring.has(resolve(publicDir, name))
+    )
+      throw new Error('Unreviewed legacy figure: ' + name);
+  for (const blocked of pin.blocked_assets ?? [])
+    for (const path of await walk('public'))
+      if (
+        !retiring.has(resolve(path)) &&
+        (await stat(path)).size === blocked.bytes &&
+        sha(await readFile(path)) === blocked.sha256
+      )
+        throw new Error('Held figure remains publicly accessible: ' + path);
+  const result = buildGuardedRelease({
+    slug,
+    model: pin.model,
+    originalMdx: original.toString('utf8'),
+    pages: [{ route: receipt.route, title: receipt.pages[0].title, mdx }],
+    assets,
+    release: { canonical_sha256: pin.canonical },
+  });
+  for (const [file, bytes] of result.files) files.set(file, bytes);
+  const release = result.releases[0];
+  const entry = {
+    product_id: slug,
+    model: pin.model,
+    route: receipt.route,
+    product_route: receipt.product_route,
+    source: receipt.source,
+    canonical_revision: receipt.canonical_revision,
+    canonical_sha256: pin.canonical,
+    mdx_sha256: release.mdx_sha256,
+    translation_qa_sha256: pin.qa,
+    source_web_qa_sha256: pin.webQa,
+    summary_delta_qa_sha256: pin.summaryQa,
+    publication_status: 'UNPUBLISHED',
+    publication_readiness: 'WEB_QA_REQUIRED',
+    web_qa_status: 'PENDING_INDEPENDENT_PRODUCTION_W5',
+    projection: 'WITHHELD_OPERATIONS',
+    release_pages: [
+      {
+        route: release.route,
+        title: receipt.pages[0].title,
+        mdx_sha256: release.mdx_sha256,
+      },
+    ],
+  };
+  registry.manuals = [
+    ...registry.manuals.filter((m) => m.product_id !== slug),
+    entry,
+  ];
+  const index = initial.findIndex((m) => m.route === receipt.route);
+  if (index < 0) throw new Error('Missing prior release: ' + slug);
+  initial[index] = release;
+  proofs.push({
+    product_id: slug,
+    source_sha256: pin.source,
+    canonical_sha256: pin.canonical,
+    layout_sha256: pin.layout,
+    translation_qa_sha256: pin.qa,
+    source_web_qa_sha256: pin.webQa,
+    summary_delta_qa_sha256: pin.summaryQa,
+    full_packet_sha256: pin.fullPacket,
+    packet_sha256: pin.packet,
+    source_mdx_sha256: pin.mdx,
+    previous_mdx_sha256: pin.previous,
+    release_before: historical.find((m) => m.route === receipt.route),
+    release_after: release,
+    legacy_ids: legacyIds(original.toString('utf8')),
+    withheld_unit_ids: pin.held,
+    withheld_figure_ids: pin.held_figures,
+    visible_figures: receipt.figures.map((f) => ({
+      figure_id: f.figure_id,
+      path: f.path,
+      sha256: f.sha256,
+    })),
+    production_w5: 'PENDING_INDEPENDENT',
+    publication_qualification: 'PENDING_INDEPENDENT_PRODUCTION_W5',
+  });
+}
+files.set(
+  registryPath,
+  await format(JSON.stringify(registry), { parser: 'json' }),
+);
+files.set(initialPath, JSON.stringify(initial, null, 2) + '\n');
+files.set(
+  'docs/r6f-r6fg-guarded-release-jan01.json',
+  await format(JSON.stringify(proofs), { parser: 'json' }),
+);
+if (options.includes('--write')) {
+  for (const [file, bytes] of files) {
+    await mkdir(dirname(file), { recursive: true });
+    await writeFile(file, bytes);
+  }
+  for (const path of retired) await unlink(path);
+}
+console.log(
+  JSON.stringify(
+    proofs.map(
+      ({ product_id, release_after, legacy_ids, visible_figures }) => ({
+        product_id,
+        release_after,
+        legacy_ids: legacy_ids.length,
+        visible_figures: visible_figures.length,
+      }),
+    ),
+    null,
+    2,
+  ),
+);

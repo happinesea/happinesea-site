@@ -9,7 +9,12 @@ import restorations from '../../src/data/manuals/fidelity-restorations.json' wit
 import released from '../../src/data/manuals/initial-release.json' with { type: 'json' };
 import earlierGuarded from '../../docs/r6dsm-r8fm-guarded-release-dec30.json' with { type: 'json' };
 import batch2Guarded from '../../docs/receiver-batch2-guarded-release-dec31.json' with { type: 'json' };
-const receiverGuarded = [...earlierGuarded, ...batch2Guarded];
+import receiverCandidates from '../../docs/r6f-r6fg-guarded-release-jan01.json' with { type: 'json' };
+const receiverGuarded = [
+  ...earlierGuarded,
+  ...batch2Guarded,
+  ...receiverCandidates,
+];
 
 const sha = (bytes) => createHash('sha256').update(bytes).digest('hex');
 const normalized = (text) => text.replace(/\s+/g, ' ').trim();

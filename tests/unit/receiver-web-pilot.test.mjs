@@ -7,7 +7,8 @@ import catalogue from '../../src/data/product-catalogue.json' with { type: 'json
 import { manualCards } from '../../src/lib/manual-directory.mjs';
 import earlierGuarded from '../../docs/r6dsm-r8fm-guarded-release-dec30.json' with { type: 'json' };
 import batch2Guarded from '../../docs/receiver-batch2-guarded-release-dec31.json' with { type: 'json' };
-const guarded = [...earlierGuarded, ...batch2Guarded];
+import receiverGuarded from '../../docs/r6f-r6fg-guarded-release-jan01.json' with { type: 'json' };
+const guarded = [...earlierGuarded, ...batch2Guarded, ...receiverGuarded];
 
 const sha = (bytes) => crypto.createHash('sha256').update(bytes).digest('hex');
 test('five receiver publication copies retain source/canonical identities and safe holds', () => {
@@ -46,8 +47,8 @@ test('five receiver publication copies retain source/canonical identities and sa
         .find((m) => m.id === manual.product_id)
         .links.some((l) => l.href === manual.route),
     );
-    for (const f of manual.figures) {
-      const file = `public/assets/radiolink/${manual.product_id}/web-ja-v1/${f.path.split('/').at(-1)}`;
+    for (const f of projection?.visible_figures ?? manual.figures) {
+      const file = `public/assets/radiolink/${manual.product_id}/web-ja-v1/${(f.path ?? manual.figures.find((item) => item.figure_id === f.figure_id).path).split('/').at(-1)}`;
       assert.equal(sha(fs.readFileSync(file)), f.sha256);
     }
     const assets = fs.readdirSync(
