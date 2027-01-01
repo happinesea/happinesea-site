@@ -10,6 +10,7 @@ import batch4 from '../../src/data/manuals/receiver-web-batch4.json' with { type
 import all from '../../src/lib/receiver-manuals.mjs';
 import { manualCards } from '../../src/lib/manual-directory.mjs';
 
+import receiverGuarded from '../../docs/r6f-r6fg-guarded-release-jan01.json' with { type: 'json' };
 const sha = (bytes) => crypto.createHash('sha256').update(bytes).digest('hex');
 test('batch5 copies retain independent provenance, untranslated original figures and safe holds', () => {
   assert(
@@ -48,7 +49,15 @@ test('batch5 copies retain independent provenance, untranslated original figures
     const mdx = fs.readFileSync(
       `src/content/docs/manuals/${m.product_id}/index.mdx`,
     );
-    assert.equal(sha(mdx), m.mdx_sha256);
+    const projection = receiverGuarded.find(
+      (p) => p.product_id === m.product_id,
+    );
+    if (projection)
+      assert.equal(projection.release_before.mdx_sha256, m.mdx_sha256);
+    assert.equal(
+      sha(mdx),
+      projection?.release_after.mdx_sha256 ?? m.mdx_sha256,
+    );
     assert.equal(
       (mdx.toString().match(/data-translation-unit=/g) ?? []).length,
       m.unit_ids.length,
@@ -64,7 +73,7 @@ test('batch5 copies retain independent provenance, untranslated original figures
         .links.some((l) => l.href === m.route),
     );
     const dir = `public/assets/radiolink/${m.product_id}/web-ja-v1`;
-    for (const f of m.figures)
+    for (const f of projection?.visible_figures ?? m.figures)
       assert.equal(
         sha(fs.readFileSync(`${dir}/${f.path.split('/').at(-1)}`)),
         f.sha256,

@@ -369,6 +369,64 @@
       "source_asset_inventory_sha256": "c5b8388edb9ab9c90794d77021b45df14cb864bcca50af8731826338eb6705f3",
       "publication_qualification": "PENDING_INDEPENDENT_PRODUCTION_W5",
       "web_qa_status": "PENDING_INDEPENDENT_PRODUCTION_W5"
+    },
+    {
+      "product_id": "r6f",
+      "model": "R6F",
+      "route": "/manuals/r6f/",
+      "product_route": "/radiolink/r6f/",
+      "source": {
+        "document_id": "r6f_manual",
+        "repository_path": "sources/en/r6f_manual.pdf",
+        "sha256": "36f543e7af6d65f0c923b5f178a650c47241c1488fc7e67dc82ce4f224196321",
+        "source_url": "https://www.radiolink.com/download/c4d931a0cc50d85319175e2d6cc9911c.pdf",
+        "version": null,
+        "page_count": 2
+      },
+      "canonical_revision": "web-ja-v1-reaudit-r1",
+      "canonical_sha256": "af1366c923f79873ecf491026c47b0e9804532d72b745a0d28c851d7c038e7b6",
+      "mdx_sha256": "e35d8cfc733301644e2eb96eb6bb253a766455f9e58dd666e189391aa8cb6481",
+      "translation_qa_sha256": "cb06d9d2d6503c1833f475043f8c6905a9635e50b84fae16708db92b64f0856f",
+      "publication_status": "UNPUBLISHED",
+      "publication_readiness": "WEB_QA_REQUIRED",
+      "web_qa_status": "PENDING_INDEPENDENT_PRODUCTION_W5",
+      "projection": "WITHHELD_OPERATIONS",
+      "release_pages": [
+        {
+          "route": "/manuals/r6f/",
+          "title": "R6F 日本語取扱説明書",
+          "mdx_sha256": "e35d8cfc733301644e2eb96eb6bb253a766455f9e58dd666e189391aa8cb6481"
+        }
+      ]
+    },
+    {
+      "product_id": "r6fg",
+      "model": "R6FG",
+      "route": "/manuals/r6fg/",
+      "product_route": "/radiolink/r6fg/",
+      "source": {
+        "document_id": "r6fg_manual",
+        "repository_path": "sources/en/r6fg_manual.pdf",
+        "sha256": "8f761d195cc4efc9d9838bd6b5ea7dc499568f78b622de84a7834e09f8b7d340",
+        "source_url": "https://www.radiolink.com/download/5aca7aefc102178fbb55fffab4efa7d0.pdf",
+        "version": null,
+        "page_count": 3
+      },
+      "canonical_revision": "web-ja-v1-reaudit-r1",
+      "canonical_sha256": "5c06de66306ea81ed1e1e85b6807c73ed170b7c694921c5ba66d2c6b0aa39131",
+      "mdx_sha256": "2f7c31d00fae966b26053a5de81c6a079a042d218c4aa3023c4ebff9695e6d21",
+      "translation_qa_sha256": "cb06d9d2d6503c1833f475043f8c6905a9635e50b84fae16708db92b64f0856f",
+      "publication_status": "UNPUBLISHED",
+      "publication_readiness": "WEB_QA_REQUIRED",
+      "web_qa_status": "PENDING_INDEPENDENT_PRODUCTION_W5",
+      "projection": "WITHHELD_OPERATIONS",
+      "release_pages": [
+        {
+          "route": "/manuals/r6fg/",
+          "title": "R6FG 日本語取扱説明書",
+          "mdx_sha256": "2f7c31d00fae966b26053a5de81c6a079a042d218c4aa3023c4ebff9695e6d21"
+        }
+      ]
     }
   ]
 }

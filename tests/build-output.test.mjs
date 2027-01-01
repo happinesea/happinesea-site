@@ -1509,13 +1509,9 @@ test('manual rendering omits editorial states and preserves source safety warnin
     r6f,
     /アンテナは金属やカーボンなどの導電性材料から少なくとも0.5インチ離し/,
   );
-  const r6fEntry = receiverManuals.manuals.find(
-    (entry) => entry.product_id === 'r6f',
-  );
-  assert.match(r6f, /data-source-figure="r6f-p1-f3"/);
-  assert.match(r6f, /写真の表示はRadioLink、R6F V2/);
-  for (const id of r6fEntry.withheld_figure_ids)
-    assert(!r6f.includes(`data-source-figure="${id}"`));
+  assert.match(r6f, /本体の世代と端子の対応が確認できるまで/);
+  assert.doesNotMatch(r6f, /data-source-figure="r6f-p1-f3"/);
+  assert.match(r6f, /「in one second」の1秒の起点と押下時間は確認待ち/);
   const byme = await route('manuals/byme-db/index.html');
   assert.match(byme, /V1\.0、13頁/);
 
