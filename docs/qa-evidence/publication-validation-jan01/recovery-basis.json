@@ -1,0 +1,19 @@
+{
+  "historical_deploy_run": 53177633994,
+  "attempt1": {
+    "failure": "HTTP503 first-party existing AT9Spro image",
+    "url": "https://happinesea.com/assets/radiolink/at9s-pro/web-ja-v1/at9spro-p32-f8.jpeg",
+    "subsequent_HTTP": 200,
+    "raw_SHA256": "3075269a0fa60d150f865028409454c132c20819db6026c2b11d8a82bff493dd",
+    "exact_source_asset": true
+  },
+  "attempt2": {
+    "failure": "HTTP503 different existing WordPress image",
+    "url": "https://happinesea.com/assets/insights/wordpress/114-body-1-43c83916f09b.webp"
+  },
+  "historical_run_status": "FAILED_NOT_SUCCESS",
+  "fix": "503 only, at most three attempts with500/1500ms wait; final response still subject to unchanged HTTP200/hash checks. No accepted404 or persistent503; exceptions propagate.",
+  "new_fix_CI": "NOT_EXECUTED_YET",
+  "independent_review": "docs/publication-fetch-retry-code-qa-jan01.json",
+  "native_302_log_sha256": "95e4680193712df7fb9361373861a285570a1560b4c23a3e655a6e1206a37f4b"
+}
