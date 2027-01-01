@@ -492,6 +492,37 @@
           "mdx_sha256": "c14513bf11834e0d50deda981171e12681298ee65d396a46c89f017005d917ae"
         }
       ]
+    },
+    {
+      "product_id": "r8xm",
+      "model": "R8XM",
+      "route": "/manuals/r8xm/",
+      "product_route": "/radiolink/r8xm/",
+      "source": {
+        "document_id": "r8xm_manual",
+        "repository_path": "sources/en/r8xm_manual.pdf",
+        "sha256": "575827a403a76c87e032405baecc20666d2910f8d8608efa691b76891826b6db",
+        "source_url": "https://www.radiolink.com/download/91dd196cc3e9100f91d18977db44b482.pdf",
+        "version": null,
+        "page_count": 7
+      },
+      "canonical_revision": "web-ja-reaudit-r1",
+      "canonical_sha256": "4864450df56485eab0b17e59910a8e5a8b5d741dd9a1a6425dcae179b3241d9e",
+      "mdx_sha256": "174a95eb51130f941a75147fae4fa7781ac20fc36517c3707487a8ce687f5eb0",
+      "translation_qa_sha256": "f3d2b8c170647715a3577996902f02c21a7a15119afb70c829daa59d7cbbec93",
+      "source_web_qa_sha256": "8aad21b428a4a0687f84a8a284d6687cb5a58a493fa65d9357ec7eecddcaf1a3",
+      "source_code_qa_sha256": "468c62b9d5c3fd33b2d1ed0437efb993464b2ccd6d78f42bf2fed699b5a1d4c2",
+      "publication_status": "UNPUBLISHED",
+      "publication_readiness": "WEB_QA_REQUIRED",
+      "web_qa_status": "PENDING_INDEPENDENT_PRODUCTION_W5",
+      "projection": "WITHHELD_OPERATIONS",
+      "release_pages": [
+        {
+          "route": "/manuals/r8xm/",
+          "title": "R8XM 日本語取扱説明書",
+          "mdx_sha256": "174a95eb51130f941a75147fae4fa7781ac20fc36517c3707487a8ce687f5eb0"
+        }
+      ]
     }
   ]
 }

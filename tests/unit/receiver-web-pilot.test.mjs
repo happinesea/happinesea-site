@@ -1,3 +1,4 @@
+import r8xmGuarded from '../../docs/r8xm-guarded-release-jan02.json' with { type: 'json' };
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -14,6 +15,7 @@ const guarded = [
   ...batch2Guarded,
   ...receiverGuarded,
   ...batch3Guarded,
+  ...r8xmGuarded,
 ];
 
 const sha = (bytes) => crypto.createHash('sha256').update(bytes).digest('hex');

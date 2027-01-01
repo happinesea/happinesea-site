@@ -1,3 +1,4 @@
+import r8xmGuarded from '../../docs/r8xm-guarded-release-jan02.json' with { type: 'json' };
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
@@ -221,6 +222,15 @@ test('critical restoration updates no unrelated metadata records or release memb
     } else if (snapshot.path === 'src/data/manuals/initial-release.json') {
       assert.deepEqual(records[twcIndex], twcProof.release_entry_after);
       records[twcIndex] = twcProof.release_entry_before;
+    }
+    if (snapshot.path === 'src/data/manuals/initial-release.json') {
+      for (const proof of r8xmGuarded) {
+        const index = records.findIndex(
+          (entry) => entry.route === proof.release_after.route,
+        );
+        assert.deepEqual(records[index], proof.release_after);
+        records[index] = proof.release_before;
+      }
     }
     // Later source-bound PRM03 isolation changes only this existing release binding.
     // Reconstruct that historical field for the immutable unrelated-record audit.
