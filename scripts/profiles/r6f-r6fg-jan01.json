@@ -1,5 +1,5 @@
 {
-  "source_revision": "e21dabeac973c00b84dbb62817a6dd3397c74ded",
+  "source_revision": "fbec3f48a456aa7c183deb049ddae33578008fc2",
   "site_base": "b08277e207c97e0ef901afe83ba7e39a60e8bd04",
   "tools": {
     "tools/web_edition.py": "1ca647b648e88bdac0061a756c50e6b31090d57be53a2a7dce42dcea413564c7",
@@ -11,14 +11,14 @@
       "model": "R6F",
       "source": "36f543e7af6d65f0c923b5f178a650c47241c1488fc7e67dc82ce4f224196321",
       "source_file": "sources/en/r6f_manual.pdf",
-      "canonical": "af1366c923f79873ecf491026c47b0e9804532d72b745a0d28c851d7c038e7b6",
-      "layout": "645bcd12fdaf1809bdf09408d0f9b7e2fb89d70a871deb4de92a5d94c1ba2e9f",
-      "qa": "c7d95636b2e76536c0f7012aa814b826aff3ab9a8572eb592c7c0ad4096718c7",
-      "webQa": "cb06d9d2d6503c1833f475043f8c6905a9635e50b84fae16708db92b64f0856f",
-      "packet": "773eacfe765ee3fbb3c7e08bc0ec622bc69589aaf0b78f806a27a16be22d08e2",
-      "mdx": "dc3a7ae8a389a1ab6b8233e908643c0b2b3db9ae3cf92e6fd5e1e5993a6be554",
+      "canonical": "924bf4068897d3affb48c8333d696b6a47f8493cb8b0f5a75f42be5aef584224",
+      "layout": "73c6a5c85ae5eff6c70b4673b879671441159583381031a7811350e145944718",
+      "qa": "c18a0c1de0d6c6dd8df7d2585fd0f37f4a87f3418f00c264a1869870e33b4589",
+      "webQa": "4da8dda3e8914a588288f109fd47ac73582ae32a1e0f86db5984ed8782b34385",
+      "packet": "58ed067d5a512c497794900bc9bdec39c7aab98a0ffa4739cb6069be2d681b95",
+      "mdx": "be8ecf06ed4bf3e3a655bbe9e3e02d6e254b1dfc2da7492684eb24979457566f",
       "previous": "fb986be0b3930b407134abdb36e0442e77a8bf8b1d9ba9720c581dd1f4ae0094",
-      "held": ["r6f-w009", "r6f-w006"],
+      "held": ["r6f-w009", "r6f-w006", "r6f-w012"],
       "held_figures": ["r6f-p1-f3", "r6f-p2-f1"],
       "unit_count": 15,
       "figure_count": 2,
@@ -46,18 +46,21 @@
         "r6f-w013",
         "r6f-w014"
       ],
-      "manifest": "2e7fa49726728e7de0673850e8adee50eb61000bb77f3f9694e1213deb21956b"
+      "manifest": "2e7fa49726728e7de0673850e8adee50eb61000bb77f3f9694e1213deb21956b",
+      "summaryQa": "a178b1e81e237fbf797f432d9e999203432d9325525444f52a26db274667f48f",
+      "fullPacket": "354b7095fb275c4900adb9e3d75ead4b0db92ce4cc4a99e467bfa4ba250d3a93",
+      "fullMdx": "1788fc07d9e79016727d072e31c3af6cfc6a18b1f2254a690b46966e0b921046"
     },
     "r6fg": {
       "model": "R6FG",
       "source": "8f761d195cc4efc9d9838bd6b5ea7dc499568f78b622de84a7834e09f8b7d340",
       "source_file": "sources/en/r6fg_manual.pdf",
-      "canonical": "5c06de66306ea81ed1e1e85b6807c73ed170b7c694921c5ba66d2c6b0aa39131",
-      "layout": "84a2444bcffd0018aa518f8d194295d658bb71047fd0cee68ffb8ea5d86209fd",
-      "qa": "66603301024f27dcc6a0493df0b44ee092436216d7585476cf494b3ad74a7ed4",
-      "webQa": "cb06d9d2d6503c1833f475043f8c6905a9635e50b84fae16708db92b64f0856f",
-      "packet": "851d8056677247c8b1b39401bea858321ef921f114723dcb6c8c1eb36a32b8c3",
-      "mdx": "c32c5e97ea4eadd566946c5da608661b31fc113cdd1371565043ffa8693946a1",
+      "canonical": "97e447893ad45eeedb89582ea51fef2a4e006cf738ac24a4edc36a274e23906e",
+      "layout": "ea1459f9bc18a9a6a30f62dff185aa743704793cf19ab0bb8a5d96ac885ae693",
+      "qa": "44e55da72c7067b1d99bdae3238af2e186972bd0aa76b323025d0f57690b9921",
+      "webQa": "07db2c5c96c9ec83581c5a80a0abadca0300b28c40b7088cdf0f768a806cec98",
+      "packet": "9157550090e234742b8f7fdafe0638627280534a288a8cb46bc98bd3f88611cf",
+      "mdx": "f20e5d052e4bffe13b73e458dd3422683883da34d7591ff5cce20191d7136318",
       "previous": "8bed622d97c59030624a875a075518af60af4c2d7e0ad21ea0b041fdbf22d86d",
       "held": [
         "r6fg-w007",
@@ -87,6 +90,7 @@
         "r6fg-w035",
         "r6fg-w036",
         "r6fg-w037",
+        "r6fg-w048",
         "r6fg-w059"
       ],
       "held_figures": ["r6fg-p1-f3", "r6fg-p2-f1", "r6fg-p3-f1"],
@@ -162,7 +166,10 @@
         "r6fg-w061",
         "r6fg-w062"
       ],
-      "manifest": "e50e7c7046bd2e6d792880cc6eb16aa836add2f95c8265d7cf6e7407ed88ca15"
+      "manifest": "e50e7c7046bd2e6d792880cc6eb16aa836add2f95c8265d7cf6e7407ed88ca15",
+      "summaryQa": "e178c9cb9a11f4961133732920f94ea5ce4fafd6d81cfd1c70dba462c8947e3f",
+      "fullPacket": "5ac68f9ad872b67a3944e24f84c762cba51b7906601155a90e2c2a6f12ebf982",
+      "fullMdx": "b891351e303cdf71988048e49e38823f841686f3149fdaea311ed026d2a77b07"
     }
   },
   "tool_git_blobs": {

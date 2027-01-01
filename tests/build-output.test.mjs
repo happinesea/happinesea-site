@@ -1511,7 +1511,7 @@ test('manual rendering omits editorial states and preserves source safety warnin
   );
   assert.match(r6f, /本体の世代と端子の対応が確認できるまで/);
   assert.doesNotMatch(r6f, /data-source-figure="r6f-p1-f3"/);
-  assert.match(r6f, /「in one second」の1秒の起点と押下時間は確認待ち/);
+  assert.match(r6f, /「in one second」の起点と押下時間は未確認/);
   const byme = await route('manuals/byme-db/index.html');
   assert.match(byme, /V1\.0、13頁/);
 

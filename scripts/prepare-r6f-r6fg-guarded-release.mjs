@@ -91,18 +91,25 @@ async function walk(directory) {
 for (const [slug, pin] of Object.entries(profile.products)) {
   const dir = 'manuals/' + slug + '/web-ja-v1/';
   await sourceFile(pin.source_file, pin.source);
-  await sourceFile(dir + 'canonical-reaudit-r1.json', pin.canonical);
+  await sourceFile(dir + 'canonical-reaudit-r2.json', pin.canonical);
   await sourceFile(dir + 'web-layout.json', pin.layout);
   const manifest = json(await sourceFile(dir + 'manifest.json', pin.manifest));
-  await sourceFile(dir + 'canonical-reaudit-r1-qa.json', pin.qa);
-  const qaPath = 'docs/manual-quality-reaudit-web-qa.json';
-  const reviews = json(
-    await sourceFile(qaPath, pin.webQa),
-  ).continuation_dec27_pending_scope;
-  const webQa =
-    reviews[
-      slug === 'r6f' ? 'r6f_first_rollout_candidate' : 'r6fg_rollout_candidate'
-    ];
+  const primaryQa = json(
+    await sourceFile(dir + 'canonical-reaudit-r2-qa.json', pin.qa),
+  );
+  const webQa = json(
+    await sourceFile(dir + 'web-qa-return-jan01.json', pin.webQa),
+  );
+  const summaryQa = json(
+    await sourceFile(
+      dir + 'guarded-summary-delta-qa-jan01.json',
+      pin.summaryQa,
+    ),
+  );
+  const fullReceipt = json(
+    await sourceFile(dir + 'full-review-receipt-jan01.json', pin.fullPacket),
+  );
+  await sourceFile(dir + 'withheld-review-receipt-jan01.json', pin.packet);
   const receipt = json(
     check(
       await readFile(join(packetRoot, slug, 'receipt.json')),
@@ -124,13 +131,46 @@ for (const [slug, pin] of Object.entries(profile.products)) {
     JSON.stringify(receipt.withheld_unit_ids) !== JSON.stringify(pin.held) ||
     JSON.stringify(receipt.withheld_figure_ids) !==
       JSON.stringify(pin.held_figures) ||
-    webQa.publication_readiness !== 'WEB_HOLD' ||
-    webQa.canonical_sha256 !== pin.canonical ||
-    webQa.layout_sha256 !== pin.layout ||
-    webQa.translation_qa_sha256 !== pin.qa ||
-    webQa.guarded_variant_QA?.W5 !==
-      'PASS_INDEPENDENT_EDITORIAL_PREVIEW_LUNA' ||
-    webQa.guarded_variant_QA?.receipt_sha256 !== pin.packet
+    receipt.canonical_file !== 'canonical-reaudit-r2.json' ||
+    primaryQa.result !== 'WEB_TRANSLATION_QA_PASSED_WITH_SOURCE_HOLDS' ||
+    primaryQa.independent_of_author !== true ||
+    primaryQa.source_sha256 !== pin.source ||
+    primaryQa.canonical_sha256 !== pin.canonical ||
+    primaryQa.p0_count !== 0 ||
+    primaryQa.p1_count !== 0 ||
+    primaryQa.publication_status !== 'UNPUBLISHED' ||
+    webQa.product_id !== slug ||
+    webQa.qa_status !== 'PASS_W5_PRIVATE_EDITORIAL_REVIEW' ||
+    webQa.web_gate !== 'WEB_HOLD' ||
+    webQa.public_release_approved !== false ||
+    webQa.unresolved_p0 !== 0 ||
+    webQa.unresolved_p1 !== 0 ||
+    summaryQa.status !== 'ACCEPTED' ||
+    summaryQa.p0_count !== 0 ||
+    summaryQa.p1_count !== 0 ||
+    summaryQa.source.sha256 !== pin.source ||
+    summaryQa.canonical.sha256 !== pin.canonical ||
+    summaryQa.layout_current.sha256 !== pin.layout ||
+    summaryQa.historical_primary_translation_qa.sha256 !== pin.qa ||
+    fullReceipt.mdx_sha256 !== pin.fullMdx ||
+    fullReceipt.canonical_sha256 !== pin.canonical ||
+    fullReceipt.layout_sha256 !== pin.layout ||
+    fullReceipt.translation_qa_sha256 !== pin.qa ||
+    !['full', 'guarded'].every((variant) => {
+      const review = webQa.variants?.[variant];
+      const expectedPacket = variant === 'full' ? pin.fullPacket : pin.packet;
+      const expectedMdx = variant === 'full' ? pin.fullMdx : pin.mdx;
+      return (
+        review?.status === 'PASS_W5_PRIVATE_EDITORIAL_REVIEW' &&
+        review.receipt_sha256 === expectedPacket &&
+        review.original_mdx_sha256 === expectedMdx &&
+        review.source_sha256 === pin.source &&
+        review.canonical_sha256 === pin.canonical &&
+        review.layout_sha256 === pin.layout &&
+        review.translation_qa_sha256 === pin.qa &&
+        review.summary_delta_qa_sha256 === pin.summaryQa
+      );
+    })
   )
     throw new Error('Unexpected reviewed scope: ' + slug);
   let mdx = check(
@@ -230,7 +270,9 @@ for (const [slug, pin] of Object.entries(profile.products)) {
     canonical_revision: receipt.canonical_revision,
     canonical_sha256: pin.canonical,
     mdx_sha256: release.mdx_sha256,
-    translation_qa_sha256: pin.webQa,
+    translation_qa_sha256: pin.qa,
+    source_web_qa_sha256: pin.webQa,
+    summary_delta_qa_sha256: pin.summaryQa,
     publication_status: 'UNPUBLISHED',
     publication_readiness: 'WEB_QA_REQUIRED',
     web_qa_status: 'PENDING_INDEPENDENT_PRODUCTION_W5',
@@ -256,7 +298,9 @@ for (const [slug, pin] of Object.entries(profile.products)) {
     canonical_sha256: pin.canonical,
     layout_sha256: pin.layout,
     translation_qa_sha256: pin.qa,
-    prior_web_qa_sha256: pin.webQa,
+    source_web_qa_sha256: pin.webQa,
+    summary_delta_qa_sha256: pin.summaryQa,
+    full_packet_sha256: pin.fullPacket,
     packet_sha256: pin.packet,
     source_mdx_sha256: pin.mdx,
     previous_mdx_sha256: pin.previous,

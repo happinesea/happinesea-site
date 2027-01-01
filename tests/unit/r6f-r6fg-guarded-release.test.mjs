@@ -20,7 +20,12 @@ for (const proof of proofs) {
     assert.equal(entry.canonical_sha256, pin.canonical);
     assert.equal(proof.layout_sha256, pin.layout);
     assert.equal(proof.translation_qa_sha256, pin.qa);
-    assert.equal(proof.prior_web_qa_sha256, pin.webQa);
+    assert.equal(proof.source_web_qa_sha256, pin.webQa);
+    assert.equal(proof.summary_delta_qa_sha256, pin.summaryQa);
+    assert.equal(proof.full_packet_sha256, pin.fullPacket);
+    assert.equal(entry.translation_qa_sha256, pin.qa);
+    assert.equal(entry.source_web_qa_sha256, pin.webQa);
+    assert.equal(entry.summary_delta_qa_sha256, pin.summaryQa);
     assert.equal(proof.packet_sha256, pin.packet);
     assert.equal(proof.source_mdx_sha256, pin.mdx);
     assert.equal(proof.previous_mdx_sha256, pin.previous);
@@ -48,6 +53,18 @@ for (const proof of proofs) {
     assert.deepEqual(proof.withheld_figure_ids, pin.held_figures);
     assert.match(mdx, /原典に版番号や発行日の記載はありません。/);
     assert.doesNotMatch(mdx, /fidelity-preview|manual-fidelity-preview/);
+    if (proof.product_id === 'r6f') {
+      assert(pin.held.includes('r6f-w012'));
+      assert.match(mdx, /製品世代・接続・バインド条件を確認できるまで/);
+      assert.doesNotMatch(mdx, /以上の手順を完了したら、機能を設定し/);
+    } else {
+      assert(pin.held.includes('r6fg-w048'));
+      assert.match(mdx, /給電・バインド・ジャイロ等の適用条件を確認できるまで/);
+      assert.doesNotMatch(
+        mdx,
+        /上記の手順をすべて終えたら、正しく接続された状態/,
+      );
+    }
     assert.equal(
       (mdx.match(/<ManualFigure\s/g) ?? []).length,
       pin.figure_count,

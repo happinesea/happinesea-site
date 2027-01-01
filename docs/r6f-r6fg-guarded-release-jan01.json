@@ -2,12 +2,14 @@
   {
     "product_id": "r6f",
     "source_sha256": "36f543e7af6d65f0c923b5f178a650c47241c1488fc7e67dc82ce4f224196321",
-    "canonical_sha256": "af1366c923f79873ecf491026c47b0e9804532d72b745a0d28c851d7c038e7b6",
-    "layout_sha256": "645bcd12fdaf1809bdf09408d0f9b7e2fb89d70a871deb4de92a5d94c1ba2e9f",
-    "translation_qa_sha256": "c7d95636b2e76536c0f7012aa814b826aff3ab9a8572eb592c7c0ad4096718c7",
-    "prior_web_qa_sha256": "cb06d9d2d6503c1833f475043f8c6905a9635e50b84fae16708db92b64f0856f",
-    "packet_sha256": "773eacfe765ee3fbb3c7e08bc0ec622bc69589aaf0b78f806a27a16be22d08e2",
-    "source_mdx_sha256": "dc3a7ae8a389a1ab6b8233e908643c0b2b3db9ae3cf92e6fd5e1e5993a6be554",
+    "canonical_sha256": "924bf4068897d3affb48c8333d696b6a47f8493cb8b0f5a75f42be5aef584224",
+    "layout_sha256": "73c6a5c85ae5eff6c70b4673b879671441159583381031a7811350e145944718",
+    "translation_qa_sha256": "c18a0c1de0d6c6dd8df7d2585fd0f37f4a87f3418f00c264a1869870e33b4589",
+    "source_web_qa_sha256": "4da8dda3e8914a588288f109fd47ac73582ae32a1e0f86db5984ed8782b34385",
+    "summary_delta_qa_sha256": "a178b1e81e237fbf797f432d9e999203432d9325525444f52a26db274667f48f",
+    "full_packet_sha256": "354b7095fb275c4900adb9e3d75ead4b0db92ce4cc4a99e467bfa4ba250d3a93",
+    "packet_sha256": "58ed067d5a512c497794900bc9bdec39c7aab98a0ffa4739cb6069be2d681b95",
+    "source_mdx_sha256": "be8ecf06ed4bf3e3a655bbe9e3e02d6e254b1dfc2da7492684eb24979457566f",
     "previous_mdx_sha256": "fb986be0b3930b407134abdb36e0442e77a8bf8b1d9ba9720c581dd1f4ae0094",
     "release_before": {
       "route": "/manuals/r6f/",
@@ -16,8 +18,8 @@
     },
     "release_after": {
       "route": "/manuals/r6f/",
-      "canonical_sha256": "af1366c923f79873ecf491026c47b0e9804532d72b745a0d28c851d7c038e7b6",
-      "mdx_sha256": "e35d8cfc733301644e2eb96eb6bb253a766455f9e58dd666e189391aa8cb6481"
+      "canonical_sha256": "924bf4068897d3affb48c8333d696b6a47f8493cb8b0f5a75f42be5aef584224",
+      "mdx_sha256": "3f016ddc2921c3aa9f4eaf6a1d35073a6d740b7fa1fc2bbe1a0ff25922bcd21d"
     },
     "legacy_ids": [
       "r6f-w007",
@@ -41,7 +43,7 @@
       "受信機アンテナの取り付け",
       "仕様"
     ],
-    "withheld_unit_ids": ["r6f-w009", "r6f-w006"],
+    "withheld_unit_ids": ["r6f-w009", "r6f-w006", "r6f-w012"],
     "withheld_figure_ids": ["r6f-p1-f3", "r6f-p2-f1"],
     "visible_figures": [
       {
@@ -61,12 +63,14 @@
   {
     "product_id": "r6fg",
     "source_sha256": "8f761d195cc4efc9d9838bd6b5ea7dc499568f78b622de84a7834e09f8b7d340",
-    "canonical_sha256": "5c06de66306ea81ed1e1e85b6807c73ed170b7c694921c5ba66d2c6b0aa39131",
-    "layout_sha256": "84a2444bcffd0018aa518f8d194295d658bb71047fd0cee68ffb8ea5d86209fd",
-    "translation_qa_sha256": "66603301024f27dcc6a0493df0b44ee092436216d7585476cf494b3ad74a7ed4",
-    "prior_web_qa_sha256": "cb06d9d2d6503c1833f475043f8c6905a9635e50b84fae16708db92b64f0856f",
-    "packet_sha256": "851d8056677247c8b1b39401bea858321ef921f114723dcb6c8c1eb36a32b8c3",
-    "source_mdx_sha256": "c32c5e97ea4eadd566946c5da608661b31fc113cdd1371565043ffa8693946a1",
+    "canonical_sha256": "97e447893ad45eeedb89582ea51fef2a4e006cf738ac24a4edc36a274e23906e",
+    "layout_sha256": "ea1459f9bc18a9a6a30f62dff185aa743704793cf19ab0bb8a5d96ac885ae693",
+    "translation_qa_sha256": "44e55da72c7067b1d99bdae3238af2e186972bd0aa76b323025d0f57690b9921",
+    "source_web_qa_sha256": "07db2c5c96c9ec83581c5a80a0abadca0300b28c40b7088cdf0f768a806cec98",
+    "summary_delta_qa_sha256": "e178c9cb9a11f4961133732920f94ea5ce4fafd6d81cfd1c70dba462c8947e3f",
+    "full_packet_sha256": "5ac68f9ad872b67a3944e24f84c762cba51b7906601155a90e2c2a6f12ebf982",
+    "packet_sha256": "9157550090e234742b8f7fdafe0638627280534a288a8cb46bc98bd3f88611cf",
+    "source_mdx_sha256": "f20e5d052e4bffe13b73e458dd3422683883da34d7591ff5cce20191d7136318",
     "previous_mdx_sha256": "8bed622d97c59030624a875a075518af60af4c2d7e0ad21ea0b041fdbf22d86d",
     "release_before": {
       "route": "/manuals/r6fg/",
@@ -75,8 +79,8 @@
     },
     "release_after": {
       "route": "/manuals/r6fg/",
-      "canonical_sha256": "5c06de66306ea81ed1e1e85b6807c73ed170b7c694921c5ba66d2c6b0aa39131",
-      "mdx_sha256": "2f7c31d00fae966b26053a5de81c6a079a042d218c4aa3023c4ebff9695e6d21"
+      "canonical_sha256": "97e447893ad45eeedb89582ea51fef2a4e006cf738ac24a4edc36a274e23906e",
+      "mdx_sha256": "887e7a69bd8f706f551c0a77cc0d5f7721ff02dfe2aa15bfa2ae251984fb527b"
     },
     "legacy_ids": [
       "r6fg-w001",
@@ -180,6 +184,7 @@
       "r6fg-w035",
       "r6fg-w036",
       "r6fg-w037",
+      "r6fg-w048",
       "r6fg-w059"
     ],
     "withheld_figure_ids": ["r6fg-p1-f3", "r6fg-p2-f1", "r6fg-p3-f1"],
