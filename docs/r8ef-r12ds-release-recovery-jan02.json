@@ -1,0 +1,66 @@
+{
+  "result": "PASS_RELEASE_AUTOMATED_ORIGIN_RECOVERY_AND_UNCHANGED_LIVE_MANUALS",
+  "checked_at_utc": "2027-01-01T22:52:57.863101+00:00",
+  "foundation_PR": 112,
+  "qualified_head": "b12cc013e788a1d7e77d34274b91700d0de75d06",
+  "main_merge": "401cfb11a35867c471f22255522170406731710d",
+  "deploy_run": 53210892868,
+  "jobs": "check/build/deploy/browser-check ALL_SUCCESS",
+  "product_PR": 111,
+  "product_qualified_head": "008d3f9589114618be3787681a7a0325dd47f225",
+  "previous_independent_post_live_QA": "docs/r8ef-r12ds-post-live-qa-jan01.json",
+  "previous_QA_sha256": "4657d92e7e54e15f3b801022a30250dea8f97a3422ce7646d8fe14280ec4cfd8",
+  "previous_QA_git_revision": "df1355d",
+  "historical_failed_run": {
+    "id": 53177633994,
+    "attempts": 2,
+    "status": "FAILED_HTTP503_RETAINED_NOT_RELABELED"
+  },
+  "recovery_scope": "New validator still requires finalHTTP200 and exact HTML/hash checks. Bounded503-only retries; permanent errors and persistent503 still fail. Actual current whole-origin browser job passed; no claim that every recovery needed real503 retry.",
+  "manual_HTML": [
+    {
+      "product": "r8ef",
+      "HTTP": 200,
+      "raw_HTML_equal_previous_independent_live_QA": true,
+      "sha256": "87a3080b5b21aaa2217f9d740724d1550132b4132b532cc06dc55b8306c6eb8e"
+    },
+    {
+      "product": "r12ds",
+      "HTTP": 200,
+      "raw_HTML_equal_previous_independent_live_QA": true,
+      "sha256": "93294931cfdea8179a3f1179d8571e2ed377fecc297fceb3ac2e30e3529a21ae"
+    }
+  ],
+  "all_linked_CSS": [
+    {
+      "url": "/_astro/print.ehPL0gv-.css",
+      "HTTP": 200,
+      "raw_equal_previous_live_CSS": true,
+      "sha256": "4d7d25c3d697e6d36e64afb9edef136e6d2e4c50f70a48000ca90f9b059e3622"
+    },
+    {
+      "url": "/_astro/GoogleServices.B9CjK__W.css",
+      "HTTP": 200,
+      "raw_equal_previous_live_CSS": true,
+      "sha256": "a6f7c8d4fd9a775d589faaf2739f74118eca3564fdd50007e444edcf638e4409"
+    },
+    {
+      "url": "/_astro/index.DM04y3o6.css",
+      "HTTP": 200,
+      "raw_equal_previous_live_CSS": true,
+      "sha256": "70cfb615372fc5fb5bed827586cde7a740b8d8655dc58d8bb3938f217a22ad95"
+    }
+  ],
+  "reuse": "Both entire current reader HTML and all3 raw stylesheets byte-identical to independent111 live evidence; accepted6-view body/image/anchor/visual/realGoogle/search QA reused within exact scope. No duplicate full manual QA.",
+  "publication_scope": "CONTROLLED_PARTIAL_PUBLISHED_POST_LIVE_QA_COMPLETE",
+  "full_book_readiness": "WEB_HOLD",
+  "counts": {
+    "target_products": 83,
+    "global_target_manual_books": null,
+    "quality_improvement_published_books": 12,
+    "quality_improvement_published_products": 12,
+    "independent_post_live_QA_complete_books": 12,
+    "controlled_partial_published_books": 11
+  },
+  "safety": "All source technical holds maintained; no manufacturer/FW approval."
+}
