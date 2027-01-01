@@ -1,3 +1,4 @@
+import r8xmGuarded from '../../docs/r8xm-guarded-release-jan02.json' with { type: 'json' };
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -7,7 +8,7 @@ import all from '../../src/lib/receiver-manuals.mjs';
 import { manualCards } from '../../src/lib/manual-directory.mjs';
 import earlierGuarded from '../../docs/r6dsm-r8fm-guarded-release-dec30.json' with { type: 'json' };
 import batch2Guarded from '../../docs/receiver-batch2-guarded-release-dec31.json' with { type: 'json' };
-const guarded = [...earlierGuarded, ...batch2Guarded];
+const guarded = [...earlierGuarded, ...batch2Guarded, ...r8xmGuarded];
 
 const sha = (bytes) => crypto.createHash('sha256').update(bytes).digest('hex');
 test('batch2 copies retain independent provenance, untranslated original figures and safe holds', () => {
