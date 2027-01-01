@@ -1,0 +1,78 @@
+{
+  "result": "PASS",
+  "qualified_runtime_head": "008d3f9589114618be3787681a7a0325dd47f225",
+  "merge": "9cfdfd3ed52817dfe7dca7b20f290ba085cd6bff",
+  "rows": [
+    {
+      "product": "r8ef",
+      "http": 200,
+      "live_HTML_sha256": "87a3080b5b21aaa2217f9d740724d1550132b4132b532cc06dc55b8306c6eb8e",
+      "local_HTML_sha256": "dd5f1272916b71775e3e80c693c77600ebac4609119010ef837ace2169b9296a",
+      "full_HTML_exact_under_bijective_scope_and_CSS_URL_map": true
+    },
+    {
+      "product": "r12ds",
+      "http": 200,
+      "live_HTML_sha256": "93294931cfdea8179a3f1179d8571e2ed377fecc297fceb3ac2e30e3529a21ae",
+      "local_HTML_sha256": "865f8d63fe90047290d742c7bf6a08e6c8f2c0fd9079a1ecf7e6ee94631ad575",
+      "full_HTML_exact_under_bijective_scope_and_CSS_URL_map": true
+    }
+  ],
+  "stylesheets": [
+    {
+      "old": "/_astro/print.ehPL0gv-.css",
+      "url": "/_astro/print.ehPL0gv-.css",
+      "http": 200,
+      "local_sha256": "4d7d25c3d697e6d36e64afb9edef136e6d2e4c50f70a48000ca90f9b059e3622",
+      "live_sha256": "4d7d25c3d697e6d36e64afb9edef136e6d2e4c50f70a48000ca90f9b059e3622",
+      "entire_CSS_exact_under_same_bijection": true
+    },
+    {
+      "old": "/_astro/GoogleServices.B9CjK__W.css",
+      "url": "/_astro/GoogleServices.B9CjK__W.css",
+      "http": 200,
+      "local_sha256": "a6f7c8d4fd9a775d589faaf2739f74118eca3564fdd50007e444edcf638e4409",
+      "live_sha256": "a6f7c8d4fd9a775d589faaf2739f74118eca3564fdd50007e444edcf638e4409",
+      "entire_CSS_exact_under_same_bijection": true
+    },
+    {
+      "old": "/_astro/index.ByImVCmQ.css",
+      "url": "/_astro/index.DM04y3o6.css",
+      "http": 200,
+      "local_sha256": "2e4fc815718d2c575054e5aff7a1af1269ce09d21c6aefdec567e86d7006b360",
+      "live_sha256": "70cfb615372fc5fb5bed827586cde7a740b8d8655dc58d8bb3938f217a22ad95",
+      "entire_CSS_exact_under_same_bijection": true
+    }
+  ],
+  "scope_bijection": {
+    "astro-myc7gvpc": "astro-g5ptsecz",
+    "astro-arn2qx35": "astro-hkc32dio",
+    "astro-htk3qlex": "astro-htk3qlex",
+    "astro-hgnhzawi": "astro-qb7clj6f",
+    "astro-4oylvttx": "astro-yntsjkba",
+    "astro-qvb6kami": "astro-by6fddyj",
+    "astro-ptgfi3r5": "astro-ptgfi3r5",
+    "astro-lknw7dyy": "astro-b5kgnn7o",
+    "astro-esdodzjg": "astro-2z5xp7gb",
+    "astro-kvio6qat": "astro-r2osgdlg",
+    "astro-kq4inmb4": "astro-ipdry5cl",
+    "astro-jo3xqnes": "astro-rmhv4bp6",
+    "astro-437sqo7b": "astro-p4azlveh",
+    "astro-jhhcmh5y": "astro-lrzkfocr",
+    "astro-l34asgk5": "astro-qok35upx",
+    "astro-natjfjxv": "astro-66cqc7ze",
+    "astro-dd7q67fa": "astro-jugkfwgx",
+    "astro-bk23wsyc": "astro-a7po4psb",
+    "astro-xtvtlklw": "astro-bebwqqxs",
+    "astro-fwlxd4ba": "astro-ddtxxk7k",
+    "astro-f5o5wgfe": "astro-b5raizh3",
+    "astro-ammvnqzd": "astro-ofbg3qve",
+    "astro-d3w3qjdc": "astro-gsljcgkv",
+    "astro-bqkknzmv": "astro-qlekgd3o",
+    "astro-kcsgs4oe": "astro-n2mnl6yq",
+    "astro-j7fbpepy": "astro-2qjbuh7f",
+    "astro-6veehyxb": "astro-f4zorn72",
+    "astro-rx5tmhmg": "astro-dcqstdaq"
+  },
+  "comparison_basis": "Actual qualified111 production versus local QA-artifact-source-isolation rebuild. Complete DOM/scripts/text/stylesheet rules exact under same generated-scope map and stylesheet filenames only. Local original111 candidate lacked one print:hidden rule; that print-only delta is separately disclosed in qa-css-isolation-proof.json. No source text/style rules or newline normalization here."
+}

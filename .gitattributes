@@ -198,3 +198,7 @@ docs/r6f-r6fg-post-live-qa-jan01.json -text whitespace=cr-at-eol
 docs/qa-evidence/r8ef-r12ds-production-jan01/** -text
 docs/qa-evidence/r8ef-r12ds-production-jan01/*.executed.txt -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
 docs/r8ef-r12ds-production-qa-jan01.json -text whitespace=cr-at-eol
+# Immutable independent R8EF/R12DS actual production QA.
+docs/qa-evidence/r8ef-r12ds-post-live-jan01/** -text
+docs/qa-evidence/r8ef-r12ds-post-live-jan01/*.executed.txt -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+docs/r8ef-r12ds-post-live-qa-jan01.json -text whitespace=cr-at-eol
