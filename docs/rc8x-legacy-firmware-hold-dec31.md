@@ -1,0 +1,13 @@
+# 旧RC8X更新ガイドの公開依存保留
+
+旧URL `/rc8x_firmewar_upgarde`、題名、canonical、SEOと広告方針を維持し、公開本文だけを適用版未確認の保留案内へ投影します。元のWordPress本文・source/provenance・既存の判断履歴とposter画像のraw bytesは変更しません。
+
+旧図の接続・通電、SDコピー・再起動、Firmware更新は、受け入れ済み正本hold mapの2.8.2／2.11.2に依存します。旧ガイドの対象機器・Firmware版を推定しません。手順を正しいものへ書き換えず、posterを公開本文から外し、元の図が注意する「カスタマイズ音声等がリセットされる場合がある」という警告を原典参照として本文に残します。
+
+新しい別profileはページID・旧URL・題名・canonical・原文body hash・publication body hashと元画像SHAを固定します。rendererはこの一件だけを投影し、その他のページと元snapshotを変更しません。更新後の取扱説明書への導線は既存withBaseを使用します。
+
+Astroのpublicコピー後、既存legacy finalizerでBLOCKED_SAFETY_REVIEWの仮想publication metadataを適用し、posterの元URL、原文srcsetに明記された4派生URL、dist内の同一サイズ／同一SHAの別名を除外します。raw画像はpublic内のGit sourceとして保持しますが、deployable distには入りません。異なるbytesをサイズだけで削除しません。履歴auditにあるscaled URLは同一性を証明できず、現在ローカルにも存在しません。将来出力へ入った場合は判定を推測せずbuildを停止します。
+
+これは旧ガイド1件の追加公開依存保留です。元のRC8X manualの171除外assetと分けて記録し、manual数、RC8P全体QA、正本翻訳、技術承認の判定を増やしません。JSON proofに元の本文・画像・URL、依存する正本map、保持警告と未知の適用版を記録しています。独立code/source/visual W5判定は別工程です。
+
+作者検証：291 unit、Astro check各0、lint／format、staging build＋dist41 PASS／4 SKIP、旧URL互換と保留案内のstaging browser6件、GA／Ads有効production build＋dist45件、production browser4件がPASSです。posterの元URLと4つの原文srcset URLは404、同一bytesの別名もdist全域で不在です。raw画像と元snapshotの本文文字列は保持し、独立判定は別記録に残します。

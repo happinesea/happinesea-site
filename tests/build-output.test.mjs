@@ -4,6 +4,7 @@ import {
 } from '../src/lib/product-materials.mjs';
 import receiverManuals from '../src/lib/receiver-manuals.mjs';
 import rc8xQualified from '../docs/rc8x-qualified-release-dec31.json' with { type: 'json' };
+import legacySafety from '../src/data/legacy-safety-projection-rc8x.json' with { type: 'json' };
 import { createHash } from 'node:crypto';
 import {
   initialManualReleaseEntries,
@@ -1678,4 +1679,59 @@ test('RC8X accepted projection keeps exactly safe assets and blocks denied direc
       ),
     );
   }
+});
+
+test('legacy RC8X firmware guide preserves its URL and SEO while holding dependent instructions and poster URLs', async () => {
+  const html = await route('rc8x_firmewar_upgarde/index.html');
+  assert(
+    html.includes(
+      `<link rel="canonical" href="${legacySafety.page.canonical}"`,
+    ),
+  );
+  assert(headingText(html).includes(legacySafety.page.title));
+  assert.doesNotMatch(
+    html,
+    /<meta[^>]*name="robots"[^>]*content="[^"]*noindex/i,
+  );
+  const body = html.match(
+    /<div[^>]*data-legacy-body[^>]*>([\s\S]*?)<\/div>/,
+  )?.[1];
+  assert(body);
+  assert(body.includes(`data-legacy-safety-hold="${legacySafety.id}"`));
+  assert(
+    headingText(body).includes(
+      '旧手順図は、更新によりカスタマイズ音声等がリセットされる場合があると注意しています。',
+    ),
+  );
+  assert.doesNotMatch(body, /<img|RC8Xupdate|Step\s*1|PS3|DL1|手順は以下/);
+  assert(
+    body.includes(
+      `href="${publicationBase}/manuals/rc8x/chapter-02/#section-2.8.2"`,
+    ),
+  );
+  for (const path of legacySafety.blocked_paths)
+    await assert.rejects(access(new URL('../dist' + path, import.meta.url)), {
+      code: 'ENOENT',
+    });
+  const sha = (b) => createHash('sha256').update(b).digest('hex');
+  async function walk(directory) {
+    for (const item of await readdir(directory, { withFileTypes: true })) {
+      const path = join(directory, item.name);
+      if (item.isDirectory()) await walk(path);
+      else if (item.isFile()) {
+        if ((await stat(path)).size === legacySafety.original_asset.bytes)
+          assert.notEqual(
+            sha(await readFile(path)),
+            legacySafety.original_asset.sha256,
+            path,
+          );
+        if (path.endsWith('.html')) {
+          const page = await readFile(path, 'utf8');
+          for (const denied of legacySafety.blocked_paths)
+            assert(!page.includes(denied), path + ':' + denied);
+        }
+      }
+    }
+  }
+  await walk(fileURLToPath(new URL('../dist/', import.meta.url)));
 });

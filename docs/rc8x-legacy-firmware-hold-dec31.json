@@ -1,0 +1,86 @@
+{
+  "report_kind": "LEGACY_DEPENDENT_PUBLIC_SAFETY_PROJECTION",
+  "projection_id": "rc8x-legacy-firmware-guide-hold",
+  "profile_sha256": "66913e890073e8882cdc9d40237d2ad23cd58a1e920b91da5b471358ed56e025",
+  "legacy_page": {
+    "id": 2122,
+    "route": "/rc8x_firmewar_upgarde",
+    "canonical": "https://happinesea.com/rc8x_firmewar_upgarde",
+    "title": "RC8Xファームウェアアップデートガイド",
+    "source_api": "https://happinesea.com/wp-json/wp/v2/pages/2122",
+    "source_full_html_sha256": "4ad207e2bf51ac84aa11597664dbaba7917789c0c18bf042d0ee997651135bde",
+    "source_body_sha256": "e0bccd684ad5b73b10079256ed03d5261b7c8d8e35fc16b001d50fe69d9e00c3",
+    "publication_snapshot_body_sha256": "5bf2898f9651b7cdbeb2f2b6feb868ce7d4d998dd0e672628019b4be89fae21c",
+    "applicable_edition": "UNKNOWN_NOT_INFERRED"
+  },
+  "original_asset": {
+    "route": "/wp-content/uploads/2023/07/RC8Xupdate-853x1024.jpg",
+    "sha256": "89bd008b4ee94e9cd724208e875f5de30a53e20710e482008483915b10f0fcb0",
+    "bytes": 73389,
+    "source_bytes_preserved_at": "public/wp-content/uploads/2023/07/RC8Xupdate-853x1024.jpg",
+    "publication_output": "WITHHELD_AT_FINALIZATION"
+  },
+  "source_hold_basis": {
+    "source_revision": "e21dabeac973c00b84dbb62817a6dd3397c74ded",
+    "source_sha256": "b72b03b2975f30e4b0e421ed8aefbe4913a5cacab289ececca4cfd066b306368",
+    "hold_map_sha256": "b776d4fda6c7072efa92457fb5d47455b49483255c7d0d3740daf914e0ea4ebd",
+    "sections": ["2.8.2", "2.11.2"]
+  },
+  "proven_blocked_paths": [
+    "/wp-content/uploads/2023/07/RC8Xupdate-853x1024.jpg",
+    "/wp-content/uploads/2023/07/RC8Xupdate-250x300.jpg",
+    "/wp-content/uploads/2023/07/RC8Xupdate-768x922.jpg",
+    "/wp-content/uploads/2023/07/RC8Xupdate-1280x1536.jpg",
+    "/wp-content/uploads/2023/07/RC8Xupdate-1707x2048.jpg"
+  ],
+  "derivative_evidence": {
+    "source_fixture": "tests/fixtures/deferred-fixed-pages.json",
+    "page_id": 2122,
+    "body_sha256": "e0bccd684ad5b73b10079256ed03d5261b7c8d8e35fc16b001d50fe69d9e00c3",
+    "basis": "Explicit original srcset widths; derivative bytes were not captured and are not inferred."
+  },
+  "ambiguous_observed_paths": [
+    {
+      "route": "/wp-content/uploads/2023/07/RC8Xupdate-scaled.jpg",
+      "basis": "Prior audit ORPHAN only; no captured bytes or explicit srcset relationship. Absent locally; identity not inferred."
+    }
+  ],
+  "projected_production_body_sha256": "07463157a1f951fe19ba064a1e413bc4d52aa79e185dfab452bd2d01df73eefd",
+  "retained_warning": "旧手順図は、更新によりカスタマイズ音声等がリセットされる場合があると注意しています。",
+  "source_snapshots_unchanged": true,
+  "same_byte_alias_policy": "ALL_DIST_FILES_SIZE_AND_SHA256; preserve different bytes",
+  "manual_count_change": 0,
+  "independent_source_visual_qa": "PENDING",
+  "production_w5": "PENDING_INDEPENDENT",
+  "scope": "One legacy guide and its poster/proven derivatives. Additional public dependency hold, separate from the RC8X manual 171 denied assets; no whole RC8P QA or source translation change.",
+  "author_verification": {
+    "native_unit_passed": 291,
+    "astro_check": {
+      "errors": 0,
+      "warnings": 0,
+      "hints": 0
+    },
+    "lint": "PASS",
+    "format": "PASS",
+    "staging_build": "PASS",
+    "staging_dist": {
+      "passed": 41,
+      "skipped": 4,
+      "failed": 0
+    },
+    "staging_browser_legacy_compatibility_and_hold": {
+      "passed": 6,
+      "failed": 0
+    },
+    "enabled_ga_ads_production_build": "PASS",
+    "production_dist": {
+      "passed": 45,
+      "failed": 0
+    },
+    "production_browser_hold_and_direct_urls": {
+      "passed": 4,
+      "failed": 0
+    },
+    "original_snapshots_body_strings_and_raw_image": "UNCHANGED"
+  }
+}
