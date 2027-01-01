@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
 import { basename, join } from 'node:path';
 import GithubSlugger from 'github-slugger';
@@ -216,7 +217,7 @@ function applyDraftSections(sections, text) {
   }
 }
 
-function collectHeadings(source) {
+export function collectHeadings(source) {
   const slugger = new GithubSlugger();
   return Array.from(source.matchAll(/^#{1,6} (.+)$/gm), (match) => ({
     id: slugger.slug(match[1].replace(/[*`]/g, '').trim()),
@@ -710,7 +711,12 @@ async function loadEditorialEditions(upstream, editions, canonicalFile) {
   return { patches, editorSources, editedCanonical };
 }
 
-export async function buildRc8xFullReview(upstream, includeQuick) {
+export async function buildRc8xFullReview(
+  upstream,
+  includeQuick,
+  { siteRevision } = {},
+) {
+  if (siteRevision) assert.match(siteRevision, /^[a-f0-9]{40}$/);
   const source = await readFile(join(upstream, originalPdf));
   assert.equal(sha(source), originalSha, 'RC8X Full original PDF changed');
   const review = JSON.parse(
@@ -778,8 +784,22 @@ export async function buildRc8xFullReview(upstream, includeQuick) {
     const name = basename(file);
     const chapter =
       name === 'index.mdx' ? '' : `/${name.replace(/\.mdx$/, '')}`;
+    const originalSiteText = siteRevision
+      ? normalize(
+          execFileSync(
+            'git',
+            ['show', `${siteRevision}:${file.replaceAll('\\', '/')}`],
+            { encoding: 'utf8' },
+          ),
+        )
+      : await fixedText(file, digest);
+    assert.equal(
+      sha(originalSiteText),
+      digest,
+      'RC8X original site snapshot changed',
+    );
     let mdx = normalizeLegacyAdmonitions(
-      moveHeldSections(await fixedText(file, digest), replacements, applied),
+      moveHeldSections(originalSiteText, replacements, applied),
     )
       .replace(/^slug: manuals\/rc8x.*$/m, `slug: ${route}${chapter}`)
       .replace(/^status: manufacturer_review$/m, 'status: draft')

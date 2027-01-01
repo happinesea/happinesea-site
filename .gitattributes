@@ -161,3 +161,24 @@ docs/qa-evidence/receiver-batch2-production-dec31/** -text
 docs/receiver-batch2-production-qa-dec31.json -text
 scripts/profiles/receiver-batch2-dec31.json -text
 docs/receiver-batch2-guarded-release-dec31.json -text
+
+docs/qa-evidence/receiver-batch2-post-live-dec31/** -text
+docs/receiver-batch2-post-live-qa-dec31.json -text
+docs/rc8x-table-display-code-qa-dec31.json -text
+# Recorded execution snapshots retain their original terminal CRLF bytes.
+docs/qa-evidence/receiver-batch2-post-live-dec31/*.executed.txt -text whitespace=cr-at-eol
+
+# RC8X runtime self-pin and hash-bound publication bytes.
+scripts/lib/rc8x-held-projection.mjs text eol=lf
+scripts/profiles/rc8x-qualified-release-dec31.json text eol=lf
+src/content/docs/manuals/rc8x/** -text
+src/content/docs/manuals/rc8p/chapter-01.mdx -text
+src/content/docs/manuals/rc8p/chapter-04.mdx -text
+docs/rc8x-qualified-release-dec31.json -text
+
+# Immutable independent RC8X production-candidate QA evidence.
+docs/qa-evidence/rc8x-production-dec31/** -text
+docs/qa-evidence/rc8x-production-dec31/*.executed.txt -text whitespace=cr-at-eol
+docs/rc8x-production-qa-dec31.json -text
+docs/rc8x-qualified-release-code-qa-dec31.json -text
+docs/rc8x-legacy-safety-code-qa-dec31.json -text

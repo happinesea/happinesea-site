@@ -113,6 +113,9 @@ export const manualCards = models.map((model) => {
         : 'この機種の取扱説明書と公式資料を確認できます。',
     image: product.image,
     imageLabel: product.name,
-    links,
+    links: links.filter(
+      (link, index) =>
+        links.findIndex((other) => other.href === link.href) === index,
+    ),
   };
 });

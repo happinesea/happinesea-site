@@ -1,0 +1,1702 @@
+{
+  "source_revision": "e21dabeac973c00b84dbb62817a6dd3397c74ded",
+  "source_sha256": "b72b03b2975f30e4b0e421ed8aefbe4913a5cacab289ececca4cfd066b306368",
+  "original_receipt_sha256": "9d3918d055927dc3b3b7b885ec33d00bc7bc8ab4993f5fd2acbad568e1ff343e",
+  "hold_map_sha256": "b776d4fda6c7072efa92457fb5d47455b49483255c7d0d3740daf914e0ea4ebd",
+  "source_qa_sha256": "28cedd4098d55e3ab0567a9e4db0b40d09519703722a1d46f63d02fa0b8472c0",
+  "source_asset_inventory_sha256": "c5b8388edb9ab9c90794d77021b45df14cb864bcca50af8731826338eb6705f3",
+  "source_scope_complete": true,
+  "source_full_readiness": "WEB_HOLD",
+  "dependent_rc8p_repairs": [
+    {
+      "file": "src/content/docs/manuals/rc8p/chapter-01.mdx",
+      "before_sha256": "4356026d5035e0757a30ca06de4f716bc958efc3658ae4ee1f29c35bc394e9f7",
+      "after_sha256": "193f57b205ec065cce43c5ed58adcaea7862c91b140a6812327845e273c2b0af",
+      "figures": [
+        {
+          "figure_id": "RC8P-P011-I04",
+          "path": "/assets/radiolink/rc8x/full-manual/image-057.webp"
+        },
+        {
+          "figure_id": "RC8P-P013-I01",
+          "path": "/assets/radiolink/rc8x/full-manual/image-065.webp"
+        }
+      ]
+    },
+    {
+      "file": "src/content/docs/manuals/rc8p/chapter-04.mdx",
+      "before_sha256": "4e354a2ac7d5845a351e0f4090c8b22307b6173371baa99a507c81ac27034da7",
+      "after_sha256": "28dd60ff32b2573996ca7877da935afe5a4ab2db58918adf84a8eaa2d5e48022",
+      "figures": [
+        {
+          "figure_id": "RC8P-P029-I01",
+          "path": "/assets/radiolink/rc8x/full-manual/image-204.webp"
+        }
+      ]
+    }
+  ],
+  "dependent_rc8p_scope": "Three shared figure placements only; no whole RC8P QA or readiness claim",
+  "initial_release_before": [
+    {
+      "route": "/manuals/rc8x/",
+      "canonical_sha256": "88052e8c07f70cd86f3147e499d6649d7f8dd01c2beee270b4bd50f652d3f6cb",
+      "mdx_sha256": "034e24e4d29ac7afa91a5399b00bb94cfd0a1f509056363e3b007c9e1016c1c2"
+    },
+    {
+      "route": "/manuals/rc8x/chapter-01/",
+      "canonical_sha256": "88052e8c07f70cd86f3147e499d6649d7f8dd01c2beee270b4bd50f652d3f6cb",
+      "mdx_sha256": "4a592d0c96687f005ce6597edf430643eb96bfbeef3056d3fb59a63a35e400c2"
+    },
+    {
+      "route": "/manuals/rc8x/chapter-02/",
+      "canonical_sha256": "88052e8c07f70cd86f3147e499d6649d7f8dd01c2beee270b4bd50f652d3f6cb",
+      "mdx_sha256": "80cc59e69842d150bf07d651fd203f96bbe57b8f24c68f7c8fc2512bf870530d"
+    },
+    {
+      "route": "/manuals/rc8x/back-matter/",
+      "canonical_sha256": "88052e8c07f70cd86f3147e499d6649d7f8dd01c2beee270b4bd50f652d3f6cb",
+      "mdx_sha256": "d09c0f9e822d88e6b7ef1ed62fa42bc6bae8259ada7be6e62d9dbd58cec8a269"
+    }
+  ],
+  "initial_release_after": [
+    {
+      "route": "/manuals/rc8x/",
+      "canonical_sha256": "88052e8c07f70cd86f3147e499d6649d7f8dd01c2beee270b4bd50f652d3f6cb",
+      "mdx_sha256": "beaba5451b3a7c8d614b5f58cffbf863d921a1ba6f78a2d8e35cc57104b00952"
+    },
+    {
+      "route": "/manuals/rc8x/chapter-01/",
+      "canonical_sha256": "88052e8c07f70cd86f3147e499d6649d7f8dd01c2beee270b4bd50f652d3f6cb",
+      "mdx_sha256": "fce6e64c6919397cd666426b5baa4a5413f432220cbbfa62466779316258eb7e"
+    },
+    {
+      "route": "/manuals/rc8x/chapter-02/",
+      "canonical_sha256": "88052e8c07f70cd86f3147e499d6649d7f8dd01c2beee270b4bd50f652d3f6cb",
+      "mdx_sha256": "11ed22f300313a546cfa1be24eedd22c83b5c08a0d34aa82f9090633b8f55223"
+    },
+    {
+      "route": "/manuals/rc8x/back-matter/",
+      "canonical_sha256": "88052e8c07f70cd86f3147e499d6649d7f8dd01c2beee270b4bd50f652d3f6cb",
+      "mdx_sha256": "c983e3868d5da6175ace5d09512bfd00281072f65af616eab54b47aa1853aa80"
+    }
+  ],
+  "applied_sections": [
+    "1.1.1",
+    "1.1.2",
+    "1.2.2",
+    "1.2.4",
+    "1.2.5",
+    "1.2.6",
+    "1.2.7",
+    "1.2.8.1",
+    "1.2.8.2",
+    "1.2.8.3",
+    "1.2.9",
+    "1.2.10",
+    "1.3.1",
+    "1.3.2",
+    "1.3.3",
+    "1.3.3.1",
+    "1.3.3.2",
+    "1.3.3.3",
+    "1.3.4",
+    "1.3.5",
+    "1.3.6",
+    "1.3.7",
+    "2.1.3",
+    "2.1.4",
+    "2.1.5",
+    "2.1.6",
+    "2.1.8",
+    "2.1.9",
+    "2.1.10",
+    "2.1.11",
+    "2.2.1",
+    "2.2.2",
+    "2.2.3",
+    "2.2.4",
+    "2.2.5",
+    "2.2.6",
+    "2.2.7",
+    "2.2.8",
+    "2.2.9",
+    "2.2.10",
+    "2.2.11",
+    "2.2.12",
+    "2.3.1",
+    "2.3.3",
+    "2.3.5",
+    "2.4.1",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "2.4.5",
+    "2.4.6",
+    "2.4.7",
+    "2.4.8",
+    "2.4.9",
+    "2.4.10",
+    "2.4.11",
+    "2.4.12",
+    "2.4.13",
+    "2.5.1",
+    "2.5.2",
+    "2.5.3",
+    "2.5.4",
+    "2.5.5",
+    "2.5.6",
+    "2.5.7",
+    "2.5.8",
+    "2.5.9",
+    "2.6.1",
+    "2.6.2",
+    "2.6.3",
+    "2.6.4",
+    "2.7",
+    "2.7.1",
+    "2.7.2",
+    "2.7.3",
+    "2.7.4",
+    "2.7.5",
+    "2.7.6",
+    "2.8",
+    "2.8.2",
+    "2.8.3",
+    "2.9",
+    "2.9.1",
+    "2.9.2",
+    "2.9.3",
+    "2.9.4",
+    "2.10",
+    "2.10.1",
+    "2.10.2",
+    "2.10.3",
+    "2.10.4",
+    "2.11",
+    "2.11.1",
+    "2.11.2",
+    "2.12"
+  ],
+  "unchanged_numbered_blocks": [
+    "1.1",
+    "1.2",
+    "1.2.1",
+    "1.2.3",
+    "1.2.8",
+    "1.2.11",
+    "1.3",
+    "2.1",
+    "2.1.1",
+    "2.1.2",
+    "2.1.7",
+    "2.2",
+    "2.3",
+    "2.3.2",
+    "2.3.4",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.8.1"
+  ],
+  "pages": [
+    {
+      "file": "index.mdx",
+      "route": "/manuals/rc8x/",
+      "previous_mdx_sha256": "034e24e4d29ac7afa91a5399b00bb94cfd0a1f509056363e3b007c9e1016c1c2",
+      "legacy_ids": ["収録内容", "年齢に関する注意", "目次"],
+      "mdx_sha256": "beaba5451b3a7c8d614b5f58cffbf863d921a1ba6f78a2d8e35cc57104b00952"
+    },
+    {
+      "file": "chapter-01.mdx",
+      "route": "/manuals/rc8x/chapter-01/",
+      "previous_mdx_sha256": "4a592d0c96687f005ce6597edf430643eb96bfbeef3056d3fb59a63a35e400c2",
+      "legacy_ids": [
+        "section-1.1",
+        "section-1.1.1",
+        "section-1.1.2",
+        "section-1.2",
+        "section-1.2.1",
+        "section-1.2.2",
+        "section-1.2.3",
+        "section-1.2.4",
+        "section-1.2.5",
+        "section-1.2.6",
+        "section-1.2.7",
+        "section-1.2.8",
+        "section-1.2.8.1",
+        "単4形乾電池",
+        "lipoバッテリー",
+        "section-1.2.8.2",
+        "section-1.2.8.3",
+        "section-1.2.9",
+        "section-1.2.10",
+        "section-1.2.11",
+        "section-1.3",
+        "section-1.3.1",
+        "section-1.3.2",
+        "section-1.3.3",
+        "section-1.3.3.1",
+        "section-1.3.3.2",
+        "section-1.3.3.3",
+        "section-1.3.4",
+        "r8fg動作モード",
+        "section-1.3.5",
+        "1-ジャイロを有効にする",
+        "2-ジャイロリバース",
+        "3-ジャイロ感度設定",
+        "section-1.3.6",
+        "section-1.3.7",
+        "11-安全上の注意",
+        "111-送信機の安全ガイドライン",
+        "112-sdカードの安全ガイドライン",
+        "12-rc8xの概要",
+        "121-特長",
+        "122-仕様",
+        "rc8x送信機",
+        "r8fg受信機",
+        "123-パッケージ内容",
+        "124-ボタンの概要",
+        "125-ボタン名称",
+        "126-2ポジションスイッチ",
+        "127-3ポジションスイッチ",
+        "128-送信機の電源を入れる前の準備",
+        "1281-送信機の電源",
+        "1282-送信機の電源を入れる",
+        "1283-言語選択",
+        "129-アイコンの概要",
+        "1210-送信機低電圧アラーム",
+        "1211-対応受信機",
+        "13-受信機の概要",
+        "131-r8fgの特長",
+        "132-バインド",
+        "原典のr8fgのバインド例実行保留",
+        "133-受信機の接続",
+        "1331-ケーブル接続",
+        "1332-テレメトリー用r8fgの正しい接続方法",
+        "1333-モデル低電圧アラーム設定",
+        "134-r8fgの動作モード",
+        "135-r8fgのジャイロ機能",
+        "136-受信機アンテナの取り付け",
+        "137-rssi試験"
+      ],
+      "mdx_sha256": "fce6e64c6919397cd666426b5baa4a5413f432220cbbfa62466779316258eb7e"
+    },
+    {
+      "file": "chapter-02.mdx",
+      "route": "/manuals/rc8x/chapter-02/",
+      "previous_mdx_sha256": "80cc59e69842d150bf07d651fd203f96bbe57b8f24c68f7c8fc2512bf870530d",
+      "legacy_ids": [
+        "section-2.1",
+        "section-2.1.1",
+        "section-2.1.2",
+        "section-2.1.3",
+        "section-2.1.4",
+        "section-2.1.5",
+        "section-2.1.6",
+        "section-2.1.7",
+        "section-2.1.8",
+        "section-2.1.9",
+        "section-2.1.10",
+        "section-2.1.11",
+        "section-2.2",
+        "section-2.2.1",
+        "section-2.2.2",
+        "section-2.2.3",
+        "section-2.2.4",
+        "section-2.2.5",
+        "section-2.2.6",
+        "section-2.2.7",
+        "section-2.2.8",
+        "section-2.2.9",
+        "section-2.2.10",
+        "section-2.2.11",
+        "section-2.2.12",
+        "section-2.3",
+        "section-2.3.1",
+        "section-2.3.2",
+        "section-2.3.3",
+        "section-2.3.4",
+        "section-2.3.5",
+        "section-2.4",
+        "section-2.4.1",
+        "section-2.4.2",
+        "section-2.4.3",
+        "section-2.4.4",
+        "section-2.4.5",
+        "246-スロットルディレイthrottle-delay",
+        "section-2.4.6",
+        "section-2.4.7",
+        "section-2.4.8",
+        "249-スロットルの操作範囲と制動throttle-setting",
+        "section-2.4.9",
+        "section-2.4.10",
+        "section-2.4.11",
+        "section-2.4.12",
+        "section-2.4.13",
+        "section-2.5",
+        "section-2.5.1",
+        "252-ブレーキミキシングbrake-mixing",
+        "section-2.5.2",
+        "253-ジャイロミキシングgyro-mixing",
+        "section-2.5.3",
+        "section-2.5.4",
+        "section-2.5.5",
+        "section-2.5.6",
+        "section-2.5.7",
+        "section-2.5.8",
+        "section-2.5.9",
+        "section-2.6",
+        "section-2.6.1",
+        "section-2.6.2",
+        "section-2.6.3",
+        "section-2.6.4",
+        "section-2.7",
+        "section-2.7.1",
+        "section-2.7.2",
+        "section-2.7.3",
+        "section-2.7.4",
+        "section-2.7.5",
+        "section-2.7.6",
+        "section-2.8",
+        "section-2.8.1",
+        "section-2.8.2",
+        "section-2.8.3",
+        "section-2.9",
+        "section-2.9.1",
+        "section-2.9.2",
+        "section-2.9.3",
+        "294-ホイール取付口のカバー",
+        "section-2.9.4",
+        "section-2.10",
+        "2101-トリガーのブレーキ側ストローク",
+        "section-2.10.1",
+        "2102-トリガーのばねの強さ",
+        "section-2.10.2",
+        "2103-トリガーの前後位置",
+        "section-2.10.3",
+        "2104-ホイールのばねの強さ",
+        "section-2.10.4",
+        "section-2.11",
+        "section-2.11.1",
+        "2112-ファームウェアの更新方法",
+        "section-2.11.2",
+        "section-2.12",
+        "21-システムメニューsystem-menu",
+        "211-言語language",
+        "212-theme-setting",
+        "213-バックライトbacklight",
+        "214-サウンドsound",
+        "215-バッテリー送信機バッテリー電圧",
+        "voltage-12",
+        "no-operation-22",
+        "216-vibration-setting",
+        "217-led-setting",
+        "218-home-button-setting",
+        "219-external-input-output",
+        "external-input-output-12",
+        "external-input-output-22",
+        "2110-校正calibration",
+        "2111-information",
+        "22-基本メニューbasic-menu",
+        "221-チャンネルリバースchannel-reverse",
+        "222-チャンネルディレイchannel-delay",
+        "223-エンドポイント調整epa",
+        "224-サブトリムsub-trim",
+        "225-channel-setting",
+        "226-channel-limiter",
+        "227-trimdial-select",
+        "228-switch-select",
+        "229-デュアルレートdouble-ratio",
+        "2210-フェイルセーフfail-safe",
+        "2211-receiver-setting",
+        "2212-subsidiary-id-mode",
+        "23-テレメトリー設定telemetry-setting",
+        "231-receiver-signal",
+        "232-transmitter-voltage",
+        "233-receiver-voltage",
+        "234-engine-battery-voltage",
+        "235-telemetry-broadcast",
+        "24-レーシングメニューracing-menu",
+        "241-ステアリングカーブsteering-curve",
+        "242-スロットルカーブthrottle-curve",
+        "243-ブレーキカーブbrake-curve",
+        "244-acceleration",
+        "245-steering-delay",
+        "246-throttle-delay",
+        "247-クルーズコントロールcruise-control",
+        "248-idle-up",
+        "249-throttle-setting-trigger",
+        "ニュートラルブレーキneutral-brake",
+        "2410-traction-control-trc",
+        "2411-abs",
+        "2412-motor-start",
+        "2413-engine-cut",
+        "25-ミキシングメニューmixing-menu",
+        "251-steering-mixing",
+        "252-brake-mixing",
+        "253-gyro-mixing",
+        "gyro-mixing-12",
+        "gyro-mixing-22",
+        "254-4ws-mixing",
+        "4ws-mixing-12",
+        "4ws-mixing-22",
+        "255-dual-esc-mixing",
+        "dual-esc-mixing-12",
+        "dual-esc-mixing-22",
+        "256-cps-mixing",
+        "cps-mixing1234",
+        "257-tank-mixing",
+        "258-プログラマブルミキシングprogrammable-mixing",
+        "program-mixing1-12",
+        "program-mixing1-22",
+        "259-tilt-mixing",
+        "tilt-mixing-22",
+        "26-ツールメニューtools-menu",
+        "261-screenshot-setting",
+        "262-タイマーtimer",
+        "263-roll-out-chart",
+        "264-gear-ratio-chart",
+        "27-モデル選択model-select",
+        "271-model-select",
+        "272-copy-modelpaste-model",
+        "273-rename-model",
+        "274-reset-model",
+        "275-delete-model",
+        "276-model-data-copy",
+        "28-sd-card-folder",
+        "281-sd-card-folder-name-introduction",
+        "282-sd-card-files-copy-methods",
+        "1-カードリーダーでファイルをコピーする",
+        "2-usbケーブルでファイルをコピーするファームウェアコピーを例にする",
+        "283-note-for-sd-card-content-modification",
+        "29-modifying-for-left-hand-use",
+        "291-remove-the-wheel",
+        "292-remove-the-wheel-installation-port-cover",
+        "293-install-wheel",
+        "294-install-the-wheel-installation-port-cover",
+        "210-wheel-or-trigger-mechanical-adjustment",
+        "2101-trigger-brake-lever-adjustment",
+        "2102-trigger-tension-screw-adjustment",
+        "2103-trigger-slide-adjustment",
+        "2104-wheel-tension-screw-adjustment",
+        "211-ファームウェア更新firmware-update",
+        "2111-methods-for-firmware-copy",
+        "2112-methods-for-firmware-upgrade",
+        "1-update-the-latestmode",
+        "2-upgrade-the-specifiedmode",
+        "212-カスタム音声の作成customized-voice-production"
+      ],
+      "mdx_sha256": "11ed22f300313a546cfa1be24eedd22c83b5c08a0d34aa82f9090633b8f55223"
+    },
+    {
+      "file": "back-matter.mdx",
+      "route": "/manuals/rc8x/back-matter/",
+      "previous_mdx_sha256": "d09c0f9e822d88e6b7ef1ed62fa42bc6bae8259ada7be6e62d9dbd58cec8a269",
+      "legacy_ids": [],
+      "mdx_sha256": "c983e3868d5da6175ace5d09512bfd00281072f65af616eab54b47aa1853aa80"
+    }
+  ],
+  "removed_figure_ids": [
+    "RC8X-P009-I01",
+    "RC8X-P009-I02",
+    "RC8X-P011-I01",
+    "RC8X-P011-I02",
+    "RC8X-P012-I01",
+    "RC8X-P012-I02",
+    "RC8X-P014-I04",
+    "RC8X-P014-I02",
+    "RC8X-P015-I18",
+    "RC8X-P015-I14",
+    "RC8X-P015-I15",
+    "RC8X-P015-I19",
+    "RC8X-P015-I16",
+    "RC8X-P015-I17",
+    "RC8X-P016-I01",
+    "RC8X-P016-I02",
+    "RC8X-P017-I02",
+    "RC8X-P017-I01",
+    "RC8X-P017-I05",
+    "RC8X-P017-I03",
+    "RC8X-P017-I04",
+    "RC8X-P018-I01",
+    "RC8X-P018-I04",
+    "RC8X-P018-I02",
+    "RC8X-P018-I03",
+    "RC8X-P019-I01",
+    "RC8X-P020-I01",
+    "RC8X-P021-I01",
+    "RC8X-P021-I02",
+    "RC8X-P021-I03",
+    "RC8X-P022-I02",
+    "RC8X-P022-I01",
+    "RC8X-P023-I03",
+    "RC8X-P024-I01",
+    "RC8X-P025-I01",
+    "RC8X-P026-I02",
+    "RC8X-P026-I01",
+    "RC8X-P027-I02",
+    "RC8X-P027-I03",
+    "RC8X-P027-I01",
+    "RC8X-P028-I02",
+    "RC8X-P028-I03",
+    "RC8X-P028-I01",
+    "RC8X-P029-I02",
+    "RC8X-P029-I01",
+    "RC8X-P030-I01",
+    "RC8X-P030-I02",
+    "RC8X-P031-I04",
+    "RC8X-P031-I05",
+    "RC8X-P031-I01",
+    "RC8X-P031-I02",
+    "RC8X-P031-I03",
+    "RC8X-P032-I02",
+    "RC8X-P032-I03",
+    "RC8X-P032-I01",
+    "RC8X-P033-I01",
+    "RC8X-P033-I03",
+    "RC8X-P033-I02",
+    "RC8X-P034-I01",
+    "RC8X-P034-I02",
+    "RC8X-P034-I03",
+    "RC8X-P035-I02",
+    "RC8X-P035-I01",
+    "RC8X-P036-I01",
+    "RC8X-P037-I01",
+    "RC8X-P038-I01",
+    "RC8X-P038-I02",
+    "RC8X-P039-I01",
+    "RC8X-P040-I03",
+    "RC8X-P040-I02",
+    "RC8X-P040-I01",
+    "RC8X-P041-I01",
+    "RC8X-P041-I02",
+    "RC8X-P042-I01",
+    "RC8X-P042-I02",
+    "RC8X-P043-I01",
+    "RC8X-P043-I02",
+    "RC8X-P044-I01",
+    "RC8X-P045-I01",
+    "RC8X-P045-I02",
+    "RC8X-P046-I01",
+    "RC8X-P046-I02",
+    "RC8X-P046-I03",
+    "RC8X-P047-I02",
+    "RC8X-P047-I06",
+    "RC8X-P047-I01",
+    "RC8X-P047-I03",
+    "RC8X-P047-I05",
+    "RC8X-P047-I04",
+    "RC8X-P048-I03",
+    "RC8X-P048-I02",
+    "RC8X-P048-I01",
+    "RC8X-P048-I05",
+    "RC8X-P048-I06",
+    "RC8X-P048-I04",
+    "RC8X-P049-I01",
+    "RC8X-P049-I06",
+    "RC8X-P049-I02",
+    "RC8X-P049-I03",
+    "RC8X-P049-I07",
+    "RC8X-P049-I04",
+    "RC8X-P049-I05",
+    "RC8X-P050-I01",
+    "RC8X-P050-I02",
+    "RC8X-P050-I03",
+    "RC8X-P051-I01",
+    "RC8X-P051-I02",
+    "RC8X-P052-I01",
+    "RC8X-P052-I02",
+    "RC8X-P053-I01",
+    "RC8X-P053-I02",
+    "RC8X-P054-I01",
+    "RC8X-P055-I01",
+    "RC8X-P056-I01",
+    "RC8X-P056-I02",
+    "RC8X-P057-I01",
+    "RC8X-P058-I01",
+    "RC8X-P058-I02",
+    "RC8X-P059-I01",
+    "RC8X-P059-I02",
+    "RC8X-P060-I01",
+    "RC8X-P061-I01",
+    "RC8X-P062-I01",
+    "RC8X-P062-I02",
+    "RC8X-P063-I01",
+    "RC8X-P064-I02",
+    "RC8X-P064-I03",
+    "RC8X-P064-I01",
+    "RC8X-P065-I01",
+    "RC8X-P065-I02",
+    "RC8X-P065-I03",
+    "RC8X-P067-I01",
+    "RC8X-P067-I02",
+    "RC8X-P068-I01",
+    "RC8X-P069-I01",
+    "RC8X-P069-I02",
+    "RC8X-P070-I01",
+    "RC8X-P070-I02",
+    "RC8X-P070-I03",
+    "RC8X-P071-I03",
+    "RC8X-P071-I01",
+    "RC8X-P071-I02",
+    "RC8X-P071-I04",
+    "RC8X-P072-I01",
+    "RC8X-P072-I02",
+    "RC8X-P072-I03",
+    "RC8X-P072-I04",
+    "RC8X-P073-I03",
+    "RC8X-P073-I04",
+    "RC8X-P073-I05",
+    "RC8X-P073-I06",
+    "RC8X-P073-I02",
+    "RC8X-P073-I01",
+    "RC8X-P074-I02",
+    "RC8X-P074-I03",
+    "RC8X-P074-I01",
+    "RC8X-P075-I01",
+    "RC8X-P075-I02",
+    "RC8X-P076-I02",
+    "RC8X-P076-I01",
+    "RC8X-P077-I01",
+    "RC8X-P077-I02",
+    "RC8X-P077-I03",
+    "RC8X-P078-I05",
+    "RC8X-P078-I04",
+    "RC8X-P078-I03",
+    "RC8X-P078-I01",
+    "RC8X-P078-I02",
+    "RC8X-P079-I02",
+    "RC8X-P079-I03",
+    "RC8X-P079-I04",
+    "RC8X-P079-I01",
+    "RC8X-P079-I05",
+    "RC8X-P079-I06",
+    "RC8X-P080-I02",
+    "RC8X-P080-I03",
+    "RC8X-P080-I01",
+    "RC8X-P081-I01",
+    "RC8X-P081-I02",
+    "RC8X-P081-I04",
+    "RC8X-P081-I05",
+    "RC8X-P081-I06",
+    "RC8X-P081-I03"
+  ],
+  "retained_assets": [
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-001.webp",
+      "sha256": "0ad8ca49f922a14064673e7d1a7592f7f226e1910331f8cc1794677caec179d5"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-002.webp",
+      "sha256": "bb3a3d20dd3d891d0e829f8bed8b70e41e9907e9f841683da64632fb318b0d8c"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-003.webp",
+      "sha256": "198acccbfcaacd41213ff7bf5791e5d91ef7ab5bb92a359429a2da58ac5c629d"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-004.webp",
+      "sha256": "060f390d5f613f95a382c45d5bcd4a5c9a3475273bfa43fbd052f50c335ff995"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-005.webp",
+      "sha256": "734981922153d0fcc5974f3d5ff076fe897687d101b859451a56903635eb8ec0"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-006.webp",
+      "sha256": "444e53c39065579ed47267e3be22dfe4cc85f11786acf1d0dbb3193442d9d961"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-007.webp",
+      "sha256": "eb097872f87ca13f08ad816717c17fa4bf2a1e8f75390fea56d3f88bc50b2036"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-008.webp",
+      "sha256": "4b382279e193527351be4256b7d55ea58de3b06a4f5cf2cf19f2d47ade924a0f"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-009.webp",
+      "sha256": "e2a7fd632c0063b0be1e3fc5701bf8a30f16b88c559e53c885135456aeca0e7f"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-010.webp",
+      "sha256": "f7d2cff80e66655d82cbb944488f7e3908948d99fb9d030d5a3932a3a53a42e2"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-011.webp",
+      "sha256": "9b2b41a64dbac3ec38b1900e837cfba02d06901d0680e35aee3e12390fb81f0c"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-012.webp",
+      "sha256": "52ff4f8e39cc6e8943ae0b563ef2d67f83045de989e468dbd270660540610d0f"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-013.webp",
+      "sha256": "34ececa9927d5fcb8a2f9c601475e3d538aa9f6e900e7eba0b0c5941ce0e78b7"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-014.webp",
+      "sha256": "70681b72748b932799f2486667df1905097a4a624e638f2a6d745afc523288a9"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-015.webp",
+      "sha256": "c9e74f2bd56c45d36200824175237e8ca226e53a996ca05c87aad9bddd005e4e"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-016.webp",
+      "sha256": "ac501e202aa0b2d596605e805574d536df32328ce4cea183ac1d4b658a299068"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-017.webp",
+      "sha256": "f05e426038752061e079b41504c184c144c21b7149bfc762a88a747c1eab3c65"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-018.webp",
+      "sha256": "3712c79956837952c2101f00b95cd6c199ae0a9f27b09bb3446877238a615662"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-019.webp",
+      "sha256": "58b435047993b4d9d5602887ab09894ea81fc2624aa267ea95bf4afc4b93dc12"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-020.webp",
+      "sha256": "21a461b65f1f258f033efc0363871de0bfb11cab01f1e4cc9f2531548dbd8b10"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-021.webp",
+      "sha256": "b19d84e6aa2f7d65053bc70677eeceb37e5778e76822365a11695747b611e74f"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-037.webp",
+      "sha256": "74332af157beb9d8f8bbe578dd1a149d7967dd94cfcdf21e76394f5274c65c62"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-038.webp",
+      "sha256": "ec1293c512c1c826951cda8a59ab22cf8418750bc0cbfdf144c9cb17049f847e"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-039.webp",
+      "sha256": "59ff7e5b90fb3eea9b01ab45742aa7a7c122c76536bf5f5e14d2921e98e23974"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-040.webp",
+      "sha256": "8d37122a8b1f87cb2af9e54c64ad5f72c24c6c7ed74650016957d0892abc52db"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-041.webp",
+      "sha256": "70657034289dd3bd403b3c5464d9dd596db4c7d243cad5282e10284bab128f14"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-042.webp",
+      "sha256": "448087778bc413089ec61330b7889e3658095fa32d3f2ba5e35ed64a23598917"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-043.webp",
+      "sha256": "c679f20545bd38ba6b977f3accb06f281938dd20777dbf936af6d78c030500bb"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-044.webp",
+      "sha256": "82097008a2f7dff57f392e4f667b801217c3022746a000dbbed2ecc967b96972"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-045.webp",
+      "sha256": "698f5b700f0c954911c65ccb5cf3f993718e5ba422afe149da2d64f541c42f42"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-046.webp",
+      "sha256": "e67ddedf77b421ad585091ecb3e5a98a6ee7e3a625e5153e71b58eefa5184628"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-047.webp",
+      "sha256": "c2231a6ee5a786893bf38400f79ec54de22a63cda1aab41011d4b4d497bcd8d8"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-048.webp",
+      "sha256": "768732c93efa4d23fbdc371e7bde30fdc1969a1ebc0dc403831003af8f149fbc"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-049.webp",
+      "sha256": "3c24db90804dd8abe0abbd44fabd8d6ca070467f6fe6af3fd8e8cac2cebc2bc0"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-068.webp",
+      "sha256": "a050652241beb5c44bbd00f6930f355dc3b6ae17a805b9e43cb6fd852a39bfdb"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-069.webp",
+      "sha256": "76eebb74670ed31e437ecd29f2227cc46bcadcc8d29a94277d9d40fd1a6f5662"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-075.webp",
+      "sha256": "21506ac3dce8f8fa25801b2e6be9ef45d30c8956b9558a4fc99d48e92468de35"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-168.webp",
+      "sha256": "86f5aba1e255cbe1a258c13015c5d4260d43fcbc1ba8ee9a22493202e777c0ef"
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-169.webp",
+      "sha256": "8d3ba6974fa2b34a1c840e15e62d88b7a81fb90cfc49626374a2b1086af8fa65"
+    }
+  ],
+  "denied_assets": [
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-022.webp",
+      "sha256": "ef4d78c02f63416453163b03091ec2b8e12fc97ee54daeec56c2a681a0f68fbc",
+      "bytes": 272420
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-023.webp",
+      "sha256": "cf138c6078094d9f99c9aba3186bc2fac7aee3db23ae1550a3c26865c53ddbf8",
+      "bytes": 218836
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-024.webp",
+      "sha256": "8e0332bb725abf2c7fd443d2cd4b39a575780abe0309362836e9b3da30936b09",
+      "bytes": 63388
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-025.webp",
+      "sha256": "b01bc475a5b3f72076fc8fb9f0054075a1f0002ddd90fdf084a28800c265fbc8",
+      "bytes": 61584
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-026.webp",
+      "sha256": "3f16a65249fe7a6a099b182827b188e9dab1b22e066e4cb5794cdc6d674a2a97",
+      "bytes": 38548
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-027.webp",
+      "sha256": "5d849f9c33b37b9d48afa5e1c5b73d98a268efbe499042430e82fee81fc13910",
+      "bytes": 44584
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-028.webp",
+      "sha256": "24dff93785f19f2dc5638436546bc6b2f41486d38b275c6bcabc23d81343ad3e",
+      "bytes": 61994
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-029.webp",
+      "sha256": "d2fa3cd1027a09218c3968c8aa9ad01285715e4246255948ed31f19c7523afe3",
+      "bytes": 110072
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-030.webp",
+      "sha256": "c1613c96ac413dbc04b108bf6327b84dcdacf4eda365a598a756f81b77aa78f3",
+      "bytes": 118200
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-031.webp",
+      "sha256": "9a5f6f8f12b8368c19605188f992e1a6c227f76a1291ce79a6c51e316b7a0aa4",
+      "bytes": 114714
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-032.webp",
+      "sha256": "204930d4b12c5d4fba78f0652790d4e9620afcaa450e2480e1c16f2a9f417dad",
+      "bytes": 121936
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-033.webp",
+      "sha256": "add336e8e0741f6cf18af00581e50e68230ba4c154b92e770b743f298dbd01e0",
+      "bytes": 190738
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-034.webp",
+      "sha256": "f94e9c1a610e5fbfae7b7a3c0a80b7f4c69fa3d6a01b55ebbf7adcc57b456ca9",
+      "bytes": 2938
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-035.webp",
+      "sha256": "40e40b5661e9cad67d35566cef07ec0a4a0b337650daf932e6f14e6973d4c6d3",
+      "bytes": 24034
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-036.webp",
+      "sha256": "dd44dcc412c980cfedf598370b7069bc5c2560e03683733ec7ffeac1617dda1f",
+      "bytes": 4352
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-050.webp",
+      "sha256": "be5de817308b13aedafaca477df3179645d6217997f333d2d1be4231744a4f19",
+      "bytes": 3578
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-051.webp",
+      "sha256": "f6d6bbf03bfb5c2b9ff9a909d296dafd9edb0aa383d557e22294bf4a91795285",
+      "bytes": 60900
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-052.webp",
+      "sha256": "5ae45a11a1a7329ebf0427d431e505d301553a6f7ac2cd778b6f012ee2e8bc88",
+      "bytes": 2262
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-053.webp",
+      "sha256": "a724f35d81ce9a52885d02c6decb986fc18e61214824407f5c620b369b0ed6cf",
+      "bytes": 37240
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-054.webp",
+      "sha256": "768cc24a3a33b8c3825ea2547ce75bdfb115a027dac184849a7b894b284aca32",
+      "bytes": 41026
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-055.webp",
+      "sha256": "e500b9824b2b170ac514cad641929e0abb2d42ddb98534011a9b4ee63f39bdb1",
+      "bytes": 8266
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-056.webp",
+      "sha256": "f9aad076f5a7f5c6ddff94786d366e8207e36eb376252ed585ead4a883e4df1e",
+      "bytes": 8952
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-057.webp",
+      "sha256": "98b6fe9bfb104ae549e9cadc73c2ccc677097f57f3cc88fc46dda89ca40d7d03",
+      "bytes": 482
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-058.webp",
+      "sha256": "7521a6787c33e2f5444a17de0677fc0b6e592e6945616844bcb10c554a890718",
+      "bytes": 197916
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-059.webp",
+      "sha256": "74e0e87fae57bcce3b597e59e5bfde5b8409321936a93d237d1cdfddc19181af",
+      "bytes": 94126
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-060.webp",
+      "sha256": "ff736e8fe73dc420983104bba1c2c19bc929337be87d8226e581ad597422a608",
+      "bytes": 302950
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-061.webp",
+      "sha256": "80d1bfe5ffeecee75d4b935a46d7c3dfb5c6ca24b4ef0a3e453c527db46119f4",
+      "bytes": 45506
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-062.webp",
+      "sha256": "f4adf59251ba508d0daabd625af2db002559b877b44f9d24e2088c5221b800c3",
+      "bytes": 2008
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-063.webp",
+      "sha256": "c05b6ad9c70d04461720976e976e60c0585ef8498d4ac98b108fbb32f3652f42",
+      "bytes": 53296
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-064.webp",
+      "sha256": "dab92375c1b09fb67df1185950716a618fe7943a4061592b73d63f852b90b847",
+      "bytes": 4192
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-065.webp",
+      "sha256": "3ce5a51ad10a9b9f352f636793496757f73c0e8bdd255a290efd0088370cc7f6",
+      "bytes": 18050
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-066.webp",
+      "sha256": "08cf81dd4dd8ec6c39151354998b7368b08836341689e79a4cd4b1fdab226da8",
+      "bytes": 108900
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-067.webp",
+      "sha256": "60b44d3d2c07b6bd4a61366f0857a47b6f3c7a96f203ddaebe24723b48885ab4",
+      "bytes": 65214
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-070.webp",
+      "sha256": "6501286b9753611ec9be2af5beaa16be08c7998b033076c349b3a6ad8c8085b1",
+      "bytes": 30470
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-071.webp",
+      "sha256": "39a6ac4bd558f73cf75db6a5ade476a99d95a538bab674e8aa6d8c56f67d0504",
+      "bytes": 64124
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-072.webp",
+      "sha256": "1499738165130111d0439cb1677febddbfea29712cef5501df1aba85a64cba2d",
+      "bytes": 55336
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-073.webp",
+      "sha256": "c43b9a58e3b8562a0cb439710612d49b3d99cefa77cbcbc88a49ae9caa4a448d",
+      "bytes": 47420
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-074.webp",
+      "sha256": "c1959d05b8321203c3620f287db8c20b07fb580ce99e709635c880cc27ee92d3",
+      "bytes": 29910
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-076.webp",
+      "sha256": "a7595ba8970963108f47293a8bc4c2c6a355d7848e95617237503314b2d4401e",
+      "bytes": 24488
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-077.webp",
+      "sha256": "c09f0c177dd684b38c6c0983ff533d7bbded5b58db7f25b7a6854da8da9d093e",
+      "bytes": 73024
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-078.webp",
+      "sha256": "59b54da45bfa535824921f6d46b53694ce1d3c038b8b3befb1f516bb8f99e394",
+      "bytes": 104150
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-079.webp",
+      "sha256": "db81f707cc4a110e951caf7769b541f8907ad21411201c3ae73ab4ade34c8a73",
+      "bytes": 70178
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-080.webp",
+      "sha256": "f3b04667d26be1ed6f17bb27d259c9287527df4c5274f3ab2e58e20bea82a1e9",
+      "bytes": 22892
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-081.webp",
+      "sha256": "54dd50b27070699c87bb67e5d2fd6d2378fd1a03187bc69030c33234504b6442",
+      "bytes": 136120
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-082.webp",
+      "sha256": "ec0efa4eaebe452f58d85cbb302397ea935c15ef6dae48b0fffa8ec9c28b9760",
+      "bytes": 57432
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-083.webp",
+      "sha256": "a5fb7cfe20914fb084f96c279126690efce2b23ce434978eba491fdc6e429fa7",
+      "bytes": 162526
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-084.webp",
+      "sha256": "776beed14fd6a7b6adbc5d7ff58f8b8b45af5482a8417f88060e444294408c64",
+      "bytes": 163130
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-085.webp",
+      "sha256": "5d8ef9306196259861b5e71e89b2058c2edadcc76f7f48ac861506fcb364d1f3",
+      "bytes": 35084
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-086.webp",
+      "sha256": "b1cd21a48292be8468668b69db4f07e77cd5e6ce538d8cbb40cf912372bedf77",
+      "bytes": 63516
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-087.webp",
+      "sha256": "b260e20563f9ffa8b9245c9bc1b2e1d4dff88e99f54cee0dd4e8fdb0b7ff4ac7",
+      "bytes": 46936
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-088.webp",
+      "sha256": "692209b69eac601e7a9466668fbc5aeffb490d85b429d46517abdabbc07512e5",
+      "bytes": 134796
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-089.webp",
+      "sha256": "efa07b8ba3386449293d7443c1b2262b3d0dffb7d63c528355f805f5c77a902c",
+      "bytes": 102600
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-090.webp",
+      "sha256": "2bad14d4bbed7f60fbc33924bb594dd0b3fe5af41f76ed7ad81fb1e3c513955a",
+      "bytes": 149520
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-091.webp",
+      "sha256": "a822a970c5d196954ad4f5acd2edf1c32c84fff6bd4923a29416f28a41cc089e",
+      "bytes": 63176
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-092.webp",
+      "sha256": "4c009bad597fee71339a61a106d832507cc94df89678048bd1f3f6fb73ab3e5e",
+      "bytes": 56804
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-093.webp",
+      "sha256": "aed07f5876d536862bcf06e7c2818e5b359376f7ae3bb83ba05375c3e3525ce2",
+      "bytes": 36562
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-094.webp",
+      "sha256": "944acbd3da0e49f65b570deeac1b86ad8790b4bd42c165c8551ada362bef6d6c",
+      "bytes": 17864
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-095.webp",
+      "sha256": "562b795d4297b4e1addef6357d1cde4710c1153507ed741f31897abfc0365e56",
+      "bytes": 143192
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-096.webp",
+      "sha256": "1d69bcf1a65fb5f5de80c34f452cbdc95ddf92aee2295c260fff4da39dc2653f",
+      "bytes": 78648
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-097.webp",
+      "sha256": "cacdcecbcce9275c4d4be458d6d144556650521b79e0c2d460330c21d677a132",
+      "bytes": 63840
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-098.webp",
+      "sha256": "c5743d45fac2920ff1d290051680b46694d3c2c455f0200c47c5c51aa92e9bcc",
+      "bytes": 56830
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-099.webp",
+      "sha256": "d2617ce3f89ec8653a8274306878f20d6845e8e5bd93955c2fc5a2c3fa932b46",
+      "bytes": 96348
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-100.webp",
+      "sha256": "0542c5e04a12b3170e5b3168f6aacc27bf6e6a02ecf335b8dd2cf5c4e2cca9c6",
+      "bytes": 61152
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-101.webp",
+      "sha256": "64f8410090924405f68a900e5033be7043eadcb18e6ac14ef3f76f1185df725a",
+      "bytes": 31276
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-102.webp",
+      "sha256": "e9024358767694964dc5635ea66a3d6ac6d04602de9358c0efa062dd7e06b309",
+      "bytes": 76494
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-103.webp",
+      "sha256": "9b09b5dbef63a1e53bba3c277d8fcccbed70aa76634459d55a1aeedad2a99db5",
+      "bytes": 55126
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-104.webp",
+      "sha256": "30f5013ef3932f11b3cda2d298fcc83f19404ea451cf092a7b8c2eca34d2a4c7",
+      "bytes": 24434
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-105.webp",
+      "sha256": "0f23b3c60efac98b28405fa73b433b84dfd881272afb91c63f147b9a60fd626a",
+      "bytes": 71974
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-106.webp",
+      "sha256": "3192a41ab2c926b7c4fee9d376f791c6aa60021f5ffe2c580fd0672eb690c088",
+      "bytes": 76286
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-107.webp",
+      "sha256": "52e4b837b6b28463264ae839caaebe934d9cf98e85046c468859ab6bec3fc716",
+      "bytes": 31762
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-108.webp",
+      "sha256": "ae70f125e215f7fc56be076e03d63f61a690821398a96bc130064c591782fb12",
+      "bytes": 64318
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-109.webp",
+      "sha256": "d4ec3988f1da9f8c92a62839d0c7a1e051379026271cc797b561a941a00aa017",
+      "bytes": 68046
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-110.webp",
+      "sha256": "79959d378aafa87222a082ab8b04e9d8bae8d7bb92dcfbdcee3ae8d9b252e9a5",
+      "bytes": 58654
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-111.webp",
+      "sha256": "c283fd8a03b4fbf8d098a4a7b803dc6ecb890cff6d4b8719b903e444703f0602",
+      "bytes": 33630
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-112.webp",
+      "sha256": "3fb17f1ca80250f3ea37a43fa1418cafbca75ba57b66e36edfc7846c246e201a",
+      "bytes": 19434
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-113.webp",
+      "sha256": "c865ef4158c46d61ea47ca7647595de0d00f7d9f4907770db07450e8c00e0363",
+      "bytes": 41212
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-114.webp",
+      "sha256": "a25aa71b00beb0f8a0c16f9c26fc30280db6a683a136b6c1b17a2ef04cdeb315",
+      "bytes": 39694
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-115.webp",
+      "sha256": "8cf22b0cd0101304ef82eb98a2024898af9c9589bf5c5c8de28ee66618be95e5",
+      "bytes": 29552
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-116.webp",
+      "sha256": "d768a53bde554a6c417d154db15cf9e39ed4d17877c48b18def410199bf0c617",
+      "bytes": 37152
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-117.webp",
+      "sha256": "e370240b02624acbc5ba3defe29a183af2b0ca19c58be35b5e20263443fb1095",
+      "bytes": 47234
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-118.webp",
+      "sha256": "53a6e91db30c88e7f16816eb06e668215ce758ba1886f51a3f9df6bfb05af0e4",
+      "bytes": 34518
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-119.webp",
+      "sha256": "c523f39cd5e8e08363400498f56c7cb82903b4cefaaaf370eae4ecb81d54db73",
+      "bytes": 21158
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-120.webp",
+      "sha256": "b818aa182abaf55de99c84faa107a4082b7c079319adce1d45369043705030f4",
+      "bytes": 64250
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-121.webp",
+      "sha256": "f289666d0df1fc26a992a3e3975c58eb5366458b778bd454f8102e0e6c382453",
+      "bytes": 30182
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-122.webp",
+      "sha256": "ecf1f45def1a4b5e93a1eecf3913eddf23021d6b6ad3c19f78f155cacf1f36bb",
+      "bytes": 36204
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-123.webp",
+      "sha256": "846d6c83fde1ff13460e727832bc95c472ed9f542a695f0584d2ee870432656d",
+      "bytes": 26538
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-124.webp",
+      "sha256": "39d685e47092f9ad9c3dae42a9db397d65ba0f67452843261311e2784bcbe56e",
+      "bytes": 136478
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-125.webp",
+      "sha256": "ee7c17af6f4436399e7bc41be2ed913a6ca113ee00d14d22e3109c3c7087669f",
+      "bytes": 15900
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-126.webp",
+      "sha256": "dd1bd1fd2fce73d501d800792cd9a898799be6fac7fe02e93805b165bdd8a2d5",
+      "bytes": 2654
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-127.webp",
+      "sha256": "37bccba24af42eeffff947b53b81a4ef2c1160d021d668c8830898e1bd44024e",
+      "bytes": 13234
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-128.webp",
+      "sha256": "068f5576b8446fe239b668f3284eb992449945110b878ac3bce13eb5a3ef2fb6",
+      "bytes": 2254
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-129.webp",
+      "sha256": "0e401c90e0eef57619df491adb6aec27863ea8cdac8bb013050df3c18c8eb294",
+      "bytes": 31940
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-130.webp",
+      "sha256": "fa42d8b5bec7506cdb06975ec29c161b514a378ba22d0c6044f5ebff2faa799b",
+      "bytes": 61182
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-131.webp",
+      "sha256": "57338d73b2a280f97ceb27878d161b00aaf7eb3011a2d71f47c6ba8e7635adb3",
+      "bytes": 107178
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-132.webp",
+      "sha256": "c21e10cb4f3d54b097f93dcf560eec909c4c5207a2f1816055c008f66536bcd1",
+      "bytes": 24634
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-133.webp",
+      "sha256": "0701ad05f4798815bf079158ea52dafd4b23a37409f77e4deb943986f192e653",
+      "bytes": 2670
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-134.webp",
+      "sha256": "6bfb5770be774a635af357ae62195ff4fc1ea3734774c48a153df341dfd4ba07",
+      "bytes": 59396
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-135.webp",
+      "sha256": "9db99b4c573115bcb45c4d58b781fa631cf3fcaf926608c0192c6c721e85199a",
+      "bytes": 3354
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-136.webp",
+      "sha256": "7644f9ed7f8be1456053e9ea5be6d1a890eadc004ef2aeed1ecfa0569c8e12df",
+      "bytes": 3290
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-137.webp",
+      "sha256": "dc16fc6a5f97964ee787becc6a4d2ede72b465013f026ec16eac859e495e655c",
+      "bytes": 2600
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-138.webp",
+      "sha256": "2a6aa78eea3615d00df2f6265340b51adc7f0fa129249a76487fc1d061eaadcc",
+      "bytes": 73296
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-139.webp",
+      "sha256": "ee8d4967f22aa2fa370fc7a31c2a5eae2a0032d1b76f0b21bd07caeab1a3a592",
+      "bytes": 29180
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-140.webp",
+      "sha256": "db7142a4bcac93fb0e02e40bd29e1cefb283bbe73a9c29afd18cc45108eb6738",
+      "bytes": 31764
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-141.webp",
+      "sha256": "47ec062b71bf346a65ec9a629ba30a28434131e883072c8793a97412ac87cc5f",
+      "bytes": 41558
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-142.webp",
+      "sha256": "f41a6ec474282f84a9d21b0d5f47c91dc60779696ec9822d8d1cff6e59fe2c21",
+      "bytes": 36878
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-143.webp",
+      "sha256": "c871262456d8a7130116f25d713cd6693fc8dd6de573b58c56f3d24b7c205225",
+      "bytes": 52394
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-144.webp",
+      "sha256": "3cd11d731117a86bf4bd78e51dbbe8cdbcc2f970103a1c49ef4fd7a8e58b4d00",
+      "bytes": 39594
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-145.webp",
+      "sha256": "733a2ea21458f62e727103fe55d7fcb009cfef16dc579f59a88ea4a41ca60592",
+      "bytes": 38396
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-146.webp",
+      "sha256": "4731ac699a7d30e050451a66a9be3c6dd6b1d92b2d3933b2766c5df2ca881517",
+      "bytes": 74048
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-147.webp",
+      "sha256": "b65f6c98fdab1974eb794deb870c471b2531527c7009c9c8bab033a8c635361d",
+      "bytes": 47806
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-148.webp",
+      "sha256": "29870e8367ea3af67564a3c0aa73002b1ba52b807708cdeed0923f8d58397dc6",
+      "bytes": 34162
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-149.webp",
+      "sha256": "be0dd51c591363d76788cd3040fe056b379285bd347918090dbb5bbc16ad8ed6",
+      "bytes": 86270
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-150.webp",
+      "sha256": "b525fdb890d4f6df13037a2d97a5b089ecd8fcef19d5ae8ac0fc4159950c0aa2",
+      "bytes": 99994
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-151.webp",
+      "sha256": "de285a3d270d30b947f64ce01bc2cc4883c45071dc9efb7c478512b51ba3c147",
+      "bytes": 38566
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-152.webp",
+      "sha256": "b587e67330c04ba65c25180c9a6615e3b2b4481a4e361be570b877874fd05856",
+      "bytes": 45608
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-153.webp",
+      "sha256": "8738e4854b50961c80e934e5cb84bdcdfd11424ddbca334d605ceb2007abadfe",
+      "bytes": 101732
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-154.webp",
+      "sha256": "a733d5b93b207dd54021f5bd71d94aea57e81d23c19d4e66f171e55fdc8d7045",
+      "bytes": 52954
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-155.webp",
+      "sha256": "819ebfa2453047010d0b34731cbab802a0bfc9210e7dc7f1d70852f4b789e061",
+      "bytes": 69040
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-156.webp",
+      "sha256": "8b6cc203c97858176d9e6899ecc380f3ba8f8c89a2faed4a5c2154e59247c947",
+      "bytes": 45190
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-157.webp",
+      "sha256": "3c940215d54460e5d7b62b2e6a417ca8eb141cebfccaceb2c372ecf9074fdf0d",
+      "bytes": 88252
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-158.webp",
+      "sha256": "baf4d2fc36c1c39640631aca747ccd68f4d367499a557ba3e499cb7034871a34",
+      "bytes": 60838
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-159.webp",
+      "sha256": "cd0c658397f9ee5aa194e9ee48df39275ee8ca0eeff2a94c34058e2d90653065",
+      "bytes": 63524
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-160.webp",
+      "sha256": "7db8ff9c17aafb4a186966b0fb4a3197df01c6a66441aa0c18f75e3aa88bdd55",
+      "bytes": 43828
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-161.webp",
+      "sha256": "274c1a5b9e00f43273e98e0c36730aa12b5754067782a17ba85f82c1fa09959b",
+      "bytes": 67560
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-162.webp",
+      "sha256": "d4560cf973462d94a353e09d1bafadde58c02087b975c06989af4ed25fc3cfca",
+      "bytes": 27626
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-163.webp",
+      "sha256": "b4c985e01164f413e6520997cbb9c532d6b48fabe267a21e1b02fc330abb008e",
+      "bytes": 10122
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-164.webp",
+      "sha256": "4f753200b736e9f534c9649452d0cacc3a73eb92ce008659fa234290b16b3d87",
+      "bytes": 29946
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-165.webp",
+      "sha256": "d043d376fda2b8182ec4a0478626334cfdd7f7e6d54bad2f4eb9dbc86a878bf6",
+      "bytes": 31400
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-166.webp",
+      "sha256": "2bb040ffb6e5bb2c8d2f5a07e36eb85d38c79b0b438912dd3c19c68232bf720e",
+      "bytes": 35782
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-167.webp",
+      "sha256": "ea4626867eb050380db947667c43a6d63e36bcf6a14ccee5374417e2c2acbbac",
+      "bytes": 62970
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-170.webp",
+      "sha256": "bc541813c27646fbe9b3b21726c03d1d9691f50ab8e3cefd46ff12315633fcb9",
+      "bytes": 63212
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-171.webp",
+      "sha256": "38604ef379f728a88a45d37f1bcd13410689de05a0fb0a6ec20f98da0b9c1d9d",
+      "bytes": 32082
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-172.webp",
+      "sha256": "b3285fce0d3d385750b8f4d1e41452e87e4594a504fbe82bb71ba1b6af9cc551",
+      "bytes": 13090
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-173.webp",
+      "sha256": "ce44cc42080318c1219c23f823c61def13e845408f5cac8ffb877ce8efb6d5ec",
+      "bytes": 27270
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-174.webp",
+      "sha256": "563fe1c97dde1c68362cce8f83c645a5eba52bef6c13619eff1eb128f3e94be7",
+      "bytes": 35246
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-175.webp",
+      "sha256": "59e0e12b62590a3285d6ef69a0e5df7b8658c1277a70bb97cd984eecace27880",
+      "bytes": 73542
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-176.webp",
+      "sha256": "3c6d373a6f12b43df7a5b854fc11e8c5a4b13f95d1ecd287ffaf9d80ae78477b",
+      "bytes": 341712
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-177.webp",
+      "sha256": "ece7526b439e84522c3c37a05b5c31dbe8c9575251dd6f59a55b18623d4e6fd9",
+      "bytes": 87332
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-178.webp",
+      "sha256": "e859088c007647c720ec2cc94f6cb32f852667c5e8e26343825d87336f996eff",
+      "bytes": 11804
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-179.webp",
+      "sha256": "dea69d4ecba4caa67a09b7627804aa6539ecf74cfa9cb421ed12677db6709a16",
+      "bytes": 16918
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-180.webp",
+      "sha256": "4d9f57fe29ef5abcc097ea58e04617b240ff9151a533c394461b82b91a898859",
+      "bytes": 41218
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-181.webp",
+      "sha256": "d5b0257845bd4bb5a6e0eaeaa8438603dea4f207326c8c5cddbbf34130531441",
+      "bytes": 119504
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-182.webp",
+      "sha256": "0e27fa3b60484f1c21c086f786d9bc5c6ec3ec1b7fb32015b85b4c669e39add3",
+      "bytes": 122224
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-183.webp",
+      "sha256": "fe9fb28b6577fac2004df661d142807e0234b14f5ec8195ed142cd6870747652",
+      "bytes": 114390
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-184.webp",
+      "sha256": "1a58658493af8012a930ade91c56c31c7f1c2ffcb378b7602f894835b34e081a",
+      "bytes": 116430
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-185.webp",
+      "sha256": "b2227c14c5cb4afed6a209716717f7f89540aa7fe18c6bc7a9d918820fe820b4",
+      "bytes": 107804
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-186.webp",
+      "sha256": "409295ff15dd343c238b155097cb523f48e261f72655d7907861f950dccde302",
+      "bytes": 124264
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-187.webp",
+      "sha256": "bad8c8947e9424fb6fb3e60d462b501bdf3e45a3d36625446645062470106272",
+      "bytes": 106468
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-188.webp",
+      "sha256": "0650b621ae6ab578db89c7a8833e0430e085218e38bf000465e78b1f8f8e6870",
+      "bytes": 141282
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-189.webp",
+      "sha256": "9dc04c8622c5e7b5cedebb45b2a346a6afc9a772626e5f81b4222eeb02839761",
+      "bytes": 124480
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-190.webp",
+      "sha256": "fc6c8dab6fb20b74a02d6b102abe12d3763e9bc97be327c88f430c2840c85cf3",
+      "bytes": 132360
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-191.webp",
+      "sha256": "f5c2af807778858c17849da2394b03f1054426e62ec6358bb510015bb8d6ba2a",
+      "bytes": 119844
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-192.webp",
+      "sha256": "771026fe6be3fb5e92f1292d3dead6c70d24fc72e59d24884d6ab1c034a3e38d",
+      "bytes": 130954
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-193.webp",
+      "sha256": "ae6319f79ee46390923a1a17916a6bea48fa19d73d6cf3925e419a1da12bc4c6",
+      "bytes": 114188
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-194.webp",
+      "sha256": "59afd9df5ce20ae84492d783d6ff81c13e446de68054f7725ab003c3f17353ca",
+      "bytes": 64726
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-195.webp",
+      "sha256": "6939835d88ee02d893f8f2d066911d7dbf11117834f760ce330c3b7bc4d617ae",
+      "bytes": 302818
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-196.webp",
+      "sha256": "24a908593118876020413879f90d3e7b0d6eae563b3b0beb1cf006558dfe23ee",
+      "bytes": 77386
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-197.webp",
+      "sha256": "0b53287039ac76da26ff09de9a9d92ff3cc17e90a8c196f7b77d0c7cd2952a11",
+      "bytes": 119972
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-198.webp",
+      "sha256": "dac7beaa2aa8414f248a21f61b71e9f7a1f5eb7df892b7fe9a526876f9963213",
+      "bytes": 107434
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-199.webp",
+      "sha256": "1e79fd071f3b52473162cc5136c2179e7ebc7d96bd2b2cc7e6e269f4f81a9a72",
+      "bytes": 484826
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-200.webp",
+      "sha256": "91223e1da0dc92dcc0b5e0f9fc733bd4f5d762af99f05cfd71916263360a5920",
+      "bytes": 265460
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-201.webp",
+      "sha256": "05d307535e5eac273e20d29c91f8fd825daaad6250caec7d57525da5368f1c48",
+      "bytes": 270636
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-202.webp",
+      "sha256": "dddb6f2f286394fdf50fc7614b4dc2ce9eceb1f07473c84f70adfac6f5779f55",
+      "bytes": 71652
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-203.webp",
+      "sha256": "aacd2d646088474e81aa4cd6c72cbc63d3b1e800e81879e8ce5d9b33681b74ce",
+      "bytes": 59342
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-204.webp",
+      "sha256": "460538f9d645cdab0418c3d64d6eb45c4016e28f03db56e9c16fa4d53c27ed30",
+      "bytes": 63014
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-205.webp",
+      "sha256": "6c3cb1d4fa693b63e483a6d22edf1928f474da805d956973f9eca121ae294137",
+      "bytes": 19296
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-206.webp",
+      "sha256": "d3395e3f6bc7893034f8c8e996a1fd64e7fde5756ffebd1bedcc07121a20095f",
+      "bytes": 23448
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-207.webp",
+      "sha256": "7343cf280fc7b9b0ec8eb5b3c6fb33900d50ed39a565d7fc4e93bfc3ed6de837",
+      "bytes": 24840
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-208.webp",
+      "sha256": "27a9f8c84a4a5544fbb4d6988086b8f8ef9a93006c878a0fcef385c9bf3e7831",
+      "bytes": 11280
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-209.webp",
+      "sha256": "cc1afcc12f47a11acb4ba86f91512e05dc9dedfb5359bd5efbe195c7307bcb01",
+      "bytes": 15078
+    },
+    {
+      "path": "/assets/radiolink/rc8x/full-manual/image-210.webp",
+      "sha256": "fd82528c5adb21a72f1e2d49b3f6e5cf29c716701da33b3dad4fd674d29d72d3",
+      "bytes": 58840
+    }
+  ],
+  "public_same_byte_alias_removals": [],
+  "production_w5": "PENDING_INDEPENDENT",
+  "publication_qualification": "PENDING_INDEPENDENT_PRODUCTION_W5"
+}

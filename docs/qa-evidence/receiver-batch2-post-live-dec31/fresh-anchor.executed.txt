@@ -1,0 +1,15 @@
+import { chromium } from 'playwright';
+import { readFile,writeFile } from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const proofs=JSON.parse(await readFile('docs/receiver-batch2-guarded-release-dec31.json'));
+const base=process.env.QA_BASE||'http://127.0.0.1:8981';const b=await chromium.launch();const results=[];
+for(const p of proofs)for(const width of [1280,390,320]){
+ const page=await b.newPage({viewport:{width,height:900}}); const id=p.legacy_ids.at(-1);
+ await page.goto(base+'/manuals/'+p.product_id+'/#'+encodeURIComponent(id));await page.waitForTimeout(1400);
+ const before=await page.evaluate(id=>document.getElementById(id).getBoundingClientRect().top,id);
+ await page.locator('main figure img').evaluateAll(async es=>{for(const e of es){e.loading='eager';await e.decode();}});await page.waitForTimeout(200);
+ const after=await page.evaluate(id=>document.getElementById(id).getBoundingClientRect().top,id);
+ assert(before>=0&&before<900&&after>=0&&after<900);assert(Math.abs(after-before)<=2);
+ results.push({product:p.product_id,width,id,before,after,shift:after-before});await page.close();
+}
+await b.close();await writeFile('.superpowers/root-b2-fresh-anchor-results'+(process.env.QA_BASE?'-live':'')+'.json',JSON.stringify({result:'PASS',checks:results},null,2));console.log(JSON.stringify({result:'PASS',fresh_direct_URL_checks:results.length,max_shift:Math.max(...results.map(x=>Math.abs(x.shift)))}));

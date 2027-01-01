@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "rc8x-legacy-firmware-guide-hold",
+  "page": {
+    "id": 2122,
+    "route": "/rc8x_firmewar_upgarde",
+    "canonical": "https://happinesea.com/rc8x_firmewar_upgarde",
+    "title": "RC8Xファームウェアアップデートガイド",
+    "source_body_sha256": "e0bccd684ad5b73b10079256ed03d5261b7c8d8e35fc16b001d50fe69d9e00c3",
+    "content_html_sha256": "5bf2898f9651b7cdbeb2f2b6feb868ce7d4d998dd0e672628019b4be89fae21c",
+    "legacy_applicable_edition": "UNKNOWN"
+  },
+  "basis": {
+    "source_revision": "e21dabeac973c00b84dbb62817a6dd3397c74ded",
+    "source_sha256": "b72b03b2975f30e4b0e421ed8aefbe4913a5cacab289ececca4cfd066b306368",
+    "hold_map_sha256": "b776d4fda6c7072efa92457fb5d47455b49483255c7d0d3740daf914e0ea4ebd",
+    "sections": ["2.8.2", "2.11.2"]
+  },
+  "original_asset": {
+    "route": "/wp-content/uploads/2023/07/RC8Xupdate-853x1024.jpg",
+    "sha256": "89bd008b4ee94e9cd724208e875f5de30a53e20710e482008483915b10f0fcb0",
+    "bytes": 73389
+  },
+  "blocked_paths": [
+    "/wp-content/uploads/2023/07/RC8Xupdate-853x1024.jpg",
+    "/wp-content/uploads/2023/07/RC8Xupdate-250x300.jpg",
+    "/wp-content/uploads/2023/07/RC8Xupdate-768x922.jpg",
+    "/wp-content/uploads/2023/07/RC8Xupdate-1280x1536.jpg",
+    "/wp-content/uploads/2023/07/RC8Xupdate-1707x2048.jpg"
+  ],
+  "derivative_evidence": {
+    "source_fixture": "tests/fixtures/deferred-fixed-pages.json",
+    "page_id": 2122,
+    "body_sha256": "e0bccd684ad5b73b10079256ed03d5261b7c8d8e35fc16b001d50fe69d9e00c3",
+    "basis": "Explicit original srcset widths; derivative bytes were not captured and are not inferred."
+  },
+  "ambiguous_observed_paths": [
+    {
+      "route": "/wp-content/uploads/2023/07/RC8Xupdate-scaled.jpg",
+      "basis": "Prior audit ORPHAN only; no captured bytes or explicit srcset relationship. Absent locally; identity not inferred."
+    }
+  ],
+  "projection_status": "PUBLIC_OPERATION_GUIDE_WITHHELD_PENDING_INDEPENDENT_QA",
+  "notice_title": "ファームウェア更新手順の掲載保留",
+  "notice_paragraphs": [
+    "この旧ガイドの対象となる送信機・Firmwareの版と適用条件を確認できていないため、接続・通電、SDへのコピー・再起動、ファームウェア更新の操作手順と説明図の掲載を保留しています。",
+    "旧手順図は、更新によりカスタマイズ音声等がリセットされる場合があると注意しています。",
+    "適用する版と条件が確認できるまで、この旧ガイドを根拠に接続・通電・更新を実行しないでください。"
+  ]
+}

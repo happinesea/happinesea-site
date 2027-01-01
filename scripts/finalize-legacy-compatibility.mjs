@@ -5,11 +5,17 @@ import {
   finalizeLegacyOutputs,
   copyVerifiedAliases,
 } from './lib/legacy-compatibility.mjs';
+import {
+  legacySafetySnapshot,
+  withholdLegacySafetyAssets,
+} from './lib/legacy-safety-projection.mjs';
 
-const snapshot = JSON.parse(
-  await readFile(
-    new URL('../src/data/legacy-compatibility.json', import.meta.url),
-    'utf8',
+const snapshot = legacySafetySnapshot(
+  JSON.parse(
+    await readFile(
+      new URL('../src/data/legacy-compatibility.json', import.meta.url),
+      'utf8',
+    ),
   ),
 );
 const manual = JSON.parse(
@@ -29,6 +35,10 @@ snapshot.pages = snapshot.pages.map((page) => ({
       ? new URL('drawinglibrary/', publicationBase).href
       : manualCanonical(page.canonical, manual),
 }));
+await withholdLegacySafetyAssets(
+  fileURLToPath(new URL('../dist/', import.meta.url)),
+  fileURLToPath(new URL('../public/', import.meta.url)),
+);
 await finalizeLegacyOutputs(
   snapshot,
   fileURLToPath(new URL('../dist/', import.meta.url)),
@@ -47,5 +57,5 @@ await copyVerifiedAliases(
   fileURLToPath(new URL('../dist/', import.meta.url)),
 );
 console.log(
-  `Verified ${snapshot.pages.length} legacy pages and ${snapshot.assets.length} byte-preserved assets.`,
+  `Verified ${snapshot.pages.length} legacy pages; ${snapshot.assets.filter((a) => a.publication_status !== 'BLOCKED_SAFETY_REVIEW').length} byte-preserved assets and ${snapshot.assets.filter((a) => a.publication_status === 'BLOCKED_SAFETY_REVIEW').length} withheld assets.`,
 );

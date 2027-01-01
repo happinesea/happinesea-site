@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "report_kind": "BOUNDED_LEGACY_SAFETY_CODE_QA",
+  "result": "ACCEPTED_CODE_SCOPE_ONLY",
+  "reviewed_file_sha256": {
+    "scripts/lib/legacy-safety-projection.mjs": "787d3154e35460764fb6bd9cae3d9dfed07dd586b66e5da2d6c932710dc478c2",
+    "scripts/finalize-legacy-compatibility.mjs": "64e18916e657bb53dfda2f0e374488af669c1167294d2615686c0d8b2ce930c0",
+    "src/pages/[...legacy].astro": "6d73072a978254dcc9ac9c4b46f29daf26f513ac3e6fb68baf1eff3b0cc4f863",
+    "src/data/legacy-safety-projection-rc8x.json": "66913e890073e8882cdc9d40237d2ad23cd58a1e920b91da5b471358ed56e025",
+    "tests/unit/legacy-safety-projection.test.mjs": "9d513a32f265fe462ba29a8cac84d12926c0850d4ac665621bfa8abd99220936"
+  },
+  "scope": {
+    "legacy_page_id": 2122,
+    "legacy_route": "/rc8x_firmewar_upgarde",
+    "source_content_QA": false,
+    "current_public_W5": false,
+    "publication_authorization": false,
+    "source_snapshot_and_poster_mutation": false,
+    "whole_book_RC8P_QA": false
+  },
+  "verification": {
+    "results_basis": "以前の独立コードQA実行結果を、今回再確認した同一の5ファイルSHAに限定して記録。今回のmetadata確認でブラウザーや原典内容の再QAを行ったとの主張ではない。",
+    "native_unit_command": "node --test tests/unit/legacy-safety-projection.test.mjs",
+    "native_unit_passed": 3,
+    "native_unit_failed": 0,
+    "additional_negative_checks_passed": 14,
+    "additional_negative_categories": {
+      "page_identity_metadata_hero_and_body_drift": 7,
+      "accepted_basis_drift": 1,
+      "missing_or_changed_source_records": 3,
+      "ambiguous_variant_raw_source_drift_and_copied_original_drift": 3
+    },
+    "failures_happen_before_deletion": true,
+    "snapshot_function_nonmutating": true,
+    "source_body_and_original_srcset_pins_match": true,
+    "original_source_capture_and_raw_poster_Git_diff": "NONE",
+    "proven_poster_and_derivative_paths_removed": 5,
+    "same_byte_alias_removal_verified": true,
+    "unrelated_same_size_different_bytes_preserved": true,
+    "idempotent_asset_finalization_verified": true,
+    "ambiguous_scaled_path": "ABSENT_IDENTITY_NOT_INFERRED; PRESENCE_FAILS_FINALIZATION",
+    "reset_warning": "Retained as an original-guide source-reference notice; no operation endorsement",
+    "projection_contains_no_instruction_image_or_step_text": true,
+    "source_URL_title_canonical_robots_layout_and_ad_policy_changes": "NONE",
+    "finalizer_order": "Withhold assets, validate blocked snapshot asset absence, then HTML-only canonical-validated alias copying",
+    "later_alias_copier_cannot_restore_five_JPG_paths": true,
+    "targeted_ESLint_exit_code": 0,
+    "targeted_Prettier_exit_code": 0
+  },
+  "remaining_material_findings": [],
+  "limits": [
+    "対象は記載SHAの旧ガイド投影と出力asset除外処理の限定コードQA。原典内容の再照合や現在の公開W5を示さない。",
+    "5個のURLは元srcsetに明記された関係に基づく。未取得派生画像のバイト同一性やscaled画像の同一性は推定しない。",
+    "同一バイト別名除去は出力artifact内の検証。実サイトのURL応答・旧ガイド目視・手動操作・4manual HTML不変はRootの別証跡で判定する。",
+    "原本snapshot／posterは保持し、本文の操作と説明図のみ公開用に保留する。全文READYや技術承認、merge・deployの許可を付与しない。"
+  ]
+}

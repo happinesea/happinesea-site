@@ -1,0 +1,460 @@
+{
+  "result": "PASS_FINAL_TABLE_DISPLAY_DELTA",
+  "body_unchanged": [
+    {
+      "route": "/manuals/rc8x/",
+      "body_text_sha256": "2d67b6d014e863ffa033506af64100fc9ac1c61556d1b0081043cbbc00447034",
+      "final_html_sha256": "e173571d9fbecf19a364a50faf3559d201f494d390f62a7424ed9ad4c908bf37"
+    },
+    {
+      "route": "/manuals/rc8x/chapter-01/",
+      "body_text_sha256": "f599de461c97f8d1410c78deff578dff47755524822643beab0405f129669238",
+      "final_html_sha256": "2108cdc4dbf554c4654bf89b2b4f84282ae4550f9923e355ace50d8c9a45eb29"
+    },
+    {
+      "route": "/manuals/rc8x/chapter-02/",
+      "body_text_sha256": "3f1be5a8caae688cd3010ef3fb7ac3481237d1966e9bdc945be82b3dbbf3fc5a",
+      "final_html_sha256": "64720baf79d5eca0fc6c178f82dc0ded88ea647f341630c536e401412de104a2"
+    },
+    {
+      "route": "/manuals/rc8x/back-matter/",
+      "body_text_sha256": "09b36ee8b2046ce17260e145bcb5086eb8e6c852b67d6d465da67d9ef042d31c",
+      "final_html_sha256": "3996472a8a57f4aee91da45eb477a1faaee8e6d5bf0fbf5f760d126981fff8ca"
+    }
+  ],
+  "tables": [
+    {
+      "route": "/manuals/rc8x/chapter-01/",
+      "width": 1280,
+      "stats": [
+        {
+          "columns": 2,
+          "labels": [
+            {
+              "text": "操作距離",
+              "width": 193.578125,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            },
+            {
+              "text": "動作電流",
+              "width": 193.578125,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            }
+          ],
+          "scrollWidth": 632,
+          "clientWidth": 632
+        },
+        {
+          "columns": 2,
+          "labels": [
+            {
+              "text": "操作距離",
+              "width": 128,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            },
+            {
+              "text": "動作電流",
+              "width": 128,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            }
+          ],
+          "scrollWidth": 632,
+          "clientWidth": 632
+        },
+        {
+          "columns": 2,
+          "labels": [],
+          "scrollWidth": 632,
+          "clientWidth": 632
+        },
+        {
+          "columns": 2,
+          "labels": [],
+          "scrollWidth": 632,
+          "clientWidth": 632
+        },
+        {
+          "columns": 2,
+          "labels": [],
+          "scrollWidth": 632,
+          "clientWidth": 632
+        },
+        {
+          "columns": 4,
+          "labels": [],
+          "scrollWidth": 632,
+          "clientWidth": 632
+        }
+      ],
+      "screenshot": "rc8x-1280-readable-table.png",
+      "screenshot_sha256": "54c3a71f3059d7c87e0f2f5f2ee1a8b5ef924db7d3d4bd0c7e61065e64f5d805"
+    },
+    {
+      "route": "/manuals/rc8x/chapter-01/",
+      "width": 390,
+      "stats": [
+        {
+          "columns": 2,
+          "labels": [
+            {
+              "text": "操作距離",
+              "width": 140.1875,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            },
+            {
+              "text": "動作電流",
+              "width": 140.1875,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            }
+          ],
+          "scrollWidth": 358,
+          "clientWidth": 358
+        },
+        {
+          "columns": 2,
+          "labels": [
+            {
+              "text": "操作距離",
+              "width": 128,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            },
+            {
+              "text": "動作電流",
+              "width": 128,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            }
+          ],
+          "scrollWidth": 358,
+          "clientWidth": 358
+        },
+        {
+          "columns": 2,
+          "labels": [],
+          "scrollWidth": 358,
+          "clientWidth": 358
+        },
+        {
+          "columns": 2,
+          "labels": [],
+          "scrollWidth": 358,
+          "clientWidth": 358
+        },
+        {
+          "columns": 2,
+          "labels": [],
+          "scrollWidth": 358,
+          "clientWidth": 358
+        },
+        {
+          "columns": 4,
+          "labels": [],
+          "scrollWidth": 358,
+          "clientWidth": 358
+        }
+      ],
+      "screenshot": "rc8x-390-readable-table.png",
+      "screenshot_sha256": "e70a2b7523486805a2d24ccee376b05aa4195cf30c35f4b68a43e6f8403726aa"
+    },
+    {
+      "route": "/manuals/rc8x/chapter-01/",
+      "width": 320,
+      "stats": [
+        {
+          "columns": 2,
+          "labels": [
+            {
+              "text": "操作距離",
+              "width": 128,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            },
+            {
+              "text": "動作電流",
+              "width": 128,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            }
+          ],
+          "scrollWidth": 295,
+          "clientWidth": 288
+        },
+        {
+          "columns": 2,
+          "labels": [
+            {
+              "text": "操作距離",
+              "width": 128,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            },
+            {
+              "text": "動作電流",
+              "width": 128,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            }
+          ],
+          "scrollWidth": 295,
+          "clientWidth": 288
+        },
+        {
+          "columns": 2,
+          "labels": [],
+          "scrollWidth": 288,
+          "clientWidth": 288
+        },
+        {
+          "columns": 2,
+          "labels": [],
+          "scrollWidth": 288,
+          "clientWidth": 288
+        },
+        {
+          "columns": 2,
+          "labels": [],
+          "scrollWidth": 288,
+          "clientWidth": 288
+        },
+        {
+          "columns": 4,
+          "labels": [],
+          "scrollWidth": 317,
+          "clientWidth": 288
+        }
+      ],
+      "screenshot": "rc8x-320-readable-table.png",
+      "screenshot_sha256": "01f9e7c276ea146f7444e724650e5fdae4c3c437174d4d421b17f1a098d59268"
+    },
+    {
+      "route": "/manuals/rc8p/chapter-01/",
+      "width": 1280,
+      "stats": [
+        {
+          "columns": 2,
+          "labels": [
+            {
+              "text": "動作電流",
+              "width": 148.53125,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            },
+            {
+              "text": "操作距離",
+              "width": 148.53125,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            }
+          ],
+          "scrollWidth": 632,
+          "clientWidth": 632
+        },
+        {
+          "columns": 2,
+          "labels": [
+            {
+              "text": "動作電流",
+              "width": 128,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            },
+            {
+              "text": "操作距離",
+              "width": 128,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            }
+          ],
+          "scrollWidth": 632,
+          "clientWidth": 632
+        },
+        {
+          "columns": 2,
+          "labels": [],
+          "scrollWidth": 632,
+          "clientWidth": 632
+        },
+        {
+          "columns": 6,
+          "labels": [],
+          "scrollWidth": 632,
+          "clientWidth": 632
+        }
+      ],
+      "screenshot": "rc8p-1280-readable-table.png",
+      "screenshot_sha256": "ba5b2716b04976f76a441e82639754c6d04127d3ddcb25a35b72c04bf0a0fc5d"
+    },
+    {
+      "route": "/manuals/rc8p/chapter-01/",
+      "width": 390,
+      "stats": [
+        {
+          "columns": 2,
+          "labels": [
+            {
+              "text": "動作電流",
+              "width": 135.140625,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            },
+            {
+              "text": "操作距離",
+              "width": 135.140625,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            }
+          ],
+          "scrollWidth": 358,
+          "clientWidth": 358
+        },
+        {
+          "columns": 2,
+          "labels": [
+            {
+              "text": "動作電流",
+              "width": 128,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            },
+            {
+              "text": "操作距離",
+              "width": 128,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            }
+          ],
+          "scrollWidth": 358,
+          "clientWidth": 358
+        },
+        {
+          "columns": 2,
+          "labels": [],
+          "scrollWidth": 358,
+          "clientWidth": 358
+        },
+        {
+          "columns": 6,
+          "labels": [],
+          "scrollWidth": 594,
+          "clientWidth": 358
+        }
+      ],
+      "screenshot": "rc8p-390-readable-table.png",
+      "screenshot_sha256": "8500ea4945cccc3a9aa32a0e0caa515bd0edaf832b506634468181d6921ade4e"
+    },
+    {
+      "route": "/manuals/rc8p/chapter-01/",
+      "width": 320,
+      "stats": [
+        {
+          "columns": 2,
+          "labels": [
+            {
+              "text": "動作電流",
+              "width": 131.71875,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            },
+            {
+              "text": "操作距離",
+              "width": 131.71875,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            }
+          ],
+          "scrollWidth": 288,
+          "clientWidth": 288
+        },
+        {
+          "columns": 2,
+          "labels": [
+            {
+              "text": "動作電流",
+              "width": 128,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            },
+            {
+              "text": "操作距離",
+              "width": 128,
+              "fontSize": 16,
+              "minimum": 128,
+              "lineHeight": 28,
+              "textHeight": 21
+            }
+          ],
+          "scrollWidth": 288,
+          "clientWidth": 288
+        },
+        {
+          "columns": 2,
+          "labels": [],
+          "scrollWidth": 288,
+          "clientWidth": 288
+        },
+        {
+          "columns": 6,
+          "labels": [],
+          "scrollWidth": 594,
+          "clientWidth": 288
+        }
+      ],
+      "screenshot": "rc8p-320-readable-table.png",
+      "screenshot_sha256": "7efda74b3d4c5d0fda4c81dcad93f4c72aa08af522e590f20e51253888ff0c2f"
+    }
+  ],
+  "scope": "Table layout delta only; previous114section text/39figure/171deny/navigation W5 reused for unchanged source content."
+}

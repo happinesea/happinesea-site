@@ -1,0 +1,49 @@
+/* global document, innerWidth, location, scrollTo */
+import { chromium } from 'playwright';
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import assert from 'node:assert/strict';
+const base=process.env.QA_BASE||'http://127.0.0.1:8982';
+const out='.superpowers/root-rc8x-public-qa'+(process.env.QA_BASE?'-live':'');
+await mkdir(out,{recursive:true});
+const sha=b=>createHash('sha256').update(b).digest('hex');
+const proof=JSON.parse(await readFile('docs/rc8x-qualified-release-dec31.json'));
+const browser=await chromium.launch(); const results=[];
+for(const entry of proof.pages)for(const width of [1280,390,320]){
+ const page=await browser.newPage({viewport:{width,height:900}}),errors=[],httpErrors=[];
+ await page.route('**/*',r=>new URL(r.request().url()).origin===new URL(base).origin?r.continue():r.fulfill({status:204}));
+ page.on('pageerror',e=>errors.push(e.message));page.on('response',r=>{if(r.status()>=400)httpErrors.push({url:r.url(),status:r.status()});});
+ const response=await page.goto(base+entry.route,{waitUntil:'networkidle'});assert.equal(response.status(),200);
+ await page.locator('[data-source-figure] img').evaluateAll(async imgs=>{for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth)throw Error('Undecodable source image');}});
+ const dom=await page.evaluate(()=>{
+  const main=document.querySelector('.sl-markdown-content');const ids=[...document.querySelectorAll('[id]')].map(e=>e.id);
+  return {ids,duplicateIds:ids.filter((id,i)=>ids.indexOf(id)!==i),width:document.documentElement.scrollWidth,canonical:document.querySelector('link[rel=canonical]')?.href,robots:document.querySelector('meta[name=robots]')?.content,adScript:!!document.querySelector('script[src*="adsbygoogle"]'),gaBootstrap:[...document.scripts].some(s=>s.textContent.includes("start('G-R5SC3Z7WHL', 'analytics')")),selected:[...document.querySelectorAll('nav.sidebar a[aria-current=page]')].map(a=>({text:a.textContent.trim(),href:a.getAttribute('href')})),toc:[...document.querySelectorAll('starlight-toc a')].map(a=>({id:decodeURIComponent(a.hash.slice(1)),exists:!!document.getElementById(decodeURIComponent(a.hash.slice(1)))})),figures:[...main.querySelectorAll('[data-source-figure]')].map(f=>{const im=f.querySelector('img');const r=im.getBoundingClientRect();return{id:f.dataset.sourceFigure,role:f.dataset.figureRole,src:im.getAttribute('src'),alt:im.alt,caption:f.querySelector('figcaption')?.textContent,natural:[im.naturalWidth,im.naturalHeight],display:[r.width,r.height]};}),tables:[...main.querySelectorAll('table')].map(t=>({rows:t.rows.length,columns:t.rows[0]?.cells.length})),text:main.textContent};
+ });
+ assert.deepEqual(dom.duplicateIds,[]);assert(dom.width-width<=1);assert.equal(dom.canonical,'https://happinesea.com'+entry.route);assert.equal(dom.robots,undefined);assert.equal(dom.adScript,false);assert.equal(dom.gaBootstrap,true);assert.equal(dom.selected.length,1);assert(dom.toc.every(t=>t.exists));for(const id of entry.legacy_ids)assert(dom.ids.includes(id),'Missing old ID '+id);
+ assert(!dom.text.includes('scope_complete'));assert.equal(await page.locator('[data-manual-video]').count(),0);
+ const shots=[];const capture=async(label,selector)=>{if(selector)await (typeof selector==='string'?page.locator(selector).first():selector).scrollIntoViewIfNeeded();else await page.evaluate(()=>scrollTo(0,0));await page.waitForTimeout(1200);const filename=entry.file.replace('.mdx','')+'-'+width+'-'+label+'.png';await page.screenshot({path:out+'/'+filename});shots.push({file:filename,sha256:sha(await readFile(out+'/'+filename))});};
+ await capture('top');
+ if(entry.file==='chapter-01.mdx'){await capture('specifications','[id="section-1.2.2"]');await capture('transmitter-table',page.locator('main table').nth(0));await capture('receiver-table',page.locator('main table').nth(1));}
+ if(entry.file==='chapter-02.mdx'){
+  assert(dom.text.includes('L*1が最短、L*4が最長'));assert(dom.text.includes('右のボタンがON'));assert(dom.text.includes('StatusがReady'));
+  await capture('abs-start','[id="section-2.4.11"]');await capture('calculator','[data-source-figure="RC8X-P066-I01"]');
+ }
+ const nav={};
+ if(dom.toc.length>1){const target=dom.toc.at(-1);
+  if(width>=1024){const a=page.locator('starlight-toc a').last();if(await a.count()){await a.focus();await page.keyboard.press('Enter');await page.waitForTimeout(1200);nav.keyboardTarget=decodeURIComponent(new URL(page.url()).hash.slice(1));assert.equal(nav.keyboardTarget,target.id);}}
+ }
+ if(width<768){await page.locator('button[popovertarget="starlight__sidebar"]').click();assert(await page.locator('#starlight__sidebar').evaluate(e=>e.matches(':popover-open')));await page.locator('button[popovertarget="starlight__sidebar"]').click();nav.mobileMenu='PASS';}
+ assert.deepEqual(errors,[]);assert.deepEqual(httpErrors,[]);
+ const tableScroll=await page.locator('main table').evaluateAll(tables=>tables.map(table=>{const el=table;const overflow=el.scrollWidth-el.clientWidth;const old=el.scrollLeft;el.scrollLeft=el.scrollWidth;const moved=el.scrollLeft;el.scrollLeft=old;return{overflow,moved,scrollable:overflow<=1||moved>0};}));assert(tableScroll.every(t=>t.scrollable));const bodyTextSha=sha(dom.text);delete dom.text;
+ results.push({route:entry.route,width,html_sha256:sha(await response.body()),body_text_sha256:bodyTextSha,dom,tableScroll,navigation:nav,screenshots:shots,errors,httpErrors});await page.close();
+}
+const page=await browser.newPage();
+await page.goto(base+'/manuals/rc8x/');await page.getByRole('link',{name:'RC8X Quickへ',exact:true}).click();assert(new URL(page.url()).pathname==='/manuals/rc8x-quick-reference/');const quickBack=page.locator('a[href="/manuals/rc8x/"]').first();assert(await quickBack.count());await quickBack.click();assert(new URL(page.url()).pathname==='/manuals/rc8x/');
+await page.goto(base+'/manuals/');const listing=await page.locator('main a').evaluateAll(es=>es.filter(a=>['/manuals/rc8x/','/manuals/rc8x-quick-reference/'].includes(new URL(a.href).pathname)).map(a=>({href:new URL(a.href).pathname,text:a.textContent.trim()})));assert.equal(listing.filter(a=>a.href==='/manuals/rc8x/').length,1);assert.equal(listing.filter(a=>a.href==='/manuals/rc8x-quick-reference/').length,1);
+for(const repair of proof.dependent_rc8p_repairs){const route=repair.file.replace('src/content/docs','').replace('.mdx','/');await page.goto(base+route);for(const f of repair.figures){assert.equal(await page.locator(`[id="${f.figure_id}"]`).count(),1);assert.equal(await page.locator(`[data-source-figure="${f.figure_id}"]`).count(),0);}assert((await page.locator('main').textContent()).includes('省略された図を根拠に取り付け・配線・通電・ファイル操作を実行しないでください。'));}
+const request=page.request;const heldChecks=[];
+for(const asset of proof.denied_assets){const response=await request.get(base+asset.path);assert.equal(response.status(),404,asset.path);heldChecks.push({path:asset.path,status:response.status()});}
+for(const asset of proof.retained_assets){const response=await request.get(base+asset.path);assert.equal(response.status(),200);assert.equal(sha(await response.body()),asset.sha256,asset.path);}
+for(const entry of proof.pages){const ctx=await browser.newContext({javaScriptEnabled:false});const p=await ctx.newPage();await p.goto(base+entry.route);assert((await p.locator('h1').textContent()).includes('RC8X'));assert(await p.locator('nav.sidebar a').count());await ctx.close();}
+await writeFile(out+'/browser-results.json',JSON.stringify({result:'PASS_INDEPENDENT_PUBLIC_W5_WITH_SOURCE_HOLDS',browser:browser.version(),base,results,listing,heldChecks,safe_asset_hashes_checked:proof.retained_assets.length,full_book_status:'WEB_HOLD',external_limit:'External resources stubbed. Real Google serving checked separately after deployment.'},null,2)+'\n');
+await browser.close();console.log('PASS RC8X independent public W5:12 page/viewports,171 held404,39 safeSHA,FullQuick,index,RC8P dependent3,noJS.');

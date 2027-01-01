@@ -12,6 +12,10 @@ const read = (path) =>
   readFileSync(new URL(`../../${path}`, import.meta.url), 'utf8');
 
 for (const product of inventory.products) {
+  const projection =
+    product.dependency_projection ??
+    product.public_projection ??
+    product.review_projection;
   test(`${product.product}: complete canonical chapters, figures, tables and source hashes`, () => {
     assert.equal(inventory.publication_status, 'manufacturer_review');
     assert.equal(Object.keys(product.canonical_files).length, 5);
@@ -34,29 +38,34 @@ for (const product of inventory.products) {
     assert.doesNotMatch(text, /^#+.*(?:原資料.*ページ|PDF\s*\d|Page\s*\d)/m);
     for (const page of product.pages) {
       const content = read(page.path).replaceAll('\r\n', '\n');
-      const projection = product.review_projection?.pages[page.path];
+      const pageProjection = projection?.pages[page.path];
       assert.equal(
         createHash('sha256').update(content).digest('hex'),
-        projection?.sha256 ?? page.sha256,
+        pageProjection?.sha256 ?? page.sha256,
       );
       assert.equal(
         (content.match(/^#{2,6}\s/gm) ?? []).length,
-        projection?.headings ?? page.headings.length,
+        pageProjection?.headings ?? page.headings.length,
       );
-      assert.match(content, /status: manufacturer_review/);
+      assert.match(
+        content,
+        product.public_projection
+          ? /status: draft/
+          : /status: manufacturer_review/,
+      );
       assert.match(content, /content: noindex, nofollow/);
       assert.match(content, /tableOfContents:\n {2}maxHeadingLevel: 4/);
     }
     assert.equal(
-      (text.match(/<ManualFigure\s/g) ?? []).length,
-      product.review_projection?.figure_ids.length ?? product.figure_placements,
+      (text.match(/<Manual(?:Figure|Icon)\s/g) ?? []).length,
+      projection?.figure_ids.length ?? product.figure_placements,
     );
-    if (product.review_projection) {
+    if (projection) {
       const shown = [...text.matchAll(/figureId="([^"]+)"/g)].map(
         (match) => match[1],
       );
       const original = new Set(product.assets.map((asset) => asset.figure_id));
-      assert.deepEqual(shown, product.review_projection.figure_ids);
+      assert.deepEqual(shown, projection.figure_ids);
       assert(shown.every((id) => original.has(id)));
       assert.equal(new Set(shown).size, shown.length);
     }
@@ -66,6 +75,13 @@ for (const product of inventory.products) {
     );
     for (const asset of product.assets) {
       const path = new URL(`../../public${asset.src}`, import.meta.url);
+      const retained =
+        !projection?.retained_assets ||
+        projection.retained_assets.some((a) => a.path === asset.src);
+      if (!retained) {
+        assert(!existsSync(path));
+        continue;
+      }
       assert(existsSync(path));
       assert.equal(
         createHash('sha256').update(readFileSync(path)).digest('hex'),
@@ -88,7 +104,7 @@ for (const product of inventory.products) {
   });
   test(`${product.product}: each canonical YouTube occurrence is exactly one existing video block`, () => {
     assert.equal(product.videos.length, product.product === 'rc8x' ? 12 : 2);
-    const visibleVideos = product.review_projection?.videos ?? product.videos;
+    const visibleVideos = projection?.videos ?? product.videos;
     const text = product.pages.map((page) => read(page.path)).join('\n');
     assert.doesNotMatch(
       text,

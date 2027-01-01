@@ -1,0 +1,51 @@
+{
+  "source_revision": "e21dabeac973c00b84dbb62817a6dd3397c74ded",
+  "site_base": "e0c598d",
+  "source_files": {
+    "manuals/rc8x/ja/full-publication-hold-map-final.json": "b776d4fda6c7072efa92457fb5d47455b49483255c7d0d3740daf914e0ea4ebd",
+    "manuals/rc8x/ja/full-publication-hold-map-final-qa.json": "28cedd4098d55e3ab0567a9e4db0b40d09519703722a1d46f63d02fa0b8472c0",
+    "manuals/rc8x/ja/full-publication-hold-map-r5-author-inventory.json": "c5b8388edb9ab9c90794d77021b45df14cb864bcca50af8731826338eb6705f3"
+  },
+  "original_receipt_sha256": "9d3918d055927dc3b3b7b885ec33d00bc7bc8ab4993f5fd2acbad568e1ff343e",
+  "source_sha256": "b72b03b2975f30e4b0e421ed8aefbe4913a5cacab289ececca4cfd066b306368",
+  "fixed_mdx": {
+    "back-matter.mdx": "c59fae29b77c042a8354113d29f025fb07071c12d2a7b383e7486cec8ccb944c",
+    "chapter-01.mdx": "75c306f5854f36afa1c88e338c8a7e3251bfd0b2e7d614516eeefe8fd201ea88",
+    "chapter-02.mdx": "608147288e87a84c48d67ea96d3b60f779af4dbf2e791c051ee4e13064356971",
+    "index.mdx": "64b56fb3de582d0c1295f7cb6e6a7d65160bcb8cb0aaa3c573efb6a3be54cacb"
+  },
+  "review_compiler_sha256": "53523b3e72c8da2683779b72b598a05e95ff6d884fd6d0b6b66b40ac2aaa511c",
+  "scope": {
+    "numbered_blocks": 114,
+    "projected_blocks": 95,
+    "unchanged_blocks": 19,
+    "retained_assets": 39,
+    "denied_assets": 171,
+    "retained_placements": 39,
+    "held_placements": 183
+  },
+  "dependent_rc8p_figures": {
+    "src/content/docs/manuals/rc8p/chapter-01.mdx": {
+      "before_sha256": "4356026d5035e0757a30ca06de4f716bc958efc3658ae4ee1f29c35bc394e9f7",
+      "figures": [
+        {
+          "figure_id": "RC8P-P011-I04",
+          "path": "/assets/radiolink/rc8x/full-manual/image-057.webp"
+        },
+        {
+          "figure_id": "RC8P-P013-I01",
+          "path": "/assets/radiolink/rc8x/full-manual/image-065.webp"
+        }
+      ]
+    },
+    "src/content/docs/manuals/rc8p/chapter-04.mdx": {
+      "before_sha256": "4e354a2ac7d5845a351e0f4090c8b22307b6173371baa99a507c81ac27034da7",
+      "figures": [
+        {
+          "figure_id": "RC8P-P029-I01",
+          "path": "/assets/radiolink/rc8x/full-manual/image-204.webp"
+        }
+      ]
+    }
+  }
+}
