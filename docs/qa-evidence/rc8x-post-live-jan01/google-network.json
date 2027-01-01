@@ -1,0 +1,76 @@
+{
+  "result": "PASS_REAL_SITE_GOOGLE_BOOTSTRAP_AND_NO_MANUAL_ADS",
+  "results": [
+    {
+      "width": 1280,
+      "before": {
+        "ga": true,
+        "ads": false,
+        "dataLayerEvents": 4,
+        "hash": ""
+      },
+      "after": {
+        "route": "/manuals/rc8x/chapter-01/",
+        "hash": "",
+        "ga": true,
+        "ads": false
+      },
+      "requests": [
+        {
+          "url": "https://www.googletagmanager.com/gtag/js",
+          "status": 200
+        },
+        {
+          "url": "https://www.google-analytics.com/g/collect",
+          "status": 204
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js",
+          "status": 200
+        }
+      ],
+      "failed": [
+        {
+          "url": "https://www.google-analytics.com/g/collect",
+          "error": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "before": {
+        "ga": true,
+        "ads": false,
+        "dataLayerEvents": 4,
+        "hash": ""
+      },
+      "after": {
+        "route": "/manuals/rc8x/chapter-01/",
+        "hash": "",
+        "ga": true,
+        "ads": false
+      },
+      "requests": [
+        {
+          "url": "https://www.googletagmanager.com/gtag/js",
+          "status": 200
+        },
+        {
+          "url": "https://www.google-analytics.com/g/collect",
+          "status": 204
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js",
+          "status": 200
+        }
+      ],
+      "failed": [
+        {
+          "url": "https://www.google-analytics.com/g/collect",
+          "error": "net::ERR_ABORTED"
+        }
+      ]
+    }
+  ],
+  "limits": "Confirms real loader requests/DOM and navigation. Does not verify Analytics account aggregate reporting or AdSense fill/account settings."
+}

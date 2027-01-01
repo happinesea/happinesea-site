@@ -1,0 +1,8 @@
+import {chromium} from 'playwright';
+import {writeFile} from 'node:fs/promises';
+const browser=await chromium.launch();const page=await browser.newPage({viewport:{width:1280,height:900}});
+await page.route('**/*',r=>new URL(r.request().url()).origin==='https://happinesea.com'?r.continue():r.fulfill({status:204}));
+const snap=()=>page.evaluate(()=>({scrollY,scrollHeight:document.documentElement.scrollHeight,fonts:document.fonts.status,target:document.getElementById('137-rssi試験').getBoundingClientRect().top,images:[...document.querySelectorAll('main img')].map(i=>({src:i.getAttribute('src'),complete:i.complete,natural:i.naturalWidth,width:i.getBoundingClientRect().width,height:i.getBoundingClientRect().height,attrWidth:i.getAttribute('width'),attrHeight:i.getAttribute('height'),role:i.closest('figure')?.dataset.figureRole}))}));
+await page.goto('https://happinesea.com/manuals/rc8x/chapter-01/#137-rssi%E8%A9%A6%E9%A8%93');await page.waitForTimeout(1400);const before=await snap();
+await page.locator('main figure img').evaluateAll(async images=>{for(const image of images){image.loading='eager';await image.decode();}});await page.waitForTimeout(300);const after=await snap();await page.waitForTimeout(1800);const settled=await snap();
+await writeFile('.superpowers/root-rc8x-public-qa-live/anchor-diagnostic.json',JSON.stringify({before,after,settled},null,2));console.log(JSON.stringify({before,after,settled}));await browser.close();

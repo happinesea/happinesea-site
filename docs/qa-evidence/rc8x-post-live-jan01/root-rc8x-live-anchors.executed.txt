@@ -1,0 +1,34 @@
+import { chromium } from 'playwright';
+import { readFile, writeFile } from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const proof = JSON.parse(await readFile('docs/rc8x-qualified-release-dec31.json'));
+const browser = await chromium.launch();
+const results = [];
+for (const entry of proof.pages) for (const width of [1280, 390, 320]) {
+  const page = await browser.newPage({ viewport: { width, height: 900 } });
+  await page.route('**/*', r => new URL(r.request().url()).origin === 'https://happinesea.com' ? r.continue() : r.fulfill({status: 204}));
+  const id = entry.legacy_ids.at(-1) ?? '_top';
+  await page.goto('https://happinesea.com' + entry.route + '#' + encodeURIComponent(id));
+  await page.waitForTimeout(1400);
+  await page.evaluate(() => new Promise((resolve, reject) => {
+    let previous = scrollY, stable = 0, ticks = 0;
+    const timer = setInterval(() => {
+      stable = Math.abs(scrollY - previous) < 0.1 ? stable + 1 : 0;
+      previous = scrollY;
+      if (stable >= 4) { clearInterval(timer); resolve(); }
+      else if (++ticks >= 60) { clearInterval(timer); reject(new Error('Fragment scroll did not settle')); }
+    }, 100);
+  }));
+  const before = await page.evaluate(id => document.getElementById(id).getBoundingClientRect().top, id);
+  await page.locator('main figure img').evaluateAll(async images => { for (const image of images) { image.loading = 'eager'; await image.decode(); } });
+  await page.waitForTimeout(300);
+  const after = await page.evaluate(id => document.getElementById(id).getBoundingClientRect().top, id);
+  console.log(JSON.stringify({route: entry.route, width, id, before, after, shift: after - before}));
+  assert(before >= 0 && before < 900 && after >= 0 && after < 900);
+  assert(Math.abs(after - before) <= 2);
+  results.push({route: entry.route, width, id, before, after, shift: after - before});
+  await page.close();
+}
+await browser.close();
+await writeFile('.superpowers/root-rc8x-public-qa-live/direct-anchors.json', JSON.stringify({result:'PASS', results}, null, 2) + '\n');
+console.log('PASS fresh direct anchors: ' + results.length);
