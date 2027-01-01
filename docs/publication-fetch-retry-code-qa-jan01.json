@@ -9,15 +9,21 @@
   "scope": [
     {
       "file": "scripts/lib/publication-fetch.mjs",
-      "sha256": "e892da31dbc3aed80bf2e138139d0473cd4e9c97efd71a2f8085a6c9ef5bfeb4"
+      "sha256": "e892da31dbc3aed80bf2e138139d0473cd4e9c97efd71a2f8085a6c9ef5bfeb4",
+      "git_lf_sha256": "e892da31dbc3aed80bf2e138139d0473cd4e9c97efd71a2f8085a6c9ef5bfeb4",
+      "working_bytes_equal_git_lf_after_crlf_to_lf_only": true
     },
     {
       "file": "scripts/verify-publication-origin.mjs",
-      "sha256": "cd6b54ded4eef658f81c111234fdaba8cb321aeb3807e5b47fc66b6686826ae8"
+      "sha256": "cd6b54ded4eef658f81c111234fdaba8cb321aeb3807e5b47fc66b6686826ae8",
+      "git_lf_sha256": "e24fc4e07c60028024e7952f27da1a617b26d397190528601f4a33df3ab2912b",
+      "working_bytes_equal_git_lf_after_crlf_to_lf_only": true
     },
     {
       "file": "tests/unit/publication-fetch.test.mjs",
-      "sha256": "501a72658814c680157bc72763edbbf41c74709b0c9d9124f36e6bcf06f5b3ce"
+      "sha256": "501a72658814c680157bc72763edbbf41c74709b0c9d9124f36e6bcf06f5b3ce",
+      "git_lf_sha256": "501a72658814c680157bc72763edbbf41c74709b0c9d9124f36e6bcf06f5b3ce",
+      "working_bytes_equal_git_lf_after_crlf_to_lf_only": true
     }
   ],
   "review_findings_ja": [
@@ -43,5 +49,11 @@
     "今回の独立作業は指定3ファイルの内容/差分とtargeted4テスト実行、作者302件ログの読取確認だけ。CSS/source isolationは別担当の記録を再審査していない。",
     "過去deploy53177633994 attempt1及びattempt2のorigincheck失敗を成功へ読み替えない。本記録はそれらの実行を新たに照会した証跡でもない。新helperのCI及び本番workflow検証は後続工程として未実施。",
     "レビュー担当の書込はこのQA JSONだけで、作者code/tests、他docs、build、本番環境は変更していない。"
-  ]
+  ],
+  "source_pin_line_ending_metadata": {
+    "previous_qa_sha256": "47e9cb8f6281fbe9ca021aba829f6c4ac54c1dbdcd938409b62760149dca37ed",
+    "reviewed_git_head": "97e7c5a744af039aad4d61678249f51708eb598a",
+    "method": "Raw filesystem bytes and git show HEAD:path bytes compared independently for each of the three scope files. Only CRLF to LF normalization was permitted.",
+    "observations_ja": "全3ファイルの既存raw SHAを実bytesと再照合して保持。helper/testはGit blobとバイト同一。verify-publication-origin.mjsだけはworking bytesにCRLFがあり、CRLFをLFへ置換した結果がGit blobとバイト完全一致する。改行以外のコード差・文字差はない。git_lf_sha256をLinux checkoutの同一source照合用に追加した。再試験・追加の意味変更レビュー・CI完了判断は実施していない。旧QA全体は既存Git履歴へ保全済みで、本変更はsource pinの改行表現を明記するmetadata補足のみ。"
+  }
 }
