@@ -1,0 +1,23 @@
+{
+  "result": "PASS",
+  "rows": [
+    {
+      "product": "r8ef",
+      "http": 200,
+      "html_sha256": "d3d7a05d71d57a6b74f182f3c40a63835f12269d736e93f9903a8e1b8052c51c",
+      "accepted_main_DOM_text_exact": true,
+      "normal_mdx_sha256": "19f6e04849269f6e827cb8ab29e30807dd6690bfb28fa5cf9b2e092d6bb2a3c3",
+      "original_W5_sha256": "ae7e8d4af1c37959af2d635c4c5671882e83e435a4d132848b107836f31f3871",
+      "scope_note": "Private sidebar now includes R12DS; raw whole-page hash may differ from prior6-route W5, accepted main DOM text and exact normal MDX/layout unchanged."
+    },
+    {
+      "product": "r12ds",
+      "http": 200,
+      "html_sha256": "5eb62c1fe7f73cf3a3eaab0d980e0abe44fb6408d7c4b0802258252123b513b8",
+      "accepted_main_DOM_text_exact": true,
+      "normal_mdx_sha256": "29a8d619dd5da87ebee61a7fc01883472971532ffabf95ab7c1fdd9ef8fb7bb8",
+      "original_W5_sha256": "a82a1994dcc8fc3a19dfab8eeead6ea0caae7bd8dae28749900b11fff91edb79",
+      "scope_note": "Whole HTML matches accepted W5 return hash."
+    }
+  ]
+}

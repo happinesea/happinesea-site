@@ -1,0 +1,906 @@
+{
+  "result": "PASS",
+  "independent_of_public_author": true,
+  "browser": "153.0.8010.12",
+  "base": "http://127.0.0.1:8986",
+  "external_ads_limitation": "External resources stubbed; live postpublication requires separate verification.",
+  "results": [
+    {
+      "product": "r8ef",
+      "width": 1280,
+      "html_sha256": "30b6353804153838af82b9e0b39393185eabf99343fff0a88ebfcd3eeda23482",
+      "text_units": 31,
+      "figures": [
+        {
+          "id": "r8ef-p1-f1",
+          "role": "logo",
+          "alt": "RadioLinkロゴ。",
+          "caption": "RadioLinkロゴ。"
+        },
+        {
+          "id": "r8ef-p3-f3",
+          "role": "technical-diagram",
+          "alt": "信号波形・＋・－の記号。順に信号、電源プラス、電源マイナスに対応します。",
+          "caption": "信号波形・＋・－の記号。順に信号、電源プラス、電源マイナスに対応します。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "チャンネル数 8チャンネル",
+        "動作電圧 4.8～10 V",
+        "動作電流 30 mA（入力電圧5 V）",
+        "寸法 48.5×21×11 mm",
+        "重量 7 g",
+        "分解能 4096段階、1段階あたり0.5 μs",
+        "操縦距離 上空で約2000 m。実際の距離は環境によって異なります。"
+      ],
+      "dom": {
+        "ids": [
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "r8ef-w001",
+          "r8ef-w002",
+          "r8ef-w003",
+          "r8ef",
+          "fhss方式",
+          "r8ef-w004",
+          "r8ef-w005",
+          "はじめに",
+          "r8ef-w006",
+          "r8ef-w007",
+          "目次",
+          "r8ef-w008",
+          "r8ef-w009",
+          "r8ef-w010",
+          "2種類の信号動作モード",
+          "r8ef-w011",
+          "1-pwm信号出力モード",
+          "r8ef-w012",
+          "r8ef-w013",
+          "r8ef-w014",
+          "2-s-busppm信号出力モード",
+          "r8ef-w015",
+          "r8ef-w016",
+          "r8ef-w017",
+          "r8ef-w018",
+          "r8ef-w019",
+          "3-s-busppmとpwmの信号切り替え",
+          "r8ef-w020",
+          "4-受信機の接続",
+          "r8ef-w021",
+          "r8ef-w022",
+          "r8ef-w023",
+          "r8ef-w024",
+          "r8ef-w025",
+          "r8ef-w026",
+          "送信機とのバインドリンク方法",
+          "r8ef-w027",
+          "受信機アンテナの取り付け",
+          "r8ef-w028",
+          "r8ef-w029",
+          "r8ef-w030",
+          "r8ef-w031",
+          "仕様"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "はじめに",
+            "exists": true
+          },
+          {
+            "id": "2種類の信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "1-pwm信号出力モード",
+            "exists": true
+          },
+          {
+            "id": "2-s-busppm信号出力モード",
+            "exists": true
+          },
+          {
+            "id": "受信機アンテナの取り付け",
+            "exists": true
+          },
+          {
+            "id": "仕様",
+            "exists": true
+          }
+        ]
+      },
+      "external": [],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "r8ef-1280-top.png",
+          "sha256": "fe14445a22daed384779f79b2805800c0406d835a8bfed9aae0bb6796c33f53b"
+        },
+        {
+          "file": "r8ef-1280-figure.png",
+          "sha256": "7731dee8096c87e78309bbc183c61ac53f5bb49dea8b34fa0dcfe482790274ed"
+        },
+        {
+          "file": "r8ef-1280-table.png",
+          "sha256": "85191b63510b6ab133f684b9ae0293411edbcbd1c5d1d6b2483504eba2ab8703"
+        }
+      ],
+      "direct_anchor": {
+        "id": "r8ef",
+        "top": 87.78125
+      }
+    },
+    {
+      "product": "r8ef",
+      "width": 390,
+      "html_sha256": "30b6353804153838af82b9e0b39393185eabf99343fff0a88ebfcd3eeda23482",
+      "text_units": 31,
+      "figures": [
+        {
+          "id": "r8ef-p1-f1",
+          "role": "logo",
+          "alt": "RadioLinkロゴ。",
+          "caption": "RadioLinkロゴ。"
+        },
+        {
+          "id": "r8ef-p3-f3",
+          "role": "technical-diagram",
+          "alt": "信号波形・＋・－の記号。順に信号、電源プラス、電源マイナスに対応します。",
+          "caption": "信号波形・＋・－の記号。順に信号、電源プラス、電源マイナスに対応します。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "チャンネル数 8チャンネル",
+        "動作電圧 4.8～10 V",
+        "動作電流 30 mA（入力電圧5 V）",
+        "寸法 48.5×21×11 mm",
+        "重量 7 g",
+        "分解能 4096段階、1段階あたり0.5 μs",
+        "操縦距離 上空で約2000 m。実際の距離は環境によって異なります。"
+      ],
+      "dom": {
+        "ids": [
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "r8ef-w001",
+          "r8ef-w002",
+          "r8ef-w003",
+          "r8ef",
+          "fhss方式",
+          "r8ef-w004",
+          "r8ef-w005",
+          "はじめに",
+          "r8ef-w006",
+          "r8ef-w007",
+          "目次",
+          "r8ef-w008",
+          "r8ef-w009",
+          "r8ef-w010",
+          "2種類の信号動作モード",
+          "r8ef-w011",
+          "1-pwm信号出力モード",
+          "r8ef-w012",
+          "r8ef-w013",
+          "r8ef-w014",
+          "2-s-busppm信号出力モード",
+          "r8ef-w015",
+          "r8ef-w016",
+          "r8ef-w017",
+          "r8ef-w018",
+          "r8ef-w019",
+          "3-s-busppmとpwmの信号切り替え",
+          "r8ef-w020",
+          "4-受信機の接続",
+          "r8ef-w021",
+          "r8ef-w022",
+          "r8ef-w023",
+          "r8ef-w024",
+          "r8ef-w025",
+          "r8ef-w026",
+          "送信機とのバインドリンク方法",
+          "r8ef-w027",
+          "受信機アンテナの取り付け",
+          "r8ef-w028",
+          "r8ef-w029",
+          "r8ef-w030",
+          "r8ef-w031",
+          "仕様"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "はじめに",
+            "exists": true
+          },
+          {
+            "id": "2種類の信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "1-pwm信号出力モード",
+            "exists": true
+          },
+          {
+            "id": "2-s-busppm信号出力モード",
+            "exists": true
+          },
+          {
+            "id": "受信機アンテナの取り付け",
+            "exists": true
+          },
+          {
+            "id": "仕様",
+            "exists": true
+          }
+        ]
+      },
+      "external": [],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "r8ef-390-top.png",
+          "sha256": "f01e2422cbd033ffe7370db0433b602fe5d0a417622e77d87c0dc2f1d7af221a"
+        },
+        {
+          "file": "r8ef-390-figure.png",
+          "sha256": "3aa1b1c5d250c1181dcb38b16de007cfcad8aec28199db8b875ea1cecbe1807d"
+        },
+        {
+          "file": "r8ef-390-table.png",
+          "sha256": "6089ddce131a2b57ebffab715fc699d2c8e30284b5541b388c44ed0289d0eea9"
+        }
+      ],
+      "direct_anchor": {
+        "id": "r8ef",
+        "top": 128.390625
+      }
+    },
+    {
+      "product": "r8ef",
+      "width": 320,
+      "html_sha256": "30b6353804153838af82b9e0b39393185eabf99343fff0a88ebfcd3eeda23482",
+      "text_units": 31,
+      "figures": [
+        {
+          "id": "r8ef-p1-f1",
+          "role": "logo",
+          "alt": "RadioLinkロゴ。",
+          "caption": "RadioLinkロゴ。"
+        },
+        {
+          "id": "r8ef-p3-f3",
+          "role": "technical-diagram",
+          "alt": "信号波形・＋・－の記号。順に信号、電源プラス、電源マイナスに対応します。",
+          "caption": "信号波形・＋・－の記号。順に信号、電源プラス、電源マイナスに対応します。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "チャンネル数 8チャンネル",
+        "動作電圧 4.8～10 V",
+        "動作電流 30 mA（入力電圧5 V）",
+        "寸法 48.5×21×11 mm",
+        "重量 7 g",
+        "分解能 4096段階、1段階あたり0.5 μs",
+        "操縦距離 上空で約2000 m。実際の距離は環境によって異なります。"
+      ],
+      "dom": {
+        "ids": [
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "r8ef-w001",
+          "r8ef-w002",
+          "r8ef-w003",
+          "r8ef",
+          "fhss方式",
+          "r8ef-w004",
+          "r8ef-w005",
+          "はじめに",
+          "r8ef-w006",
+          "r8ef-w007",
+          "目次",
+          "r8ef-w008",
+          "r8ef-w009",
+          "r8ef-w010",
+          "2種類の信号動作モード",
+          "r8ef-w011",
+          "1-pwm信号出力モード",
+          "r8ef-w012",
+          "r8ef-w013",
+          "r8ef-w014",
+          "2-s-busppm信号出力モード",
+          "r8ef-w015",
+          "r8ef-w016",
+          "r8ef-w017",
+          "r8ef-w018",
+          "r8ef-w019",
+          "3-s-busppmとpwmの信号切り替え",
+          "r8ef-w020",
+          "4-受信機の接続",
+          "r8ef-w021",
+          "r8ef-w022",
+          "r8ef-w023",
+          "r8ef-w024",
+          "r8ef-w025",
+          "r8ef-w026",
+          "送信機とのバインドリンク方法",
+          "r8ef-w027",
+          "受信機アンテナの取り付け",
+          "r8ef-w028",
+          "r8ef-w029",
+          "r8ef-w030",
+          "r8ef-w031",
+          "仕様"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "はじめに",
+            "exists": true
+          },
+          {
+            "id": "2種類の信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "1-pwm信号出力モード",
+            "exists": true
+          },
+          {
+            "id": "2-s-busppm信号出力モード",
+            "exists": true
+          },
+          {
+            "id": "受信機アンテナの取り付け",
+            "exists": true
+          },
+          {
+            "id": "仕様",
+            "exists": true
+          }
+        ]
+      },
+      "external": [],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "r8ef-320-top.png",
+          "sha256": "923c7127c827fe50a81ba9389ea8c1540c6826e2851e9be9aad710c15d14d2e6"
+        },
+        {
+          "file": "r8ef-320-figure.png",
+          "sha256": "42b9210d1dddfad9614c119d0c00471180cdf468b6abac052214d6a73a62258f"
+        },
+        {
+          "file": "r8ef-320-table.png",
+          "sha256": "85e9636db2ab0730037a2cad955df3675f5f6b38a37aad72e482a221393b7d9b"
+        }
+      ],
+      "direct_anchor": {
+        "id": "r8ef",
+        "top": 128.390625
+      }
+    },
+    {
+      "product": "r12ds",
+      "width": 1280,
+      "html_sha256": "6d6f7e565a3e4dc957bc5236e770635271446c41db606e5d14fd459fbf061aef",
+      "text_units": 23,
+      "figures": [
+        {
+          "id": "r12ds-p3-f1",
+          "role": "technical-diagram",
+          "alt": "2本のアンテナを90°に配置する例を2種類示しています。図中文字：90°、R12DS。",
+          "caption": "2本のアンテナを90°に配置する例を2種類示しています。図中文字：90°、R12DS。"
+        },
+        {
+          "id": "r12ds-p3-f2",
+          "role": "technical-diagram",
+          "alt": "固定翼機とヘリコプターでのアンテナ配置例。図中のAntennaはアンテナを示します。",
+          "caption": "固定翼機とヘリコプターでのアンテナ配置例。図中のAntennaはアンテナを示します。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "チャンネル数 PWMのみで11チャンネル。S-BUSとPWMの同時出力では12チャンネル。出力構成は確認待ちです。",
+        "動作電圧 仕様欄は4.8～10 V。筐体図は4.6～10 V/DCで不一致のため、給電の案内は保留します。",
+        "動作電流 38～45 mA（入力電圧5 V）",
+        "寸法 50×31.5×14.5 mm",
+        "重量 14 g",
+        "テレメトリー 原典は信号強度・電圧のテレメトリーセンサーを内蔵し、PRM-01による「engine voltage」（対象不明）のテレメトリーに対応すると説明しています。また、PRM-02をAPMまたはPIXフライトコントローラーと組み合わせると、GPS情報・速度・電圧などをAT9／AT9S／AT10／AT10IIの画面へ表示できると記載しています。対象機器と給電・接続条件は確認待ちです。",
+        "分解能 4096段階、1段階あたり0.25 μs。「servo anti-shake rudder」の具体的な機能は確認できません。",
+        "操縦距離 上空で約4 km。最大距離は障害物・干渉のない場所で測定した値で、地域の規制によって異なる場合があります。"
+      ],
+      "dom": {
+        "ids": [
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "r12ds-w001",
+          "r12ds",
+          "fhssおよびdsssスペクトラム拡散方式",
+          "r12ds-w002",
+          "r12ds-w003",
+          "r12ds-w004",
+          "2種類の信号動作モード",
+          "r12ds-w005",
+          "1-pwm信号出力モード",
+          "r12ds-w006",
+          "r12ds-w007",
+          "r12ds-w008",
+          "2-s-bus信号出力モード",
+          "r12ds-w009",
+          "r12ds-w010",
+          "r12ds-w011",
+          "sbus信号とppm信号の切り替え",
+          "sbus信号とppm信号の切り替え原典見出し",
+          "r12ds-w012",
+          "送信機とのバインドリンク方法",
+          "r12ds-w013",
+          "受信機アンテナの取り付け",
+          "r12ds-w014",
+          "r12ds-w015",
+          "r12ds-w016",
+          "r12ds-w017",
+          "r12ds-w018",
+          "テレメトリーモジュールprm-01との接続",
+          "r12ds-w019",
+          "r12ds-w020",
+          "テレメトリーモジュールprm-03との接続中央の製品はradiolink製フライトコントローラーmini-pix",
+          "r12ds-w021",
+          "r12ds-w022",
+          "仕様",
+          "r12ds-w023"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "2種類の信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "1-pwm信号出力モード",
+            "exists": true
+          },
+          {
+            "id": "2-s-bus信号出力モード",
+            "exists": true
+          },
+          {
+            "id": "sbus信号とppm信号の切り替え原典見出し",
+            "exists": true
+          },
+          {
+            "id": "送信機とのバインドリンク方法",
+            "exists": true
+          },
+          {
+            "id": "受信機アンテナの取り付け",
+            "exists": true
+          },
+          {
+            "id": "テレメトリーモジュールprm-01との接続",
+            "exists": true
+          },
+          {
+            "id": "テレメトリーモジュールprm-03との接続中央の製品はradiolink製フライトコントローラーmini-pix",
+            "exists": true
+          },
+          {
+            "id": "仕様",
+            "exists": true
+          }
+        ]
+      },
+      "external": [],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "r12ds-1280-top.png",
+          "sha256": "91a959be5f3de21645c793b09382661be6b4c047e91dd5fa81ea1ee360cd798d"
+        },
+        {
+          "file": "r12ds-1280-figure.png",
+          "sha256": "4f277e4debba323e76e09b7e5590b912c589c530e4db9b4b0d32da9f9622ad98"
+        },
+        {
+          "file": "r12ds-1280-table.png",
+          "sha256": "2d6d682dcd7b28e5d0cebac10de76f5e14acb49a27a64e9dd6a5c148cc7ab014"
+        }
+      ],
+      "direct_anchor": {
+        "id": "r12ds",
+        "top": 88.390625
+      }
+    },
+    {
+      "product": "r12ds",
+      "width": 390,
+      "html_sha256": "6d6f7e565a3e4dc957bc5236e770635271446c41db606e5d14fd459fbf061aef",
+      "text_units": 23,
+      "figures": [
+        {
+          "id": "r12ds-p3-f1",
+          "role": "technical-diagram",
+          "alt": "2本のアンテナを90°に配置する例を2種類示しています。図中文字：90°、R12DS。",
+          "caption": "2本のアンテナを90°に配置する例を2種類示しています。図中文字：90°、R12DS。"
+        },
+        {
+          "id": "r12ds-p3-f2",
+          "role": "technical-diagram",
+          "alt": "固定翼機とヘリコプターでのアンテナ配置例。図中のAntennaはアンテナを示します。",
+          "caption": "固定翼機とヘリコプターでのアンテナ配置例。図中のAntennaはアンテナを示します。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "チャンネル数 PWMのみで11チャンネル。S-BUSとPWMの同時出力では12チャンネル。出力構成は確認待ちです。",
+        "動作電圧 仕様欄は4.8～10 V。筐体図は4.6～10 V/DCで不一致のため、給電の案内は保留します。",
+        "動作電流 38～45 mA（入力電圧5 V）",
+        "寸法 50×31.5×14.5 mm",
+        "重量 14 g",
+        "テレメトリー 原典は信号強度・電圧のテレメトリーセンサーを内蔵し、PRM-01による「engine voltage」（対象不明）のテレメトリーに対応すると説明しています。また、PRM-02をAPMまたはPIXフライトコントローラーと組み合わせると、GPS情報・速度・電圧などをAT9／AT9S／AT10／AT10IIの画面へ表示できると記載しています。対象機器と給電・接続条件は確認待ちです。",
+        "分解能 4096段階、1段階あたり0.25 μs。「servo anti-shake rudder」の具体的な機能は確認できません。",
+        "操縦距離 上空で約4 km。最大距離は障害物・干渉のない場所で測定した値で、地域の規制によって異なる場合があります。"
+      ],
+      "dom": {
+        "ids": [
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "r12ds-w001",
+          "r12ds",
+          "fhssおよびdsssスペクトラム拡散方式",
+          "r12ds-w002",
+          "r12ds-w003",
+          "r12ds-w004",
+          "2種類の信号動作モード",
+          "r12ds-w005",
+          "1-pwm信号出力モード",
+          "r12ds-w006",
+          "r12ds-w007",
+          "r12ds-w008",
+          "2-s-bus信号出力モード",
+          "r12ds-w009",
+          "r12ds-w010",
+          "r12ds-w011",
+          "sbus信号とppm信号の切り替え",
+          "sbus信号とppm信号の切り替え原典見出し",
+          "r12ds-w012",
+          "送信機とのバインドリンク方法",
+          "r12ds-w013",
+          "受信機アンテナの取り付け",
+          "r12ds-w014",
+          "r12ds-w015",
+          "r12ds-w016",
+          "r12ds-w017",
+          "r12ds-w018",
+          "テレメトリーモジュールprm-01との接続",
+          "r12ds-w019",
+          "r12ds-w020",
+          "テレメトリーモジュールprm-03との接続中央の製品はradiolink製フライトコントローラーmini-pix",
+          "r12ds-w021",
+          "r12ds-w022",
+          "仕様",
+          "r12ds-w023"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "2種類の信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "1-pwm信号出力モード",
+            "exists": true
+          },
+          {
+            "id": "2-s-bus信号出力モード",
+            "exists": true
+          },
+          {
+            "id": "sbus信号とppm信号の切り替え原典見出し",
+            "exists": true
+          },
+          {
+            "id": "送信機とのバインドリンク方法",
+            "exists": true
+          },
+          {
+            "id": "受信機アンテナの取り付け",
+            "exists": true
+          },
+          {
+            "id": "テレメトリーモジュールprm-01との接続",
+            "exists": true
+          },
+          {
+            "id": "テレメトリーモジュールprm-03との接続中央の製品はradiolink製フライトコントローラーmini-pix",
+            "exists": true
+          },
+          {
+            "id": "仕様",
+            "exists": true
+          }
+        ]
+      },
+      "external": [],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "r12ds-390-top.png",
+          "sha256": "423eafc7b64b4a7c9ecb601a42c3a78e74a41ee9ccd86f54598feff22372103b"
+        },
+        {
+          "file": "r12ds-390-figure.png",
+          "sha256": "d3eefbb7f8d51a3ebaa99fe8ed9c31be3fc2c9047d580b7bd111fdff23e209ad"
+        },
+        {
+          "file": "r12ds-390-table.png",
+          "sha256": "37c41d7524b334fd8ed685040349b7e41a44f84f7649734e3123b27d57015c1c"
+        }
+      ],
+      "direct_anchor": {
+        "id": "r12ds",
+        "top": 128
+      }
+    },
+    {
+      "product": "r12ds",
+      "width": 320,
+      "html_sha256": "6d6f7e565a3e4dc957bc5236e770635271446c41db606e5d14fd459fbf061aef",
+      "text_units": 23,
+      "figures": [
+        {
+          "id": "r12ds-p3-f1",
+          "role": "technical-diagram",
+          "alt": "2本のアンテナを90°に配置する例を2種類示しています。図中文字：90°、R12DS。",
+          "caption": "2本のアンテナを90°に配置する例を2種類示しています。図中文字：90°、R12DS。"
+        },
+        {
+          "id": "r12ds-p3-f2",
+          "role": "technical-diagram",
+          "alt": "固定翼機とヘリコプターでのアンテナ配置例。図中のAntennaはアンテナを示します。",
+          "caption": "固定翼機とヘリコプターでのアンテナ配置例。図中のAntennaはアンテナを示します。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "チャンネル数 PWMのみで11チャンネル。S-BUSとPWMの同時出力では12チャンネル。出力構成は確認待ちです。",
+        "動作電圧 仕様欄は4.8～10 V。筐体図は4.6～10 V/DCで不一致のため、給電の案内は保留します。",
+        "動作電流 38～45 mA（入力電圧5 V）",
+        "寸法 50×31.5×14.5 mm",
+        "重量 14 g",
+        "テレメトリー 原典は信号強度・電圧のテレメトリーセンサーを内蔵し、PRM-01による「engine voltage」（対象不明）のテレメトリーに対応すると説明しています。また、PRM-02をAPMまたはPIXフライトコントローラーと組み合わせると、GPS情報・速度・電圧などをAT9／AT9S／AT10／AT10IIの画面へ表示できると記載しています。対象機器と給電・接続条件は確認待ちです。",
+        "分解能 4096段階、1段階あたり0.25 μs。「servo anti-shake rudder」の具体的な機能は確認できません。",
+        "操縦距離 上空で約4 km。最大距離は障害物・干渉のない場所で測定した値で、地域の規制によって異なる場合があります。"
+      ],
+      "dom": {
+        "ids": [
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "r12ds-w001",
+          "r12ds",
+          "fhssおよびdsssスペクトラム拡散方式",
+          "r12ds-w002",
+          "r12ds-w003",
+          "r12ds-w004",
+          "2種類の信号動作モード",
+          "r12ds-w005",
+          "1-pwm信号出力モード",
+          "r12ds-w006",
+          "r12ds-w007",
+          "r12ds-w008",
+          "2-s-bus信号出力モード",
+          "r12ds-w009",
+          "r12ds-w010",
+          "r12ds-w011",
+          "sbus信号とppm信号の切り替え",
+          "sbus信号とppm信号の切り替え原典見出し",
+          "r12ds-w012",
+          "送信機とのバインドリンク方法",
+          "r12ds-w013",
+          "受信機アンテナの取り付け",
+          "r12ds-w014",
+          "r12ds-w015",
+          "r12ds-w016",
+          "r12ds-w017",
+          "r12ds-w018",
+          "テレメトリーモジュールprm-01との接続",
+          "r12ds-w019",
+          "r12ds-w020",
+          "テレメトリーモジュールprm-03との接続中央の製品はradiolink製フライトコントローラーmini-pix",
+          "r12ds-w021",
+          "r12ds-w022",
+          "仕様",
+          "r12ds-w023"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "2種類の信号動作モード",
+            "exists": true
+          },
+          {
+            "id": "1-pwm信号出力モード",
+            "exists": true
+          },
+          {
+            "id": "2-s-bus信号出力モード",
+            "exists": true
+          },
+          {
+            "id": "sbus信号とppm信号の切り替え原典見出し",
+            "exists": true
+          },
+          {
+            "id": "送信機とのバインドリンク方法",
+            "exists": true
+          },
+          {
+            "id": "受信機アンテナの取り付け",
+            "exists": true
+          },
+          {
+            "id": "テレメトリーモジュールprm-01との接続",
+            "exists": true
+          },
+          {
+            "id": "テレメトリーモジュールprm-03との接続中央の製品はradiolink製フライトコントローラーmini-pix",
+            "exists": true
+          },
+          {
+            "id": "仕様",
+            "exists": true
+          }
+        ]
+      },
+      "external": [],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "r12ds-320-top.png",
+          "sha256": "77ccbbc63d574397a3be48eaaee355be3d2533073dae49616e7be6969ceea0f5"
+        },
+        {
+          "file": "r12ds-320-figure.png",
+          "sha256": "d960bf455a39834055c66e8e3509df64b3894d0e4bd2c63a491d9c53b8fb1c5b"
+        },
+        {
+          "file": "r12ds-320-table.png",
+          "sha256": "65cf1c32dbc08bd4a4af2a5cfb953517a275400b091aa1aeffe22c4cd46e604f"
+        }
+      ],
+      "direct_anchor": {
+        "id": "r12ds",
+        "top": 128
+      }
+    }
+  ],
+  "blocked_asset_checks": [
+    {
+      "url": "http://127.0.0.1:8986/assets/radiolink/r8ef/web-ja-v1/r8ef-p1-f2.jpeg",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8986/assets/radiolink/r8ef/web-ja-v1/r8ef-p2-f1.png",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8986/assets/radiolink/r8ef/web-ja-v1/r8ef-p2-f2.jpeg",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8986/assets/radiolink/r8ef/web-ja-v1/r8ef-p3-f1.png",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8986/assets/radiolink/r8ef/web-ja-v1/r8ef-p3-f2.jpeg",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8986/assets/radiolink/r8ef/web-ja-v1/r8ef-p4-f1.png",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8986/assets/radiolink/r8ef/web-ja-v1/r8ef-p4-f2.jpeg",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8986/assets/radiolink/r8ef/web-ja-v1/r8ef-p5-f1.png",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8986/assets/radiolink/r12ds/web-ja-v1/r12ds-p1-f1.jpeg",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8986/assets/radiolink/r12ds/web-ja-v1/r12ds-p1-f2.jpeg",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8986/assets/radiolink/r12ds/web-ja-v1/r12ds-p2-f1.jpeg",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8986/assets/radiolink/r12ds/web-ja-v1/r12ds-p4-f1.jpeg",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8986/assets/radiolink/r12ds/web-ja-v1/r12ds-p4-f2.jpeg",
+      "status": 404
+    }
+  ]
+}

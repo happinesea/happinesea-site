@@ -1,0 +1,26 @@
+import{chromium}from'playwright';
+import{readFile,writeFile,mkdir}from'node:fs/promises';
+import{createHash}from'node:crypto';
+import assert from'node:assert/strict';
+const out='.superpowers/root-b3-qa/source';await mkdir(out,{recursive:true});
+const sha=b=>createHash('sha256').update(b).digest('hex');
+const browser=await chromium.launch();const rows=[];
+try{for(const product of['r8ef','r12ds']){
+ const root='C:/projects/rm-'+product+'-acceptance-jan01/manuals/'+product+'/web-ja-v1/';
+ const report=JSON.parse(await readFile(root+'web-qa-return-jan01.json'));
+ const old=JSON.parse(await readFile(root+(product==='r8ef'?'qa-evidence-return-jan01/':'qa-evidence-jan01/')+'guarded-render.json'));
+ const page=await browser.newPage({viewport:{width:1280,height:900}});
+ const response=await page.goto('http://127.0.0.1:8984/manuals/fidelity-preview/'+product+'-guarded/',{waitUntil:'networkidle'});assert.equal(response.status(),200);
+ const raw=await response.body();
+ const main=await page.locator('main').innerText();
+ assert.equal(main.replace(/\s+/g,' ').trim(),old.views[0].mainText.replace(/\s+/g,' ').trim(),'Full accepted private main DOM text '+product);
+ const receipt=JSON.parse(await readFile(root+'withheld-review-receipt-jan01.json'));
+ const mdx=await readFile('C:/Users/hao03/.codex/tmp/receiver-batch3-jan01/'+product+'/guarded/index.mdx');
+ assert.equal(sha(mdx),receipt.pages[0].sha256);
+ const proof=JSON.parse(await readFile('C:/projects/hs-receiver-review-jan01/.superpowers/receiver-preview-projections.json'));
+ const p=proof.find(x=>x.route.endsWith('/'+product+'-guarded/'));
+ assert.equal(p.original_mdx_sha256,sha(mdx));assert.equal(p.layout_sha256,sha(await readFile(root+'web-layout.json')));
+ if(product==='r12ds')assert.equal(sha(raw),report.variants.guarded.private_html_sha256);
+ await writeFile(out+'/'+product+'.html',raw);
+ rows.push({product,http:200,html_sha256:sha(raw),accepted_main_DOM_text_exact:true,normal_mdx_sha256:sha(mdx),original_W5_sha256:sha(await readFile(root+'web-qa-return-jan01.json')),scope_note:product==='r8ef'?'Private sidebar now includes R12DS; raw whole-page hash may differ from prior6-route W5, accepted main DOM text and exact normal MDX/layout unchanged.':'Whole HTML matches accepted W5 return hash.'});await page.close();
+}await writeFile('.superpowers/root-b3-qa/source-cache-proof.json',JSON.stringify({result:'PASS',rows},null,2)+'\n');console.log('PASS both accepted private source caches:exact normal MDX/layout, full main text and R12DS whole HTML');}finally{await browser.close();}
