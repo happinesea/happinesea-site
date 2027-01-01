@@ -1,0 +1,73 @@
+{
+  "result": "PASS_INDEPENDENT_PRODUCTION_CANDIDATE_W5_WITH_SOURCE_HOLDS",
+  "reviewed_runtime_head": "2395e293f51259603e192cda8107537b3a6d8202",
+  "reviewer": "Root independent of public candidate author; source W3/private W5 independently accepted before current public projection",
+  "checked_at_utc": "2027-01-01T13:11:09.646890+00:00",
+  "products": ["r6f", "r6fg"],
+  "publication_scope": "CONTROLLED_PARTIAL",
+  "full_book_readiness": "WEB_HOLD",
+  "source_acceptance_head": "fbec3f48a456aa7c183deb049ddae33578008fc2",
+  "source_main_merge": "55258d8aa5c78dd1dcef9846f648e68f588e94d7",
+  "public_proof_sha256": "d97db162c190ad62cd751fb6d0745d33c4484dcb6a376df826d8e4535fa20ac8",
+  "profile_sha256": "ee34fd399d05dac4213c611db0524d4782d963bc0460dd97a256ec728016097c",
+  "page_viewports": 6,
+  "viewports": [1280, 390, 320],
+  "unique_source_reviewed_units": 76,
+  "rendered_unit_comparisons": 228,
+  "source_figure_placements_checked": 12,
+  "retained_asset_raw_SHA_checks": 4,
+  "retired_original_file_HTTP404": 5,
+  "legacy_ID_counts": {
+    "r6f": 20,
+    "r6fg": 72
+  },
+  "specification_data_rows": {
+    "r6f": 13,
+    "r6fg": 13
+  },
+  "actual_visual_review": "All18 viewport screenshots individually viewed: both products x3 widths x top/photo/table. Clear tables, original image proportions/captions, scoped warnings and current sidebar.",
+  "navigation": "6 fresh direct anchors above sticky header; image decode after stable-scroll shifts0; keyboard desktop/mobile TOC, current sidebar and actual reciprocal chapter/product navigation PASS; no-JS original IDs PASS",
+  "same_byte_wiring_alias_control": "Producer and targeted native test scan full public tree and fail on matching size/SHA; retired target files independently HTTP404 in final build",
+  "safety": "All current rendered unit ranges equal SHA-bound accepted private guarded HTML after only reviewed existing reader-notice rewrites. Unconfirmed power/button/gyro procedures remain excluded; independent antenna notes, version/voltage differences and source diagnostic descriptions remain. No source full-HOLD lift.",
+  "reader_notice_exceptions": [
+    "Existing compiler generic hold notice becomes reader-facing safety notice; meaning and warning level retained.",
+    "Existing compiler replaces unknown edition/photo applicability notice with equivalent reader-facing photo applicability notice; edition unknown remains explicit in document cover."
+  ],
+  "ad_analytics": "Production build explicitly ANALYTICS_ENABLED=true ADSENSE_ENABLED=true; all6 manual views Analytics bootstrap present, AdSense loader absent. External responses stubbed; actual Google serving/account reports require postdeployment check.",
+  "local_publication_build": "Root enabled-production npm build exit0, author local294/check/lint/format/staging/prod/browser results independently reported; no duplicated source translation tests claimed",
+  "CI": {
+    "validate": 53141499249,
+    "verify": 53141499447,
+    "result": "BOTH_SUCCESS_ON_2395E293"
+  },
+  "post_live_QA": "NOT_EXECUTED",
+  "evidence_directory": "docs/qa-evidence/r6f-r6fg-production-jan01",
+  "artifact_sha256": {
+    "navigation-results.json": "042896b94a639313cd52cb082a04035e623eda4a0346d9ac3659449396fd0d9f",
+    "navigation.executed.txt": "983abec152b42b92b690300cd725ea08c3b2221396a87386bca01a9d4504bfa3",
+    "public-comparison.executed.txt": "04d8d15eca14b1d2655c59e73d955d5c9a4cb6455808a18e2b44b958aca95c2b",
+    "r6f-1280-figure.png": "9b9e8506a15a5973d2ae755b13bba0f167058935a24e688d79069a93d355ece0",
+    "r6f-1280-table.png": "ba87571f0023ef8c4a85def4ce441a2abe9f74d58677976921c517be3335e8d3",
+    "r6f-1280-top.png": "9f75bbb600da1d54e123d788fb933f32112e2c1d32ce1d36b39ba872c68b143b",
+    "r6f-320-figure.png": "74757e5dc22d8ce1c8a7255dfa5c72a0b6c24cf8a89a3d4c17b61c2a851b7864",
+    "r6f-320-table.png": "2461e78f15dda75134bb52cc715b9331a22399d2abec97e5969dd621ba66e7d2",
+    "r6f-320-top.png": "6ac8b50298500787d3dfbbf8189cc0c4df36fe0f4f2845a7961068095c854083",
+    "r6f-390-figure.png": "af095f445a1b7681da46cafd5c057913d204c3863b6da7eb99e61646aa20862b",
+    "r6f-390-table.png": "1f4adfd0e6b0f8574cb614000ee61b235d9effea686cb07c6b2dd5010e1792d9",
+    "r6f-390-top.png": "cf8ee92a7c66b0cccaa4025ddba3dac20c3f0de34a7ac7e1482ec0baf7c82c6c",
+    "r6fg-1280-figure.png": "207610276ce1b82bc59aed626ca9e7cea7de80146d25941725dfc4b966932a92",
+    "r6fg-1280-table.png": "8baa17dffd937051cc915592185717645231a694bb717bde852ef66239f2560e",
+    "r6fg-1280-top.png": "f95f34a4a623cf6ad75606db580014df1822bd0cb47841074974e03e746346fe",
+    "r6fg-320-figure.png": "655eee5a462de795f5242fc516e1f9e894bf8f2dab86d36909d3034b9ebd9b1d",
+    "r6fg-320-table.png": "66f2990edc99014b6ac2c7b36706320b9d852fef3d1e2f5d0d470b4acbfaaa12",
+    "r6fg-320-top.png": "ba08ef1eb7e7428c6f27c7ab3b4e42c9dcaa8944f5f4150897bf07f83cc21575",
+    "r6fg-390-figure.png": "8c014152d1c62ec8cfdc73a4f3d9c162e431dfb030bbdfcb51acc71559195cde",
+    "r6fg-390-table.png": "37de0a5c1ee346abce90a597196a164cab0fad3efa24334c78fda5ce01fd3d84",
+    "r6fg-390-top.png": "adc51bc076777e8d53ee69b4d7522bc0274dd39c181427b7e996176ad628e9ca",
+    "results.json": "e8ea853645c2640b1410c9045596597a1415135a243397c81c4959b298607593",
+    "source/r6f.html": "228f87b235e1b3ffd93f1643c00f0b11646c50c0679549ee9229a74de8440ecb",
+    "source/r6fg.html": "3cb1ba8ad624bd5813cc718ab0eed6ef059317a72c7264ccdee34c503254c1f0"
+  },
+  "p0": 0,
+  "p1": 0
+}
