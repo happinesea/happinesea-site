@@ -1,0 +1,13 @@
+import {chromium} from 'playwright';
+import {readFile,writeFile} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const base='https://happinesea.com', proof=JSON.parse(await readFile('docs/rc8x-qualified-release-dec31.json'));
+const browser=await chromium.launch(), page=await browser.newPage();await page.goto(base+'/manuals/rc8x/');
+const urls=await page.evaluate(async()=>{const pf=await import('/pagefind/pagefind.js');const response=await pf.search('RC8X');return Promise.all(response.results.map(async r=>(await r.data()).url));});
+const paths=urls.map(u=>new URL(u,base).pathname);for(const p of proof.pages)assert.equal(paths.filter(x=>x===p.route).length,1,p.route);
+assert.equal(paths.filter(x=>x==='/manuals/rc8x-quick-reference/').length,1);assert(!paths.some(x=>/fidelity-preview|withheld-review|full-review/.test(x)));
+const index=await page.request.get(base+'/sitemap-index.xml');assert.equal(index.status(),200);const xml=await index.text();let sitemap=xml;
+for(const match of xml.matchAll(/<loc>([^<]+)<\/loc>/g)){const r=await page.request.get(match[1]);assert.equal(r.status(),200);sitemap+=await r.text();}
+for(const p of proof.pages)assert(sitemap.includes(base+p.route));assert(!sitemap.includes('fidelity-preview'));
+const previous=[];for(const id of ['r8fg','at10-ii','r6dsm','r8fm','r6ds','r9ds','r8sm']){const route='/manuals/'+id+'/';const r=await page.request.get(base+route);assert.equal(r.status(),200);previous.push({route,status:r.status()});}
+await browser.close();await writeFile('.superpowers/root-rc8x-public-qa-live/search-sitemap-regressions.json',JSON.stringify({result:'PASS_RC8X4_QUICK_UNIQUE_SEARCH_AND_SITEMAP_PREVIOUS7_HTTP',query:'RC8X',urls,manual_routes:proof.pages.map(x=>x.route),previous},null,2)+'\n');console.log('PASS live4Full+Quick uniquePagefind/sitemap/no review/previous7HTTP');

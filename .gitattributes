@@ -182,3 +182,7 @@ docs/qa-evidence/rc8x-production-dec31/*.executed.txt -text whitespace=cr-at-eol
 docs/rc8x-production-qa-dec31.json -text
 docs/rc8x-qualified-release-code-qa-dec31.json -text
 docs/rc8x-legacy-safety-code-qa-dec31.json -text
+# Immutable RC8X independent post-live QA records.
+docs/qa-evidence/rc8x-post-live-jan01/** -text
+docs/qa-evidence/rc8x-post-live-jan01/*.executed.txt -text whitespace=cr-at-eol
+docs/rc8x-post-live-qa-jan01.json -text

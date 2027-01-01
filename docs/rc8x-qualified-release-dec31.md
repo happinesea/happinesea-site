@@ -1,6 +1,6 @@
 # RC8X 非操作投影の公開候補
 
-正本側の独立W3を受け入れたコミット `e21dabeac973c00b84dbb62817a6dd3397c74ded` に固定しています。公開候補の独立production W5は完了しました。最終HEADの両サイトCIと本番公開後QAは別工程です。原典全文の `WEB_HOLD` と技術的な適用条件の保留は維持します。
+正本側の独立W3を受け入れたコミット `e21dabeac973c00b84dbb62817a6dd3397c74ded` に固定しています。公開候補の独立production W5は完了しました。最終HEADの両サイトCI、本番デプロイ全4ジョブ、独立公開後QAも完了しました。原典全文の `WEB_HOLD` と技術的な適用条件の保留は維持します。
 
 `prepare-rc8x-qualified-release.mjs` は受け入れ済み最終map、独立QA、図の用途・依存関係inventory、元のnormal生成receipt、固定4 MDXを検証します。114番号節のうち95節の非操作投影と19節の変更不要範囲を確認し、既存のreview専用compilerへ `scope_complete=false` のコピーを渡します。元のreview専用gateは変更していません。新しいgateだけが公開候補を出力でき、production W5完了を主張しません。
 
@@ -18,4 +18,6 @@ main `42974b91100081a5ab20fad89d1d2aaffd752ce1` の受信機公開を統合後�
 
 project base付きのstagingでも製品への戻り先を維持するため、rootの一意な旧リンクだけを既存 `withBase` helperへ変換します。4文書すべてに未変換の内部rootリンクがないことも通常生成時に検証します。この修正後は288 unit、Astro check各0、lint、format、default build＋dist（40 PASS / 4 SKIP）、stagingのdesktop/mobile戻り先2テスト、GA/Ads有効production build＋dist（44 PASS）が完了しています。production distを最終独立W5用に固定し、独立判定を作者検証と分けています。
 
-最終公開候補の独立W5は docs/rc8x-production-qa-dec31.json に固定しています。全114番号節の本文、4ルートを1280／390／320pxで確認し、171図ファイルの404と39保持図のSHA、旧253アンカー、Full／Quick導線を検証しました。表の表示修正後の6画面と旧FWガイドの3画面を追加確認し、共有図依存3箇所の保留と旧FW画像の公開遮断を確認しています。全文WEB_HOLDは維持し、最終HEADの両CI成功後に保留制御付き範囲だけを公開します。
+最終公開候補の独立W5は docs/rc8x-production-qa-dec31.json に固定しています。全114番号節の本文、4ルートを1280／390／320pxで確認し、171図ファイルの404と39保持図のSHA、旧253アンカー、Full／Quick導線を検証しました。表の表示修正後の6画面と旧FWガイドの3画面を追加確認し、共有図依存3箇所の保留と旧FW画像の公開遮断を確認しています。全文WEB_HOLDは維持し、最終HEADの両CI成功後に保留制御付き範囲だけを公開しました。
+
+2027-01-01：#103 HEAD aab87160711e756ea4aac0d3a46a480388268eb3をmain b08277e207c97e0ef901afe83ba7e39a60e8bd04へ反映。両CI成功、deploy 53106859986全4ジョブ成功。実サイト4ページ×3幅のHTML・本文・39保持図SHA・171保留図404、旧FWガイド3幅と5画像URLの404、12直接アンカーの停止後位置ずれ0px、実Analytics維持と本文広告除外を独立確認しました。証跡は docs/rc8x-post-live-qa-jan01.json。全文WEB_HOLDを維持した保留制御付き公開であり、未確認操作や技術適用条件の承認ではありません。
