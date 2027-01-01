@@ -1,0 +1,5 @@
+import {readFile,writeFile} from 'node:fs/promises';import {createHash}from'node:crypto';import assert from'node:assert/strict';
+const proofs=JSON.parse(await readFile('docs/receiver-batch2-guarded-release-dec31.json'));const results=[];
+for(const p of proofs)for(const f of p.visible_figures){const url='https://happinesea.com/assets/radiolink/'+p.product_id+'/web-ja-v1/'+f.path.split('/').at(-1);const r=await fetch(url);assert.equal(r.status,200);const h=createHash('sha256').update(new Uint8Array(await r.arrayBuffer())).digest('hex');assert.equal(h,f.sha256);results.push({product:p.product_id,figure:f.figure_id,url,sha256:h,status:r.status});}
+const regressions=[];for(const slug of['r8fg','at10-ii','r6dsm','r8fm']){const r=await fetch('https://happinesea.com/manuals/'+slug+'/');assert.equal(r.status,200);regressions.push({product:slug,status:r.status});}
+await writeFile('.superpowers/root-b2-live-asset-identity.json',JSON.stringify({result:'PASS',source_identical_visible_images:results,unchanged_prior_public_routes:regressions},null,2));console.log('PASS12 live raw imageSHA and4 earlier published routes');

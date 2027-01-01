@@ -1,0 +1,4 @@
+import {chromium} from'playwright';import{writeFile}from'node:fs/promises';import assert from'node:assert/strict';
+const b=await chromium.launch();const p=await b.newPage();await p.goto('https://happinesea.com/manuals/r6ds/');
+const result=await p.evaluate(async()=>{const pf=await import('/pagefind/pagefind.js');const rows=[];for(const query of['R6DS','R9DS','R8SM']){const r=await pf.search(query);const data=await Promise.all(r.results.map(x=>x.data()));rows.push({query,urls:data.map(x=>x.url)});}return rows;});for(const row of result){assert(row.urls.some(x=>new URL(x,'https://happinesea.com').pathname==='/manuals/'+row.query.toLowerCase()+'/'));assert(!row.urls.some(x=>x.includes('fidelity-preview')));}
+await writeFile('.superpowers/root-b2-live-search.json',JSON.stringify({result:'PASS_SEARCH_MEMBERSHIP_NO_REVIEW_ROUTES',queries:result},null,2));await b.close();console.log('PASS live Pagefind3manual memberships/no reviewroutes');

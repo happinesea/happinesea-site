@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "report_kind": "BOUNDED_TABLE_DISPLAY_CODE_QA",
+  "result": "ACCEPTED_CODE_SCOPE_ONLY",
+  "reviewed_commit": "4284bec90c27fc0a3566ffba5895c4576ea40b48",
+  "reviewed_git_blob_sha256": {
+    "src/styles/starlight.css": "02eadbaca6fb8ac54fa4d5d1380aacae1c900f51c980e6afcfe46676a8e7b888",
+    "tests/e2e/full-manual.spec.ts": "6873f1425a2c16c38aad567cb7d6c209deecec68484b4a4358c2b6eab4637b27"
+  },
+  "hash_basis": "UTF-8 LF Git blob bytes; working-tree CRLF normalized only for byte-equality comparison",
+  "scope": {
+    "source_content_qa": false,
+    "whole_book_RC8P_QA": false,
+    "full_production_W5": false,
+    "visual_review": false,
+    "source_MDX_proof_assets_changed": false,
+    "author_files_modified": false,
+    "publication_authorization": false
+  },
+  "change": {
+    "previous_selector": ".sl-markdown-content:has([data-translation-unit]) table :is(th, td):first-child",
+    "accepted_selector": ".sl-markdown-content:has([data-translation-unit], [id^=\"section-\"]) table :is(th, td):first-child",
+    "only_declaration": "min-width: 8em",
+    "selector_specificity_before": "0,3,2",
+    "selector_specificity_after": "0,3,2",
+    "old_data_translation_unit_branch_unchanged": true,
+    "table_display_block_max_width_100_percent_and_overflow_x_auto_unchanged": true,
+    "currently_new_matching_source_table_pages": [
+      "src/content/docs/manuals/rc8p/chapter-01.mdx",
+      "src/content/docs/manuals/rc8p/chapter-02.mdx",
+      "src/content/docs/manuals/rc8x/chapter-01.mdx",
+      "src/content/docs/manuals/rc8x/chapter-02.mdx"
+    ]
+  },
+  "verification": {
+    "commit_paths_exactly_two": true,
+    "source_MDX_proof_asset_diff_in_reviewed_commit": "NONE",
+    "css_delta_exact_selector_only": true,
+    "prior_E2E_assertions_preserved": true,
+    "additive_E2E_lines": 70,
+    "tests_measure": [
+      "computed first-column min-width at least 8em",
+      "rendered first-column width at least 8em",
+      "操作距離 and 動作電流 each render on one line",
+      "table overflow-x remains auto",
+      "table width stays inside viewport",
+      "horizontal scrolling actually moves when content exceeds table client width",
+      "document horizontal overflow at most 1px"
+    ],
+    "independent_targeted_browser_run": {
+      "command": "E2E_BASE_URL=http://127.0.0.1:8982/ npx playwright test tests/e2e/full-manual.spec.ts --grep \"specification labels remain readable\" --project=desktop --workers=2",
+      "tests_passed": 6,
+      "tests_failed": 0,
+      "products": ["rc8x", "rc8p"],
+      "viewport_widths": [1280, 390, 320],
+      "routes": ["/manuals/rc8x/chapter-01/", "/manuals/rc8p/chapter-01/"],
+      "visual_review": false
+    },
+    "prettier_exit_code": 0,
+    "commit_diff_check_exit_code": 0
+  },
+  "remaining_material_findings": [],
+  "limits": [
+    "CSSの共有ruleはsection locatorを持つMarkdown領域の表へ適用される。現在のsourceスキャンで新規対象となる表ページは記載の4ページ。",
+    "独立ブラウザー検証は各製品chapter-01の対象R8FG表と3幅に限定。chapter-02全体や全文RC8PのQAを受け入れたとの主張ではない。",
+    "Rootの別途目視レビュー、RC8X全文114節・39保持画像・171非公開URLの証跡再利用、最新HEADの両CI・公開後QAは本報告から独立する。",
+    "原典内容・警告・適用条件・source readinessを変更または再承認しない。merge・deploy・公開の許可ではない。"
+  ]
+}

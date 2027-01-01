@@ -1,0 +1,71 @@
+{
+  "result": "PASS_INDEPENDENT_POST_LIVE_PUBLICATION_DELTA_QA",
+  "products": ["r6ds", "r9ds", "r8sm"],
+  "reviewer": "Root independent of public author; exact source W3/full+guarded W5 and production W5 reused within their SHA scope",
+  "site_pr": 107,
+  "qualified_head": "e53572725179bca481185ee4d4ef535253b0f839",
+  "merge_commit": "42974b91100081a5ab20fad89d1d2aaffd752ce1",
+  "deploy_run": "https://github.com/happinesea/happinesea-site/actions/runs/53052959587",
+  "deploy_jobs": "check/build/deploy/browser-check SUCCESS",
+  "CI": {
+    "validate": "https://github.com/happinesea/happinesea-site/actions/runs/53016605573",
+    "verify": "https://github.com/happinesea/happinesea-site/actions/runs/53016605568",
+    "result": "BOTH_SUCCESS_ON_QUALIFIED_HEAD"
+  },
+  "checked_at_utc": "2026-12-31T23:23:49.834147+00:00",
+  "source_acceptance_head": "ebe86d0bf67efd358fce58271a768983facc9b33",
+  "candidate_qa": "docs/receiver-batch2-production-qa-dec31.json",
+  "candidate_qa_sha256": "54940e026a3f311a2fa66f8864015c5d799b8010ab4731ec2715d6f19dd0ac84",
+  "capture_script_sha256": "afcc9508762c449a8a6f279cc1a7a41d076a93d70b9d088c80f50de42cd1e17f",
+  "evidence_directory": "docs/qa-evidence/receiver-batch2-post-live-dec31",
+  "evidence_hashes": {
+    "fresh-anchor-results.json": "10e5ca7fc63647f604883e1d5e3f1ee55b0adff2e6c11263fd44906ab39f1f3d",
+    "fresh-anchor.executed.txt": "ce46291dba5d2766b95f22883c3a9340bc9e70ceeb5641aab4cc49dc46a6e0a5",
+    "results.json": "f448ca5d1dd96da47b3ac5eea006dec79643b056c92919e8ba1b145d1d202884",
+    "root-b2-live-asset-identity.executed.txt": "9d7edff50d2e0b1a3a3c129ec8e4ead02149036f5c81a2ee696e85769b4f0fba",
+    "root-b2-live-asset-identity.json": "6daf70797026526a77b066fa3ca20d51e9adbd5bf8e0b3ebdba54693f21098d6",
+    "root-b2-live-google-network.executed.txt": "79442bc11e95f7f012fc311d1afe4cb339e785d6e87a61acb395f0ecf593c4fb",
+    "root-b2-live-google-network.json": "d2344b4b1598106db0ba694c85de5e8b0a02981ad3adea3404555ccbc8840a73",
+    "root-b2-live-search.executed.txt": "f24a05db500863f93afbd21e23dd63071779098a942dc2314423ebf0b069897e",
+    "root-b2-live-search.json": "74e7dc501479765b231f6b1f209ab294574f0055651a522cc252a9679d98af66"
+  },
+  "viewports": [1280, 390, 320],
+  "page_viewport_checks": 9,
+  "rendered_unit_comparisons": 114,
+  "raw_live_source_image_sha_comparisons": 12,
+  "source_specification_rows": [8, 8, 12],
+  "fresh_direct_URL_checks": 9,
+  "image_load_anchor_max_shift_px": 0,
+  "previous_qualified_live_route_regressions": [
+    "r8fg",
+    "at10-ii",
+    "r6dsm",
+    "r8fm"
+  ],
+  "verified": [
+    "Real3 URLs HTTP200, canonical/robots/source notices preserved; all114 rendered unit texts compared to independently accepted guarded source with explicit existing reader-notice formatting differences only.",
+    "All12 figure IDs/roles/captions/spec tables and old IDs present; images decoded, 12 actual live raw SHA256 match source. R9DS withheld drawing URL404.",
+    "All9 viewport checks no horizontal document overflow, duplicate IDs or JS errors. Actual live six mobile/desktop screenshots visually inspected; candidate visual QA reused for unchanged inputs.",
+    "Fresh direct bottom-section URLs9 checks: zero shift after eager decoding previously lazy images. No-JavaScript targets and TOC targets present; mobile menu operational.",
+    "Actual Google requests without stubs: gtag loaderHTTP200, Analytics collectHTTP204; GA bootstrap/dataLayer present; manual AdSense loader absent. Desktop/mobile receiver navigation unimpeded, no vignette hash.",
+    "Live Pagefind3 manual memberships present; no review preview routes among search results. Prior4 qualified public manual routesHTTP200."
+  ],
+  "scope": "CONTROLLED_PARTIAL_PUBLISHED",
+  "full_book_readiness": "WEB_HOLD_FOR_ALL3",
+  "limitations": [
+    "Source product/version/button/port/power/restart uncertainties remain held; no technical/manufacturer approval.",
+    "Actual Analytics collection204 observed; account aggregate reporting and AdSense account/fill are not checked. Two unfinished collection requests aborted during intentional page navigation are recorded as such.",
+    "Existing legacy-publication total remains unreconciled; these are quality-improvement updates to existing3 URLs, not3 first-ever product publications."
+  ],
+  "quality_improvement_versions_in_production_books": 7,
+  "quality_improvement_versions_in_production_products": 7,
+  "quality_improvement_post_live_QA_complete_books": 7,
+  "controlled_partial_published_books": 6,
+  "accepted_full_cycle_books": 14,
+  "accepted_full_cycle_products": 13,
+  "target_products": 83,
+  "global_target_book_denominator": null,
+  "full_WEB_READY_books": 1,
+  "full_WEB_HOLD_books": 13,
+  "remaining_unaccepted_products": 70
+}
