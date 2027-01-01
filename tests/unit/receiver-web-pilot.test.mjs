@@ -8,7 +8,13 @@ import { manualCards } from '../../src/lib/manual-directory.mjs';
 import earlierGuarded from '../../docs/r6dsm-r8fm-guarded-release-dec30.json' with { type: 'json' };
 import batch2Guarded from '../../docs/receiver-batch2-guarded-release-dec31.json' with { type: 'json' };
 import receiverGuarded from '../../docs/r6f-r6fg-guarded-release-jan01.json' with { type: 'json' };
-const guarded = [...earlierGuarded, ...batch2Guarded, ...receiverGuarded];
+import batch3Guarded from '../../docs/r8ef-r12ds-guarded-release-jan01.json' with { type: 'json' };
+const guarded = [
+  ...earlierGuarded,
+  ...batch2Guarded,
+  ...receiverGuarded,
+  ...batch3Guarded,
+];
 
 const sha = (bytes) => crypto.createHash('sha256').update(bytes).digest('hex');
 test('five receiver publication copies retain source/canonical identities and safe holds', () => {

@@ -1,4 +1,5 @@
 import receiverCandidates from '../../docs/r6f-r6fg-guarded-release-jan01.json' with { type: 'json' };
+import batch3Guarded from '../../docs/r8ef-r12ds-guarded-release-jan01.json' with { type: 'json' };
 import receiverBatch2 from '../../docs/receiver-batch2-guarded-release-dec31.json' with { type: 'json' };
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -227,9 +228,11 @@ test('full-source batch preserves complete unit bodies and all figures with only
       assert.equal(manual.projection, 'WITHHELD_OPERATIONS');
       continue;
     }
-    const projection = [...receiverBatch2, ...receiverCandidates].find(
-      (p) => p.release_after.route === receipt.route,
-    );
+    const projection = [
+      ...receiverBatch2,
+      ...receiverCandidates,
+      ...batch3Guarded,
+    ].find((p) => p.release_after.route === receipt.route);
     if (projection) {
       assert.equal(receipt.source_sha256, projection.source_sha256);
       assert.equal(receipt.mdx_sha256, projection.release_before.mdx_sha256);
