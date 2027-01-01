@@ -202,3 +202,7 @@ docs/qa-evidence/publication-validation-jan01/** -text whitespace=-blank-at-eol,
 docs/publication-fetch-retry-code-qa-jan01.json -text whitespace=cr-at-eol
 # Build/native terminal evidence is immutable, including original whitespace.
 docs/qa-evidence/qa-artifact-style-isolation-jan01/*.log -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+# Immutable independent R8XM production QA.
+docs/qa-evidence/r8xm-production-jan02/** -text
+docs/qa-evidence/r8xm-production-jan02/*.executed.txt -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+docs/r8xm-production-qa-jan02.json -text whitespace=cr-at-eol
