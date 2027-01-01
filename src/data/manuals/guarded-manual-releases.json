@@ -431,6 +431,67 @@
           "mdx_sha256": "887e7a69bd8f706f551c0a77cc0d5f7721ff02dfe2aa15bfa2ae251984fb527b"
         }
       ]
+    },
+    {
+      "product_id": "r8ef",
+      "model": "R8EF",
+      "route": "/manuals/r8ef/",
+      "product_route": "/radiolink/r8ef/",
+      "source": {
+        "document_id": "r8ef_manual",
+        "repository_path": "sources/en/r8ef_manual.pdf",
+        "sha256": "9d29dec4e0f27e2e04167c934366fafe2a71dd6e853cb88f508ca3bbe1cf9cf9",
+        "source_url": "https://www.radiolink.com/download/a67e1fc5ba73f3b16b2443ab019c2707.pdf",
+        "version": null,
+        "page_count": 5
+      },
+      "canonical_revision": "web-ja-reaudit-r1",
+      "canonical_sha256": "8e154ef3075857e8f3b56c73e78d9928d854ae39164321ad2e6b45849ad815c3",
+      "mdx_sha256": "1f62f186b204509c7d9e932ec8fb6f02b395fd7d5b8fa21946d954a03094ee0a",
+      "translation_qa_sha256": "e163ed5d4d2b8d8b2d01b3a62ec12dbf96dc241fb66c0b99a13885dfc12164dc",
+      "source_web_qa_sha256": "ae7e8d4af1c37959af2d635c4c5671882e83e435a4d132848b107836f31f3871",
+      "summary_delta_qa_sha256": "86a2f75aba916c45d03c85e02fe34add1b12bafec24b0f3b308ac43a2fc41189",
+      "publication_status": "UNPUBLISHED",
+      "publication_readiness": "WEB_QA_REQUIRED",
+      "web_qa_status": "PENDING_INDEPENDENT_PRODUCTION_W5",
+      "projection": "WITHHELD_OPERATIONS",
+      "release_pages": [
+        {
+          "route": "/manuals/r8ef/",
+          "title": "R8EF 日本語取扱説明書",
+          "mdx_sha256": "1f62f186b204509c7d9e932ec8fb6f02b395fd7d5b8fa21946d954a03094ee0a"
+        }
+      ]
+    },
+    {
+      "product_id": "r12ds",
+      "model": "R12DS",
+      "route": "/manuals/r12ds/",
+      "product_route": "/radiolink/r12ds/",
+      "source": {
+        "document_id": "r12ds_manual",
+        "repository_path": "sources/en/r12ds_manual.pdf",
+        "sha256": "2b53d848c0f1db993688d8c369402a06087c6dabb30db3a042aef54b5bc8c957",
+        "source_url": "https://www.radiolink.com/download/a51f09b44c4df3c00402beb57933e164.pdf",
+        "version": null,
+        "page_count": 5
+      },
+      "canonical_revision": "web-ja-reaudit-r1",
+      "canonical_sha256": "e38e2629de2e0cb02c68be19ce283b17d8dd05dc10c5849345a1ca2db036f5a8",
+      "mdx_sha256": "c14513bf11834e0d50deda981171e12681298ee65d396a46c89f017005d917ae",
+      "translation_qa_sha256": "cc09ecf0ec22e4ede74c39a7fb225f5c0991dc81798edde62696e3e6acf8331e",
+      "source_web_qa_sha256": "a82a1994dcc8fc3a19dfab8eeead6ea0caae7bd8dae28749900b11fff91edb79",
+      "publication_status": "UNPUBLISHED",
+      "publication_readiness": "WEB_QA_REQUIRED",
+      "web_qa_status": "PENDING_INDEPENDENT_PRODUCTION_W5",
+      "projection": "WITHHELD_OPERATIONS",
+      "release_pages": [
+        {
+          "route": "/manuals/r12ds/",
+          "title": "R12DS 日本語取扱説明書",
+          "mdx_sha256": "c14513bf11834e0d50deda981171e12681298ee65d396a46c89f017005d917ae"
+        }
+      ]
     }
   ]
 }

@@ -10,10 +10,12 @@ import released from '../../src/data/manuals/initial-release.json' with { type: 
 import earlierGuarded from '../../docs/r6dsm-r8fm-guarded-release-dec30.json' with { type: 'json' };
 import batch2Guarded from '../../docs/receiver-batch2-guarded-release-dec31.json' with { type: 'json' };
 import receiverCandidates from '../../docs/r6f-r6fg-guarded-release-jan01.json' with { type: 'json' };
+import batch3Guarded from '../../docs/r8ef-r12ds-guarded-release-jan01.json' with { type: 'json' };
 const receiverGuarded = [
   ...earlierGuarded,
   ...batch2Guarded,
   ...receiverCandidates,
+  ...batch3Guarded,
 ];
 
 const sha = (bytes) => createHash('sha256').update(bytes).digest('hex');
@@ -294,10 +296,10 @@ test('critical source distinctions are not changed into technical guarantees', (
   assert.match(r6dsm, /原文「in one second」/);
   assert.match(r6dsm, /バインド手順の実行は保留/);
   assert.match(cm210, /電源電圧が3.7Vへ低下/);
-  assert.match(r12ds, /4\.6-10V\/DC/);
-  assert.match(r12ds, /動作電圧：4\.8～10 V/);
-  assert.match(r12ds, /寸法：50 × 31\.5 × 14\.5 mm/);
-  assert.match(r12ds, /PWM信号出力モード：赤色LED、11チャンネル/);
+  assert.match(r12ds, /図の4\.6～10 V\/DCと仕様欄の4\.8～10 Vが一致しない/);
+  assert.match(r12ds, /動作電圧 \| 仕様欄は4\.8～10 V/);
+  assert.match(r12ds, /寸法 \| 50×31\.5×14\.5 mm/);
+  assert.match(r12ds, /PWM図は11チャンネル出力/);
 });
 
 test('RC4GS V3 draft restores the official rain condition without changing any other source content or publication fields', () => {

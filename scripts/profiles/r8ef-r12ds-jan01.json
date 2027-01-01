@@ -1,0 +1,200 @@
+{
+  "site_base": "60efcdb7d61304681308f6537d2378cbe53a969e",
+  "products": {
+    "r8ef": {
+      "source_revision": "8be4372e6d88d73489d9f08398fed01d16bf332a",
+      "model": "R8EF",
+      "tools": {
+        "tools/web_edition.py": "e58d9694285a83c762c140e9475f8acb594246918628f0675d58bf24765684ea",
+        "tools/receiver_web_pilot.py": "e229933635f9496a6359afbc525fe9204db042876cad01690199ba71e506ca18",
+        "sources/source-inventory.jsonl": "018073ddb47b36d539188e80d509277c2bf91c1c0ee9cf0a57446f4cdb283e14"
+      },
+      "source": "9d29dec4e0f27e2e04167c934366fafe2a71dd6e853cb88f508ca3bbe1cf9cf9",
+      "source_file": "sources/en/r8ef_manual.pdf",
+      "canonical_file": "canonical-reaudit-r1.json",
+      "canonical": "8e154ef3075857e8f3b56c73e78d9928d854ae39164321ad2e6b45849ad815c3",
+      "layout": "1eba1977af069816b2dcd71b447c4208546ecc95233793ce268a51642199c2c3",
+      "qa": "e163ed5d4d2b8d8b2d01b3a62ec12dbf96dc241fb66c0b99a13885dfc12164dc",
+      "webQa": "ae7e8d4af1c37959af2d635c4c5671882e83e435a4d132848b107836f31f3871",
+      "manifest": "2b1092763156e619d67886877df4280960946c186d758677c05a4f9c241987bb",
+      "packet": "4f50e03ca79c678d06e8849599c0487a4ef90f01d2e86c27698eae5f48e8e941",
+      "mdx": "19f6e04849269f6e827cb8ab29e30807dd6690bfb28fa5cf9b2e092d6bb2a3c3",
+      "fullPacket": "753f50f93fd76245aeecb5e9be0c7bed2ecd6a653b20b055858621fbafc6d068",
+      "fullMdx": "98b2090dcb1af0981d436bd596b6aa065c2b9fdb0b031c9304ccb9c955d55062",
+      "previous": "cc584df0f42edbe8f324eeb7b00a302ae9676b1089393fcff0879143044f82c2",
+      "held": [
+        "r8ef-w004",
+        "r8ef-w013",
+        "r8ef-w015",
+        "r8ef-w018",
+        "r8ef-w019",
+        "r8ef-w020",
+        "r8ef-w024",
+        "r8ef-w026",
+        "r8ef-w030"
+      ],
+      "held_figures": [
+        "r8ef-p1-f2",
+        "r8ef-p2-f1",
+        "r8ef-p2-f2",
+        "r8ef-p3-f1",
+        "r8ef-p3-f2",
+        "r8ef-p4-f1",
+        "r8ef-p4-f2",
+        "r8ef-p5-f1"
+      ],
+      "unit_count": 31,
+      "figure_count": 2,
+      "unit_ids": [
+        "r8ef-w001",
+        "r8ef-w002",
+        "r8ef-w003",
+        "r8ef-w004",
+        "r8ef-w005",
+        "r8ef-w006",
+        "r8ef-w007",
+        "r8ef-w008",
+        "r8ef-w009",
+        "r8ef-w010",
+        "r8ef-w011",
+        "r8ef-w012",
+        "r8ef-w013",
+        "r8ef-w014",
+        "r8ef-w015",
+        "r8ef-w016",
+        "r8ef-w017",
+        "r8ef-w018",
+        "r8ef-w019",
+        "r8ef-w020",
+        "r8ef-w021",
+        "r8ef-w022",
+        "r8ef-w023",
+        "r8ef-w024",
+        "r8ef-w025",
+        "r8ef-w026",
+        "r8ef-w027",
+        "r8ef-w028",
+        "r8ef-w029",
+        "r8ef-w030",
+        "r8ef-w031"
+      ],
+      "decorative_legacy": [],
+      "blocked_assets": [
+        {
+          "sha256": "e1fa96e8aac082cdcbc11c2b2f7a43b49bd28256566603a2f107d23e819608c2",
+          "bytes": 16637
+        },
+        {
+          "sha256": "ed9519bc023f087e1109f9d521433344492b227e193b24fa12767cc2c72ac578",
+          "bytes": 42009
+        },
+        {
+          "sha256": "d15bafd03af88437c9fae8ddebba728b9306b25c27e62bf0cf251b0dd690efa4",
+          "bytes": 40016
+        },
+        {
+          "sha256": "7a5daed62bcff0fbf4602bd671feb290da88e063ca7e114febf219ec610c53e2",
+          "bytes": 20579
+        }
+      ],
+      "summaryQa": "86a2f75aba916c45d03c85e02fe34add1b12bafec24b0f3b308ac43a2fc41189",
+      "anchor_units": {
+        "3-s-busppmとpwmの信号切り替え": "r8ef-w019",
+        "4-受信機の接続": "r8ef-w020",
+        "送信機とのバインドリンク方法": "r8ef-w026"
+      }
+    },
+    "r12ds": {
+      "source_revision": "70297a627744896f9ea3fb97a5f8a6b05d430038",
+      "model": "R12DS",
+      "tools": {
+        "tools/web_edition.py": "e58d9694285a83c762c140e9475f8acb594246918628f0675d58bf24765684ea",
+        "tools/receiver_web_pilot.py": "e229933635f9496a6359afbc525fe9204db042876cad01690199ba71e506ca18",
+        "sources/source-inventory.jsonl": "018073ddb47b36d539188e80d509277c2bf91c1c0ee9cf0a57446f4cdb283e14"
+      },
+      "source": "2b53d848c0f1db993688d8c369402a06087c6dabb30db3a042aef54b5bc8c957",
+      "source_file": "sources/en/r12ds_manual.pdf",
+      "canonical_file": "canonical-reaudit-r1.json",
+      "canonical": "e38e2629de2e0cb02c68be19ce283b17d8dd05dc10c5849345a1ca2db036f5a8",
+      "layout": "18573d559acada10d15e68efcfd59265a51ab6c9ba0657a48e36e5005fed8fcb",
+      "qa": "cc09ecf0ec22e4ede74c39a7fb225f5c0991dc81798edde62696e3e6acf8331e",
+      "webQa": "a82a1994dcc8fc3a19dfab8eeead6ea0caae7bd8dae28749900b11fff91edb79",
+      "manifest": "f896c5180e2fb0184e3be38a759245dccd01cefdff9820ec2ff4a13ba56e970a",
+      "packet": "b1c6bfea03c5372603a18f17133b418f0a72f802e7598c2d1c603cb071651c5f",
+      "mdx": "29a8d619dd5da87ebee61a7fc01883472971532ffabf95ab7c1fdd9ef8fb7bb8",
+      "fullPacket": "16303f1551959a9e252b4fdba887bef624f22c12ac84c26867e07766d3542f1a",
+      "fullMdx": "e574621419b14ce86867b9a777aa708c8739044cadf720e756255a8b795788e0",
+      "previous": "7e74ac5c5d0ecf6fefe83bd9cc6d3abe9237c1da3f113aafd83df76dd1b1adb4",
+      "held": [
+        "r12ds-w002",
+        "r12ds-w003",
+        "r12ds-w007",
+        "r12ds-w009",
+        "r12ds-w010",
+        "r12ds-w011",
+        "r12ds-w012",
+        "r12ds-w017",
+        "r12ds-w019",
+        "r12ds-w021",
+        "r12ds-w023"
+      ],
+      "held_figures": [
+        "r12ds-p1-f1",
+        "r12ds-p1-f2",
+        "r12ds-p2-f1",
+        "r12ds-p4-f1",
+        "r12ds-p4-f2"
+      ],
+      "unit_count": 23,
+      "figure_count": 2,
+      "unit_ids": [
+        "r12ds-w001",
+        "r12ds-w002",
+        "r12ds-w003",
+        "r12ds-w004",
+        "r12ds-w005",
+        "r12ds-w006",
+        "r12ds-w007",
+        "r12ds-w008",
+        "r12ds-w009",
+        "r12ds-w010",
+        "r12ds-w011",
+        "r12ds-w012",
+        "r12ds-w013",
+        "r12ds-w014",
+        "r12ds-w015",
+        "r12ds-w016",
+        "r12ds-w017",
+        "r12ds-w018",
+        "r12ds-w019",
+        "r12ds-w020",
+        "r12ds-w021",
+        "r12ds-w022",
+        "r12ds-w023"
+      ],
+      "decorative_legacy": [],
+      "blocked_assets": [
+        {
+          "sha256": "c25291547b84e62fcb95ad00d9ccee502473db195cd82abcd43a8a7867134089",
+          "bytes": 12105
+        },
+        {
+          "sha256": "58631ad835b177ab86456b17865be709ceb5a7b744515ab382b068f07d46cc07",
+          "bytes": 50320
+        },
+        {
+          "sha256": "33533ee6bfcde3d849d583ce9aa52fbc8482e47613966fd6b770035adc14a103",
+          "bytes": 53532
+        },
+        {
+          "sha256": "33176ea999b71660b7e28a8f416394e01e9edeb1a48590e9e6e76e1caf322652",
+          "bytes": 23109
+        },
+        {
+          "sha256": "71263c3b1c27a61768acc9a027e5636956c4078c1dfacaa1ea3b908a63c83dc2",
+          "bytes": 36862
+        }
+      ]
+    }
+  }
+}

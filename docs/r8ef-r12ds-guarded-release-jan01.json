@@ -1,0 +1,195 @@
+[
+  {
+    "product_id": "r8ef",
+    "source_sha256": "9d29dec4e0f27e2e04167c934366fafe2a71dd6e853cb88f508ca3bbe1cf9cf9",
+    "canonical_sha256": "8e154ef3075857e8f3b56c73e78d9928d854ae39164321ad2e6b45849ad815c3",
+    "layout_sha256": "1eba1977af069816b2dcd71b447c4208546ecc95233793ce268a51642199c2c3",
+    "translation_qa_sha256": "e163ed5d4d2b8d8b2d01b3a62ec12dbf96dc241fb66c0b99a13885dfc12164dc",
+    "source_web_qa_sha256": "ae7e8d4af1c37959af2d635c4c5671882e83e435a4d132848b107836f31f3871",
+    "summary_delta_qa_sha256": "86a2f75aba916c45d03c85e02fe34add1b12bafec24b0f3b308ac43a2fc41189",
+    "full_packet_sha256": "753f50f93fd76245aeecb5e9be0c7bed2ecd6a653b20b055858621fbafc6d068",
+    "packet_sha256": "4f50e03ca79c678d06e8849599c0487a4ef90f01d2e86c27698eae5f48e8e941",
+    "source_mdx_sha256": "19f6e04849269f6e827cb8ab29e30807dd6690bfb28fa5cf9b2e092d6bb2a3c3",
+    "previous_mdx_sha256": "cc584df0f42edbe8f324eeb7b00a302ae9676b1089393fcff0879143044f82c2",
+    "release_before": {
+      "route": "/manuals/r8ef/",
+      "canonical_sha256": "23cf33809432192fc548e77202ca23e5f559ffe03d10f2f5b713d38203a0fc29",
+      "mdx_sha256": "cc584df0f42edbe8f324eeb7b00a302ae9676b1089393fcff0879143044f82c2"
+    },
+    "release_after": {
+      "route": "/manuals/r8ef/",
+      "canonical_sha256": "8e154ef3075857e8f3b56c73e78d9928d854ae39164321ad2e6b45849ad815c3",
+      "mdx_sha256": "1f62f186b204509c7d9e932ec8fb6f02b395fd7d5b8fa21946d954a03094ee0a"
+    },
+    "legacy_ids": [
+      "r8ef-w001",
+      "r8ef-w002",
+      "r8ef-w003",
+      "r8ef-w004",
+      "r8ef-w005",
+      "r8ef-w006",
+      "r8ef-w007",
+      "r8ef-w008",
+      "r8ef-w009",
+      "r8ef-w010",
+      "r8ef-w011",
+      "r8ef-w012",
+      "r8ef-w013",
+      "r8ef-w014",
+      "r8ef-w015",
+      "r8ef-w016",
+      "r8ef-w017",
+      "r8ef-w018",
+      "r8ef-w019",
+      "r8ef-w020",
+      "r8ef-w021",
+      "r8ef-w022",
+      "r8ef-w023",
+      "r8ef-w024",
+      "r8ef-w025",
+      "r8ef-w026",
+      "r8ef-w027",
+      "r8ef-w028",
+      "r8ef-w029",
+      "r8ef-w030",
+      "r8ef-w031",
+      "r8ef",
+      "はじめに",
+      "目次",
+      "2種類の信号動作モード",
+      "1-pwm信号出力モード",
+      "2-s-busppm信号出力モード",
+      "3-s-busppmとpwmの信号切り替え",
+      "4-受信機の接続",
+      "送信機とのバインドリンク方法",
+      "受信機アンテナの取り付け",
+      "仕様"
+    ],
+    "withheld_unit_ids": [
+      "r8ef-w004",
+      "r8ef-w013",
+      "r8ef-w015",
+      "r8ef-w018",
+      "r8ef-w019",
+      "r8ef-w020",
+      "r8ef-w024",
+      "r8ef-w026",
+      "r8ef-w030"
+    ],
+    "withheld_figure_ids": [
+      "r8ef-p1-f2",
+      "r8ef-p2-f1",
+      "r8ef-p2-f2",
+      "r8ef-p3-f1",
+      "r8ef-p3-f2",
+      "r8ef-p4-f1",
+      "r8ef-p4-f2",
+      "r8ef-p5-f1"
+    ],
+    "visible_figures": [
+      {
+        "figure_id": "r8ef-p1-f1",
+        "path": "assets/r8ef-p1-f1.png",
+        "sha256": "4e870de55e1db0ce2f4463a8783a8022ba438bea8a5c921ff5cfcd66e5eac618"
+      },
+      {
+        "figure_id": "r8ef-p3-f3",
+        "path": "assets/r8ef-p3-f3.png",
+        "sha256": "0313efa55890a90b54fbedc652337fc8c22d774fc33dc78e8277351a80e47de7"
+      }
+    ],
+    "production_w5": "PENDING_INDEPENDENT",
+    "publication_qualification": "PENDING_INDEPENDENT_PRODUCTION_W5"
+  },
+  {
+    "product_id": "r12ds",
+    "source_sha256": "2b53d848c0f1db993688d8c369402a06087c6dabb30db3a042aef54b5bc8c957",
+    "canonical_sha256": "e38e2629de2e0cb02c68be19ce283b17d8dd05dc10c5849345a1ca2db036f5a8",
+    "layout_sha256": "18573d559acada10d15e68efcfd59265a51ab6c9ba0657a48e36e5005fed8fcb",
+    "translation_qa_sha256": "cc09ecf0ec22e4ede74c39a7fb225f5c0991dc81798edde62696e3e6acf8331e",
+    "source_web_qa_sha256": "a82a1994dcc8fc3a19dfab8eeead6ea0caae7bd8dae28749900b11fff91edb79",
+    "full_packet_sha256": "16303f1551959a9e252b4fdba887bef624f22c12ac84c26867e07766d3542f1a",
+    "packet_sha256": "b1c6bfea03c5372603a18f17133b418f0a72f802e7598c2d1c603cb071651c5f",
+    "source_mdx_sha256": "29a8d619dd5da87ebee61a7fc01883472971532ffabf95ab7c1fdd9ef8fb7bb8",
+    "previous_mdx_sha256": "7e74ac5c5d0ecf6fefe83bd9cc6d3abe9237c1da3f113aafd83df76dd1b1adb4",
+    "release_before": {
+      "route": "/manuals/r12ds/",
+      "canonical_sha256": "88a135cfb00c2fbe97311ff8ea0a7591cfb1e64dfcc10b0d0d71439e57e2d20e",
+      "mdx_sha256": "7e74ac5c5d0ecf6fefe83bd9cc6d3abe9237c1da3f113aafd83df76dd1b1adb4"
+    },
+    "release_after": {
+      "route": "/manuals/r12ds/",
+      "canonical_sha256": "e38e2629de2e0cb02c68be19ce283b17d8dd05dc10c5849345a1ca2db036f5a8",
+      "mdx_sha256": "c14513bf11834e0d50deda981171e12681298ee65d396a46c89f017005d917ae"
+    },
+    "legacy_ids": [
+      "r12ds-w001",
+      "r12ds-w002",
+      "r12ds-w003",
+      "r12ds-w004",
+      "r12ds-w005",
+      "r12ds-w006",
+      "r12ds-w007",
+      "r12ds-w008",
+      "r12ds-w009",
+      "r12ds-w010",
+      "r12ds-w011",
+      "r12ds-w012",
+      "r12ds-w013",
+      "r12ds-w014",
+      "r12ds-w015",
+      "r12ds-w016",
+      "r12ds-w017",
+      "r12ds-w018",
+      "r12ds-w019",
+      "r12ds-w020",
+      "r12ds-w021",
+      "r12ds-w022",
+      "r12ds-w023",
+      "r12ds",
+      "2種類の信号動作モード",
+      "1-pwm信号出力モード",
+      "2-s-bus信号出力モード",
+      "sbus信号とppm信号の切り替え",
+      "送信機とのバインドリンク方法",
+      "受信機アンテナの取り付け",
+      "テレメトリーモジュールprm-01との接続",
+      "テレメトリーモジュールprm-03との接続中央の製品はradiolink製フライトコントローラーmini-pix",
+      "仕様"
+    ],
+    "withheld_unit_ids": [
+      "r12ds-w002",
+      "r12ds-w003",
+      "r12ds-w007",
+      "r12ds-w009",
+      "r12ds-w010",
+      "r12ds-w011",
+      "r12ds-w012",
+      "r12ds-w017",
+      "r12ds-w019",
+      "r12ds-w021",
+      "r12ds-w023"
+    ],
+    "withheld_figure_ids": [
+      "r12ds-p1-f1",
+      "r12ds-p1-f2",
+      "r12ds-p2-f1",
+      "r12ds-p4-f1",
+      "r12ds-p4-f2"
+    ],
+    "visible_figures": [
+      {
+        "figure_id": "r12ds-p3-f1",
+        "path": "assets/r12ds-p3-f1.png",
+        "sha256": "3568c0e3aa6e653d160280e28f9b872add54222428369189488a20718782635f"
+      },
+      {
+        "figure_id": "r12ds-p3-f2",
+        "path": "assets/r12ds-p3-f2.png",
+        "sha256": "21a96b3cd4a10c22e3823075c8f9eeec8b49df89904cfc3f1f9d5aff0679a4b9"
+      }
+    ],
+    "production_w5": "PENDING_INDEPENDENT",
+    "publication_qualification": "PENDING_INDEPENDENT_PRODUCTION_W5"
+  }
+]
