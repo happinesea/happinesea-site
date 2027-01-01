@@ -1,0 +1,15 @@
+import{readFile,writeFile}from'node:fs/promises';
+import assert from'node:assert/strict';
+const root='.superpowers/root-r6f-qa-live/';
+const e=JSON.parse(await readFile(root+'scope-id-equivalence.json'));
+assert.equal(Object.values(e.maps).length,new Set(Object.values(e.maps)).size);
+for(const r of e.rows){
+ const a=await readFile('dist/manuals/'+r.product+'/index.html','utf8');
+ const b=await readFile(root+r.product+'-response.html','utf8');
+ assert.equal(a.replace(/astro-[a-z0-9]{8}/g,m=>{assert(e.maps[m]);return e.maps[m];}).replace(r.old_css,r.live_css),b);
+ await writeFile(root+r.product+'-qualified-local.html',a);
+}
+const css=await readFile('dist'+e.rows[0].old_css,'utf8');
+assert.equal(css.replace(/astro-[a-z0-9]{8}/g,m=>{assert(e.maps[m]);return e.maps[m];}),await readFile(root+'live-index.css','utf8'));
+await writeFile(root+'qualified-local-index.css',css);
+console.log('PASS raw UTF8 full HTML and entire CSS exact under same concrete bijective scope-ID map; no newline, text, markup, scripts or other CSS normalization');
