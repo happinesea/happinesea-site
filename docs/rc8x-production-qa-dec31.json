@@ -1,0 +1,131 @@
+{
+  "result": "PASS_INDEPENDENT_PRODUCTION_CANDIDATE_W5_WITH_SOURCE_HOLDS",
+  "publication_decision": "CONDITIONAL_GO_AFTER_BOTH_FINAL_HEAD_SITE_CI_SUCCESS",
+  "reviewer": "Root independent of public candidate author",
+  "reviewed_runtime_head": "0ab9d59f7e3851497ed866f1360a68b64b5259e4",
+  "checked_at_utc": "2027-01-01T02:06:15.406242+00:00",
+  "source_revision": "e21dabeac973c00b84dbb62817a6dd3397c74ded",
+  "source_sha256": "b72b03b2975f30e4b0e421ed8aefbe4913a5cacab289ececca4cfd066b306368",
+  "original_fixed_receipt_sha256": "9d3918d055927dc3b3b7b885ec33d00bc7bc8ab4993f5fd2acbad568e1ff343e",
+  "hold_map_sha256": "b776d4fda6c7072efa92457fb5d47455b49483255c7d0d3740daf914e0ea4ebd",
+  "source_qa_sha256": "28cedd4098d55e3ab0567a9e4db0b40d09519703722a1d46f63d02fa0b8472c0",
+  "source_scope_complete": true,
+  "public_dependency_scope_complete": true,
+  "source_full_readiness": "WEB_HOLD",
+  "publication_scope": "CONTROLLED_PARTIAL",
+  "public_proof_sha256": "4ead53b9d4ed52b06bb3eeaaa1b58852e146c736e92078e9ba077e1583e5d0d6",
+  "source_profile_sha256": "4d4d32c00b7de8b8fc1a36069a166cc796d7a85e2b4e32f03b1368d51aa0349f",
+  "final_public_pages": [
+    {
+      "route": "/manuals/rc8x/",
+      "canonical_sha256": "88052e8c07f70cd86f3147e499d6649d7f8dd01c2beee270b4bd50f652d3f6cb",
+      "mdx_sha256": "beaba5451b3a7c8d614b5f58cffbf863d921a1ba6f78a2d8e35cc57104b00952"
+    },
+    {
+      "route": "/manuals/rc8x/chapter-01/",
+      "canonical_sha256": "88052e8c07f70cd86f3147e499d6649d7f8dd01c2beee270b4bd50f652d3f6cb",
+      "mdx_sha256": "fce6e64c6919397cd666426b5baa4a5413f432220cbbfa62466779316258eb7e"
+    },
+    {
+      "route": "/manuals/rc8x/chapter-02/",
+      "canonical_sha256": "88052e8c07f70cd86f3147e499d6649d7f8dd01c2beee270b4bd50f652d3f6cb",
+      "mdx_sha256": "11ed22f300313a546cfa1be24eedd22c83b5c08a0d34aa82f9090633b8f55223"
+    },
+    {
+      "route": "/manuals/rc8x/back-matter/",
+      "canonical_sha256": "88052e8c07f70cd86f3147e499d6649d7f8dd01c2beee270b4bd50f652d3f6cb",
+      "mdx_sha256": "c983e3868d5da6175ace5d09512bfd00281072f65af616eab54b47aa1853aa80"
+    }
+  ],
+  "final_html_sha256": {
+    "/manuals/rc8x/": "e173571d9fbecf19a364a50faf3559d201f494d390f62a7424ed9ad4c908bf37",
+    "/manuals/rc8x/chapter-01/": "2108cdc4dbf554c4654bf89b2b4f84282ae4550f9923e355ace50d8c9a45eb29",
+    "/manuals/rc8x/chapter-02/": "64720baf79d5eca0fc6c178f82dc0ded88ea647f341630c536e401412de104a2",
+    "/manuals/rc8x/back-matter/": "3996472a8a57f4aee91da45eb477a1faaee8e6d5bf0fbf5f760d126981fff8ca"
+  },
+  "numbered_source_blocks": 114,
+  "projected_numbered_blocks": 95,
+  "unchanged_numbered_blocks": 19,
+  "direct_rendered_section_comparisons": 114,
+  "all_comparisons_match": true,
+  "source_figures": {
+    "placements_total": 222,
+    "withheld_placements": 183,
+    "retained_placements": 39,
+    "retained_files": 39,
+    "denied_files": 171,
+    "same_byte_aliases_in_final_dist": 0
+  },
+  "actual_main_baseline": "42974b91100081a5ab20fad89d1d2aaffd752ce1",
+  "actual_main_legacy_anchor_count": 253,
+  "actual_main_missing_anchors": 0,
+  "review_baseline_legacy_anchor_count": 269,
+  "public_page_routes": 4,
+  "full_candidate_page_viewports": 12,
+  "viewports": [1280, 390, 320],
+  "table_delta_page_viewports": 6,
+  "legacy_guide_page_viewports": 3,
+  "additional_legacy_dependency": {
+    "route": "/rc8x_firmewar_upgarde",
+    "qualified_projection": "docs/rc8x-legacy-firmware-hold-dec31.json",
+    "projection_proof_sha256": "ea8bf5deaf45f4829b641bda66071a17d548b6adf216e5401c73a810463fb826",
+    "raw_source_snapshots_preserved": true,
+    "original_poster_bytes_preserved": true,
+    "additional_withheld_file": 1,
+    "proven_image_URLs": 5,
+    "ambiguous_scaled_URL": "ABSENT_IDENTITY_NOT_INFERRED_FAILS_BUILD_IF_INTRODUCED",
+    "original_reset_warning_retained": true,
+    "URL_title_canonical_general_Ads_Analytics_preserved": true
+  },
+  "dependent_rc8p_scope": "Three shared figure placements in chapters01/04 plus table layout in chapters01/02. No whole RC8P W3/W5/READY promotion.",
+  "evidence_directory": "docs/qa-evidence/rc8x-production-dec31",
+  "evidence_hashes": {
+    "actual-main-anchor-comparison.json": "7723ac3b86215e11c28c268189369a2149a15c56a1026dd8abfa6ecb84992a5d",
+    "browser-results.json": "2f78deceb5a70523bee2b4df866c429bdce91fc3849d66dc4168aca81d18d49b",
+    "legacy-guide-final.json": "3455a2cc5f6924d6baada762bfcbc2f6031278b7fcf76b5bc399238bca26e368",
+    "root-rc8x-browser-qa.executed.txt": "db0d0188b7bb523181c73ccbea3211bceb5bd0db1ca884737d216d945f49b281",
+    "root-rc8x-legacy-final.executed.txt": "05a08f8a513e92b663a7c179df1d9e785a61194c7dce3f38ee8e4f641e9d79bb",
+    "root-rc8x-main-anchors.executed.txt": "d92178579e2bd487ce90983a32c1627a2e9ef1dd7e7febe368c5ef0f62bad81b",
+    "root-rc8x-table-final.executed.txt": "e8dcec3466324bf7328a86080bde4ff697373069509332d7dd6210290fc43ef5",
+    "root-rc8x-text-qa.executed.txt": "09ac1a7567aaa630bb03267bf3527edaa4b21013c2a8abc4e342d2daf62faa82",
+    "section-text-comparison.json": "969dc6ea38f55216220b13af5eb10c3701a95289d7dab9077dc87c4e0a8fd618",
+    "table-display-final.json": "8cd6dcb2f60b4853b53ff8e5a55e71fa018e57b3a9150ceac690975f8d2ac952"
+  },
+  "method": [
+    "Reused fixed source W3/full source workflow and the independent source-wide final projection QA only within exact source/map/receipt hashes. Root directly reviewed new79 source clauses; previous16 independently accepted clauses remain byte-identical.",
+    "Compared all114 rendered numbered section ranges to the reviewed source projection or unchanged original block. Only existing default note chrome, linebreak markup and inch-quote typography normalized; no technical numbers/conditions omitted.",
+    "Actual four-page browser checks at1280/390/320: originalIDs/TOC/current left navigation/keyboard/mobile menu/noJS/FullQuick/manual listing/canonical/robots; source figures decoded; no duplicateIDs/document overflow/JS errors. All171 denied URLs returned404 and all39 retained live-local asset SHA256 matched source.",
+    "Inspected27 baseline screenshots. Visual table defect returned; scoped CSS fix reused text/images and refreshed6 RC8X/RC8P table screenshots. All4 body SHA unchanged, computed/rendered label widths>=8em, short Japanese labels single-line; horizontal scrolling verified by independent additive tests.",
+    "Inspected3 actual legacy guide screenshots after projection. Exact original page/poster pin bound; source reset warning retained, no instruction image; canonical5 poster URLs404 and ambiguousscaled URL404 without identity inference. Final4 manual HTML SHA unchanged after legacy dependency fix.",
+    "Actual latest main four-file fragment comparison:253 old explicit/natural IDs preserved; expanded review baseline269 preserved separately. Original routes unchanged."
+  ],
+  "returned_production_findings": [
+    {
+      "issue": "L*1/L*4 Markdown paired emphasis removed asterisks",
+      "resolution": "Exact scoped normal serialization protects both literals; actualDOM regression and independent text comparison pass. Source canonical/map bytes unchanged."
+    },
+    {
+      "issue": "Default/staging product backlink omitted project base",
+      "resolution": "Normal serializer uses existing withBase; bothmode native tests and independent codeQA pass; no test weakening."
+    },
+    {
+      "issue": "R8FG specification column collapsed labels to vertical characters",
+      "resolution": "Existing8em common full-source rule extended to section-located manuals. Independent actual6table cases and Root6visual views pass."
+    },
+    {
+      "issue": "Legacy Japanese firmware poster bypassed source operation hold",
+      "resolution": "Exact-pin reader projection and deployment asset denial added. Source snapshot/poster preserved; reset warning and URL/SEO/advertising policy retained."
+    }
+  ],
+  "scope_notes": [
+    "Initial browser-results.json and its27screenshots are baseline observations before table CSS correction; their unaffected checks are reused. Final table-display-final.json and6readable-table screenshots govern final layout acceptance.",
+    "Body/source full-book WEB_HOLD remains; source scope_complete means complete containment inventory, not technical/manufacturer approval. This report governs independent public W5; author PENDING fields are preparation snapshots.",
+    "Actual public deployment and post-live QA remain separate. Local external requests stubbed; currentGA/Ads enabled-build policy verified, real Google serving requires postdeployment check.",
+    "Source CI deliberately not run for excluded PDF/DOCX/Knowledge automation; Web13source tests recorded separately. Site final-head CI must actually pass."
+  ],
+  "CI": "PENDING_BOTH_FINAL_HEAD_SITE_CHECKS",
+  "post_live_QA": "NOT_EXECUTED",
+  "p0_count": 0,
+  "p1_count": 0,
+  "p2_count": 0
+}

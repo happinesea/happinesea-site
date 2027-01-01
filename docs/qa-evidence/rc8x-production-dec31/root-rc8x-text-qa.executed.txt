@@ -1,0 +1,21 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {chromium} from 'playwright';
+const source='C:/projects/rm-rc8x-publication-dec30/manuals/rc8x/ja/';
+const map=JSON.parse(await readFile(source+'full-publication-hold-map-final.json'));
+const decode=s=>s.replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(+n)).replaceAll('&amp;','&').replaceAll('&lt;','<').replaceAll('&gt;','>').replaceAll('&quot;','"').replaceAll('&#39;',"'");
+function plain(s){return decode(s.replace(/<br\s*\/?>(?:\n)?/g,'').replace(/<Manual(?:Figure|Icon)\b[^>]*\/>/g,t=>t.match(/\bcaption="([^"]*)"/)?.[1]||'').replace(/<span\b[^>]*><\/span>/g,'').replace(/^#{1,6}\s+/gm,'').replace(/^\s*\|?\s*:?[-]{3,}.*$/gm,'').replaceAll('|','').replace(/^\s*[-+*]\s+/gm,'').replace(/^\s*\d+[.)]\s+/gm,'').replace(/\[([^\]]+)\]\([^)]*\)/g,'$1').replaceAll('**','').replaceAll('`','').replace(/\\([*_{}[\]#])/g,'$1')).replace(/\s+/g,'');}
+const b=await chromium.launch();const p=await b.newPage();const results=[];
+for(const file of ['chapter-01.mdx','chapter-02.mdx']){
+ const mdx=await readFile('.superpowers/rc8x-accepted-review-fixed/'+file,'utf8');const marks=[...mdx.matchAll(/^<span id="section-([\d.]+)"><\/span>$/gm)];
+ await p.goto('http://127.0.0.1:8982/manuals/rc8x/'+file.replace('.mdx','')+'/');
+ const actual=await p.evaluate(()=>{const root=document.querySelector('.sl-markdown-content');const marks=[...root.querySelectorAll('span[id^="section-"]')];return marks.map((m,i)=>{const r=document.createRange();r.setStartAfter(m);if(marks[i+1])r.setEndBefore(marks[i+1]);else r.setEnd(root,root.childNodes.length);const fragment=r.cloneContents();for(const el of fragment.querySelectorAll('.sr-only[data-pagefind-ignore]'))el.remove();return{id:m.id.slice(8),text:fragment.textContent.replace(/\s+/g,'')};});});
+ for(const [j,m] of marks.entries()){
+ const original=mdx.slice(m.index,marks[j+1]?.index??mdx.length);const rule=map.sections.find(s=>s.section_id===m[1]);
+ const primary=original.match(/^#{2,6} .+$/m)?.[0]||'';
+ let expected=plain(rule?primary+'\n操作・依存図の公開保留\nこの節の操作手順と依存する図は掲載していません。適用条件が確認できるまで、設定・接続・通電・試験を実行しないでください。\n'+rule.replacement_ja:original);
+ if(m[1]==='1.2.2')expected=expected.replaceAll(String.fromCharCode(34),String.fromCharCode(8221));if(m[1]==='1.2.11')expected=expected.replace(':::note','ノート').replaceAll(':::',''); const got=actual.find(a=>a.id===m[1])?.text;
+ results.push({file,section:m[1],held:!!rule,equal:expected===got,expected,actual:got});
+ }
+}
+await b.close();await mkdir('.superpowers/root-rc8x-public-qa',{recursive:true});await writeFile('.superpowers/root-rc8x-public-qa/section-text-comparison.json',JSON.stringify(results,null,2));
+console.log(JSON.stringify({total:results.length,matching:results.filter(x=>x.equal).length,mismatches:results.filter(x=>!x.equal).slice(0,10).map(x=>{let i=0;while(x.expected[i]===x.actual?.[i]&&i<x.expected.length)i++;return{section:x.section,at:i,expected:x.expected.slice(Math.max(0,i-30),i+100),actual:x.actual?.slice(Math.max(0,i-30),i+100)}})},null,2));

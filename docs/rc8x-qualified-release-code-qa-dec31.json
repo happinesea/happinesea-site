@@ -5,7 +5,7 @@
   "reviewed_file_sha256": {
     "scripts/lib/rc8x-qualified-release.mjs": "7c53f0f378da29b14961e35b9f32953abd69891f8cd28457e7ef5903f575cbb6",
     "scripts/prepare-rc8x-qualified-release.mjs": "e9b16c893d5db69eaac679cba583757e4367484c3772b4eb1b930d0ec2ca6618",
-    "scripts/profiles/rc8x-qualified-release-dec31.json": "617ac63192b3b4c0f6e8530b580ef751f6b2d77646c8a9eb589856b506e2044b",
+    "scripts/profiles/rc8x-qualified-release-dec31.json": "4d4d32c00b7de8b8fc1a36069a166cc796d7a85e2b4e32f03b1368d51aa0349f",
     "scripts/lib/rc8x-held-projection.mjs": "53523b3e72c8da2683779b72b598a05e95ff6d884fd6d0b6b66b40ac2aaa511c",
     "src/components/manuals/PageTitle.astro": "b2831941fc381c37de89e1ad592bc997123cee3bff8c8e8f77558b30c2a60773",
     "scripts/lib/rc8x-public-serialization.mjs": "6c093367494f2ca71991ebec3c13701836f9cab0f704827ae4821e6d1c30b5f2"
@@ -183,5 +183,23 @@
     "全文のWEB_HOLDと操作保留を維持する。merge・公開・deployを許可する報告ではない。",
     "実DOM確認は2.1.4のL*1／L*4の表示だけ。全文114節や全画像・全幅の本番W5を本報告で実施したとは主張しない。",
     "商品backlinkのbase-aware変換に対する限定コードQAを追加。最新HEADのstaging／production両CIと公開後QAの合格を本報告では主張しない。"
-  ]
+  ],
+  "profile_checkout_normalisation": {
+    "previous_working_CRLF_sha256": "617ac63192b3b4c0f6e8530b580ef751f6b2d77646c8a9eb589856b506e2044b",
+    "accepted_prior_Git_blob_and_current_LF_sha256": "4d4d32c00b7de8b8fc1a36069a166cc796d7a85e2b4e32f03b1368d51aa0349f",
+    "parsed_profile_unchanged": true,
+    "current_bytes_equal_prior_tracked_blob": true,
+    "change": "core.autocrlf=trueのWindows作業木でCRLFとなっていたprofileを、既存Git blobと同一のLFへ正規化。値の変更なし。",
+    "scoped_attributes": {
+      "review_compiler": "text eol=lf",
+      "qualified_profile": "text eol=lf",
+      "RC8X_four_MDX": "-text",
+      "dependent_RC8P_chapters01_04": "-text",
+      "qualified_proof": "-text"
+    },
+    "review_compiler_self_pin_sha256": "53523b3e72c8da2683779b72b598a05e95ff6d884fd6d0b6b66b40ac2aaa511c",
+    "normal_adapter_read_only_instrumentation": "PASS_4_GENERATED_MDX_AND_PROOF_EXACT_CURRENT_BYTES",
+    "generated_outputs_written": false,
+    "whole_code_or_source_QA_repeated": false
+  }
 }

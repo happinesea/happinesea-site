@@ -175,3 +175,10 @@ src/content/docs/manuals/rc8x/** -text
 src/content/docs/manuals/rc8p/chapter-01.mdx -text
 src/content/docs/manuals/rc8p/chapter-04.mdx -text
 docs/rc8x-qualified-release-dec31.json -text
+
+# Immutable independent RC8X production-candidate QA evidence.
+docs/qa-evidence/rc8x-production-dec31/** -text
+docs/qa-evidence/rc8x-production-dec31/*.executed.txt -text whitespace=cr-at-eol
+docs/rc8x-production-qa-dec31.json -text
+docs/rc8x-qualified-release-code-qa-dec31.json -text
+docs/rc8x-legacy-safety-code-qa-dec31.json -text
