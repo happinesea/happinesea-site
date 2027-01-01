@@ -1,0 +1,36 @@
+{
+  "result": "PASS_CODE_REVIEW",
+  "review_base": "d2fef77379c1f0e75c165f5862004aed6febf277",
+  "review_scope": "Tailwind source isolation and native regression test",
+  "git_lf_sha256": {
+    "src/styles/global.css": "de989974f2f3d7b5a2d68b29469f7c92d38efb1070e0aff7fbe21f0e0e6b9590",
+    "tests/unit/qa-tailwind-source-isolation.test.mjs": "efb22ca933d9bffb5b7241359bb52bfb46fb8d073df69b6487d8b4a9c82f4a0a"
+  },
+  "evidence_sha256": {
+    "qa_css_isolation_proof": "73043aa72cfe4f605d45a18c80a793dda6ff11943184ebbebede5b9526b23448",
+    "baseline_manifest": "a5cdb53ee1cc6ab67ccc15ba75f707664f8be6ddaacb6af601aa04c197d4fe93",
+    "build_log": "15cc825e0d5bc7a6c9a0a050de8dd97e9aac435c539a8fa30a43b5cc7df4f13e"
+  },
+  "checks": {
+    "native_test": "node --test tests/unit/qa-tailwind-source-isolation.test.mjs: 1 passed",
+    "scanner": "Real Tailwind compiler and Oxide scanner. Application canary discovered, evidence canary excluded, and removing the exclusion discovers both.",
+    "baseline": "All HTML and CSS hashes in the baseline manifest verified.",
+    "css_digest": "Both current GoogleServices CSS files equal baseline plus exactly one print:hidden media rule. Both current index CSS files are byte-identical to baseline. The current hashes match the proof.",
+    "google_services_sha256": "a6f7c8d4fd9a775d589faaf2739f74118eca3564fdd50007e444edcf638e4409",
+    "index_css_sha256": "2e4fc815718d2c575054e5aff7a1af1269ce09d21c6aefdec567e86d7006b360",
+    "html": "Both current HTML files are byte-identical to baseline after stylesheet URL replacement.",
+    "html_sha256": {
+      "r8ef": "dd5f1272916b71775e3e80c693c77600ebac4609119010ef837ace2169b9296a",
+      "r12ds": "865f8d63fe90047290d742c7bf6a08e6c8f2c0fd9079a1ecf7e6ee94631ad575"
+    },
+    "cleanup": "No matching temporary application or QA canary files remain.",
+    "build_log": "Recorded build completed successfully with exit 0."
+  },
+  "provenance": {
+    "source": "Reviewed working-tree changes at the stated base. Source digests use Git LF bytes.",
+    "output": "Read current two product HTML files and their GoogleServices and index CSS files. Compared against saved baseline bytes and manifest.",
+    "build": "The supplied build log reports success. Build environment and cache provenance were not independently established. Baseline provenance is the author's record.",
+    "cache": "The native test uses the actual compiler and scanner in memory. It does not validate the bundler cache or live deployment."
+  },
+  "publication_approval": false
+}
