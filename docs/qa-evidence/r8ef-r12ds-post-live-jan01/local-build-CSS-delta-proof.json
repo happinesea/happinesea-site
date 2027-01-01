@@ -1,0 +1,56 @@
+{
+  "result": "PASS_WEB_SCREEN_IDENTICAL_WITH_DISCLOSED_PRINT_RULE",
+  "baseline": "Qualified111 local enabled production before docs110 merge was rebuilt; immutable baseline files saved. NativeCI built latest307base and emitted known print-only rule.",
+  "changed_application_file": "src/styles/global.css",
+  "scope": "QA evidence excluded from Tailwind utility discovery; dependency-owned Starlight print:hidden retained explicitly. Native compiler+oxide scanner positive/negative-control regression passes. No manual body/URL/script/safety or screen styles changed.",
+  "rows": [
+    {
+      "product": "r8ef",
+      "entire_HTML_equal_except_CSS_URL": true,
+      "stylesheets": [
+        {
+          "old": "/_astro/print.ehPL0gv-.css",
+          "new": "/_astro/print.ehPL0gv-.css",
+          "new_sha256": "4d7d25c3d697e6d36e64afb9edef136e6d2e4c50f70a48000ca90f9b059e3622",
+          "delta": "RAW_IDENTICAL"
+        },
+        {
+          "old": "/_astro/GoogleServices.Cw3HKBRc.css",
+          "new": "/_astro/GoogleServices.B9CjK__W.css",
+          "new_sha256": "a6f7c8d4fd9a775d589faaf2739f74118eca3564fdd50007e444edcf638e4409",
+          "delta": "ONLY_EXISTING_PRINT_HIDDEN_UTILITY_ADDED; same deployed110 delta independently isolated"
+        },
+        {
+          "old": "/_astro/index.ByImVCmQ.css",
+          "new": "/_astro/index.ByImVCmQ.css",
+          "new_sha256": "2e4fc815718d2c575054e5aff7a1af1269ce09d21c6aefdec567e86d7006b360",
+          "delta": "RAW_IDENTICAL"
+        }
+      ]
+    },
+    {
+      "product": "r12ds",
+      "entire_HTML_equal_except_CSS_URL": true,
+      "stylesheets": [
+        {
+          "old": "/_astro/print.ehPL0gv-.css",
+          "new": "/_astro/print.ehPL0gv-.css",
+          "new_sha256": "4d7d25c3d697e6d36e64afb9edef136e6d2e4c50f70a48000ca90f9b059e3622",
+          "delta": "RAW_IDENTICAL"
+        },
+        {
+          "old": "/_astro/GoogleServices.Cw3HKBRc.css",
+          "new": "/_astro/GoogleServices.B9CjK__W.css",
+          "new_sha256": "a6f7c8d4fd9a775d589faaf2739f74118eca3564fdd50007e444edcf638e4409",
+          "delta": "ONLY_EXISTING_PRINT_HIDDEN_UTILITY_ADDED; same deployed110 delta independently isolated"
+        },
+        {
+          "old": "/_astro/index.ByImVCmQ.css",
+          "new": "/_astro/index.ByImVCmQ.css",
+          "new_sha256": "2e4fc815718d2c575054e5aff7a1af1269ce09d21c6aefdec567e86d7006b360",
+          "delta": "RAW_IDENTICAL"
+        }
+      ]
+    }
+  ]
+}
