@@ -124,5 +124,6 @@
       "result": "BOTH_SUCCESS"
     }
   },
-  "test_expectation_fix": "Independent source figure-role QA requires explicit wiring-diagram. Positive assertion replaces obsolete absence assertion; all existing readability/figure/alt/navigation checks kept. Local targeted desktop/mobile2PASS, format/lintPASS."
+  "test_expectation_fix": "Independent source figure-role QA requires explicit wiring-diagram. Positive assertion replaces obsolete absence assertion; all existing readability/figure/alt/navigation checks kept. Local targeted desktop/mobile2PASS, format/lintPASS.",
+  "public_proof_hash_basis": "SHA of committed Git blob at qualified release head. Windows checkout CRLF can differ from LF Git bytes; both JSON contents agree. Runtime Linux CI/proof and all qualified Git heads use51a40601. Immutable QA evidence hashes above remain raw bytes."
 }
