@@ -1,0 +1,71 @@
+{
+  "result": "PASS",
+  "qualified_runtime_head": "c84877dee998a9890b679e239a43144b103a4664",
+  "merge": "5ea5b8e68e2b97046795210c6ae46f2aba2ae78c",
+  "rows": [
+    {
+      "product": "r8xm",
+      "http": 200,
+      "live_HTML_sha256": "7be4fece00bab3da995a5d7fd7be06fcd8344aeb61a4ff5e512c79b11c16475e",
+      "local_HTML_sha256": "7be4fece00bab3da995a5d7fd7be06fcd8344aeb61a4ff5e512c79b11c16475e",
+      "full_HTML_exact_under_bijective_scope_and_CSS_URL_map": true
+    }
+  ],
+  "stylesheets": [
+    {
+      "old": "/_astro/print.ehPL0gv-.css",
+      "url": "/_astro/print.ehPL0gv-.css",
+      "http": 200,
+      "local_sha256": "4d7d25c3d697e6d36e64afb9edef136e6d2e4c50f70a48000ca90f9b059e3622",
+      "live_sha256": "4d7d25c3d697e6d36e64afb9edef136e6d2e4c50f70a48000ca90f9b059e3622",
+      "entire_CSS_exact_under_same_bijection": true
+    },
+    {
+      "old": "/_astro/GoogleServices.B9CjK__W.css",
+      "url": "/_astro/GoogleServices.B9CjK__W.css",
+      "http": 200,
+      "local_sha256": "a6f7c8d4fd9a775d589faaf2739f74118eca3564fdd50007e444edcf638e4409",
+      "live_sha256": "a6f7c8d4fd9a775d589faaf2739f74118eca3564fdd50007e444edcf638e4409",
+      "entire_CSS_exact_under_same_bijection": true
+    },
+    {
+      "old": "/_astro/index.DM04y3o6.css",
+      "url": "/_astro/index.DM04y3o6.css",
+      "http": 200,
+      "local_sha256": "70cfb615372fc5fb5bed827586cde7a740b8d8655dc58d8bb3938f217a22ad95",
+      "live_sha256": "70cfb615372fc5fb5bed827586cde7a740b8d8655dc58d8bb3938f217a22ad95",
+      "entire_CSS_exact_under_same_bijection": true
+    }
+  ],
+  "scope_bijection": {
+    "astro-g5ptsecz": "astro-g5ptsecz",
+    "astro-hkc32dio": "astro-hkc32dio",
+    "astro-htk3qlex": "astro-htk3qlex",
+    "astro-qb7clj6f": "astro-qb7clj6f",
+    "astro-yntsjkba": "astro-yntsjkba",
+    "astro-by6fddyj": "astro-by6fddyj",
+    "astro-ptgfi3r5": "astro-ptgfi3r5",
+    "astro-b5kgnn7o": "astro-b5kgnn7o",
+    "astro-2z5xp7gb": "astro-2z5xp7gb",
+    "astro-r2osgdlg": "astro-r2osgdlg",
+    "astro-ipdry5cl": "astro-ipdry5cl",
+    "astro-rmhv4bp6": "astro-rmhv4bp6",
+    "astro-p4azlveh": "astro-p4azlveh",
+    "astro-lrzkfocr": "astro-lrzkfocr",
+    "astro-qok35upx": "astro-qok35upx",
+    "astro-66cqc7ze": "astro-66cqc7ze",
+    "astro-jugkfwgx": "astro-jugkfwgx",
+    "astro-a7po4psb": "astro-a7po4psb",
+    "astro-bebwqqxs": "astro-bebwqqxs",
+    "astro-ddtxxk7k": "astro-ddtxxk7k",
+    "astro-b5raizh3": "astro-b5raizh3",
+    "astro-ofbg3qve": "astro-ofbg3qve",
+    "astro-gsljcgkv": "astro-gsljcgkv",
+    "astro-qlekgd3o": "astro-qlekgd3o",
+    "astro-n2mnl6yq": "astro-n2mnl6yq",
+    "astro-2qjbuh7f": "astro-2qjbuh7f",
+    "astro-f4zorn72": "astro-f4zorn72",
+    "astro-dcqstdaq": "astro-dcqstdaq"
+  },
+  "comparison_basis": "Actual qualified114 production versus frozen local candidate. Entire HTML and all linked CSS exact under same bijective generated scope IDs and CSS URLs only; no text/style/line-ending normalization."
+}

@@ -1,0 +1,743 @@
+{
+  "result": "PASS",
+  "independent_of_public_author": true,
+  "browser": "153.0.8010.12",
+  "base": "https://happinesea.com",
+  "external_ads_limitation": "External resources stubbed; live postpublication requires separate verification.",
+  "results": [
+    {
+      "product": "r8xm",
+      "width": 1280,
+      "html_sha256": "7be4fece00bab3da995a5d7fd7be06fcd8344aeb61a4ff5e512c79b11c16475e",
+      "text_units": 82,
+      "figures": [
+        {
+          "id": "r8xm-p1-f1",
+          "role": "logo",
+          "alt": "RadioLinkロゴ。",
+          "caption": "RadioLinkロゴ。"
+        },
+        {
+          "id": "r8xm-p6-f3",
+          "role": "screen",
+          "alt": "iPhoneのパラメーター設定アプリの画面例。送信機・受信機・外部電圧およびRSSIのアラーム設定欄を示します。画像内の数値は画面例であり、設定値の推奨を追加するものではありません。",
+          "caption": "iPhoneのパラメーター設定アプリの画面例。送信機・受信機・外部電圧およびRSSIのアラーム設定欄を示します。画像内の数値は画面例であり、設定値の推奨を追加するものではありません。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "型名 R8XM",
+        "寸法 22×17 mm（0.87×0.67インチ）",
+        "重量 3 g（ケーブルを含む場合4 g）",
+        "アンテナ長 90 mm",
+        "チャンネル数 8チャンネル",
+        "動作電圧 DC 3～6 V",
+        "動作電流 40 mA±5 mA（5 V時）",
+        "信号 SBUS／PPM",
+        "出力周波数 2.4 GHz ISM帯（2400～2483.5 MHz）",
+        "スペクトラム拡散方式 FHSS、67チャンネルの疑似ランダム周波数ホッピング",
+        "対応模型 レーシングドローン／回転翼機／固定翼機／グライダー／マルチコプター／車／ボート／ロボット（フライトコントローラーと組み合わせて使用する必要があります）",
+        "制御距離 空中で4000 m（2.49マイル）。障害物や干渉のない場所で試験した最大範囲で、地域の規制によって異なる場合があります。",
+        "伝送 信号、RSSI、受信機電圧、機体電圧のテレメトリー（テレメトリー距離は制御距離と同じ）",
+        "機体電圧テレメトリー 2S～6S LiPoバッテリー（7.4～25.2 V）",
+        "対応送信機 T8FB(BT)／T8S(BT)／T8FB(OTG)／T8S(OTG)／RC6GS V3／RC6GS V2／RC6GS／RC4GS V3／RC4GS V2／RC4GS（フライトコントローラーと組み合わせて使用する必要があります）"
+      ],
+      "dom": {
+        "ids": [
+          "publication-analytics-loader",
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "r8xm-w001",
+          "r8xm-w002",
+          "r8xm-w003",
+          "r8xm-w004",
+          "r8xm",
+          "r8xm-w006",
+          "r8xm-w007",
+          "取扱説明書",
+          "r8xm-w005",
+          "r8xm-w008",
+          "r8xm-w009",
+          "r8xm-w010",
+          "r8xm-w011",
+          "r8xm-w012",
+          "r8xm-w013",
+          "r8xm-w014",
+          "r8xm-w015",
+          "r8xm-w016",
+          "r8xm-w017",
+          "警告",
+          "r8xm-w018",
+          "r8xm-w019",
+          "r8xm-w020",
+          "r8xm-w021",
+          "r8xm-w022",
+          "r8xm-w023",
+          "r8xm-w024",
+          "目次",
+          "r8xm-w025",
+          "r8xm-w026",
+          "r8xm-w027",
+          "r8xm-w028",
+          "r8xm-w029",
+          "r8xm-w030",
+          "r8xmの概要",
+          "r8xm-w031",
+          "r8xm-w032",
+          "r8xm-w033",
+          "バインド",
+          "r8xm-w034",
+          "r8xm-w035",
+          "r8xm-w036",
+          "r8xm-w037",
+          "r8xm-w038",
+          "r8xm-w039",
+          "r8xm-w040",
+          "r8xm-w041",
+          "r8xm-w042",
+          "r8xm-w043",
+          "r8xm-w044",
+          "r8xm-w045",
+          "動作モード",
+          "r8xm-w046",
+          "r8xm-w047",
+          "sbus信号とppm信号の切り替え",
+          "r8xm-w048",
+          "アンテナ取り付け上の注意",
+          "r8xm-w049",
+          "r8xm-w050",
+          "r8xm-w051",
+          "リアルタイム内蔵テレメトリー",
+          "r8xm-w052",
+          "r8xm-w053",
+          "rssiと受信機電圧のテレメトリー",
+          "r8xm-w054",
+          "r8xm-w055",
+          "機体電圧のテレメトリー",
+          "r8xm-w056",
+          "r8xm-w057",
+          "r8xm-w058",
+          "r8xm-w059",
+          "r8xm-w060",
+          "r8xm-w062",
+          "r8xm-w063",
+          "rssiおよび低電圧アラームの設定",
+          "r8xm-w064",
+          "r8xm-w065",
+          "r8xm-w066",
+          "r8xm-w067",
+          "r8xm-w068",
+          "r8xm-w069",
+          "r8xm-w070",
+          "rssiおよび低電圧アラームの通知音",
+          "r8xm-w071",
+          "r8xm-w072",
+          "r8xm-w073",
+          "r8xm-w074",
+          "r8xm-w075",
+          "r8xm-w076",
+          "受信機からfpvモニターへのrssi値の出力",
+          "r8xm-w077",
+          "r8xm-w078",
+          "r8xm-w079",
+          "r8xm-w080",
+          "r8xmの仕様",
+          "r8xm-w081",
+          "r8xm-w082",
+          "r8xm-w083"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "警告",
+            "exists": true
+          },
+          {
+            "id": "r8xmの概要",
+            "exists": true
+          },
+          {
+            "id": "バインド",
+            "exists": true
+          },
+          {
+            "id": "動作モード",
+            "exists": true
+          },
+          {
+            "id": "sbus信号とppm信号の切り替え",
+            "exists": true
+          },
+          {
+            "id": "アンテナ取り付け上の注意",
+            "exists": true
+          },
+          {
+            "id": "リアルタイム内蔵テレメトリー",
+            "exists": true
+          },
+          {
+            "id": "rssiと受信機電圧のテレメトリー",
+            "exists": true
+          },
+          {
+            "id": "機体電圧のテレメトリー",
+            "exists": true
+          },
+          {
+            "id": "rssiおよび低電圧アラームの設定",
+            "exists": true
+          },
+          {
+            "id": "rssiおよび低電圧アラームの通知音",
+            "exists": true
+          },
+          {
+            "id": "受信機からfpvモニターへのrssi値の出力",
+            "exists": true
+          },
+          {
+            "id": "r8xmの仕様",
+            "exists": true
+          }
+        ]
+      },
+      "external": [
+        "https://www.googletagmanager.com/gtag/js"
+      ],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "r8xm-1280-top.png",
+          "sha256": "d867735a216a465f45915ab63bfc15c1c75214ac626ee99dda70f6ecd852aa4c"
+        },
+        {
+          "file": "r8xm-1280-figure.png",
+          "sha256": "53c5b75727b5112c54b9b442dc94cfdd89513fb5557b19ec8c9d0db4c8a94e12"
+        },
+        {
+          "file": "r8xm-1280-table.png",
+          "sha256": "61a821ab79ddfd348074586658b1f7a5c3d4c6ece3ef36e6a307f6cac7f43ae6"
+        }
+      ],
+      "direct_anchor": {
+        "id": "_top",
+        "top": 88
+      }
+    },
+    {
+      "product": "r8xm",
+      "width": 390,
+      "html_sha256": "7be4fece00bab3da995a5d7fd7be06fcd8344aeb61a4ff5e512c79b11c16475e",
+      "text_units": 82,
+      "figures": [
+        {
+          "id": "r8xm-p1-f1",
+          "role": "logo",
+          "alt": "RadioLinkロゴ。",
+          "caption": "RadioLinkロゴ。"
+        },
+        {
+          "id": "r8xm-p6-f3",
+          "role": "screen",
+          "alt": "iPhoneのパラメーター設定アプリの画面例。送信機・受信機・外部電圧およびRSSIのアラーム設定欄を示します。画像内の数値は画面例であり、設定値の推奨を追加するものではありません。",
+          "caption": "iPhoneのパラメーター設定アプリの画面例。送信機・受信機・外部電圧およびRSSIのアラーム設定欄を示します。画像内の数値は画面例であり、設定値の推奨を追加するものではありません。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "型名 R8XM",
+        "寸法 22×17 mm（0.87×0.67インチ）",
+        "重量 3 g（ケーブルを含む場合4 g）",
+        "アンテナ長 90 mm",
+        "チャンネル数 8チャンネル",
+        "動作電圧 DC 3～6 V",
+        "動作電流 40 mA±5 mA（5 V時）",
+        "信号 SBUS／PPM",
+        "出力周波数 2.4 GHz ISM帯（2400～2483.5 MHz）",
+        "スペクトラム拡散方式 FHSS、67チャンネルの疑似ランダム周波数ホッピング",
+        "対応模型 レーシングドローン／回転翼機／固定翼機／グライダー／マルチコプター／車／ボート／ロボット（フライトコントローラーと組み合わせて使用する必要があります）",
+        "制御距離 空中で4000 m（2.49マイル）。障害物や干渉のない場所で試験した最大範囲で、地域の規制によって異なる場合があります。",
+        "伝送 信号、RSSI、受信機電圧、機体電圧のテレメトリー（テレメトリー距離は制御距離と同じ）",
+        "機体電圧テレメトリー 2S～6S LiPoバッテリー（7.4～25.2 V）",
+        "対応送信機 T8FB(BT)／T8S(BT)／T8FB(OTG)／T8S(OTG)／RC6GS V3／RC6GS V2／RC6GS／RC4GS V3／RC4GS V2／RC4GS（フライトコントローラーと組み合わせて使用する必要があります）"
+      ],
+      "dom": {
+        "ids": [
+          "publication-analytics-loader",
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "r8xm-w001",
+          "r8xm-w002",
+          "r8xm-w003",
+          "r8xm-w004",
+          "r8xm",
+          "r8xm-w006",
+          "r8xm-w007",
+          "取扱説明書",
+          "r8xm-w005",
+          "r8xm-w008",
+          "r8xm-w009",
+          "r8xm-w010",
+          "r8xm-w011",
+          "r8xm-w012",
+          "r8xm-w013",
+          "r8xm-w014",
+          "r8xm-w015",
+          "r8xm-w016",
+          "r8xm-w017",
+          "警告",
+          "r8xm-w018",
+          "r8xm-w019",
+          "r8xm-w020",
+          "r8xm-w021",
+          "r8xm-w022",
+          "r8xm-w023",
+          "r8xm-w024",
+          "目次",
+          "r8xm-w025",
+          "r8xm-w026",
+          "r8xm-w027",
+          "r8xm-w028",
+          "r8xm-w029",
+          "r8xm-w030",
+          "r8xmの概要",
+          "r8xm-w031",
+          "r8xm-w032",
+          "r8xm-w033",
+          "バインド",
+          "r8xm-w034",
+          "r8xm-w035",
+          "r8xm-w036",
+          "r8xm-w037",
+          "r8xm-w038",
+          "r8xm-w039",
+          "r8xm-w040",
+          "r8xm-w041",
+          "r8xm-w042",
+          "r8xm-w043",
+          "r8xm-w044",
+          "r8xm-w045",
+          "動作モード",
+          "r8xm-w046",
+          "r8xm-w047",
+          "sbus信号とppm信号の切り替え",
+          "r8xm-w048",
+          "アンテナ取り付け上の注意",
+          "r8xm-w049",
+          "r8xm-w050",
+          "r8xm-w051",
+          "リアルタイム内蔵テレメトリー",
+          "r8xm-w052",
+          "r8xm-w053",
+          "rssiと受信機電圧のテレメトリー",
+          "r8xm-w054",
+          "r8xm-w055",
+          "機体電圧のテレメトリー",
+          "r8xm-w056",
+          "r8xm-w057",
+          "r8xm-w058",
+          "r8xm-w059",
+          "r8xm-w060",
+          "r8xm-w062",
+          "r8xm-w063",
+          "rssiおよび低電圧アラームの設定",
+          "r8xm-w064",
+          "r8xm-w065",
+          "r8xm-w066",
+          "r8xm-w067",
+          "r8xm-w068",
+          "r8xm-w069",
+          "r8xm-w070",
+          "rssiおよび低電圧アラームの通知音",
+          "r8xm-w071",
+          "r8xm-w072",
+          "r8xm-w073",
+          "r8xm-w074",
+          "r8xm-w075",
+          "r8xm-w076",
+          "受信機からfpvモニターへのrssi値の出力",
+          "r8xm-w077",
+          "r8xm-w078",
+          "r8xm-w079",
+          "r8xm-w080",
+          "r8xmの仕様",
+          "r8xm-w081",
+          "r8xm-w082",
+          "r8xm-w083"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "警告",
+            "exists": true
+          },
+          {
+            "id": "r8xmの概要",
+            "exists": true
+          },
+          {
+            "id": "バインド",
+            "exists": true
+          },
+          {
+            "id": "動作モード",
+            "exists": true
+          },
+          {
+            "id": "sbus信号とppm信号の切り替え",
+            "exists": true
+          },
+          {
+            "id": "アンテナ取り付け上の注意",
+            "exists": true
+          },
+          {
+            "id": "リアルタイム内蔵テレメトリー",
+            "exists": true
+          },
+          {
+            "id": "rssiと受信機電圧のテレメトリー",
+            "exists": true
+          },
+          {
+            "id": "機体電圧のテレメトリー",
+            "exists": true
+          },
+          {
+            "id": "rssiおよび低電圧アラームの設定",
+            "exists": true
+          },
+          {
+            "id": "rssiおよび低電圧アラームの通知音",
+            "exists": true
+          },
+          {
+            "id": "受信機からfpvモニターへのrssi値の出力",
+            "exists": true
+          },
+          {
+            "id": "r8xmの仕様",
+            "exists": true
+          }
+        ]
+      },
+      "external": [
+        "https://www.googletagmanager.com/gtag/js"
+      ],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "r8xm-390-top.png",
+          "sha256": "47dc99bcb2014ea57ff2f0112cb1a814c3e1927d2bf2aeb45ddecee3b72641f3"
+        },
+        {
+          "file": "r8xm-390-figure.png",
+          "sha256": "33ec2757c0b5a61319ba0a283d117a1fcbdabb507ac3e048440b56437c63ca3c"
+        },
+        {
+          "file": "r8xm-390-table.png",
+          "sha256": "7ee357eb90210ee65390691027c47845d94e14cb192a6b8bec5235feeeb442ab"
+        }
+      ],
+      "direct_anchor": {
+        "id": "_top",
+        "top": 128
+      }
+    },
+    {
+      "product": "r8xm",
+      "width": 320,
+      "html_sha256": "7be4fece00bab3da995a5d7fd7be06fcd8344aeb61a4ff5e512c79b11c16475e",
+      "text_units": 82,
+      "figures": [
+        {
+          "id": "r8xm-p1-f1",
+          "role": "logo",
+          "alt": "RadioLinkロゴ。",
+          "caption": "RadioLinkロゴ。"
+        },
+        {
+          "id": "r8xm-p6-f3",
+          "role": "screen",
+          "alt": "iPhoneのパラメーター設定アプリの画面例。送信機・受信機・外部電圧およびRSSIのアラーム設定欄を示します。画像内の数値は画面例であり、設定値の推奨を追加するものではありません。",
+          "caption": "iPhoneのパラメーター設定アプリの画面例。送信機・受信機・外部電圧およびRSSIのアラーム設定欄を示します。画像内の数値は画面例であり、設定値の推奨を追加するものではありません。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "型名 R8XM",
+        "寸法 22×17 mm（0.87×0.67インチ）",
+        "重量 3 g（ケーブルを含む場合4 g）",
+        "アンテナ長 90 mm",
+        "チャンネル数 8チャンネル",
+        "動作電圧 DC 3～6 V",
+        "動作電流 40 mA±5 mA（5 V時）",
+        "信号 SBUS／PPM",
+        "出力周波数 2.4 GHz ISM帯（2400～2483.5 MHz）",
+        "スペクトラム拡散方式 FHSS、67チャンネルの疑似ランダム周波数ホッピング",
+        "対応模型 レーシングドローン／回転翼機／固定翼機／グライダー／マルチコプター／車／ボート／ロボット（フライトコントローラーと組み合わせて使用する必要があります）",
+        "制御距離 空中で4000 m（2.49マイル）。障害物や干渉のない場所で試験した最大範囲で、地域の規制によって異なる場合があります。",
+        "伝送 信号、RSSI、受信機電圧、機体電圧のテレメトリー（テレメトリー距離は制御距離と同じ）",
+        "機体電圧テレメトリー 2S～6S LiPoバッテリー（7.4～25.2 V）",
+        "対応送信機 T8FB(BT)／T8S(BT)／T8FB(OTG)／T8S(OTG)／RC6GS V3／RC6GS V2／RC6GS／RC4GS V3／RC4GS V2／RC4GS（フライトコントローラーと組み合わせて使用する必要があります）"
+      ],
+      "dom": {
+        "ids": [
+          "publication-analytics-loader",
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "r8xm-w001",
+          "r8xm-w002",
+          "r8xm-w003",
+          "r8xm-w004",
+          "r8xm",
+          "r8xm-w006",
+          "r8xm-w007",
+          "取扱説明書",
+          "r8xm-w005",
+          "r8xm-w008",
+          "r8xm-w009",
+          "r8xm-w010",
+          "r8xm-w011",
+          "r8xm-w012",
+          "r8xm-w013",
+          "r8xm-w014",
+          "r8xm-w015",
+          "r8xm-w016",
+          "r8xm-w017",
+          "警告",
+          "r8xm-w018",
+          "r8xm-w019",
+          "r8xm-w020",
+          "r8xm-w021",
+          "r8xm-w022",
+          "r8xm-w023",
+          "r8xm-w024",
+          "目次",
+          "r8xm-w025",
+          "r8xm-w026",
+          "r8xm-w027",
+          "r8xm-w028",
+          "r8xm-w029",
+          "r8xm-w030",
+          "r8xmの概要",
+          "r8xm-w031",
+          "r8xm-w032",
+          "r8xm-w033",
+          "バインド",
+          "r8xm-w034",
+          "r8xm-w035",
+          "r8xm-w036",
+          "r8xm-w037",
+          "r8xm-w038",
+          "r8xm-w039",
+          "r8xm-w040",
+          "r8xm-w041",
+          "r8xm-w042",
+          "r8xm-w043",
+          "r8xm-w044",
+          "r8xm-w045",
+          "動作モード",
+          "r8xm-w046",
+          "r8xm-w047",
+          "sbus信号とppm信号の切り替え",
+          "r8xm-w048",
+          "アンテナ取り付け上の注意",
+          "r8xm-w049",
+          "r8xm-w050",
+          "r8xm-w051",
+          "リアルタイム内蔵テレメトリー",
+          "r8xm-w052",
+          "r8xm-w053",
+          "rssiと受信機電圧のテレメトリー",
+          "r8xm-w054",
+          "r8xm-w055",
+          "機体電圧のテレメトリー",
+          "r8xm-w056",
+          "r8xm-w057",
+          "r8xm-w058",
+          "r8xm-w059",
+          "r8xm-w060",
+          "r8xm-w062",
+          "r8xm-w063",
+          "rssiおよび低電圧アラームの設定",
+          "r8xm-w064",
+          "r8xm-w065",
+          "r8xm-w066",
+          "r8xm-w067",
+          "r8xm-w068",
+          "r8xm-w069",
+          "r8xm-w070",
+          "rssiおよび低電圧アラームの通知音",
+          "r8xm-w071",
+          "r8xm-w072",
+          "r8xm-w073",
+          "r8xm-w074",
+          "r8xm-w075",
+          "r8xm-w076",
+          "受信機からfpvモニターへのrssi値の出力",
+          "r8xm-w077",
+          "r8xm-w078",
+          "r8xm-w079",
+          "r8xm-w080",
+          "r8xmの仕様",
+          "r8xm-w081",
+          "r8xm-w082",
+          "r8xm-w083"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "警告",
+            "exists": true
+          },
+          {
+            "id": "r8xmの概要",
+            "exists": true
+          },
+          {
+            "id": "バインド",
+            "exists": true
+          },
+          {
+            "id": "動作モード",
+            "exists": true
+          },
+          {
+            "id": "sbus信号とppm信号の切り替え",
+            "exists": true
+          },
+          {
+            "id": "アンテナ取り付け上の注意",
+            "exists": true
+          },
+          {
+            "id": "リアルタイム内蔵テレメトリー",
+            "exists": true
+          },
+          {
+            "id": "rssiと受信機電圧のテレメトリー",
+            "exists": true
+          },
+          {
+            "id": "機体電圧のテレメトリー",
+            "exists": true
+          },
+          {
+            "id": "rssiおよび低電圧アラームの設定",
+            "exists": true
+          },
+          {
+            "id": "rssiおよび低電圧アラームの通知音",
+            "exists": true
+          },
+          {
+            "id": "受信機からfpvモニターへのrssi値の出力",
+            "exists": true
+          },
+          {
+            "id": "r8xmの仕様",
+            "exists": true
+          }
+        ]
+      },
+      "external": [
+        "https://www.googletagmanager.com/gtag/js"
+      ],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "r8xm-320-top.png",
+          "sha256": "e169be873492973c6aa54d8a62764406a8d1c1fe26a4e9dcd02fd0d1ce4c30b8"
+        },
+        {
+          "file": "r8xm-320-figure.png",
+          "sha256": "c621123e793b452bd09e5c1030abf4265323fbb65e77856e12b9b9d2d57356b0"
+        },
+        {
+          "file": "r8xm-320-table.png",
+          "sha256": "938b9b8339ea43ed937add181fd430c2600fba290a4370895d1bae42b826c6c9"
+        }
+      ],
+      "direct_anchor": {
+        "id": "_top",
+        "top": 128
+      }
+    }
+  ],
+  "blocked_asset_checks": [
+    {
+      "url": "https://happinesea.com/assets/radiolink/r8xm/web-ja-v1/r8xm-p1-f2.jpeg",
+      "status": 404
+    },
+    {
+      "url": "https://happinesea.com/assets/radiolink/r8xm/web-ja-v1/r8xm-p2-f1.jpeg",
+      "status": 404
+    },
+    {
+      "url": "https://happinesea.com/assets/radiolink/r8xm/web-ja-v1/r8xm-p3-f1.jpeg",
+      "status": 404
+    },
+    {
+      "url": "https://happinesea.com/assets/radiolink/r8xm/web-ja-v1/r8xm-p4-f1.jpeg",
+      "status": 404
+    },
+    {
+      "url": "https://happinesea.com/assets/radiolink/r8xm/web-ja-v1/r8xm-p4-f2.jpeg",
+      "status": 404
+    },
+    {
+      "url": "https://happinesea.com/assets/radiolink/r8xm/web-ja-v1/r8xm-p5-f1.jpeg",
+      "status": 404
+    },
+    {
+      "url": "https://happinesea.com/assets/radiolink/r8xm/web-ja-v1/r8xm-p6-f1.jpeg",
+      "status": 404
+    },
+    {
+      "url": "https://happinesea.com/assets/radiolink/r8xm/web-ja-v1/r8xm-p6-f2.jpeg",
+      "status": 404
+    },
+    {
+      "url": "https://happinesea.com/assets/radiolink/r8xm/web-ja-v1/r8xm-p7-f1.jpeg",
+      "status": 404
+    }
+  ]
+}
