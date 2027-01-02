@@ -33,7 +33,7 @@
   "technical_safety": "Original blade-injury warning and all3source holds/8units/3dependentfigures maintained. No manufacturer/FW/hardware approval or fullHOLD lift. No image localization.",
   "independent_code_review": "Sol PASS finald01db6b: code pinned source/ledger/payload, aliases absent, other12registry/66initial entries preserved; subsequentByme-onlyCSS/E2E delta PASS.",
   "producer_validation": "306nativePASS, check/lint/formatPASS; isolatedstagingdist41PASS4SKIP/browser2PASS; final enabled-productionbuild/dist45PASS/browser2PASS/cssisolationPASS. Counts read from original logs; no new fullnative rerun for CSS-onlydelta.",
-  "CI": "PENDING_AT_RECORD_CREATION; both final HEAD site checks required before merge",
+  "CI": "At initialW5 creation pending; final release head2275b62 bothSUCCESS. Prior d01 validate failure remains recorded.",
   "post_live": "NOT_EXECUTED",
   "p0": 0,
   "p1": 0,
@@ -117,7 +117,12 @@
       "run": 53246187752,
       "result": "FAILED_2_OBSOLETE_ROLE_ASSERTIONS_OTHER132_PASS"
     },
-    "latest_HEAD": "PENDING_NEW_BOTH_CI_REQUIRED"
+    "latest_HEAD": {
+      "head": "2275b621844b4f3a4a8da78d0184563a14c6dcf6",
+      "verify": 53247154605,
+      "validate": 53247154646,
+      "result": "BOTH_SUCCESS"
+    }
   },
   "test_expectation_fix": "Independent source figure-role QA requires explicit wiring-diagram. Positive assertion replaces obsolete absence assertion; all existing readability/figure/alt/navigation checks kept. Local targeted desktop/mobile2PASS, format/lintPASS."
 }
