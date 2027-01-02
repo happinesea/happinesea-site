@@ -1,3 +1,4 @@
+import bymedbGuarded from '../../docs/bymedb-guarded-release-jan02.json' with { type: 'json' };
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync } from 'node:fs';
@@ -11,12 +12,16 @@ test('Byme-DB draft tracks all figures and isolates held assets', () => {
   const [manual] = bymedb.manuals;
   const dir = 'public/assets/radiolink/byme-db/web-ja-v1';
   const mdx = readFileSync('src/content/docs/manuals/byme-db/index.mdx');
-  assert.equal(sha(mdx), manual.mdx_sha256);
+  const [proof] = bymedbGuarded;
+  assert.equal(proof.release_before.mdx_sha256, manual.mdx_sha256);
+  assert.equal(sha(mdx), proof.release_after.mdx_sha256);
   assert.match(mdx.toString(), /status: draft[\s\S]*noindex, nofollow/);
   assert.equal(manual.publication_status, 'UNPUBLISHED');
   assert.equal(manual.publication_readiness, 'WEB_HOLD');
   assert.equal(manual.figures.length + manual.withheld_figure_ids.length, 28);
-  for (const figure of manual.figures) {
+  for (const figure of manual.figures.filter(
+    (f) => !proof.withheld_figure_ids.includes(f.figure_id),
+  )) {
     assert.equal(
       sha(readFileSync(`${dir}/${figure.path.split('/').at(-1)}`)),
       figure.sha256,

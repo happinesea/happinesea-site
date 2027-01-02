@@ -1,0 +1,256 @@
+[
+  {
+    "product_id": "byme-db",
+    "source_product": "bymedb",
+    "source_sha256": "9eceaf246a14071238ab8f3d5bfb59c55e0cbbdb947b15fcdfd3e3607cdb53c7",
+    "canonical_sha256": "0d0931df8ea8633cedd8d358800839518e6dc1abe78af783c25ed8579e874c7b",
+    "layout_sha256": "004c0edf8a0c6d6a18dcb64f58d0bb98ca951a1c903419938c70b2b8bceb2ddc",
+    "translation_qa_sha256": "2a238e83a2652ec0b24cc8076b7f0c04103ac55ee5fe240ed349a3c382c07595",
+    "source_ledger_sha256": "a7a20b29f7fd7bc7e4964b80367a36597e3a7f30a1da066ec7bd04972ea52628",
+    "full_packet_sha256": "e373a9b66e2dae2733f9bb64b1b91dc2d793732c779f519bfd30da08553a3a2b",
+    "packet_sha256": "6203cb68ce6f2548d14892df726d6f2303839c5ecda614f3e18a0b71318a4e57",
+    "source_mdx_sha256": "3a22d5c542fee07bec6b0d6341ac0ad97d9efed15b056214f35f399a9a423dc3",
+    "previous_mdx_sha256": "6ff220a7a873da912e72ba8de0025a1438b38ac543f63fcc92fca16fe1553e88",
+    "release_before": {
+      "route": "/manuals/byme-db/",
+      "canonical_sha256": "bda8a70730338197c6c22d26dadb87e2648c3ff15305582e13a3d4c8ab28de57",
+      "mdx_sha256": "6ff220a7a873da912e72ba8de0025a1438b38ac543f63fcc92fca16fe1553e88"
+    },
+    "release_after": {
+      "route": "/manuals/byme-db/",
+      "canonical_sha256": "0d0931df8ea8633cedd8d358800839518e6dc1abe78af783c25ed8579e874c7b",
+      "mdx_sha256": "3a22d5c542fee07bec6b0d6341ac0ad97d9efed15b056214f35f399a9a423dc3"
+    },
+    "legacy_ids": [
+      "_top",
+      "bymedb-p1-u01",
+      "bymedb-p1-f1-unit",
+      "bymedb-p1-f2-unit",
+      "bymedb-p1-f3-unit",
+      "bymedb-p2-folio",
+      "bymedb-p2-u01",
+      "bymedb-p3-folio",
+      "bymedb-p3-u01",
+      "bymedb-p3-u02",
+      "bymedb-p4-folio",
+      "bymedb-p4-u01",
+      "bymedb-p4-f1-unit",
+      "bymedb-p4-f2-unit",
+      "bymedb-p4-f3-unit",
+      "bymedb-p4-f4-unit",
+      "bymedb-p4-f5-unit",
+      "bymedb-p5-folio",
+      "bymedb-p5-u01",
+      "bymedb-p5-u02",
+      "bymedb-p5-u03",
+      "bymedb-p5-f1-unit",
+      "bymedb-p6-folio",
+      "bymedb-p6-u01",
+      "bymedb-p6-u02",
+      "bymedb-p6-f1-unit",
+      "bymedb-p6-f2-unit",
+      "bymedb-p6-f3-unit",
+      "bymedb-p7-folio",
+      "bymedb-p7-u01",
+      "bymedb-p7-u02",
+      "bymedb-p7-u03",
+      "bymedb-p7-u04",
+      "bymedb-p7-f1-unit",
+      "bymedb-p7-f2-unit",
+      "bymedb-p7-f3-unit",
+      "bymedb-p8-folio",
+      "bymedb-p8-u01",
+      "bymedb-p8-u02",
+      "bymedb-p8-u03",
+      "bymedb-p8-f1-unit",
+      "bymedb-p9-folio",
+      "bymedb-p9-u01",
+      "bymedb-p9-f1-unit",
+      "bymedb-p9-f2-unit",
+      "bymedb-p9-f3-unit",
+      "bymedb-p10-folio",
+      "bymedb-p10-u01",
+      "bymedb-p10-u02",
+      "bymedb-p10-f1-unit",
+      "bymedb-p10-f2-unit",
+      "bymedb-p11-folio",
+      "bymedb-p11-u01",
+      "bymedb-p11-u02",
+      "bymedb-p11-f1-unit",
+      "bymedb-p11-f2-unit",
+      "bymedb-p12-folio",
+      "bymedb-p12-f1-unit",
+      "bymedb-p12-u01",
+      "bymedb-p12-f2-unit",
+      "bymedb-p12-u02",
+      "bymedb-p12-u03",
+      "bymedb-p13-folio",
+      "bymedb-p13-u01",
+      "bymedb-p13-f3-unit",
+      "bymedb-p13-f2-unit",
+      "bymedb-p13-f1-unit",
+      "表紙",
+      "目次",
+      "免責事項",
+      "安全上の注意",
+      "byme-dbの概要",
+      "仕様",
+      "取り付け",
+      "飛行モード設定",
+      "モーター安全ロック",
+      "ロック解除の確認",
+      "送信機設定",
+      "電源投入とジャイロ自己診断",
+      "姿勢キャリブレーション",
+      "他社送信機での姿勢キャリブレーション",
+      "サーボ動作方向の点検",
+      "サーボ動作方向の調整",
+      "動作方向の注意と飛行モード",
+      "スタビライズモード",
+      "ジャイロモード",
+      "マニュアルモード",
+      "ジャイロ感度",
+      "技術サポート"
+    ],
+    "withheld_unit_ids": [
+      "bymedb-p5-u03",
+      "bymedb-p7-u02",
+      "bymedb-p7-u04",
+      "bymedb-p7-f1-unit",
+      "bymedb-p7-f2-unit",
+      "bymedb-p7-f3-unit",
+      "bymedb-p12-u02",
+      "bymedb-p12-u03"
+    ],
+    "withheld_figure_ids": ["bymedb-p7-f1", "bymedb-p7-f2", "bymedb-p7-f3"],
+    "visible_figures": [
+      {
+        "figure_id": "bymedb-p1-f1",
+        "path": "assets/bymedb-p1-f1.jpeg",
+        "sha256": "b419f9cddb66a2bf9d9ebb09122093104b66502756768b2a91ece764cd1de5cc"
+      },
+      {
+        "figure_id": "bymedb-p1-f2",
+        "path": "assets/bymedb-p1-f2.jpeg",
+        "sha256": "0a77b345c51d878adb63daa34343cd248d605515493698c0f083ba02125e46e2"
+      },
+      {
+        "figure_id": "bymedb-p1-f3",
+        "path": "assets/bymedb-p1-f3.jpeg",
+        "sha256": "5e07bf4db1072e92d1652172a274b20c71c492be60d5b833e249ee6b3383f67d"
+      },
+      {
+        "figure_id": "bymedb-p4-f1",
+        "path": "assets/bymedb-p4-f1.jpeg",
+        "sha256": "0433c6c793d7c749f37174b7f4ea33b7b75a53028597da333dba43e4564de0d0"
+      },
+      {
+        "figure_id": "bymedb-p4-f2",
+        "path": "assets/bymedb-p4-f2.jpeg",
+        "sha256": "58bbb2507219a5635e71cf7f345d76754ebb142ef480005eb040162aec1bc53e"
+      },
+      {
+        "figure_id": "bymedb-p4-f3",
+        "path": "assets/bymedb-p4-f3.jpeg",
+        "sha256": "0324f0adb74d332bada736b03646d75619712cb3ce8aa9a5e4a78167b1df5d81"
+      },
+      {
+        "figure_id": "bymedb-p4-f4",
+        "path": "assets/bymedb-p4-f4.jpeg",
+        "sha256": "75bf51c21114a34b5f5d7eba37119c4fd08d6f229cb6b8c88dcaac9ae3f85add"
+      },
+      {
+        "figure_id": "bymedb-p4-f5",
+        "path": "assets/bymedb-p4-f5.jpeg",
+        "sha256": "94614497c17d91eec78d3a5585f64c27dc4016b1a05b73648627873220085ef1"
+      },
+      {
+        "figure_id": "bymedb-p5-f1",
+        "path": "assets/bymedb-p5-f1.jpeg",
+        "sha256": "eb8016934ccb0c51c63332f041536b7f54fb789337ac9fe76f7e73057ec2f79c"
+      },
+      {
+        "figure_id": "bymedb-p6-f1",
+        "path": "assets/bymedb-p6-f1.jpeg",
+        "sha256": "7b00dce452b7064d3700baaf20b12f19b13f715461c0fc3b5a86344b76d6ca3f"
+      },
+      {
+        "figure_id": "bymedb-p6-f2",
+        "path": "assets/bymedb-p6-f2.jpeg",
+        "sha256": "063c3e0091a46bf95cc8709f0f998394c1b4b433258b0dcea3335273a31cad36"
+      },
+      {
+        "figure_id": "bymedb-p6-f3",
+        "path": "assets/bymedb-p6-f3.jpeg",
+        "sha256": "2b2eb2e07a88c138c70bfe7a282682bf9f8aeb4ec4cc8a1883164aaa119099f7"
+      },
+      {
+        "figure_id": "bymedb-p8-f1",
+        "path": "assets/bymedb-p8-f1.jpeg",
+        "sha256": "e72dcb5366821c96f771afc9c02c3cdf821445202a9d1770837b1eca4d193578"
+      },
+      {
+        "figure_id": "bymedb-p9-f1",
+        "path": "assets/bymedb-p9-f1.jpeg",
+        "sha256": "28622c71c58ce1482c972e725142c2da3fefe7698c61e52ebaec1711be06e4c3"
+      },
+      {
+        "figure_id": "bymedb-p9-f2",
+        "path": "assets/bymedb-p9-f2.jpeg",
+        "sha256": "73421437f1065f7b1e99cb6f01e73cb44f9478f7d6a2fa0ee8492dcba4a8965e"
+      },
+      {
+        "figure_id": "bymedb-p9-f3",
+        "path": "assets/bymedb-p9-f3.jpeg",
+        "sha256": "3be2c3940b4ec2f6c2b8c0c42fef5848e95cea04d00d227e950dece80444f92a"
+      },
+      {
+        "figure_id": "bymedb-p10-f1",
+        "path": "assets/bymedb-p10-f1.jpeg",
+        "sha256": "2ab0b4e134a083e9eed28f8d0f1c3a9e550db9fff66c0b3e5536094dc6ed4251"
+      },
+      {
+        "figure_id": "bymedb-p10-f2",
+        "path": "assets/bymedb-p10-f2.jpeg",
+        "sha256": "52d1684dc4b62f52c3813de0c0263fc6c31de8be2cbd875e8cac53ca12e6cfce"
+      },
+      {
+        "figure_id": "bymedb-p11-f1",
+        "path": "assets/bymedb-p11-f1.jpeg",
+        "sha256": "6a98c508fb26486e929b4c646160c570d3e359e899eb6cedfeedd41826b7a159"
+      },
+      {
+        "figure_id": "bymedb-p11-f2",
+        "path": "assets/bymedb-p11-f2.jpeg",
+        "sha256": "85fb6af2e36b54c349414c3ce7aa34f00363fc5f84f8d012947a2309a51d441a"
+      },
+      {
+        "figure_id": "bymedb-p12-f1",
+        "path": "assets/bymedb-p12-f1.jpeg",
+        "sha256": "0bfc55a378670147db134745c044bccf6f9f74c2fc565daca8e0272b34749b5d"
+      },
+      {
+        "figure_id": "bymedb-p12-f2",
+        "path": "assets/bymedb-p12-f2.jpeg",
+        "sha256": "d589b8d565b16f80689280f21b64fd57be333abd6dd83b3ec9ed0fb7cb7baebc"
+      },
+      {
+        "figure_id": "bymedb-p13-f1",
+        "path": "assets/bymedb-p13-f1.jpeg",
+        "sha256": "a8ada419c5c6b6537a0e8f2d5c04757d87fc01cb34438d1afcdb5f939e34c4b0"
+      },
+      {
+        "figure_id": "bymedb-p13-f2",
+        "path": "assets/bymedb-p13-f2.jpeg",
+        "sha256": "6587dc216e8ad3e38e6e0af5dda331f69517589c71ec994f2bc3c5fed8555e60"
+      },
+      {
+        "figure_id": "bymedb-p13-f3",
+        "path": "assets/bymedb-p13-f3.jpeg",
+        "sha256": "d913b0fb0c58fb539bc528e612b8109a870f198f2c24d4a5771f5f3345ac43c9"
+      }
+    ],
+    "production_w5": "PENDING_INDEPENDENT",
+    "publication_qualification": "PENDING_INDEPENDENT_PRODUCTION_W5"
+  }
+]

@@ -38,4 +38,4 @@ jobs:
         run: |
           npm run build
           node --test --test-name-pattern="CMS publication state|every public page receives" tests/build-output.test.mjs
-          npx playwright test tests/e2e/google-services.spec.ts tests/e2e/r8fg-quality-release.spec.ts tests/e2e/manual-ad-navigation.spec.ts tests/e2e/at10ii-guarded-release.spec.ts tests/e2e/rc8x-qualified-release.spec.ts tests/e2e/full-manual.spec.ts tests/e2e/rc8x-legacy-firmware-hold.spec.ts tests/e2e/r6f-r6fg-guarded-release.spec.ts tests/e2e/r8ef-r12ds-guarded-release.spec.ts tests/e2e/r8xm-guarded-release.spec.ts
+          npx playwright test tests/e2e/google-services.spec.ts tests/e2e/r8fg-quality-release.spec.ts tests/e2e/manual-ad-navigation.spec.ts tests/e2e/at10ii-guarded-release.spec.ts tests/e2e/rc8x-qualified-release.spec.ts tests/e2e/full-manual.spec.ts tests/e2e/rc8x-legacy-firmware-hold.spec.ts tests/e2e/r6f-r6fg-guarded-release.spec.ts tests/e2e/r8ef-r12ds-guarded-release.spec.ts tests/e2e/r8xm-guarded-release.spec.ts tests/e2e/bymedb-guarded-release.spec.ts
