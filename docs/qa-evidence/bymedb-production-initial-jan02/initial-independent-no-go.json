@@ -1,0 +1,45 @@
+{
+  "result": "NO_GO_P2_MOBILE_DIAGNOSTIC_TABLE_READABILITY",
+  "reviewed_head": "1ea8c428d893f91b24dc8e60146048158c7ef451",
+  "independent_of_author": true,
+  "mechanical_source_comparison": "PASS_66_UNITS_X3_25_VISIBLE_FIGURES_ALL_SOURCES_ROLES_CAPTIONS_TABLE_TEXT_SHA",
+  "actual_visual_review": "All18 top/wiring/configuration/OpenTX/spec/diagnostic screenshots directly viewed at1280/390/320. Diagnostic4-column table at390/320 crushes last3columns into1-character lines; readability fix required.",
+  "findings": [
+    {
+      "severity": "P2",
+      "scope": "Byme diagnostic table on narrow screens",
+      "required": "Keep column width readable inside existing horizontal scrolling table; preserve table cell/source and hold content."
+    }
+  ],
+  "harness_notes": [
+    "Initial screenshot selector main table matched2 source tables; corrected to first/last named selectors. Not a product defect.",
+    "Navigation harness guessed byme-a route, absent; must use an actually observed sidebar route. Not a product defect."
+  ],
+  "full_readiness": "WEB_HOLD",
+  "p0": 0,
+  "p1": 0,
+  "p2": 1,
+  "artifact_sha256": {
+    "byme-db-1280-configuration.png": "65d8dfe9743aaa6eae95f94760f930efb2d76ddf7ff0de13c0c9f7e6bba85262",
+    "byme-db-1280-figure.png": "aee8e3e967ceac20766d26246504e7ecbc07355ae55b4fd8bb6116532c1ff3b2",
+    "byme-db-1280-table-diagnostic.png": "3e6fa242dc1e993191dbc6df27d5f928670552538f750de94c560e82703a49bb",
+    "byme-db-1280-table-spec.png": "fdb692017023e7e5a419b4afb5b49b7b2e06c19bbe18cf59c81051aab669b9bd",
+    "byme-db-1280-top.png": "3cbfaf3e13609e60c0cd4e53d4962b4b1bf6ee998e2cadc48b9702cdb8d4650f",
+    "byme-db-1280-wiring.png": "bc9f22e46006289062fd66830ae4e276f07d97c93eef868ec57d7bbef7c1e9c7",
+    "byme-db-320-configuration.png": "052cd2200382b6ef76787250ea04c42303f1233f94394692ef36a52973cb2942",
+    "byme-db-320-figure.png": "4091f689880787d1ae979e3f1eb44f47289dec10d1fed7aa0480289aa48c7809",
+    "byme-db-320-table-diagnostic.png": "aeadbbe6b7c121570604104c8201165e1ab23c48b1fbdd9679d621ce17751f1b",
+    "byme-db-320-table-spec.png": "6f667eb9b3651bf9f7eec589d4490aff0ed895617319e40da6fee1f5c0455c1d",
+    "byme-db-320-top.png": "47876594d65c033c6c05fb38bf223050d24fa92c2732a65194455f820d76ecce",
+    "byme-db-320-wiring.png": "128b9fe7b0c8042f44f202a51069fabe886988a5f09abd34a5f819fe660a2342",
+    "byme-db-390-configuration.png": "9439de877fb9df16744e2f507e8ec76a6f9256fae69a8371396f064fb68e1964",
+    "byme-db-390-figure.png": "90eada15776f10e28554d52f6c0ef30737d91dac1ec2642516f5929ea877456d",
+    "byme-db-390-table-diagnostic.png": "7d8cde44d67515e1833ec99883d223a7265d72ae87a7e7ded1a4f05f529423ff",
+    "byme-db-390-table-spec.png": "862f6e5af238cf6868639345e45fdebb9cc6df93db4282ac611af87cc08bf310",
+    "byme-db-390-top.png": "d402bfb3ff007f453c7b4efd2d0dda3fb129beda014585cd7ccf89bdd0db28f4",
+    "byme-db-390-wiring.png": "97757de06f3f9a471f5fe10ef6157dd9a5b06375714155ab632afa7c53298780",
+    "previous-live-IDs.json": "36d0dbf013c098b2b01edbf90ca6a429a4314429a5581f13cda17d04cc538cc6",
+    "previous-live.html": "71c42c0463574521201de9d6c805784c25c97f36420c24117485ac17a9f30b2f",
+    "results.json": "aadde707a1fad5015a6b03dacc8ed90e67d16f60dee75b1127cdd440eca63277"
+  }
+}
