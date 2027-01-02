@@ -32,7 +32,10 @@ test('Byme-DB keeps original marks compact and technical figures readable', asyn
   expect((await photo.boundingBox())!.width).toBeGreaterThan(150);
   expect((await diagram.boundingBox())!.width).toBeGreaterThan(100);
   await expect(ageMark).toHaveAttribute('alt', '14+の表示。');
-  await expect(diagram.locator('..')).not.toHaveAttribute('data-figure-role');
+  await expect(diagram.locator('..')).toHaveAttribute(
+    'data-figure-role',
+    'wiring-diagram',
+  );
   await page.locator('[data-source-figure="bymedb-p1-f3"]').screenshot({
     path: testInfo.outputPath('age-mark.png'),
   });

@@ -1,3 +1,4 @@
+import bymedbGuarded from '../../docs/bymedb-guarded-release-jan02.json' with { type: 'json' };
 import r8xmGuarded from '../../docs/r8xm-guarded-release-jan02.json' with { type: 'json' };
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
@@ -224,7 +225,7 @@ test('critical restoration updates no unrelated metadata records or release memb
       records[twcIndex] = twcProof.release_entry_before;
     }
     if (snapshot.path === 'src/data/manuals/initial-release.json') {
-      for (const proof of r8xmGuarded) {
+      for (const proof of [...r8xmGuarded, ...bymedbGuarded]) {
         const index = records.findIndex(
           (entry) => entry.route === proof.release_after.route,
         );

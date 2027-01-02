@@ -523,6 +523,36 @@
           "mdx_sha256": "174a95eb51130f941a75147fae4fa7781ac20fc36517c3707487a8ce687f5eb0"
         }
       ]
+    },
+    {
+      "product_id": "byme-db",
+      "model": "Byme-DB",
+      "route": "/manuals/byme-db/",
+      "product_route": "/radiolink/byme-db/",
+      "source": {
+        "document_id": "bymedb_manual",
+        "repository_path": "sources/en/bymedb_manual.pdf",
+        "sha256": "9eceaf246a14071238ab8f3d5bfb59c55e0cbbdb947b15fcdfd3e3607cdb53c7",
+        "source_url": "https://www.radiolink.com/download/a72a7284dc880570b0940146d00254ce.pdf",
+        "version": "V1.0",
+        "page_count": 13
+      },
+      "canonical_revision": "web-ja-v1-reaudit-r1",
+      "canonical_sha256": "0d0931df8ea8633cedd8d358800839518e6dc1abe78af783c25ed8579e874c7b",
+      "mdx_sha256": "3a22d5c542fee07bec6b0d6341ac0ad97d9efed15b056214f35f399a9a423dc3",
+      "translation_qa_sha256": "2a238e83a2652ec0b24cc8076b7f0c04103ac55ee5fe240ed349a3c382c07595",
+      "source_ledger_sha256": "a7a20b29f7fd7bc7e4964b80367a36597e3a7f30a1da066ec7bd04972ea52628",
+      "publication_status": "UNPUBLISHED",
+      "publication_readiness": "WEB_QA_REQUIRED",
+      "web_qa_status": "PENDING_INDEPENDENT_PRODUCTION_W5",
+      "projection": "WITHHELD_OPERATIONS",
+      "release_pages": [
+        {
+          "route": "/manuals/byme-db/",
+          "title": "Byme-DB 日本語取扱説明書",
+          "mdx_sha256": "3a22d5c542fee07bec6b0d6341ac0ad97d9efed15b056214f35f399a9a423dc3"
+        }
+      ]
     }
   ]
 }

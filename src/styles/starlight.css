@@ -135,6 +135,13 @@
   min-width: 8em;
 }
 
+/* Keep all four Byme-DB diagnostic columns readable on narrow screens. */
+.sl-markdown-content:has([data-translation-unit^='bymedb-'])
+  table:has(th:nth-child(4))
+  :is(th, td) {
+  min-width: 8em;
+}
+
 /* Size tall source diagrams by width so their labels retain the original ratio. */
 .sl-markdown-content:has(
     [data-translation-unit^='rtc8-'],
