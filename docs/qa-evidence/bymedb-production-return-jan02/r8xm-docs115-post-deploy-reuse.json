@@ -1,0 +1,26 @@
+{
+  "result": "PASS_DOCS_ONLY_DEPLOYMENT_EXACT_HTML_ALL3_CSS_UNCHANGED",
+  "checked_at_utc": "2027-01-02T04:04:20.626Z",
+  "qualified_QA_record_head": "93fa8fe7872dc63e90bf60d52ddd1d700d06402c",
+  "merge": "135946c7b9e8f286cce5660c7d3143f4c898f0a6",
+  "deploy": 53245066421,
+  "html_sha256": "7be4fece00bab3da995a5d7fd7be06fcd8344aeb61a4ff5e512c79b11c16475e",
+  "styles": [
+    {
+      "url": "/_astro/print.ehPL0gv-.css",
+      "sha256": "4d7d25c3d697e6d36e64afb9edef136e6d2e4c50f70a48000ca90f9b059e3622",
+      "http": 200
+    },
+    {
+      "url": "/_astro/GoogleServices.B9CjK__W.css",
+      "sha256": "a6f7c8d4fd9a775d589faaf2739f74118eca3564fdd50007e444edcf638e4409",
+      "http": 200
+    },
+    {
+      "url": "/_astro/index.DM04y3o6.css",
+      "sha256": "70cfb615372fc5fb5bed827586cde7a740b8d8655dc58d8bb3938f217a22ad95",
+      "http": 200
+    }
+  ],
+  "scope": "Full original R8XM candidate and post-live QA reused: no HTML/CSS bytes changed."
+}

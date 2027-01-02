@@ -1,0 +1,37 @@
+process.chdir('C:/projects/hs-receiver-b2-publication-dec31');
+import {chromium} from 'playwright';
+import {writeFile} from 'node:fs/promises';
+const browser=await chromium.launch({headless:true});
+const page=await browser.newPage();
+const out={base:'https://happinesea.com',checked_at:new Date().toISOString(),search:[],sitemap:[],regressions:[]};
+try {
+ await page.goto(out.base+'/manuals/byme-db/',{waitUntil:'networkidle'});
+ for (const product of ['byme-db']) {
+  const data=await page.evaluate(async p=>{
+   const pf=await import('/pagefind/pagefind.js');
+   const result=await pf.search(p.toUpperCase());
+   const rows=await Promise.all(result.results.map(async r=>{const d=await r.data();return {url:d.url,title:d.meta.title};}));
+   return rows;
+  },product);
+  if(!data.some(x=>x.url.replace(/\/$/,'').endsWith('/manuals/'+product)))throw Error('Search missing '+product);
+  if(data.some(x=>/fidelity-preview/.test(x.url)))throw Error('Private search exposure');
+  out.search.push({product,result:'PASS',rows:data});
+ }
+ const index=await (await fetch(out.base+'/sitemap-index.xml')).text();
+ const urls=[...index.matchAll(/<loc>(.*?)<\/loc>/g)].map(x=>x[1]);
+ const xml=(await Promise.all(urls.map(async u=>{const r=await fetch(u);if(!r.ok)throw Error('sitemap '+r.status);return r.text();}))).join('');
+ for(const p of ['byme-db']){
+  const url=out.base+'/manuals/'+p+'/';const count=xml.split('<loc>'+url+'</loc>').length-1;
+  if(count!==1)throw Error('Sitemap count '+p+':'+count);
+  out.sitemap.push({url,count});
+ }
+ if(xml.includes('/fidelity-preview/'))throw Error('Private sitemap exposure');
+ for(const p of ["r8fg", "at10-ii", "r6dsm", "r8fm", "r6ds", "r9ds", "r8sm", "rc8x", "r6f", "r6fg", "r8ef", "r12ds", "r8xm"]){
+  const u=out.base+'/manuals/'+p+'/';const r=await fetch(u);if(r.status!==200)throw Error(u+' '+r.status);
+  out.regressions.push({url:u,http:r.status});
+ }
+ out.result='PASS';
+ await writeFile('.superpowers/root-bymedb-return-qa-live/search-sitemap-regressions.json',JSON.stringify(out,null,2)+'\n');
+ console.log('PASS: own Byme-DB live search, unique sitemap route, no private exposure, thirteen previous accepted routes HTTP200');
+} finally {await browser.close();}
+

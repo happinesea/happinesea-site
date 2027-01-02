@@ -1,0 +1,1268 @@
+{
+  "result": "PASS",
+  "independent_of_public_author": true,
+  "browser": "153.0.8010.12",
+  "base": "http://127.0.0.1:8988",
+  "external_ads_limitation": "External resources stubbed; live postpublication requires separate verification.",
+  "results": [
+    {
+      "product": "byme-db",
+      "width": 1280,
+      "html_sha256": "34d5ad72f5cf77b9a8be6d65e46a3890e8aa0d0340abc4ab9feed72b6365bdb9",
+      "text_units": 66,
+      "figures": [
+        {
+          "id": "bymedb-p1-f1",
+          "role": "logo",
+          "alt": "RadioLinkロゴ。",
+          "caption": "RadioLinkロゴ。"
+        },
+        {
+          "id": "bymedb-p1-f2",
+          "role": "cover-photo",
+          "alt": "Byme-DB本体の表面と端子を示す写真。",
+          "caption": "Byme-DB本体の表面と端子を示す写真。"
+        },
+        {
+          "id": "bymedb-p1-f3",
+          "role": "age-mark",
+          "alt": "14+の表示。",
+          "caption": "14+の表示。"
+        },
+        {
+          "id": "bymedb-p4-f1",
+          "role": "wiring-diagram",
+          "alt": "Byme-DBの配線端子図。CH1左サーボ、CH2右サーボ、CH3スロットル／ESC、CH4ラダーサーボ、SBUS／PPM受信機接続、機首方向、サーボ動作方向調整ボタンを示します。",
+          "caption": "Byme-DBの配線端子図。CH1左サーボ、CH2右サーボ、CH3スロットル／ESC、CH4ラダーサーボ、SBUS／PPM受信機接続、機首方向、サーボ動作方向調整ボタンを示します。"
+        },
+        {
+          "id": "bymedb-p4-f2",
+          "role": "photo",
+          "alt": "Byme-DB対応機の例として掲載された、SU27表記のデルタ翼模型機。",
+          "caption": "Byme-DB対応機の例として掲載された、SU27表記のデルタ翼模型機。"
+        },
+        {
+          "id": "bymedb-p4-f3",
+          "role": "photo",
+          "alt": "Byme-DB対応機の例として掲載された、灰色迷彩塗装の戦闘機型模型機。",
+          "caption": "Byme-DB対応機の例として掲載された、灰色迷彩塗装の戦闘機型模型機。"
+        },
+        {
+          "id": "bymedb-p4-f4",
+          "role": "photo",
+          "alt": "Byme-DB対応機の例として掲載された、白色の小型デルタ翼模型機。",
+          "caption": "Byme-DB対応機の例として掲載された、白色の小型デルタ翼模型機。"
+        },
+        {
+          "id": "bymedb-p4-f5",
+          "role": "photo",
+          "alt": "Byme-DB対応機の例として掲載された、黄色のデルタ翼模型機。",
+          "caption": "Byme-DB対応機の例として掲載された、黄色のデルタ翼模型機。"
+        },
+        {
+          "id": "bymedb-p5-f1",
+          "role": "technical-diagram",
+          "alt": "胴体へのByme-DB搭載位置例。機首方向と、重心付近に置く例を示します。",
+          "caption": "胴体へのByme-DB搭載位置例。機首方向と、重心付近に置く例を示します。"
+        },
+        {
+          "id": "bymedb-p6-f1",
+          "role": "technical-diagram",
+          "alt": "RadioLink T8FBのCH5飛行モードスイッチの位置。",
+          "caption": "RadioLink T8FBのCH5飛行モードスイッチの位置。"
+        },
+        {
+          "id": "bymedb-p6-f2",
+          "role": "technical-diagram",
+          "alt": "RadioLink T8SのCH5スイッチ位置例。下はスタビライズ、中央はジャイロ、上はマニュアルです。",
+          "caption": "RadioLink T8SのCH5スイッチ位置例。下はスタビライズ、中央はジャイロ、上はマニュアルです。"
+        },
+        {
+          "id": "bymedb-p6-f3",
+          "role": "technical-diagram",
+          "alt": "他社送信機のCH5設定例。原図では上がスタビライズ（1000～1300）、中央がジャイロ（1300～1700）、下がマニュアル（1700～2125）です。1300と1700は原図の隣接する範囲に重複して記載されています。",
+          "caption": "他社送信機のCH5設定例。原図では上がスタビライズ（1000～1300）、中央がジャイロ（1300～1700）、下がマニュアル（1700～2125）です。1300と1700は原図の隣接する範囲に重複して記載されています。"
+        },
+        {
+          "id": "bymedb-p8-f1",
+          "role": "technical-diagram",
+          "alt": "姿勢キャリブレーション時に機首を約20°上げる推奨姿勢の図。",
+          "caption": "姿勢キャリブレーション時に機首を約20°上げる推奨姿勢の図。"
+        },
+        {
+          "id": "bymedb-p9-f1",
+          "role": "technical-diagram",
+          "alt": "姿勢キャリブレーション時のスティック操作例：左スティックを左下、右スティックを右下にします。",
+          "caption": "姿勢キャリブレーション時のスティック操作例：左スティックを左下、右スティックを右下にします。"
+        },
+        {
+          "id": "bymedb-p9-f2",
+          "role": "technical-diagram",
+          "alt": "OpenTX送信機で姿勢キャリブレーションを行う際のスティック位置例。",
+          "caption": "OpenTX送信機で姿勢キャリブレーションを行う際のスティック位置例。"
+        },
+        {
+          "id": "bymedb-p9-f3",
+          "role": "screen",
+          "alt": "OpenTXのチャンネルモニター例。姿勢キャリブレーション成功時のCH1～CH4の表示を示します。",
+          "caption": "OpenTXのチャンネルモニター例。姿勢キャリブレーション成功時のCH1～CH4の表示を示します。"
+        },
+        {
+          "id": "bymedb-p10-f1",
+          "role": "technical-diagram",
+          "alt": "サーボ動作方向の点検例（Mode 2）。エルロンスティックを左へ動かすと、左のエルロンとテールロンが上がり、右のエルロンとテールロンが下がります。エレベータースティックを下へ動かすと、左右のエルロンとテールロンがいずれも上がります。",
+          "caption": "サーボ動作方向の点検例（Mode 2）。エルロンスティックを左へ動かすと、左のエルロンとテールロンが上がり、右のエルロンとテールロンが下がります。エレベータースティックを下へ動かすと、左右のエルロンとテールロンがいずれも上がります。"
+        },
+        {
+          "id": "bymedb-p10-f2",
+          "role": "parts-diagram",
+          "alt": "Byme-DB本体前面のサーボ動作方向調整ボタン。",
+          "caption": "Byme-DB本体前面のサーボ動作方向調整ボタン。"
+        },
+        {
+          "id": "bymedb-p11-f1",
+          "role": "technical-diagram",
+          "alt": "スタビライズモードのエルロン操作例：左／右操作に対する機体の左右傾斜。",
+          "caption": "スタビライズモードのエルロン操作例：左／右操作に対する機体の左右傾斜。"
+        },
+        {
+          "id": "bymedb-p11-f2",
+          "role": "technical-diagram",
+          "alt": "スタビライズモードのエレベーター操作例：下／上操作に対する機首上げ／下げ。",
+          "caption": "スタビライズモードのエレベーター操作例：下／上操作に対する機首上げ／下げ。"
+        },
+        {
+          "id": "bymedb-p12-f1",
+          "role": "technical-diagram",
+          "alt": "スタビライズモードの図：スティックを中央に戻すと機体が水平になります。",
+          "caption": "スタビライズモードの図：スティックを中央に戻すと機体が水平になります。"
+        },
+        {
+          "id": "bymedb-p12-f2",
+          "role": "technical-diagram",
+          "alt": "ジャイロモードの操作図。原図は、エルロンスティックを左へ動かすと機体が水平方向に、エレベータースティックを下へ動かすと垂直方向に回転する例を示します。",
+          "caption": "ジャイロモードの操作図。原図は、エルロンスティックを左へ動かすと機体が水平方向に、エレベータースティックを下へ動かすと垂直方向に回転する例を示します。"
+        },
+        {
+          "id": "bymedb-p13-f3",
+          "role": "support-icon",
+          "alt": "Facebook Messengerのアイコン。",
+          "caption": "Facebook Messengerのアイコン。"
+        },
+        {
+          "id": "bymedb-p13-f2",
+          "role": "qr-code",
+          "alt": "Byme-DB取扱説明書のQRコード。",
+          "caption": "Byme-DB取扱説明書のQRコード。"
+        },
+        {
+          "id": "bymedb-p13-f1",
+          "role": "qr-code",
+          "alt": "Byme-DBチュートリアルのQRコード。",
+          "caption": "Byme-DBチュートリアルのQRコード。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "寸法 29 × 25.1 × 9.1 mm",
+        "重量 4.5 g（配線込み）",
+        "チャンネル数 7",
+        "内蔵センサー 3軸ジャイロ、3軸加速度センサー",
+        "対応信号 SBUS／PPM",
+        "入力電圧 5～6 V",
+        "動作電流 25 ± 2 mA",
+        "飛行モード スタビライズ、ジャイロ、マニュアル",
+        "飛行モード切り替え CH5",
+        "モーターロック CH7",
+        "端子 CH1・CH2・CH4は3ピンSH1.00、受信機接続は3ピンPH1.25、CH3は3ピン2.54 mm Dupont端子",
+        "対応送信機 SBUS／PPM信号出力に対応する送信機",
+        "対応機体 エレベーターとエルロンをミキシングする模型飛行機。デルタ翼機、紙飛行機、J10、従来型SU27、ラダーサーボ付きSU27、F22など",
+        "点検結果 原因 対処 LED",
+        "エルロンスティックを左へ動かすとエルロンとテールロンの動作方向が逆 エルロンのミキシング方向が逆 ボタンを短く1回押す CH1緑色LED 点灯／消灯",
+        "エレベータースティックを下げるとエルロンとテールロンの動作方向が逆 エレベーターのミキシング方向が逆 ボタンを短く2回押す CH2緑色LED 点灯／消灯",
+        "ラダースティックを動かすとラダーサーボの動作方向が逆 CH4がリバース ボタンを短く4回押す CH4緑色LED 点灯／消灯"
+      ],
+      "dom": {
+        "ids": [
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "bymedb-p1-u01",
+          "表紙",
+          "bymedb-p1-f1-unit",
+          "bymedb-p1-f2-unit",
+          "bymedb-p1-f3-unit",
+          "bymedb-p2-folio",
+          "bymedb-p2-u01",
+          "目次",
+          "bymedb-p3-folio",
+          "bymedb-p3-u01",
+          "免責事項",
+          "bymedb-p3-u02",
+          "安全上の注意",
+          "bymedb-p4-folio",
+          "bymedb-p4-u01",
+          "byme-dbの概要",
+          "bymedb-p4-f1-unit",
+          "bymedb-p4-f2-unit",
+          "bymedb-p4-f3-unit",
+          "bymedb-p4-f4-unit",
+          "bymedb-p4-f5-unit",
+          "bymedb-p5-folio",
+          "bymedb-p5-u01",
+          "仕様",
+          "bymedb-p5-u02",
+          "取り付け",
+          "bymedb-p5-u03",
+          "bymedb-p5-f1-unit",
+          "bymedb-p6-folio",
+          "bymedb-p6-u01",
+          "飛行モード設定",
+          "bymedb-p6-f1-unit",
+          "bymedb-p6-f2-unit",
+          "bymedb-p6-f3-unit",
+          "bymedb-p6-u02",
+          "モーター安全ロック",
+          "bymedb-p7-folio",
+          "bymedb-p7-u01",
+          "ロック解除の確認",
+          "bymedb-p7-u02",
+          "bymedb-p7-u03",
+          "bymedb-p7-u04",
+          "bymedb-p7-f1-unit",
+          "bymedb-p7-f2-unit",
+          "bymedb-p7-f3-unit",
+          "bymedb-p8-folio",
+          "bymedb-p8-u01",
+          "送信機設定",
+          "bymedb-p8-u02",
+          "電源投入とジャイロ自己診断",
+          "bymedb-p8-u03",
+          "姿勢キャリブレーション",
+          "bymedb-p8-f1-unit",
+          "bymedb-p9-folio",
+          "bymedb-p9-f1-unit",
+          "bymedb-p9-u01",
+          "他社送信機での姿勢キャリブレーション",
+          "bymedb-p9-f2-unit",
+          "bymedb-p9-f3-unit",
+          "bymedb-p10-folio",
+          "bymedb-p10-u01",
+          "サーボ動作方向",
+          "サーボ動作方向の点検",
+          "bymedb-p10-f1-unit",
+          "bymedb-p10-u02",
+          "サーボ動作方向の調整",
+          "bymedb-p10-f2-unit",
+          "bymedb-p11-folio",
+          "bymedb-p11-u01",
+          "動作方向の注意と飛行モード",
+          "bymedb-p11-u02",
+          "スタビライズモード",
+          "bymedb-p11-f1-unit",
+          "bymedb-p11-f2-unit",
+          "bymedb-p12-folio",
+          "bymedb-p12-f1-unit",
+          "bymedb-p12-u01",
+          "ジャイロモード",
+          "bymedb-p12-f2-unit",
+          "bymedb-p12-u02",
+          "マニュアルモード",
+          "bymedb-p12-u03",
+          "ジャイロ感度",
+          "bymedb-p13-folio",
+          "bymedb-p13-u01",
+          "技術サポート",
+          "bymedb-p13-f3-unit",
+          "bymedb-p13-f2-unit",
+          "bymedb-p13-f1-unit"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "表紙",
+            "exists": true
+          },
+          {
+            "id": "免責事項",
+            "exists": true
+          },
+          {
+            "id": "安全上の注意",
+            "exists": true
+          },
+          {
+            "id": "byme-dbの概要",
+            "exists": true
+          },
+          {
+            "id": "仕様",
+            "exists": true
+          },
+          {
+            "id": "取り付け",
+            "exists": true
+          },
+          {
+            "id": "飛行モード設定",
+            "exists": true
+          },
+          {
+            "id": "モーター安全ロック",
+            "exists": true
+          },
+          {
+            "id": "ロック解除の確認",
+            "exists": true
+          },
+          {
+            "id": "送信機設定",
+            "exists": true
+          },
+          {
+            "id": "電源投入とジャイロ自己診断",
+            "exists": true
+          },
+          {
+            "id": "姿勢キャリブレーション",
+            "exists": true
+          },
+          {
+            "id": "他社送信機での姿勢キャリブレーション",
+            "exists": true
+          },
+          {
+            "id": "サーボ動作方向",
+            "exists": true
+          },
+          {
+            "id": "サーボ動作方向の点検",
+            "exists": true
+          },
+          {
+            "id": "サーボ動作方向の調整",
+            "exists": true
+          },
+          {
+            "id": "動作方向の注意と飛行モード",
+            "exists": true
+          },
+          {
+            "id": "スタビライズモード",
+            "exists": true
+          },
+          {
+            "id": "ジャイロモード",
+            "exists": true
+          },
+          {
+            "id": "マニュアルモード",
+            "exists": true
+          },
+          {
+            "id": "ジャイロ感度",
+            "exists": true
+          },
+          {
+            "id": "技術サポート",
+            "exists": true
+          }
+        ]
+      },
+      "external": [],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "byme-db-1280-top.png",
+          "sha256": "3cbfaf3e13609e60c0cd4e53d4962b4b1bf6ee998e2cadc48b9702cdb8d4650f"
+        },
+        {
+          "file": "byme-db-1280-figure.png",
+          "sha256": "aee8e3e967ceac20766d26246504e7ecbc07355ae55b4fd8bb6116532c1ff3b2"
+        },
+        {
+          "file": "byme-db-1280-table-spec.png",
+          "sha256": "fdb692017023e7e5a419b4afb5b49b7b2e06c19bbe18cf59c81051aab669b9bd"
+        },
+        {
+          "file": "byme-db-1280-table-diagnostic.png",
+          "sha256": "608b0fbbf0c13feda1dc223e92fe76a01b62e11cc9cb94e1e0a36e77dab9af48"
+        },
+        {
+          "file": "byme-db-1280-wiring.png",
+          "sha256": "bc9f22e46006289062fd66830ae4e276f07d97c93eef868ec57d7bbef7c1e9c7"
+        },
+        {
+          "file": "byme-db-1280-configuration.png",
+          "sha256": "65d8dfe9743aaa6eae95f94760f930efb2d76ddf7ff0de13c0c9f7e6bba85262"
+        }
+      ],
+      "diagnosticScroll": {
+        "clientWidth": 632,
+        "scrollWidth": 632,
+        "minCellWidth": 136.421875,
+        "endScrollLeft": 0,
+        "rightVisible": true
+      },
+      "direct_anchor": {
+        "id": "_top",
+        "top": 88
+      }
+    },
+    {
+      "product": "byme-db",
+      "width": 390,
+      "html_sha256": "34d5ad72f5cf77b9a8be6d65e46a3890e8aa0d0340abc4ab9feed72b6365bdb9",
+      "text_units": 66,
+      "figures": [
+        {
+          "id": "bymedb-p1-f1",
+          "role": "logo",
+          "alt": "RadioLinkロゴ。",
+          "caption": "RadioLinkロゴ。"
+        },
+        {
+          "id": "bymedb-p1-f2",
+          "role": "cover-photo",
+          "alt": "Byme-DB本体の表面と端子を示す写真。",
+          "caption": "Byme-DB本体の表面と端子を示す写真。"
+        },
+        {
+          "id": "bymedb-p1-f3",
+          "role": "age-mark",
+          "alt": "14+の表示。",
+          "caption": "14+の表示。"
+        },
+        {
+          "id": "bymedb-p4-f1",
+          "role": "wiring-diagram",
+          "alt": "Byme-DBの配線端子図。CH1左サーボ、CH2右サーボ、CH3スロットル／ESC、CH4ラダーサーボ、SBUS／PPM受信機接続、機首方向、サーボ動作方向調整ボタンを示します。",
+          "caption": "Byme-DBの配線端子図。CH1左サーボ、CH2右サーボ、CH3スロットル／ESC、CH4ラダーサーボ、SBUS／PPM受信機接続、機首方向、サーボ動作方向調整ボタンを示します。"
+        },
+        {
+          "id": "bymedb-p4-f2",
+          "role": "photo",
+          "alt": "Byme-DB対応機の例として掲載された、SU27表記のデルタ翼模型機。",
+          "caption": "Byme-DB対応機の例として掲載された、SU27表記のデルタ翼模型機。"
+        },
+        {
+          "id": "bymedb-p4-f3",
+          "role": "photo",
+          "alt": "Byme-DB対応機の例として掲載された、灰色迷彩塗装の戦闘機型模型機。",
+          "caption": "Byme-DB対応機の例として掲載された、灰色迷彩塗装の戦闘機型模型機。"
+        },
+        {
+          "id": "bymedb-p4-f4",
+          "role": "photo",
+          "alt": "Byme-DB対応機の例として掲載された、白色の小型デルタ翼模型機。",
+          "caption": "Byme-DB対応機の例として掲載された、白色の小型デルタ翼模型機。"
+        },
+        {
+          "id": "bymedb-p4-f5",
+          "role": "photo",
+          "alt": "Byme-DB対応機の例として掲載された、黄色のデルタ翼模型機。",
+          "caption": "Byme-DB対応機の例として掲載された、黄色のデルタ翼模型機。"
+        },
+        {
+          "id": "bymedb-p5-f1",
+          "role": "technical-diagram",
+          "alt": "胴体へのByme-DB搭載位置例。機首方向と、重心付近に置く例を示します。",
+          "caption": "胴体へのByme-DB搭載位置例。機首方向と、重心付近に置く例を示します。"
+        },
+        {
+          "id": "bymedb-p6-f1",
+          "role": "technical-diagram",
+          "alt": "RadioLink T8FBのCH5飛行モードスイッチの位置。",
+          "caption": "RadioLink T8FBのCH5飛行モードスイッチの位置。"
+        },
+        {
+          "id": "bymedb-p6-f2",
+          "role": "technical-diagram",
+          "alt": "RadioLink T8SのCH5スイッチ位置例。下はスタビライズ、中央はジャイロ、上はマニュアルです。",
+          "caption": "RadioLink T8SのCH5スイッチ位置例。下はスタビライズ、中央はジャイロ、上はマニュアルです。"
+        },
+        {
+          "id": "bymedb-p6-f3",
+          "role": "technical-diagram",
+          "alt": "他社送信機のCH5設定例。原図では上がスタビライズ（1000～1300）、中央がジャイロ（1300～1700）、下がマニュアル（1700～2125）です。1300と1700は原図の隣接する範囲に重複して記載されています。",
+          "caption": "他社送信機のCH5設定例。原図では上がスタビライズ（1000～1300）、中央がジャイロ（1300～1700）、下がマニュアル（1700～2125）です。1300と1700は原図の隣接する範囲に重複して記載されています。"
+        },
+        {
+          "id": "bymedb-p8-f1",
+          "role": "technical-diagram",
+          "alt": "姿勢キャリブレーション時に機首を約20°上げる推奨姿勢の図。",
+          "caption": "姿勢キャリブレーション時に機首を約20°上げる推奨姿勢の図。"
+        },
+        {
+          "id": "bymedb-p9-f1",
+          "role": "technical-diagram",
+          "alt": "姿勢キャリブレーション時のスティック操作例：左スティックを左下、右スティックを右下にします。",
+          "caption": "姿勢キャリブレーション時のスティック操作例：左スティックを左下、右スティックを右下にします。"
+        },
+        {
+          "id": "bymedb-p9-f2",
+          "role": "technical-diagram",
+          "alt": "OpenTX送信機で姿勢キャリブレーションを行う際のスティック位置例。",
+          "caption": "OpenTX送信機で姿勢キャリブレーションを行う際のスティック位置例。"
+        },
+        {
+          "id": "bymedb-p9-f3",
+          "role": "screen",
+          "alt": "OpenTXのチャンネルモニター例。姿勢キャリブレーション成功時のCH1～CH4の表示を示します。",
+          "caption": "OpenTXのチャンネルモニター例。姿勢キャリブレーション成功時のCH1～CH4の表示を示します。"
+        },
+        {
+          "id": "bymedb-p10-f1",
+          "role": "technical-diagram",
+          "alt": "サーボ動作方向の点検例（Mode 2）。エルロンスティックを左へ動かすと、左のエルロンとテールロンが上がり、右のエルロンとテールロンが下がります。エレベータースティックを下へ動かすと、左右のエルロンとテールロンがいずれも上がります。",
+          "caption": "サーボ動作方向の点検例（Mode 2）。エルロンスティックを左へ動かすと、左のエルロンとテールロンが上がり、右のエルロンとテールロンが下がります。エレベータースティックを下へ動かすと、左右のエルロンとテールロンがいずれも上がります。"
+        },
+        {
+          "id": "bymedb-p10-f2",
+          "role": "parts-diagram",
+          "alt": "Byme-DB本体前面のサーボ動作方向調整ボタン。",
+          "caption": "Byme-DB本体前面のサーボ動作方向調整ボタン。"
+        },
+        {
+          "id": "bymedb-p11-f1",
+          "role": "technical-diagram",
+          "alt": "スタビライズモードのエルロン操作例：左／右操作に対する機体の左右傾斜。",
+          "caption": "スタビライズモードのエルロン操作例：左／右操作に対する機体の左右傾斜。"
+        },
+        {
+          "id": "bymedb-p11-f2",
+          "role": "technical-diagram",
+          "alt": "スタビライズモードのエレベーター操作例：下／上操作に対する機首上げ／下げ。",
+          "caption": "スタビライズモードのエレベーター操作例：下／上操作に対する機首上げ／下げ。"
+        },
+        {
+          "id": "bymedb-p12-f1",
+          "role": "technical-diagram",
+          "alt": "スタビライズモードの図：スティックを中央に戻すと機体が水平になります。",
+          "caption": "スタビライズモードの図：スティックを中央に戻すと機体が水平になります。"
+        },
+        {
+          "id": "bymedb-p12-f2",
+          "role": "technical-diagram",
+          "alt": "ジャイロモードの操作図。原図は、エルロンスティックを左へ動かすと機体が水平方向に、エレベータースティックを下へ動かすと垂直方向に回転する例を示します。",
+          "caption": "ジャイロモードの操作図。原図は、エルロンスティックを左へ動かすと機体が水平方向に、エレベータースティックを下へ動かすと垂直方向に回転する例を示します。"
+        },
+        {
+          "id": "bymedb-p13-f3",
+          "role": "support-icon",
+          "alt": "Facebook Messengerのアイコン。",
+          "caption": "Facebook Messengerのアイコン。"
+        },
+        {
+          "id": "bymedb-p13-f2",
+          "role": "qr-code",
+          "alt": "Byme-DB取扱説明書のQRコード。",
+          "caption": "Byme-DB取扱説明書のQRコード。"
+        },
+        {
+          "id": "bymedb-p13-f1",
+          "role": "qr-code",
+          "alt": "Byme-DBチュートリアルのQRコード。",
+          "caption": "Byme-DBチュートリアルのQRコード。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "寸法 29 × 25.1 × 9.1 mm",
+        "重量 4.5 g（配線込み）",
+        "チャンネル数 7",
+        "内蔵センサー 3軸ジャイロ、3軸加速度センサー",
+        "対応信号 SBUS／PPM",
+        "入力電圧 5～6 V",
+        "動作電流 25 ± 2 mA",
+        "飛行モード スタビライズ、ジャイロ、マニュアル",
+        "飛行モード切り替え CH5",
+        "モーターロック CH7",
+        "端子 CH1・CH2・CH4は3ピンSH1.00、受信機接続は3ピンPH1.25、CH3は3ピン2.54 mm Dupont端子",
+        "対応送信機 SBUS／PPM信号出力に対応する送信機",
+        "対応機体 エレベーターとエルロンをミキシングする模型飛行機。デルタ翼機、紙飛行機、J10、従来型SU27、ラダーサーボ付きSU27、F22など",
+        "点検結果 原因 対処 LED",
+        "エルロンスティックを左へ動かすとエルロンとテールロンの動作方向が逆 エルロンのミキシング方向が逆 ボタンを短く1回押す CH1緑色LED 点灯／消灯",
+        "エレベータースティックを下げるとエルロンとテールロンの動作方向が逆 エレベーターのミキシング方向が逆 ボタンを短く2回押す CH2緑色LED 点灯／消灯",
+        "ラダースティックを動かすとラダーサーボの動作方向が逆 CH4がリバース ボタンを短く4回押す CH4緑色LED 点灯／消灯"
+      ],
+      "dom": {
+        "ids": [
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "bymedb-p1-u01",
+          "表紙",
+          "bymedb-p1-f1-unit",
+          "bymedb-p1-f2-unit",
+          "bymedb-p1-f3-unit",
+          "bymedb-p2-folio",
+          "bymedb-p2-u01",
+          "目次",
+          "bymedb-p3-folio",
+          "bymedb-p3-u01",
+          "免責事項",
+          "bymedb-p3-u02",
+          "安全上の注意",
+          "bymedb-p4-folio",
+          "bymedb-p4-u01",
+          "byme-dbの概要",
+          "bymedb-p4-f1-unit",
+          "bymedb-p4-f2-unit",
+          "bymedb-p4-f3-unit",
+          "bymedb-p4-f4-unit",
+          "bymedb-p4-f5-unit",
+          "bymedb-p5-folio",
+          "bymedb-p5-u01",
+          "仕様",
+          "bymedb-p5-u02",
+          "取り付け",
+          "bymedb-p5-u03",
+          "bymedb-p5-f1-unit",
+          "bymedb-p6-folio",
+          "bymedb-p6-u01",
+          "飛行モード設定",
+          "bymedb-p6-f1-unit",
+          "bymedb-p6-f2-unit",
+          "bymedb-p6-f3-unit",
+          "bymedb-p6-u02",
+          "モーター安全ロック",
+          "bymedb-p7-folio",
+          "bymedb-p7-u01",
+          "ロック解除の確認",
+          "bymedb-p7-u02",
+          "bymedb-p7-u03",
+          "bymedb-p7-u04",
+          "bymedb-p7-f1-unit",
+          "bymedb-p7-f2-unit",
+          "bymedb-p7-f3-unit",
+          "bymedb-p8-folio",
+          "bymedb-p8-u01",
+          "送信機設定",
+          "bymedb-p8-u02",
+          "電源投入とジャイロ自己診断",
+          "bymedb-p8-u03",
+          "姿勢キャリブレーション",
+          "bymedb-p8-f1-unit",
+          "bymedb-p9-folio",
+          "bymedb-p9-f1-unit",
+          "bymedb-p9-u01",
+          "他社送信機での姿勢キャリブレーション",
+          "bymedb-p9-f2-unit",
+          "bymedb-p9-f3-unit",
+          "bymedb-p10-folio",
+          "bymedb-p10-u01",
+          "サーボ動作方向",
+          "サーボ動作方向の点検",
+          "bymedb-p10-f1-unit",
+          "bymedb-p10-u02",
+          "サーボ動作方向の調整",
+          "bymedb-p10-f2-unit",
+          "bymedb-p11-folio",
+          "bymedb-p11-u01",
+          "動作方向の注意と飛行モード",
+          "bymedb-p11-u02",
+          "スタビライズモード",
+          "bymedb-p11-f1-unit",
+          "bymedb-p11-f2-unit",
+          "bymedb-p12-folio",
+          "bymedb-p12-f1-unit",
+          "bymedb-p12-u01",
+          "ジャイロモード",
+          "bymedb-p12-f2-unit",
+          "bymedb-p12-u02",
+          "マニュアルモード",
+          "bymedb-p12-u03",
+          "ジャイロ感度",
+          "bymedb-p13-folio",
+          "bymedb-p13-u01",
+          "技術サポート",
+          "bymedb-p13-f3-unit",
+          "bymedb-p13-f2-unit",
+          "bymedb-p13-f1-unit"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "表紙",
+            "exists": true
+          },
+          {
+            "id": "免責事項",
+            "exists": true
+          },
+          {
+            "id": "安全上の注意",
+            "exists": true
+          },
+          {
+            "id": "byme-dbの概要",
+            "exists": true
+          },
+          {
+            "id": "仕様",
+            "exists": true
+          },
+          {
+            "id": "取り付け",
+            "exists": true
+          },
+          {
+            "id": "飛行モード設定",
+            "exists": true
+          },
+          {
+            "id": "モーター安全ロック",
+            "exists": true
+          },
+          {
+            "id": "ロック解除の確認",
+            "exists": true
+          },
+          {
+            "id": "送信機設定",
+            "exists": true
+          },
+          {
+            "id": "電源投入とジャイロ自己診断",
+            "exists": true
+          },
+          {
+            "id": "姿勢キャリブレーション",
+            "exists": true
+          },
+          {
+            "id": "他社送信機での姿勢キャリブレーション",
+            "exists": true
+          },
+          {
+            "id": "サーボ動作方向",
+            "exists": true
+          },
+          {
+            "id": "サーボ動作方向の点検",
+            "exists": true
+          },
+          {
+            "id": "サーボ動作方向の調整",
+            "exists": true
+          },
+          {
+            "id": "動作方向の注意と飛行モード",
+            "exists": true
+          },
+          {
+            "id": "スタビライズモード",
+            "exists": true
+          },
+          {
+            "id": "ジャイロモード",
+            "exists": true
+          },
+          {
+            "id": "マニュアルモード",
+            "exists": true
+          },
+          {
+            "id": "ジャイロ感度",
+            "exists": true
+          },
+          {
+            "id": "技術サポート",
+            "exists": true
+          }
+        ]
+      },
+      "external": [],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "byme-db-390-top.png",
+          "sha256": "680a7c8563cf52114cfa09ca144983753c3217fd5ed284dce7e4c257c9d3eea2"
+        },
+        {
+          "file": "byme-db-390-figure.png",
+          "sha256": "1cfae7d855c4e39d3fd4d80a626b8577b42fab3d6228a7b31566edbcd44ba712"
+        },
+        {
+          "file": "byme-db-390-table-spec.png",
+          "sha256": "2124361fdee86e99d2dd92d9ebea18aecd3bbf2619c55a7d4c109e2bfc25526d"
+        },
+        {
+          "file": "byme-db-390-table-diagnostic.png",
+          "sha256": "36db4b7a14fe5cca889e984ab29114c76db4a1e918f8cb051d583f3b6c33ed86"
+        },
+        {
+          "file": "byme-db-390-wiring.png",
+          "sha256": "31d4d278638f4590a983bc6be779a5393402135842adf356b70008030a65f3dc"
+        },
+        {
+          "file": "byme-db-390-configuration.png",
+          "sha256": "93c2ef27ffaaf2e5044fc98cc087e841f2e0546d9c2e29c92aba9c7790780931"
+        }
+      ],
+      "diagnosticScroll": {
+        "clientWidth": 358,
+        "scrollWidth": 512,
+        "minCellWidth": 128,
+        "endScrollLeft": 154,
+        "rightVisible": true
+      },
+      "direct_anchor": {
+        "id": "_top",
+        "top": 128
+      }
+    },
+    {
+      "product": "byme-db",
+      "width": 320,
+      "html_sha256": "34d5ad72f5cf77b9a8be6d65e46a3890e8aa0d0340abc4ab9feed72b6365bdb9",
+      "text_units": 66,
+      "figures": [
+        {
+          "id": "bymedb-p1-f1",
+          "role": "logo",
+          "alt": "RadioLinkロゴ。",
+          "caption": "RadioLinkロゴ。"
+        },
+        {
+          "id": "bymedb-p1-f2",
+          "role": "cover-photo",
+          "alt": "Byme-DB本体の表面と端子を示す写真。",
+          "caption": "Byme-DB本体の表面と端子を示す写真。"
+        },
+        {
+          "id": "bymedb-p1-f3",
+          "role": "age-mark",
+          "alt": "14+の表示。",
+          "caption": "14+の表示。"
+        },
+        {
+          "id": "bymedb-p4-f1",
+          "role": "wiring-diagram",
+          "alt": "Byme-DBの配線端子図。CH1左サーボ、CH2右サーボ、CH3スロットル／ESC、CH4ラダーサーボ、SBUS／PPM受信機接続、機首方向、サーボ動作方向調整ボタンを示します。",
+          "caption": "Byme-DBの配線端子図。CH1左サーボ、CH2右サーボ、CH3スロットル／ESC、CH4ラダーサーボ、SBUS／PPM受信機接続、機首方向、サーボ動作方向調整ボタンを示します。"
+        },
+        {
+          "id": "bymedb-p4-f2",
+          "role": "photo",
+          "alt": "Byme-DB対応機の例として掲載された、SU27表記のデルタ翼模型機。",
+          "caption": "Byme-DB対応機の例として掲載された、SU27表記のデルタ翼模型機。"
+        },
+        {
+          "id": "bymedb-p4-f3",
+          "role": "photo",
+          "alt": "Byme-DB対応機の例として掲載された、灰色迷彩塗装の戦闘機型模型機。",
+          "caption": "Byme-DB対応機の例として掲載された、灰色迷彩塗装の戦闘機型模型機。"
+        },
+        {
+          "id": "bymedb-p4-f4",
+          "role": "photo",
+          "alt": "Byme-DB対応機の例として掲載された、白色の小型デルタ翼模型機。",
+          "caption": "Byme-DB対応機の例として掲載された、白色の小型デルタ翼模型機。"
+        },
+        {
+          "id": "bymedb-p4-f5",
+          "role": "photo",
+          "alt": "Byme-DB対応機の例として掲載された、黄色のデルタ翼模型機。",
+          "caption": "Byme-DB対応機の例として掲載された、黄色のデルタ翼模型機。"
+        },
+        {
+          "id": "bymedb-p5-f1",
+          "role": "technical-diagram",
+          "alt": "胴体へのByme-DB搭載位置例。機首方向と、重心付近に置く例を示します。",
+          "caption": "胴体へのByme-DB搭載位置例。機首方向と、重心付近に置く例を示します。"
+        },
+        {
+          "id": "bymedb-p6-f1",
+          "role": "technical-diagram",
+          "alt": "RadioLink T8FBのCH5飛行モードスイッチの位置。",
+          "caption": "RadioLink T8FBのCH5飛行モードスイッチの位置。"
+        },
+        {
+          "id": "bymedb-p6-f2",
+          "role": "technical-diagram",
+          "alt": "RadioLink T8SのCH5スイッチ位置例。下はスタビライズ、中央はジャイロ、上はマニュアルです。",
+          "caption": "RadioLink T8SのCH5スイッチ位置例。下はスタビライズ、中央はジャイロ、上はマニュアルです。"
+        },
+        {
+          "id": "bymedb-p6-f3",
+          "role": "technical-diagram",
+          "alt": "他社送信機のCH5設定例。原図では上がスタビライズ（1000～1300）、中央がジャイロ（1300～1700）、下がマニュアル（1700～2125）です。1300と1700は原図の隣接する範囲に重複して記載されています。",
+          "caption": "他社送信機のCH5設定例。原図では上がスタビライズ（1000～1300）、中央がジャイロ（1300～1700）、下がマニュアル（1700～2125）です。1300と1700は原図の隣接する範囲に重複して記載されています。"
+        },
+        {
+          "id": "bymedb-p8-f1",
+          "role": "technical-diagram",
+          "alt": "姿勢キャリブレーション時に機首を約20°上げる推奨姿勢の図。",
+          "caption": "姿勢キャリブレーション時に機首を約20°上げる推奨姿勢の図。"
+        },
+        {
+          "id": "bymedb-p9-f1",
+          "role": "technical-diagram",
+          "alt": "姿勢キャリブレーション時のスティック操作例：左スティックを左下、右スティックを右下にします。",
+          "caption": "姿勢キャリブレーション時のスティック操作例：左スティックを左下、右スティックを右下にします。"
+        },
+        {
+          "id": "bymedb-p9-f2",
+          "role": "technical-diagram",
+          "alt": "OpenTX送信機で姿勢キャリブレーションを行う際のスティック位置例。",
+          "caption": "OpenTX送信機で姿勢キャリブレーションを行う際のスティック位置例。"
+        },
+        {
+          "id": "bymedb-p9-f3",
+          "role": "screen",
+          "alt": "OpenTXのチャンネルモニター例。姿勢キャリブレーション成功時のCH1～CH4の表示を示します。",
+          "caption": "OpenTXのチャンネルモニター例。姿勢キャリブレーション成功時のCH1～CH4の表示を示します。"
+        },
+        {
+          "id": "bymedb-p10-f1",
+          "role": "technical-diagram",
+          "alt": "サーボ動作方向の点検例（Mode 2）。エルロンスティックを左へ動かすと、左のエルロンとテールロンが上がり、右のエルロンとテールロンが下がります。エレベータースティックを下へ動かすと、左右のエルロンとテールロンがいずれも上がります。",
+          "caption": "サーボ動作方向の点検例（Mode 2）。エルロンスティックを左へ動かすと、左のエルロンとテールロンが上がり、右のエルロンとテールロンが下がります。エレベータースティックを下へ動かすと、左右のエルロンとテールロンがいずれも上がります。"
+        },
+        {
+          "id": "bymedb-p10-f2",
+          "role": "parts-diagram",
+          "alt": "Byme-DB本体前面のサーボ動作方向調整ボタン。",
+          "caption": "Byme-DB本体前面のサーボ動作方向調整ボタン。"
+        },
+        {
+          "id": "bymedb-p11-f1",
+          "role": "technical-diagram",
+          "alt": "スタビライズモードのエルロン操作例：左／右操作に対する機体の左右傾斜。",
+          "caption": "スタビライズモードのエルロン操作例：左／右操作に対する機体の左右傾斜。"
+        },
+        {
+          "id": "bymedb-p11-f2",
+          "role": "technical-diagram",
+          "alt": "スタビライズモードのエレベーター操作例：下／上操作に対する機首上げ／下げ。",
+          "caption": "スタビライズモードのエレベーター操作例：下／上操作に対する機首上げ／下げ。"
+        },
+        {
+          "id": "bymedb-p12-f1",
+          "role": "technical-diagram",
+          "alt": "スタビライズモードの図：スティックを中央に戻すと機体が水平になります。",
+          "caption": "スタビライズモードの図：スティックを中央に戻すと機体が水平になります。"
+        },
+        {
+          "id": "bymedb-p12-f2",
+          "role": "technical-diagram",
+          "alt": "ジャイロモードの操作図。原図は、エルロンスティックを左へ動かすと機体が水平方向に、エレベータースティックを下へ動かすと垂直方向に回転する例を示します。",
+          "caption": "ジャイロモードの操作図。原図は、エルロンスティックを左へ動かすと機体が水平方向に、エレベータースティックを下へ動かすと垂直方向に回転する例を示します。"
+        },
+        {
+          "id": "bymedb-p13-f3",
+          "role": "support-icon",
+          "alt": "Facebook Messengerのアイコン。",
+          "caption": "Facebook Messengerのアイコン。"
+        },
+        {
+          "id": "bymedb-p13-f2",
+          "role": "qr-code",
+          "alt": "Byme-DB取扱説明書のQRコード。",
+          "caption": "Byme-DB取扱説明書のQRコード。"
+        },
+        {
+          "id": "bymedb-p13-f1",
+          "role": "qr-code",
+          "alt": "Byme-DBチュートリアルのQRコード。",
+          "caption": "Byme-DBチュートリアルのQRコード。"
+        }
+      ],
+      "table": [
+        "項目 原典記載",
+        "寸法 29 × 25.1 × 9.1 mm",
+        "重量 4.5 g（配線込み）",
+        "チャンネル数 7",
+        "内蔵センサー 3軸ジャイロ、3軸加速度センサー",
+        "対応信号 SBUS／PPM",
+        "入力電圧 5～6 V",
+        "動作電流 25 ± 2 mA",
+        "飛行モード スタビライズ、ジャイロ、マニュアル",
+        "飛行モード切り替え CH5",
+        "モーターロック CH7",
+        "端子 CH1・CH2・CH4は3ピンSH1.00、受信機接続は3ピンPH1.25、CH3は3ピン2.54 mm Dupont端子",
+        "対応送信機 SBUS／PPM信号出力に対応する送信機",
+        "対応機体 エレベーターとエルロンをミキシングする模型飛行機。デルタ翼機、紙飛行機、J10、従来型SU27、ラダーサーボ付きSU27、F22など",
+        "点検結果 原因 対処 LED",
+        "エルロンスティックを左へ動かすとエルロンとテールロンの動作方向が逆 エルロンのミキシング方向が逆 ボタンを短く1回押す CH1緑色LED 点灯／消灯",
+        "エレベータースティックを下げるとエルロンとテールロンの動作方向が逆 エレベーターのミキシング方向が逆 ボタンを短く2回押す CH2緑色LED 点灯／消灯",
+        "ラダースティックを動かすとラダーサーボの動作方向が逆 CH4がリバース ボタンを短く4回押す CH4緑色LED 点灯／消灯"
+      ],
+      "dom": {
+        "ids": [
+          "theme-icons",
+          "starlight__search",
+          "starlight__sidebar",
+          "starlight__mobile-toc",
+          "starlight__on-this-page--mobile",
+          "starlight__on-this-page",
+          "_top",
+          "bymedb-p1-u01",
+          "表紙",
+          "bymedb-p1-f1-unit",
+          "bymedb-p1-f2-unit",
+          "bymedb-p1-f3-unit",
+          "bymedb-p2-folio",
+          "bymedb-p2-u01",
+          "目次",
+          "bymedb-p3-folio",
+          "bymedb-p3-u01",
+          "免責事項",
+          "bymedb-p3-u02",
+          "安全上の注意",
+          "bymedb-p4-folio",
+          "bymedb-p4-u01",
+          "byme-dbの概要",
+          "bymedb-p4-f1-unit",
+          "bymedb-p4-f2-unit",
+          "bymedb-p4-f3-unit",
+          "bymedb-p4-f4-unit",
+          "bymedb-p4-f5-unit",
+          "bymedb-p5-folio",
+          "bymedb-p5-u01",
+          "仕様",
+          "bymedb-p5-u02",
+          "取り付け",
+          "bymedb-p5-u03",
+          "bymedb-p5-f1-unit",
+          "bymedb-p6-folio",
+          "bymedb-p6-u01",
+          "飛行モード設定",
+          "bymedb-p6-f1-unit",
+          "bymedb-p6-f2-unit",
+          "bymedb-p6-f3-unit",
+          "bymedb-p6-u02",
+          "モーター安全ロック",
+          "bymedb-p7-folio",
+          "bymedb-p7-u01",
+          "ロック解除の確認",
+          "bymedb-p7-u02",
+          "bymedb-p7-u03",
+          "bymedb-p7-u04",
+          "bymedb-p7-f1-unit",
+          "bymedb-p7-f2-unit",
+          "bymedb-p7-f3-unit",
+          "bymedb-p8-folio",
+          "bymedb-p8-u01",
+          "送信機設定",
+          "bymedb-p8-u02",
+          "電源投入とジャイロ自己診断",
+          "bymedb-p8-u03",
+          "姿勢キャリブレーション",
+          "bymedb-p8-f1-unit",
+          "bymedb-p9-folio",
+          "bymedb-p9-f1-unit",
+          "bymedb-p9-u01",
+          "他社送信機での姿勢キャリブレーション",
+          "bymedb-p9-f2-unit",
+          "bymedb-p9-f3-unit",
+          "bymedb-p10-folio",
+          "bymedb-p10-u01",
+          "サーボ動作方向",
+          "サーボ動作方向の点検",
+          "bymedb-p10-f1-unit",
+          "bymedb-p10-u02",
+          "サーボ動作方向の調整",
+          "bymedb-p10-f2-unit",
+          "bymedb-p11-folio",
+          "bymedb-p11-u01",
+          "動作方向の注意と飛行モード",
+          "bymedb-p11-u02",
+          "スタビライズモード",
+          "bymedb-p11-f1-unit",
+          "bymedb-p11-f2-unit",
+          "bymedb-p12-folio",
+          "bymedb-p12-f1-unit",
+          "bymedb-p12-u01",
+          "ジャイロモード",
+          "bymedb-p12-f2-unit",
+          "bymedb-p12-u02",
+          "マニュアルモード",
+          "bymedb-p12-u03",
+          "ジャイロ感度",
+          "bymedb-p13-folio",
+          "bymedb-p13-u01",
+          "技術サポート",
+          "bymedb-p13-f3-unit",
+          "bymedb-p13-f2-unit",
+          "bymedb-p13-f1-unit"
+        ],
+        "duplicateIds": [],
+        "ads": false,
+        "analytics": true,
+        "overflow": 0,
+        "toc": [
+          {
+            "id": "_top",
+            "exists": true
+          },
+          {
+            "id": "表紙",
+            "exists": true
+          },
+          {
+            "id": "免責事項",
+            "exists": true
+          },
+          {
+            "id": "安全上の注意",
+            "exists": true
+          },
+          {
+            "id": "byme-dbの概要",
+            "exists": true
+          },
+          {
+            "id": "仕様",
+            "exists": true
+          },
+          {
+            "id": "取り付け",
+            "exists": true
+          },
+          {
+            "id": "飛行モード設定",
+            "exists": true
+          },
+          {
+            "id": "モーター安全ロック",
+            "exists": true
+          },
+          {
+            "id": "ロック解除の確認",
+            "exists": true
+          },
+          {
+            "id": "送信機設定",
+            "exists": true
+          },
+          {
+            "id": "電源投入とジャイロ自己診断",
+            "exists": true
+          },
+          {
+            "id": "姿勢キャリブレーション",
+            "exists": true
+          },
+          {
+            "id": "他社送信機での姿勢キャリブレーション",
+            "exists": true
+          },
+          {
+            "id": "サーボ動作方向",
+            "exists": true
+          },
+          {
+            "id": "サーボ動作方向の点検",
+            "exists": true
+          },
+          {
+            "id": "サーボ動作方向の調整",
+            "exists": true
+          },
+          {
+            "id": "動作方向の注意と飛行モード",
+            "exists": true
+          },
+          {
+            "id": "スタビライズモード",
+            "exists": true
+          },
+          {
+            "id": "ジャイロモード",
+            "exists": true
+          },
+          {
+            "id": "マニュアルモード",
+            "exists": true
+          },
+          {
+            "id": "ジャイロ感度",
+            "exists": true
+          },
+          {
+            "id": "技術サポート",
+            "exists": true
+          }
+        ]
+      },
+      "external": [],
+      "errors": [],
+      "screenshots": [
+        {
+          "file": "byme-db-320-top.png",
+          "sha256": "47876594d65c033c6c05fb38bf223050d24fa92c2732a65194455f820d76ecce"
+        },
+        {
+          "file": "byme-db-320-figure.png",
+          "sha256": "4091f689880787d1ae979e3f1eb44f47289dec10d1fed7aa0480289aa48c7809"
+        },
+        {
+          "file": "byme-db-320-table-spec.png",
+          "sha256": "6f667eb9b3651bf9f7eec589d4490aff0ed895617319e40da6fee1f5c0455c1d"
+        },
+        {
+          "file": "byme-db-320-table-diagnostic.png",
+          "sha256": "7d972ac2a4100d7212123e4e121f4bbc3420bb5ea9187ad8480be094f23cfe56"
+        },
+        {
+          "file": "byme-db-320-wiring.png",
+          "sha256": "128b9fe7b0c8042f44f202a51069fabe886988a5f09abd34a5f819fe660a2342"
+        },
+        {
+          "file": "byme-db-320-configuration.png",
+          "sha256": "052cd2200382b6ef76787250ea04c42303f1233f94394692ef36a52973cb2942"
+        }
+      ],
+      "diagnosticScroll": {
+        "clientWidth": 288,
+        "scrollWidth": 512,
+        "minCellWidth": 128,
+        "endScrollLeft": 224,
+        "rightVisible": true
+      },
+      "direct_anchor": {
+        "id": "_top",
+        "top": 128
+      }
+    }
+  ],
+  "blocked_asset_checks": [
+    {
+      "url": "http://127.0.0.1:8988/assets/radiolink/byme-db/web-ja-v1/bymedb-p7-f1.jpeg",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8988/assets/radiolink/byme-db/web-ja-v1/bymedb-p7-f2.jpeg",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8988/assets/radiolink/byme-db/web-ja-v1/bymedb-p7-f3.jpeg",
+      "status": 404
+    }
+  ]
+}

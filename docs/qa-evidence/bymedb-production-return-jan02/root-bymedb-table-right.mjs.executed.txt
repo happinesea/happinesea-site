@@ -1,0 +1,4 @@
+import {chromium} from 'playwright';
+const b=await chromium.launch();
+for(const width of[390,320]){const p=await b.newPage({viewport:{width,height:900}});await p.goto('http://127.0.0.1:8988/manuals/byme-db/');const t=p.locator('main table').last();await t.scrollIntoViewIfNeeded();await t.evaluate(e=>e.scrollLeft=e.scrollWidth);await p.waitForTimeout(1000);await p.screenshot({path:'.superpowers/root-bymedb-return-qa/byme-db-'+width+'-table-diagnostic-right.png'});await p.close();}
+await b.close();

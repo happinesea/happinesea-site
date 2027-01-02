@@ -1,0 +1,10 @@
+locator.scrollIntoViewIfNeeded: Error: strict mode violation: locator('main table') resolved to 2 elements:
+    1) <table>…</table> aka getByText('項目 原典記載 寸法 29 × 25.1 × 9.1 mm')
+    2) <table>…</table> aka getByText('点検結果 原因 対処 LED エルロンスティックを左へ動かすとエルロンとテールロンの動作方向が逆 エルロンのミキシング方向が逆 ボタンを短く1回押す CH1')
+
+Call log:
+  - waiting for locator('main table')
+
+    at C:\projects\hs-receiver-b2-publication-dec31\.superpowers\root-bymedb-public-qa.mjs:162:52 {
+  log: [ "  - waiting for locator('main table')" ]
+}
