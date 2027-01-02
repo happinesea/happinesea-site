@@ -49,6 +49,38 @@ test('Byme-DB guarded navigation, figures and held URLs', async ({
     await expect(page.locator('main')).toContainText(
       'この説明書に手順が掲載されていない操作・設定・接続は実行せず',
     );
+    const diagnostic = page.locator('.sl-markdown-content table').filter({
+      has: page.getByRole('columnheader', { name: '点検結果', exact: true }),
+    });
+    await expect(diagnostic).toHaveCount(1);
+    const columns = await diagnostic
+      .locator('tr')
+      .first()
+      .locator('th')
+      .evaluateAll((cells) =>
+        cells.map((cell) => ({
+          width: cell.getBoundingClientRect().width,
+          font: Number.parseFloat(getComputedStyle(cell).fontSize),
+        })),
+      );
+    expect(columns).toHaveLength(4);
+    for (const column of columns)
+      expect(column.width).toBeGreaterThanOrEqual(column.font * 8 - 1);
+    if (width <= 390) {
+      const scroll = await diagnostic.evaluate((table) => {
+        table.scrollLeft = table.scrollWidth;
+        const last = table.querySelector('thead th:last-child')!;
+        return {
+          left: table.scrollLeft,
+          overflow: table.scrollWidth - table.clientWidth,
+          lastRight: last.getBoundingClientRect().right,
+          tableRight: table.getBoundingClientRect().right,
+        };
+      });
+      expect(scroll.overflow).toBeGreaterThan(0);
+      expect(scroll.left).toBeGreaterThan(0);
+      expect(scroll.lastRight).toBeLessThanOrEqual(scroll.tableRight + 1);
+    }
     await expect(page.locator('[data-manual-figure]')).toHaveCount(25);
     for (const f of proof!.visible_figures)
       await expect(
